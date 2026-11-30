@@ -275,7 +275,7 @@ export default function FreeTrainingRegistration() {
       <header className="hero" style={{ paddingTop: 'clamp(64px, 8vw, 96px)', paddingBottom: 'clamp(48px, 6vw, 80px)' }}>
         <div className="container" style={{ maxWidth: '880px', margin: '0 auto', textAlign: 'center' }}>
           <Reveal>
-            <span className="pill-tag">FREE 68-MINUTE ON-DEMAND TRAINING</span>
+            <span className="pill-tag">FREE 22-MINUTE ON-DEMAND TRAINING</span>
           </Reveal>
           <Reveal delay={60}>
             <h1 style={{ margin: '14px 0 0' }}>
@@ -304,7 +304,7 @@ export default function FreeTrainingRegistration() {
                 />
                 <span className="video-gate-thumb__play" aria-hidden="true" />
                 <span className="video-gate-thumb__cta">Get free access</span>
-                <span className="video-gate-thumb__duration">68 min</span>
+                <span className="video-gate-thumb__duration">22 min</span>
               </button>
               <p style={{ 
                 fontSize: '14px', 

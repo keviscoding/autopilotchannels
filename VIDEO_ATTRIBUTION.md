@@ -178,7 +178,7 @@ clearAttribution();
 Want your own done-for-you channel? Apply here:
 https://headstartchannels.com/?utm_source=youtube&utm_medium=organic_video&utm_content=THIS_VIDEO_ID&utm_term=description#/
 
-Free 68-min training on the full system:
+Free 22-min training on the full system:
 https://headstartchannels.com/?utm_source=youtube&utm_medium=organic_video&utm_content=THIS_VIDEO_ID&utm_term=description#/free-training
 ```
 

@@ -190,12 +190,12 @@ export default function VideoLinkHelper() {
 Apply:
 ${baseUrl}/?utm_source=youtube&utm_medium=social&utm_campaign=practical_content_test&utm_content=channel_description&utm_term=channel_description#/
 
-Free 68-min training:
+Free 22-min training:
 ${baseUrl}/?utm_source=youtube&utm_medium=social&utm_campaign=practical_content_test&utm_content=channel_description&utm_term=channel_description#/free-training`
   : `Want your own done-for-you channel? Apply here:
 ${baseUrl}/?utm_source=youtube&utm_medium=organic_video&utm_content=${videoId || 'VIDEO_ID'}&utm_term=description#/
 
-Free 68-min training on the full system:
+Free 22-min training on the full system:
 ${baseUrl}/?utm_source=youtube&utm_medium=organic_video&utm_content=${videoId || 'VIDEO_ID'}&utm_term=description#/free-training`}
           </pre>
         </div>
