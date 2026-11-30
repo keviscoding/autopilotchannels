@@ -70,6 +70,58 @@ export default function Confirmed() {
     return () => { if (script.parentNode) script.parentNode.removeChild(script); };
   }, []);
 
+  // Pre-call video. Same snippet as the transfer walkthrough above, with its
+  // own embed id. The shared Vidalytics player initializes once, so this
+  // loader is added once and started after that player is real. That keeps
+  // the two embeds from racing the same loader.
+  useEffect(() => {
+    const id = 'v3szB3EcYEolP8BX';
+    const embedId = `vidalytics_embed_${id}`;
+    const marker = `script[data-vidalytics-for="${embedId}"]`;
+    let cancelled = false;
+    let started = false;
+    let timer = 0;
+
+    const start = () => {
+      if (cancelled || started) return;
+      started = true;
+      const Embed = (window as any).Vidalytics?.Embed;
+      if (document.querySelector(marker)) {
+        if (Embed && !Embed.isMock) new Embed().run(embedId);
+        return;
+      }
+      const script = document.createElement('script');
+      script.type = 'text/javascript';
+      script.dataset.vidalyticsFor = embedId;
+      script.textContent = `
+      (function (v, i, d, a, l, y, t, c, s) {
+        y='_'+d.toLowerCase();c=d+'L';if(!v[d]){v[d]={};}if(!v[c]){v[c]={};}if(!v[y]){v[y]={};}var vl='Loader',vli=v[y][vl],vsl=v[c][vl+'Script'],vlf=v[c][vl+'Loaded'],ve='Embed';
+        if(!vsl){vsl=function(u,cb){if(t){cb();return;}s=i.createElement("script");s.type="text/javascript";s.async=1;s.src=u;if(s.readyState){s.onreadystatechange=function(){if(s.readyState==="loaded"||s.readyState=="complete"){s.onreadystatechange=null;vlf=1;cb();}};}else{s.onload=function(){vlf=1;cb();};}i.getElementsByTagName("head")[0].appendChild(s);};}
+        vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
+      })(window, document, 'Vidalytics', '${embedId}', 'https://fast.vidalytics.com/embeds/tlH3XS0p/${id}/');
+    `;
+      document.head.appendChild(script);
+    };
+
+    const poll = () => {
+      if (cancelled || started) return;
+      const Embed = (window as any).Vidalytics?.Embed;
+      if (Embed && !Embed.isMock) {
+        start();
+        return;
+      }
+      timer = window.setTimeout(poll, 50);
+    };
+
+    poll();
+    const fallback = window.setTimeout(start, 8000);
+    return () => {
+      cancelled = true;
+      window.clearTimeout(timer);
+      window.clearTimeout(fallback);
+    };
+  }, []);
+
   const items = [
     'Add the call to your calendar so it does not slip',
     'Watch the transfer walkthrough below',
@@ -110,15 +162,10 @@ export default function Confirmed() {
         </p>
 
         <div className="frame" style={{ maxWidth: 720, margin: '0 auto', borderRadius: 20, overflow: 'hidden' }}>
-          <div style={{ position: 'relative', width: '100%', paddingTop: '56.25%' }}>
-            <iframe
-              src="https://www.youtube.com/embed/PuNUNCpEogQ"
-              title="Watch before your call"
-              style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 'none' }}
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              allowFullScreen
-            />
-          </div>
+          <div
+            id="vidalytics_embed_v3szB3EcYEolP8BX"
+            style={{ width: '100%', position: 'relative', paddingTop: '56.25%' }}
+          />
         </div>
 
         <p style={{ fontSize: 19, fontWeight: 600, color: 'var(--ink-900)', margin: '52px auto 6px', maxWidth: '46ch' }}>
