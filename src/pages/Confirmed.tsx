@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { useEffect, useRef } from 'react';
 
 function Logo() {
   return (
@@ -55,8 +55,35 @@ export default function Confirmed() {
 
   // Load the re-edited transfer walkthrough (Vidalytics) so committed people
   // watch it before the call and arrive already reassured on ownership.
+  // Ref guard: this loader is injected once, even if the effect re-runs.
+  const walkthroughLoaded = useRef(false);
   useEffect(() => {
+    if (walkthroughLoaded.current) return;
+    walkthroughLoaded.current = true;
+
     const id = 'Xs9145qvedPuS6ij';
+    const script = document.createElement('script');
+    script.type = 'text/javascript';
+    script.textContent = `
+      (function (v, i, d, a, l, y, t, c, s) {
+        y='_'+d.toLowerCase();c=d+'L';if(!v[d]){v[d]={};}if(!v[c]){v[c]={};}if(!v[y]){v[y]={};}var vl='Loader',vli=v[y][vl],vsl=v[c][vl+'Script'],vlf=v[c][vl+'Loaded'],ve='Embed';
+        if(!vsl){vsl=function(u,cb){if(t){cb();return;}s=i.createElement("script");s.type="text/javascript";s.async=1;s.src=u;if(s.readyState){s.onreadystatechange=function(){if(s.readyState==="loaded"||s.readyState=="complete"){s.onreadystatechange=null;vlf=1;cb();}};}else{s.onload=function(){vlf=1;cb();};}i.getElementsByTagName("head")[0].appendChild(s);};}
+        vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
+      })(window, document, 'Vidalytics', 'vidalytics_embed_${id}', 'https://fast.vidalytics.com/embeds/tlH3XS0p/${id}/');
+    `;
+    document.head.appendChild(script);
+    return () => { if (script.parentNode) script.parentNode.removeChild(script); };
+  }, []);
+
+  // Winning-call video. Same v3 embed as the transfer walkthrough, with its
+  // own div id and loader URL. The ref keeps this loader from being injected
+  // twice (StrictMode remounts the effect, but the loader script must run once).
+  const winningCallLoaded = useRef(false);
+  useEffect(() => {
+    if (winningCallLoaded.current) return;
+    winningCallLoaded.current = true;
+
+    const id = 'v3szB3EcYEolP8BX';
     const script = document.createElement('script');
     script.type = 'text/javascript';
     script.textContent = `
@@ -110,15 +137,10 @@ export default function Confirmed() {
         </p>
 
         <div className="frame" style={{ maxWidth: 720, margin: '0 auto', borderRadius: 20, overflow: 'hidden' }}>
-          <div style={{ position: 'relative', width: '100%', paddingTop: '56.25%' }}>
-            <iframe
-              src="https://www.youtube.com/embed/PuNUNCpEogQ"
-              title="Watch before your call"
-              style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 'none' }}
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              allowFullScreen
-            />
-          </div>
+          <div
+            id="vidalytics_embed_v3szB3EcYEolP8BX"
+            style={{ width: '100%', position: 'relative', paddingTop: '56.25%' }}
+          />
         </div>
 
         <p style={{ fontSize: 19, fontWeight: 600, color: 'var(--ink-900)', margin: '52px auto 6px', maxWidth: '46ch' }}>

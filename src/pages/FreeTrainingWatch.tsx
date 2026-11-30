@@ -109,7 +109,7 @@ function VidalyticsPlayer() {
           i.getElementsByTagName("head")[0].appendChild(s);
         };}
         vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
-      })(window, document, 'Vidalytics', 'vidalytics_embed_PY7FIWoxTwL9_Rpl', 'https://fast.vidalytics.com/embeds/tlH3XS0p/PY7FIWoxTwL9_Rpl/');
+      })(window, document, 'Vidalytics', 'vidalytics_embed_oIHdyfEi_KW5VE3y', 'https://fast.vidalytics.com/embeds/tlH3XS0p/oIHdyfEi_KW5VE3y/');
     `;
     document.head.appendChild(script);
 
@@ -122,12 +122,11 @@ function VidalyticsPlayer() {
 
   return (
     <div 
-      id="vidalytics_embed_PY7FIWoxTwL9_Rpl" 
+      id="vidalytics_embed_oIHdyfEi_KW5VE3y" 
       style={{ 
         width: '100%', 
-        height: '100%',
-        position: 'absolute',
-        inset: 0
+        position: 'relative',
+        paddingTop: '56.21%'
       }}
     />
   );
@@ -206,9 +205,7 @@ export default function FreeTrainingWatch() {
           <Reveal className="frame" style={{ 
             background: 'var(--dark-bg)', 
             borderRadius: '20px',
-            aspectRatio: '16/9',
-            overflow: 'hidden',
-            position: 'relative'
+            overflow: 'hidden'
           }}>
             <VidalyticsPlayer />
           </Reveal>
@@ -220,7 +217,7 @@ export default function FreeTrainingWatch() {
             color: 'var(--fg-muted)',
             lineHeight: 1.5
           }}>
-            68-minute training + 16-minute optional Q&A
+            22-minute training
           </div>
 
           <Reveal style={{ marginTop: '22px' }}>
