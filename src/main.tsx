@@ -13,11 +13,14 @@ if (typeof window !== 'undefined' && !window.location.hash && window.location.pa
     '/webinar/confirmed',
     '/toolkit',
     '/booked',
+    '/weekly-call',
     '/course',
     '/tools/video-link',
     '/ops/tracking',
   ];
-  const pathname = window.location.pathname;
+  const rawPath = window.location.pathname;
+  // /weekly-call/ is the same alumni link. Other pathnames stay as they are.
+  const pathname = rawPath === '/weekly-call/' ? '/weekly-call' : rawPath;
   const search = window.location.search;
   
   // Check exact match or /course/:id pattern
