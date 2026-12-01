@@ -3,6 +3,7 @@ import { useEffect } from 'react';
 // Same pre-call player as /booked. One embed only: the transfer
 // walkthrough (Xs9145qvedPuS6ij) stays on the post-booking page.
 const CALL_EMBED_ID = 'v3szB3EcYEolP8BX';
+const PAGE_TITLE = 'How Ryan hit 335k views 13 days after joining – LIVE COACHING CALL';
 
 function Logo() {
   return (
@@ -19,7 +20,7 @@ function Logo() {
 export default function WeeklyCall() {
   useEffect(() => {
     const previous = document.title;
-    document.title = 'A recent coaching call — HeadStart Channels';
+    document.title = PAGE_TITLE;
     return () => {
       document.title = previous;
     };
@@ -52,10 +53,10 @@ export default function WeeklyCall() {
 
         <h1 style={{
           fontFamily: 'var(--font-display)', fontWeight: 800,
-          fontSize: 'clamp(2.1rem, 1.4rem + 3vw, 3.25rem)', lineHeight: 1.08, letterSpacing: '-0.02em',
-          color: 'var(--ink-900)', margin: '0',
+          fontSize: 'clamp(1.85rem, 1.2rem + 2.2vw, 2.7rem)', lineHeight: 1.12, letterSpacing: '-0.02em',
+          color: 'var(--ink-900)', margin: '0', textWrap: 'balance',
         }}>
-          A recent coaching call
+          {PAGE_TITLE}
         </h1>
 
         <p style={{ fontSize: 'var(--fs-lead)', lineHeight: 1.5, color: 'var(--fg-muted)', margin: '18px auto 28px', maxWidth: '36ch' }}>
