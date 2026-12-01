@@ -5,7 +5,7 @@ import { captureAttribution, formatForTypeform } from '../attribution';
 // Same pre-call player as /booked. One embed only: the transfer
 // walkthrough (Xs9145qvedPuS6ij) stays on the post-booking page.
 const CALL_EMBED_ID = 'v3szB3EcYEolP8BX';
-const PAGE_TITLE = 'How Ryan hit 335k views 13 days after joining – LIVE COACHING CALL';
+const PAGE_TITLE = 'How Ryan hit 335k views 13 days after joining and got monetised – LIVE COACHING CALL';
 const TYPEFORM_ID = 'uNrHKe9G';
 
 function Icon({ name }: { name: string }) {
