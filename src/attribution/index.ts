@@ -26,6 +26,7 @@
  * Direct return visits must NOT erase known first source.
  * Internal hash navigation must preserve attribution (no new acquisition).
  * Organic visits (no UTM params) to /free-training still get entry_route=free-training.
+ * Organic visits to /weekly-call still get entry_route=weekly-call.
  */
 
 const STORE_KEY = 'hs_attribution_v1';
@@ -248,9 +249,11 @@ export function captureAttribution(): Attribution {
       tracking_version: TRACKING_VERSION,
       _expires_at: expiresAt,
     };
-    // Always set entry_route for free-training pages, even without UTM params
+    // Always set entry_route for known entry pages, even without UTM params
     if (currentRoute === '/free-training' || currentRoute === '/free-training/watch') {
       minimal.entry_route = 'free-training';
+    } else if (currentRoute === '/weekly-call') {
+      minimal.entry_route = 'weekly-call';
     }
     return minimal;
   }
@@ -261,9 +264,12 @@ export function captureAttribution(): Attribution {
       tracking_version: TRACKING_VERSION,
       _expires_at: expiresAt,
     };
-    // Always set entry_route for free-training pages, even without UTM params
+    // Always set entry_route for known entry pages, even without UTM params
     if (!existing.entry_route && (currentRoute === '/free-training' || currentRoute === '/free-training/watch')) {
       existing.entry_route = 'free-training';
+      saveAttribution(existing);
+    } else if (!existing.entry_route && currentRoute === '/weekly-call') {
+      existing.entry_route = 'weekly-call';
       saveAttribution(existing);
     }
     return existing;
