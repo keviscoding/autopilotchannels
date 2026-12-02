@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Widget } from '@typeform/embed-react';
 import { captureAttribution, formatForTypeform } from '../attribution';
+import WinsCarousel from '../components/WinsCarousel';
 
 const TYPEFORM_ID = 'uNrHKe9G';
 
@@ -146,6 +147,7 @@ export default function FreeTrainingWatch() {
     return formatForTypeform(attr);
   });
   const [scrolled, setScrolled] = useState(false);
+  const [showMore, setShowMore] = useState(false);
 
   // Sticky nav scroll handler
   useEffect(() => {
@@ -176,7 +178,18 @@ export default function FreeTrainingWatch() {
     { name: 'Pluto', result: '149M views and 38.7K new subscribers in 28 days', lead: 'A job, a family, and a channel that pays', video: 'q9mYCUKB5Vk' },
     { name: 'Sasha', result: '53, new to YouTube, monetised in 17 days', video: 'YOALp81wuhU' },
     { name: 'Guilherme', result: 'From flatlined uploads to $7K a month', video: 'mcns8yAYJU8' },
+    { name: 'Anton', result: '100K subscribers in 30 days', lead: '100K subscribers in 30 days', video: 'PmCeZxdI2nI' },
     { name: 'Rich', result: '$329 a day from 30-second videos', video: 'nMcltSa9_vw' },
+  ];
+
+  // Same extra proof as the homepage #results section (images already in /public).
+  const moreImages = [
+    { name: 'Fahad', result: 'Monetised in 29 days', src: '/fahad-29days.jpeg' },
+    { name: 'Pluto', result: '149M views and 38.7K new subscribers in 28 days', src: '/pluto-149m.jpeg' },
+    { name: 'Sasha', result: '1.4M views and $2,151 in 20 days', src: '/sasha-revenue.jpeg' },
+    { name: 'Pinoxy', result: '67M views and $7,573 in 28 days', src: '/pinoxy-revenue.png' },
+    { name: 'Theo', result: '$43,000 in a month', src: '/theo-43k.png' },
+    { name: 'Bara', result: 'Silver play button on the wall', src: '/bara-playbutton.jpeg' },
   ];
 
   return (
@@ -272,8 +285,17 @@ export default function FreeTrainingWatch() {
             </div>
           </Reveal>
 
+          <Reveal className="proof-card" style={{ maxWidth: '560px', margin: '0 auto 48px' }}>
+            <YtClip id="0lMNtHqY3fU" title="Noah on his channel" />
+            <div className="proof-card__body">
+              <span className="proof-card__label"><Icon name="badge-check" /> Client result</span>
+              <h4>Noah, in the United States</h4>
+              <p>Works in IT and kept his job the whole time. $6,727.73 and 698.6K views in his last 28 days, on about fifteen to twenty minutes a day.</p>
+            </div>
+          </Reveal>
+
           <div className="proof-grid">
-            {testimonials.filter(t => t.src).slice(0, 3).map((t, i) => (
+            {testimonials.filter(t => t.src).map((t, i) => (
               <Reveal className="proof-card" key={t.name + i} delay={(i % 2) * 90}>
                 <div style={{ borderBottom: '1px solid var(--line)' }}>
                   <img src={t.src} alt={`${t.name} results`} style={{ width: '100%', height: 'auto', display: 'block' }} loading="lazy" />
@@ -299,6 +321,60 @@ export default function FreeTrainingWatch() {
               </Reveal>
             ))}
           </div>
+
+          <Reveal className="proof-card" style={{ maxWidth: '380px', margin: '32px auto 0' }}>
+            <div style={{ borderBottom: '1px solid var(--line)' }}>
+              <video
+                src="/mike-stats.mp4"
+                poster="/mike-revenue.png"
+                controls
+                playsInline
+                preload="none"
+                style={{ width: '100%', height: 'auto', display: 'block' }}
+              />
+            </div>
+            <div className="proof-card__body">
+              <span className="proof-card__label"><Icon name="badge-check" /> Client result</span>
+              <h4>Mike, in the UK</h4>
+              <p>85.5M views and $16,427 in 28 days</p>
+            </div>
+          </Reveal>
+
+          {/* Everything else from the homepage, collapsed so the Apply section stays close */}
+          <div style={{ textAlign: 'center', marginTop: '40px' }}>
+            <button
+              type="button"
+              className="btn btn--lg"
+              onClick={() => setShowMore(v => !v)}
+              aria-expanded={showMore}
+              style={{ fontSize: '16px' }}
+            >
+              {showMore ? 'Hide the extra results' : 'See more client results'}
+            </button>
+          </div>
+
+          {showMore && (
+            <>
+              <div className="proof-grid" style={{ marginTop: '32px' }}>
+                {moreImages.map((t, i) => (
+                  <Reveal className="proof-card" key={t.src} delay={(i % 2) * 90}>
+                    <div style={{ borderBottom: '1px solid var(--line)' }}>
+                      <img src={t.src} alt={`${t.name} results`} style={{ width: '100%', height: 'auto', display: 'block' }} loading="lazy" />
+                    </div>
+                    <div className="proof-card__body">
+                      <span className="proof-card__label"><Icon name="badge-check" /> Client result</span>
+                      <h4>{t.name}</h4>
+                      <p>{t.result}</p>
+                    </div>
+                  </Reveal>
+                ))}
+              </div>
+              <h3 style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: '26px', color: 'var(--ink-900)', textAlign: 'center', margin: '56px auto 0' }}>
+                Flip through more of them
+              </h3>
+              <WinsCarousel />
+            </>
+          )}
 
           <Reveal className="disclaimer" style={{ marginTop: '42px' }}>
             <Icon name="info" />
