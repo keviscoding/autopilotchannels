@@ -3,7 +3,7 @@ import { Widget } from '@typeform/embed-react';
 import { captureAttribution, formatForTypeform } from '../attribution';
 import WinsCarousel from '../components/WinsCarousel';
 
-const TYPEFORM_ID = 'uNrHKe9G';
+import { APPLICATION_TYPEFORM_ID as TYPEFORM_ID } from '../config';
 
 function Icon({ name }: { name: string }) {
   const ref = useRef<HTMLSpanElement>(null);

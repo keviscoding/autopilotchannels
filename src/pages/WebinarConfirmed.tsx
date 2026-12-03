@@ -12,7 +12,7 @@ import {
   sessionOnDate,
 } from '../webinar/schedule';
 
-const APPLICATION_TYPEFORM_ID = 'uNrHKe9G';
+import { APPLICATION_TYPEFORM_ID } from '../config';
 
 function Icon({ name }: { name: string }) {
   const ref = useRef<HTMLSpanElement>(null);
