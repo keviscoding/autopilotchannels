@@ -6,7 +6,7 @@ import { captureAttribution, formatForTypeform } from '../attribution';
 // walkthrough (Xs9145qvedPuS6ij) stays on the post-booking page.
 const CALL_EMBED_ID = 'v3szB3EcYEolP8BX';
 const PAGE_TITLE = 'How Ryan hit 335k views 13 days after joining and got monetised – LIVE COACHING CALL';
-const TYPEFORM_ID = 'uNrHKe9G';
+import { APPLICATION_TYPEFORM_ID as TYPEFORM_ID } from '../config';
 
 function Icon({ name }: { name: string }) {
   const ref = useRef<HTMLSpanElement>(null);

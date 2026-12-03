@@ -14,7 +14,7 @@ import {
   type Session,
 } from '../webinar/schedule';
 
-const APPLICATION_TYPEFORM_ID = 'uNrHKe9G';
+import { APPLICATION_TYPEFORM_ID } from '../config';
 
 // WebinarJam's inline form, so registering never leaves this page. Accent set to
 // our green and the background to white to match .wb-card.

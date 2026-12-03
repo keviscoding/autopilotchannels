@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef } from 'react';
 import { PopupButton } from '@typeform/embed-react';
 import { readAttribution } from '../webinar/attribution';
 
-const APPLICATION_TYPEFORM_ID = 'uNrHKe9G';
+import { APPLICATION_TYPEFORM_ID } from '../config';
 const F = '/toolkit/files/';
 
 function Icon({ name }: { name: string }) {
