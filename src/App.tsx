@@ -2,6 +2,7 @@ import { HashRouter, Routes, Route } from 'react-router-dom'
 import LandingPage from './pages/LandingPage'
 import CourseApp from './course/CourseApp'
 import Confirmed from './pages/Confirmed'
+import Prep from './pages/Prep'
 import WeeklyCall from './pages/WeeklyCall'
 import Webinar from './pages/Webinar'
 import WebinarConfirmed from './pages/WebinarConfirmed'
@@ -18,6 +19,7 @@ function App() {
       <Routes>
         <Route path="/" element={<LandingPage />} />
         <Route path="/booked" element={<Confirmed />} />
+        <Route path="/prep" element={<Prep />} />
         <Route path="/weekly-call" element={<WeeklyCall />} />
         <Route path="/webinar" element={<Webinar />} />
         <Route path="/webinar/confirmed" element={<WebinarConfirmed />} />

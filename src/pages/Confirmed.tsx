@@ -22,12 +22,35 @@ function Check() {
 
 // Calendly redirects to this page with event details appended as query
 // params. With hash routing they can land after the '#', so read both.
-function getBookingDetails(): { when: string; firstName: string } {
-  if (typeof window === 'undefined') return { when: '', firstName: '' };
+function readPageParams(): URLSearchParams {
+  if (typeof window === 'undefined') return new URLSearchParams();
   const hash = window.location.hash;
   const hashQ = hash.includes('?') ? hash.slice(hash.indexOf('?') + 1) : '';
   const searchQ = window.location.search.startsWith('?') ? window.location.search.slice(1) : '';
-  const params = new URLSearchParams([searchQ, hashQ].filter(Boolean).join('&'));
+  return new URLSearchParams([searchQ, hashQ].filter(Boolean).join('&'));
+}
+
+const IG_CONFIRM_KEY = 'hs_booked_ig_confirm';
+
+function hasInstagramSource(params: URLSearchParams): boolean {
+  for (const [key, value] of params.entries()) {
+    if (key.toLowerCase() === 'utm_source' && value.trim().toLowerCase() === 'instagram') {
+      return true;
+    }
+  }
+  return false;
+}
+
+function instagramConfirmStored(): boolean {
+  try {
+    return sessionStorage.getItem(IG_CONFIRM_KEY) === '1';
+  } catch {
+    return false;
+  }
+}
+
+function getBookingDetails(): { when: string; firstName: string } {
+  const params = readPageParams();
   const start = params.get('event_start_time');
   const name = params.get('invitee_full_name') || '';
   let when = '';
@@ -44,6 +67,9 @@ function getBookingDetails(): { when: string; firstName: string } {
 
 export default function Confirmed() {
   const { when, firstName } = getBookingDetails();
+  // URL wins on this visit. sessionStorage covers a later in-tab visit to
+  // /booked after the query string is gone (logo click, hash navigation).
+  const showInstagramConfirm = hasInstagramSource(readPageParams()) || instagramConfirmStored();
 
   // The Typeform popup locks page scroll (overflow:hidden) while open and
   // restores it on close. If it ends via a redirect, that lock can persist,
@@ -51,6 +77,13 @@ export default function Confirmed() {
   useEffect(() => {
     document.body.style.overflow = '';
     document.documentElement.style.overflow = '';
+    if (hasInstagramSource(readPageParams())) {
+      try {
+        sessionStorage.setItem(IG_CONFIRM_KEY, '1');
+      } catch {
+        // Private mode can reject storage. The URL check still shows the block.
+      }
+    }
   }, []);
 
   // Load the re-edited transfer walkthrough (Vidalytics) so committed people
@@ -156,6 +189,34 @@ export default function Confirmed() {
             ? `Your call is confirmed for ${when}. Check your email for the details and calendar invite.`
             : 'Your call is confirmed. Check your email for the details and calendar invite.'}
         </p>
+
+        {showInstagramConfirm && (
+          <div style={{
+            textAlign: 'center', maxWidth: 520, margin: '28px auto 0',
+            background: 'var(--green-50)', border: '1px solid var(--green-100)', borderRadius: 18,
+            padding: '24px 20px 22px',
+            boxShadow: '0 1px 2px rgba(22,34,31,.04), 0 8px 24px rgba(22,34,31,.06)',
+          }}>
+            <h2 style={{
+              fontFamily: 'var(--font-display)', fontWeight: 800,
+              fontSize: 'clamp(1.45rem, 1.15rem + 1.4vw, 1.85rem)', lineHeight: 1.15, letterSpacing: '-0.02em',
+              color: 'var(--ink-900)', margin: 0,
+            }}>
+              Last step: confirm your call
+            </h2>
+            <p style={{ fontSize: 18, lineHeight: 1.5, color: 'var(--ink-700)', margin: '12px auto 18px', maxWidth: '34ch' }}>
+              DM me CONFIRMED on Instagram so I know you're coming.
+            </p>
+            <a
+              className="btn btn--primary btn--lg btn--block"
+              href="https://ig.me/m/kevis.marr"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              DM @kevis.marr
+            </a>
+          </div>
+        )}
 
         <p style={{ fontSize: 19, fontWeight: 600, color: 'var(--ink-900)', margin: '40px auto 18px', maxWidth: '44ch' }}>
           Before we talk, watch this. It will make the conversation useful.

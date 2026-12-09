@@ -13,6 +13,7 @@ if (typeof window !== 'undefined' && !window.location.hash && window.location.pa
     '/webinar/confirmed',
     '/toolkit',
     '/booked',
+    '/prep',
     '/weekly-call',
     '/course',
     '/tools/video-link',
