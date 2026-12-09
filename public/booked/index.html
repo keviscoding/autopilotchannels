@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>You're booked — HeadStart Channels</title>
+    <meta name="description" content="Your HeadStart call is booked. Here's what happens next." />
+    <link rel="canonical" href="https://headstartchannels.com/#/booked" />
+    <!-- Clean URL for the Calendly redirect. The app uses hash routing, so send
+         people to the hash route while keeping the query string (utm_source and
+         event details). DigitalOcean only serves a real file here; there is no
+         catchall, so this page has to exist in the build. -->
+    <script>
+      (function () {
+        var qs = window.location.search || '';
+        window.location.replace('/#/booked' + qs);
+      })();
+    </script>
+    <meta http-equiv="refresh" content="0;url=/#/booked" />
+  </head>
+  <body>
+    <p style="font-family: system-ui, sans-serif; padding: 24px">
+      Taking you to your booking. <a href="/#/booked">Continue</a>.
+    </p>
+  </body>
+</html>
