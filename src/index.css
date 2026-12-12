@@ -1239,3 +1239,6 @@ button { font-family: inherit; cursor: pointer; }
 .gd-honest h3 svg { width: 18px; height: 18px; }
 .gd-honest p { margin: 8px 0 0; color: var(--ink-700); line-height: 1.6; font-size: 15.2px; }
 .gd-small { color: var(--fg-subtle); text-align: center; }
+.gd-top { font-size: 14.4px; color: var(--ink-700); }
+.gd-backup { margin: 10px 0 0; font-size: 13.6px; color: var(--fg-subtle); }
+.gd-backup a { color: var(--green-700); text-decoration: underline; text-underline-offset: 2px; }

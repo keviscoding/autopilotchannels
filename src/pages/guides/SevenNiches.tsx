@@ -7,15 +7,26 @@ import { GuidePage, Icon, TrainingLoop } from './GuideShell';
 
 const SOURCE = 'guide-7-niches';
 
-const yt = (q: string) => `https://www.youtube.com/results?search_query=${encodeURIComponent(q)}`;
+const ch = (handle: string) => `https://www.youtube.com/@${handle}/videos`;
 
-const niches = [
+type Chan = { name: string; handle: string };
+type Niche = {
+  n: number; ic: string; h: string; main: Chan[]; backups?: Chan[]; backupLabel?: string;
+  stats: string[]; top: string; why: string; first: string;
+};
+
+/** Channels, handles and numbers: Kevis's own list (handoffs/ugc-hub-files/7-niches-channels-1212.md, 12 Dec 2026);
+ *  every handle checked to open the right channel. Where his list and the reel script differ, his list wins. */
+const niches: Niche[] = [
   {
     n: 7,
     ic: 'car',
     h: 'Consumer price and car economics',
-    chan: 'The Real Math',
-    stats: ['170K views', '20-minute breakdowns', '$12–18 RPM'],
+    main: [{ name: 'The Real Math', handle: 'TheRealMath-y9c' }],
+    backups: [{ name: 'The Sleeper List', handle: 'thesleeperlist' }],
+    backupLabel: 'Backup, zero flops',
+    stats: ['281K on one video', '20-minute breakdowns', '$12–18 RPM'],
+    top: '“Why Car Prices Won’t Drop Even Though Nobody Can Buy” (281K)',
     why: 'Money-adjacent topics pay some of the best RPMs on YouTube, and a 20-minute breakdown stacks watch hours far faster than a 5-minute list video.',
     first: 'Pick one price people argue about and do the math on screen: what it really costs, line by line. The numbers are the visuals, so nothing needs filming.',
   },
@@ -23,8 +34,14 @@ const niches = [
     n: 6,
     ic: 'map',
     h: 'Regional subsurface geography',
-    chan: 'Redline Geography',
-    stats: ['under 5,000 subs', '114K views in 3 days', '30-minute map docs'],
+    main: [{ name: 'Redline Geography', handle: 'RedlineTerritory' }],
+    backups: [
+      { name: 'The Hidden Provinces', handle: 'hiddenprovinces' },
+      { name: 'Odd Atlas Files', handle: 'OddAtlasFiles' },
+    ],
+    backupLabel: 'Same niche, more proof',
+    stats: ['under 5,000 subs', '114K on one video', '30-minute map docs'],
+    top: '“We Drained the Mississippi River” (114K), “We Drained Lake Pontchartrain” (24K)',
     why: 'A channel this small pulling numbers like that means the audience is there and the competition is not. Thirty-minute runtimes are exactly what the watch-hour count rewards.',
     first: 'One region, one thing under the ground, told as a map documentary. Maps and diagrams carry the whole video, which is why it can be made without a camera.',
   },
@@ -32,8 +49,11 @@ const niches = [
     n: 5,
     ic: 'cpu',
     h: 'Visual tech explainers',
-    chan: 'Bit by Bit Explained',
-    stats: ['589K views', 'clean diagrams', 'pure-code visuals'],
+    main: [{ name: 'Bit by Bit Explained', handle: 'BitByBitExplained404' }],
+    backups: [{ name: 'Just Explained', handle: 'justexplainedyt' }],
+    backupLabel: 'Backup',
+    stats: ['781K on one video', 'clean diagrams', 'pure-code visuals'],
+    top: '“Data Sizes Explained in 14 Minutes” (781K), “Every CPU Nanometer Size Explained in 23 Minutes” (776K), “Every BIT Size Explained in 25 Minutes” (549K)',
     why: 'Viewers come for clarity, not a face. Clean diagrams are the whole product, and they are the kind of visual you no longer need an editor for.',
     first: 'Pick one piece of tech people use and do not understand, and explain it in diagrams. Claude can literally code those diagrams from scratch, so there is no timeline to edit.',
   },
@@ -41,37 +61,43 @@ const niches = [
     n: 4,
     ic: 'bug',
     h: '3D creature cutaways',
-    chan: 'Specimen',
-    stats: ['18 videos total', '1 million views'],
-    why: 'Eighteen uploads to a million views is what a niche with real demand and almost no supply looks like.',
+    main: [{ name: 'Specimen', handle: 'SpecimenHD' }],
+    stats: ['18 videos', '5.66K subs', '1M on one video'],
+    top: '“Daddy Long Legs” (1M), “What’s Inside a Spider?” (270K), “What’s Inside a Sperm Whale?” (268K)',
+    why: 'Eighteen uploads and under 6,000 subscribers, with a video past a million views: that is what a niche with real demand and almost no supply looks like.',
     first: 'One creature, cut away in 3D to show what is inside and how it works. The 3D is the hook, so the first video is about one animal people are already curious about.',
   },
   {
     n: 3,
     ic: 'search',
-    h: 'Internet mysteries',
-    chan: 'Ren After Dark',
-    stats: ['4 videos old', '62K views in 2 days'],
-    why: 'A brand-new channel getting picked up within days means YouTube is actively looking for more of it. That window does not stay open.',
+    h: 'Dark internet mysteries',
+    main: [{ name: 'Ren After Dark', handle: 'itsrenafterdark' }],
+    stats: ['4 videos', '692 subs', '62K on one video'],
+    top: '“Nobody Could Read This Website. Then It Showed Up in Congress” (62K), “72,000 Videos” (19K)',
+    why: 'Four videos and under 700 subscribers, and YouTube is already pushing one to 62,000 views. A channel that new getting picked up means the algorithm wants more of it.',
     first: 'One unsolved story from the internet, told start to finish. Screenshots, archived pages and narration carry it.',
   },
   {
     n: 2,
     ic: 'gavel',
     h: 'Official accountability bench trials',
-    chan: 'Courtroom Ledger',
-    stats: ['9 videos', '2.1M views', '$0 footage'],
-    why: 'The footage already exists and costs nothing: public court livestreams. Nine videos to 2.1 million views shows how hungry this audience is.',
+    main: [{ name: 'Courtroom Ledger', handle: 'CourtroomLedgerTV' }],
+    stats: ['9 videos', '5.53K subs', '2.1M on one video', '$0 footage'],
+    top: '“Cop Mocks Cyclist as ‘Jailhouse Lawyer’” (2.1M), “Driver Brings Secret Dashcam Footage to Traffic Court” (999K)',
+    why: 'The footage already exists and costs nothing: public court livestreams. Nine videos in, one is at 2.1 million views, which shows how hungry this audience is.',
     first: 'Take one public court livestream and turn it into the story of the case: who, what happened, what the judge did. The footage is free; your job is the cut and the commentary.',
   },
   {
     n: 1,
     ic: 'shield-alert',
     h: 'Retail and financial fraud bodycam, with legal analysis',
-    chan: 'Checkout Cuffs',
-    also: 'Alpha Bodycam',
-    stats: ['8-video channels', '2.7M views', '25-minute cases', '$10–15 RPM'],
-    why: 'Channels eight videos old pulling 2.7 million views on 25-minute cases, hitting 4,000 watch hours in a single week. Long, gripping and well paid: the full set.',
+    main: [
+      { name: 'Checkout Cuffs', handle: 'checkoutcuffs' },
+      { name: 'Alpha Bodycam', handle: 'AlphaBodycam86' },
+    ],
+    stats: ['8 videos', '2.7M+ views', '25-minute cases', '$10–15 RPM'],
+    top: 'Checkout Cuffs: “Mom Caught Shoplifting at Target” (1.9M), “Swapped Barcodes” (517K). Alpha Bodycam: the $24K pawn shop case (884K), the $84,000 Audi scam (210K)',
+    why: 'Checkout Cuffs is eight videos old with 2.7 million views on 25-minute cases. Long, gripping and well paid: the full set.',
     first: 'One fraud case: the bodycam footage, then the legal analysis of what the person was actually charged with and why. Twenty-five minutes, built from footage that already exists.',
   },
 ];
@@ -88,7 +114,7 @@ export default function SevenNiches() {
           <p className="wb-hero__sub">
             YouTube is doubling watch hours to 8,000 on February 1st. These are seven real, low-competition long-form
             niches pulling massive watch time right now, so you can hit the old 4,000-hour rule before the deadline.
-            Each one has a real channel to go and look at, why it works, and how video #1 gets made without editing.
+            Each one has the real channel to go and look at (open its Popular tab to see the outliers), why it works, and how video #1 gets made without editing.
           </p>
         </div>
       </header>
@@ -108,17 +134,26 @@ export default function SevenNiches() {
                     {x.stats.map((s) => <span className="gd-chip" key={s}>{s}</span>)}
                   </div>
                   <p><b>Why it works.</b> {x.why}</p>
+                  <p className="gd-top"><b>Top videos.</b> {x.top}</p>
                   <p className="gd-first"><b>Video #1 without editing.</b> {x.first}</p>
                   <div className="tk-file__act">
-                    <a className="tk-dl" href={yt(x.chan)} target="_blank" rel="noreferrer">
-                      <Icon name="play" /> See {x.chan}
-                    </a>
-                    {x.also && (
-                      <a className="tk-dl" href={yt(x.also)} target="_blank" rel="noreferrer">
-                        <Icon name="play" /> See {x.also}
+                    {x.main.map((c) => (
+                      <a className="tk-dl" href={ch(c.handle)} target="_blank" rel="noreferrer" key={c.handle}>
+                        <Icon name="play" /> See {c.name}
                       </a>
-                    )}
+                    ))}
                   </div>
+                  {x.backups && (
+                    <p className="gd-backup">
+                      {x.backupLabel}:{' '}
+                      {x.backups.map((c, i) => (
+                        <span key={c.handle}>
+                          {i > 0 && ', '}
+                          <a href={ch(c.handle)} target="_blank" rel="noreferrer">{c.name}</a>
+                        </span>
+                      ))}
+                    </p>
+                  )}
                 </div>
               </article>
             ))}
