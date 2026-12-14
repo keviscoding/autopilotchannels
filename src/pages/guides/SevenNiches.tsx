@@ -112,7 +112,7 @@ export default function SevenNiches() {
             7 faceless niches to lock in <em>before February 1st</em>
           </h1>
           <p className="wb-hero__sub">
-            YouTube is doubling watch hours to 8,000 on February 1st. These are seven real, low-competition long-form
+            On February 1st YouTube doubles the watch hours new channels need to get monetized, from 4,000 to 8,000. These are seven real, low-competition long-form
             niches pulling massive watch time right now, so you can hit the old 4,000-hour rule before the deadline.
             Each one has the real channel to go and look at (open its Popular tab to see the outliers), why it works, and how video #1 gets made without editing.
           </p>
