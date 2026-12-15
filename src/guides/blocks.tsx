@@ -1,0 +1,333 @@
+import { useEffect, useRef, useState } from 'react';
+import type { Block, Img, Link } from './types';
+import { Rich } from './rich';
+import { PROOF, PROOF_NOTE } from './proof';
+
+/** Lucide icon (the site loads lucide's UMD build in index.html). */
+export function Icon({ name }: { name: string }) {
+  const ref = useRef<HTMLSpanElement>(null);
+  useEffect(() => {
+    const el = ref.current;
+    const lucide = (window as unknown as { lucide?: { createIcons: () => void } }).lucide;
+    if (el && lucide) {
+      el.innerHTML = '';
+      const i = document.createElement('i');
+      i.setAttribute('data-lucide', name);
+      el.appendChild(i);
+      lucide.createIcons();
+    }
+  }, [name]);
+  return <span ref={ref} className="gd-ic" aria-hidden="true" />;
+}
+
+function ext(href: string) {
+  return /^https?:\/\//.test(href) ? { target: '_blank', rel: 'noreferrer' } : {};
+}
+
+/** A block of text to paste somewhere, with a Copy button that says when it worked. */
+export function CopyBox({ text, label }: { text: string; label?: string }) {
+  const [done, setDone] = useState(false);
+  const copy = async () => {
+    try {
+      await navigator.clipboard.writeText(text);
+      setDone(true);
+      window.setTimeout(() => setDone(false), 1800);
+    } catch {
+      setDone(false); // in-app browsers without clipboard access: the text is still selectable
+    }
+  };
+  return (
+    <div className="gd-copy">
+      <div className="gd-copy__bar">
+        <span>{label || 'Copy this'}</span>
+        <button type="button" onClick={copy} className="gd-copy__btn">
+          <Icon name={done ? 'check' : 'copy'} /> {done ? 'Copied' : 'Copy'}
+        </button>
+      </div>
+      <pre>{text}</pre>
+    </div>
+  );
+}
+
+/** A real screenshot, framed as a phone, a browser window, or plain. */
+export function Shot({ img, eager }: { img: Img; eager?: boolean }) {
+  const frame = img.frame || 'plain';
+  const pic = <img src={img.src} alt={img.alt} loading={eager ? 'eager' : 'lazy'} decoding="async" />;
+  const body = (
+    <div className={`gd-shot gd-shot--${frame}`}>
+      {frame === 'browser' && (
+        <div className="gd-shot__bar" aria-hidden="true">
+          <i /><i /><i />
+        </div>
+      )}
+      {pic}
+    </div>
+  );
+  return (
+    <figure className="gd-fig">
+      {img.href ? (
+        <a href={img.href} {...ext(img.href)} className="gd-fig__link">
+          {body}
+        </a>
+      ) : (
+        body
+      )}
+      {img.caption && (
+        <figcaption>
+          <Rich text={img.caption} />
+        </figcaption>
+      )}
+    </figure>
+  );
+}
+
+function LinkBtn({ l, slim }: { l: Link; slim?: boolean }) {
+  return (
+    <a className={'gd-btn' + (slim ? ' gd-btn--slim' : '')} href={l.href} {...ext(l.href)}>
+      {l.icon && <Icon name={l.icon} />} {l.label}
+    </a>
+  );
+}
+
+/** The video's command grid, rebuilt live: tap a command to see what it does. */
+function Board({ b }: { b: Extract<Block, { type: 'board' }> }) {
+  const first = b.items.findIndex((x) => x.star);
+  const [sel, setSel] = useState(first >= 0 ? first : 0);
+  const cur = b.items[sel];
+  return (
+    <div className="gd-board">
+      <div className="gd-board__top">
+        <span className="gd-board__dots" aria-hidden="true"><i /><i /><i /></span>
+        <span>{b.title}</span>
+      </div>
+      <div className="gd-board__grid" role="group" aria-label={b.title}>
+        {b.items.map((x, i) => (
+          <button
+            type="button"
+            key={x.cmd}
+            className={'gd-board__cmd' + (x.star ? ' is-star' : '') + (i === sel ? ' is-on' : '')}
+            aria-pressed={i === sel}
+            onClick={() => setSel(i)}
+          >
+            {x.cmd}
+          </button>
+        ))}
+      </div>
+      <div className="gd-board__out" aria-live="polite">
+        <span className="gd-board__prompt">&gt; {cur.cmd}</span>
+        <p><Rich text={cur.text} /></p>
+      </div>
+      {b.note && <p className="gd-board__note"><Rich text={b.note} /></p>}
+    </div>
+  );
+}
+
+function ProofCards({ ids }: { ids: string[] }) {
+  const items = ids.map((id) => PROOF[id]).filter(Boolean);
+  return (
+    <>
+      <div className={'gd-proof' + (items.length === 1 ? ' gd-proof--one' : '')}>
+        {items.map((p) => (
+          <article className="gd-proof__card" key={p.id}>
+            <div className="gd-proof__media">
+              {p.video ? (
+                <video src={p.video.src} poster={p.video.poster} controls playsInline preload="none" aria-label={p.alt} />
+              ) : (
+                <img src={p.img} alt={p.alt} loading="lazy" decoding="async" />
+              )}
+            </div>
+            <div className="gd-proof__body">
+              <span className="gd-proof__label"><Icon name="badge-check" /> Client result</span>
+              <h4>{p.who}</h4>
+              <p>{p.line}</p>
+              {p.interview && (
+                <a className="gd-proof__more" href={p.interview} target="_blank" rel="noreferrer">
+                  <Icon name="play" /> Hear it from him
+                </a>
+              )}
+            </div>
+          </article>
+        ))}
+      </div>
+      <p className="gd-proof__note">{PROOF_NOTE}</p>
+    </>
+  );
+}
+
+export function Blocks({ blocks }: { blocks: Block[] }) {
+  return (
+    <>
+      {blocks.map((b, i) => (
+        <BlockView b={b} key={i} />
+      ))}
+    </>
+  );
+}
+
+function BlockView({ b }: { b: Block }) {
+  switch (b.type) {
+    case 'p':
+      return (
+        <p className={'gd-p' + (b.size ? ` gd-p--${b.size}` : '')}>
+          <Rich text={b.text} />
+        </p>
+      );
+    case 'steps':
+      return (
+        <ol className="gd-steps">
+          {b.items.map((s, i) => (
+            <li key={i}>
+              <span className="gd-steps__n" aria-hidden="true">{i + 1}</span>
+              <div className="gd-steps__body">
+                <h3><Rich text={s.title} /></h3>
+                {s.text && <p><Rich text={s.text} /></p>}
+                {s.copy && <CopyBox label={s.copy.label} text={s.copy.text} />}
+                {s.img && <Shot img={s.img} />}
+              </div>
+            </li>
+          ))}
+        </ol>
+      );
+    case 'copy':
+      return <CopyBox label={b.label} text={b.text} />;
+    case 'details':
+      return (
+        <details className="gd-more">
+          <summary><Rich text={b.summary} /></summary>
+          <div className="gd-more__body"><Blocks blocks={b.blocks} /></div>
+        </details>
+      );
+    case 'figure':
+      return <Shot img={b.img} />;
+    case 'gallery':
+      return (
+        <div className="gd-gallery">
+          {b.items.map((img) => (
+            <Shot img={img} key={img.src} />
+          ))}
+        </div>
+      );
+    case 'split':
+      return (
+        <div className={'gd-split' + (b.flip ? ' gd-split--flip' : '')}>
+          <div className="gd-split__img"><Shot img={b.img} /></div>
+          <div className="gd-split__body"><Blocks blocks={b.blocks} /></div>
+        </div>
+      );
+    case 'cards':
+      return (
+        <div className="gd-cards">
+          {b.items.map((c, i) => (
+            <div className="gd-card" key={i}>
+              {b.numbered && <span className="gd-card__n">{String(i + 1).padStart(2, '0')}</span>}
+              <div className="gd-card__body">
+                <h3>
+                  {c.icon && <Icon name={c.icon} />}
+                  <span><Rich text={c.title} /></span>
+                  {c.code && <code className="gd-code">{c.code}</code>}
+                </h3>
+                <p><Rich text={c.text} /></p>
+              </div>
+            </div>
+          ))}
+        </div>
+      );
+    case 'table':
+      return (
+        <div className={'gd-table' + (b.mono ? ' gd-table--mono' : '')}>
+          {b.head && (
+            <div className="gd-row gd-row--head">
+              <span>{b.head[0]}</span>
+              <span>{b.head[1]}</span>
+            </div>
+          )}
+          {b.rows.map(([a, c]) => (
+            <div className="gd-row" key={a}>
+              <span className="gd-row__a">{b.mono ? <code className="gd-code">{a}</code> : <Rich text={a} />}</span>
+              <span><Rich text={c} /></span>
+            </div>
+          ))}
+        </div>
+      );
+    case 'board':
+      return <Board b={b} />;
+    case 'callout':
+      return (
+        <div className={'gd-callout' + (b.tone === 'sand' ? ' gd-callout--sand' : '')}>
+          <h3>{b.icon && <Icon name={b.icon} />} {b.title}</h3>
+          {b.paras.map((p, i) => (
+            <p key={i}><Rich text={p} /></p>
+          ))}
+        </div>
+      );
+    case 'links':
+      return (
+        <div className="gd-links">
+          {b.items.map((l) => (
+            <LinkBtn l={l} key={l.href} />
+          ))}
+        </div>
+      );
+    case 'entries':
+      return (
+        <div className="gd-entries">
+          {b.items.map((e, i) => (
+            <article className={'gd-entry' + (e.img ? ' gd-entry--img' : '')} key={i} id={e.n !== undefined ? `n${e.n}` : undefined}>
+              <header className="gd-entry__head">
+                {e.n !== undefined && <span className="gd-entry__n">#{e.n}</span>}
+                <h3>
+                  {e.icon && <Icon name={e.icon} />}
+                  <span><Rich text={e.title} /></span>
+                </h3>
+              </header>
+              {e.chips && (
+                <div className="gd-chips">
+                  {e.chips.map((c) => (
+                    <span className="gd-chip" key={c}>{c}</span>
+                  ))}
+                </div>
+              )}
+              <div className="gd-entry__grid">
+                {e.img && <div className="gd-entry__img"><Shot img={e.img} /></div>}
+                <div className="gd-entry__body">
+                  {e.rows?.map((r, j) => (
+                    <p className={'gd-entry__row' + (r.accent ? ' is-accent' : '')} key={j}>
+                      <b>{r.label}</b> <Rich text={r.text} />
+                    </p>
+                  ))}
+                  {e.links && (
+                    <div className="gd-links">
+                      {e.links.map((l) => (
+                        <LinkBtn l={l} key={l.href} />
+                      ))}
+                    </div>
+                  )}
+                  {e.more && (
+                    <p className="gd-entry__more">
+                      {e.more.label}:{' '}
+                      {e.more.links.map((l, j) => (
+                        <span key={l.href}>
+                          {j > 0 && ', '}
+                          <a href={l.href} {...ext(l.href)}>{l.label}</a>
+                        </span>
+                      ))}
+                    </p>
+                  )}
+                </div>
+              </div>
+            </article>
+          ))}
+        </div>
+      );
+    case 'proof':
+      return (
+        <div className="gd-proofblock">
+          {b.title && <h3 className="gd-h3">{b.title}</h3>}
+          {b.lead && <p className="gd-p"><Rich text={b.lead} /></p>}
+          <ProofCards ids={b.ids} />
+        </div>
+      );
+  }
+}
+
+export { ProofCards };

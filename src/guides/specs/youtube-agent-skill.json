@@ -1,0 +1,169 @@
+{
+  "slug": "youtube-agent-skill",
+  "keyword": "SKILL",
+  "video": { "job": "4e1e", "title": "Everyone is telling you to use Claude to run a faceless YouTube channel" },
+  "promise": "The exact open-source system from the video: the GitHub link, the 10-second install and all eleven commands.",
+  "asOf": "15 December 2026",
+  "meta": {
+    "ogImage": "/guide/youtube-agent-skill/og.jpg",
+    "title": "The YouTube Agent Skill, set up in ten seconds | HeadStart Channels",
+    "description": "The free, open-source Claude plugin from the video: the GitHub link, the exact install, all eleven slash commands, the four to run first, and the honest part."
+  },
+  "hero": {
+    "kicker": "The setup from the video",
+    "title": "The *YouTube Agent Skill*, set up in ten seconds",
+    "sub": "The free, open-source Claude plugin from the video: eleven slash commands that live inside Claude Code, each with its own job. Here is the real repo, the exact install, the four I would run first, and the honest part about what it does not do.",
+    "img": {
+      "src": "/guide/youtube-agent-skill/img/github-repo.jpg",
+      "alt": "The youtube-agent-skill repository on GitHub: MIT licence, 10.1k stars, 2.7k forks",
+      "frame": "phone",
+      "caption": "The real repo on 15 Dec: [github.com/Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill)",
+      "href": "https://github.com/Jakeschincariol/youtube-agent-skill"
+    },
+    "facts": ["Free, MIT licence", "No signup, no API key", "10.1k stars on GitHub"]
+  },
+  "sections": [
+    {
+      "id": "install",
+      "title": "Install it in ten seconds",
+      "nav": "Install it",
+      "blocks": [
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/youtube-agent-skill/img/github-install.jpg",
+            "alt": "The Install section of the repo's README on GitHub",
+            "frame": "phone",
+            "caption": "The repo's own install section, word for word."
+          },
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                { "title": "Open Claude.", "text": "Claude Code is the full version: the commands come with six small Python tools, which is most of the point of `/yt-script`, `/yt-retention` and `/yt-edit`." },
+                { "title": "Paste this and send it.", "text": "Claude installs the skill and checks it works.", "copy": { "label": "Paste into Claude", "text": "https://github.com/Jakeschincariol/youtube-agent-skill\n\nInstall this skill, then confirm /yt-script works." } },
+                { "title": "Spend ten minutes on your voice file.", "text": "Every command reads `voice.md`, and it matters because you have to say these words out loud. Easiest way: send Claude three of your own videos and say “write my voice.md from these”." }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "Prefer to install it yourself?",
+          "blocks": [
+            { "type": "p", "text": "In Claude Code, clone it into your skills folder:" },
+            { "type": "copy", "label": "Terminal", "text": "git clone https://github.com/Jakeschincariol/youtube-agent-skill.git\ncp -r youtube-agent-skill/skills/yt-* ~/.claude/skills/" },
+            { "type": "p", "text": "or add it as a plugin:" },
+            { "type": "copy", "label": "Inside Claude Code", "text": "/plugin marketplace add Jakeschincariol/youtube-agent-skill\n/plugin install youtube-agent" },
+            { "type": "p", "text": "No Claude Code at all? Paste any single `SKILL.md` from the repo at the top of a normal Claude chat and it runs as a mode. You lose the Python tools; the rest still works." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "commands",
+      "title": "All eleven commands",
+      "nav": "The eleven commands",
+      "tone": "sand",
+      "lead": "Not one generic prompt: eleven, each with its own job. Tap any command to see what it does.",
+      "blocks": [
+        {
+          "type": "board",
+          "title": "Claude Code · youtube-agent-skill",
+          "note": "★ = the four I would run first. Descriptions are from the repo’s own README.",
+          "items": [
+            { "cmd": "/yt-script", "star": true, "text": "One idea into a script: five hooks off 21 proven formulas, each scored, then the spoken script with the retention beats marked." },
+            { "cmd": "/yt-package", "star": true, "text": "Your title and thumbnail checked together, as one pairing, for truncation, duplication and vagueness." },
+            { "cmd": "/yt-retention", "star": true, "text": "Your YouTube Studio retention export read properly: the hook leak, the cliffs, the slide, and what to change. It tells you the second people left and what you were saying." },
+            { "cmd": "/yt-viral", "star": true, "text": "What is working in your niche, ranked by how far each video beat its own channel’s median, not by how big the channel is. Then why it popped." },
+            { "cmd": "/yt-edit", "text": "A transcript into an edit decision list: dead air, filler, retakes, with timecodes." },
+            { "cmd": "/yt-comment", "text": "Your comment section sorted into four piles, replies in your voice, and which one to pin." },
+            { "cmd": "/yt-plan", "text": "A week that fits the hours you actually have: one anchor video, one cheap one, three Shorts." },
+            { "cmd": "/yt-shorts", "text": "The Shorts already hiding inside a long video, with a new first line written for each." },
+            { "cmd": "/yt-seo", "text": "The description, the tags worth having, and the three searches the video should win." },
+            { "cmd": "/yt-chapters", "text": "Chapters from a transcript, checked against YouTube’s own rules so they actually show." },
+            { "cmd": "/yt-audit", "text": "The whole channel, ending in one fix rather than twenty." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "first-four",
+      "title": "The four I would run first",
+      "nav": "The four to run first",
+      "lead": "Your hook, your packaging and your drop-off, so you never have to guess them again. Then the craziest one.",
+      "blocks": [
+        {
+          "type": "cards",
+          "numbered": true,
+          "items": [
+            { "icon": "pen-line", "title": "Your hook", "code": "/yt-script", "text": "One idea becomes a script. It writes five hooks off 21 proven formulas, scores them, then gives you the spoken script. Run it before you waste a take on a weak opening." },
+            { "icon": "image", "title": "Your packaging", "code": "/yt-package", "text": "Checks your title and thumbnail as one pairing. Most people write them separately, which is why half the click surface says the same thing twice." },
+            { "icon": "activity", "title": "Your drop-off", "code": "/yt-retention", "text": "Reads the retention export from YouTube Studio and pinpoints the exact second viewers leave, and what you were saying when they did." },
+            { "icon": "flame", "title": "The viral command", "code": "/yt-viral", "text": "Scans your niche for outlier videos beating their own channel’s median, then breaks down why they popped. This is the one I would open first." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "outlier",
+      "title": "What an outlier actually looks like",
+      "nav": "What /yt-viral looks for",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/7-niches/img/specimenhd.jpg",
+            "alt": "Specimen's Popular tab on YouTube: 5.75K subscribers, a 1M-view video",
+            "frame": "phone",
+            "caption": "Specimen, 12 Dec 2026. Tap to open it.",
+            "href": "https://www.youtube.com/@SpecimenHD/videos"
+          },
+          "blocks": [
+            { "type": "p", "size": "lead", "text": "`/yt-viral` ranks videos by how far they beat **their own channel**, not by raw views. Here is the kind of thing it surfaces, on a real channel." },
+            { "type": "p", "text": "**Specimen** has 5.75K subscribers and 20 videos. Its top video, “How the Daddy Long Legs Kills Widow Spiders”, is at **1M views**. A small channel with a video that size is the signal: the audience wants this and hardly anyone is making it." },
+            { "type": "p", "text": "You can check any channel the same way by hand: open it, tap **Videos**, then **Popular**." },
+            { "type": "links", "items": [{ "label": "See 7 niches like this, with the real channels", "href": "/guide/7-niches?source=guide-skill", "icon": "arrow-right" }] }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "shield-check",
+          "title": "It is the brain, not the whole channel",
+          "paras": [
+            "It writes, checks and plans. It never publishes anything without you: every command ends in something you copy and a question, ship it or change it.",
+            "The hook score is a heuristic, not a predictor. The repo says it was calibrated on 74 real hooks; a low score is a reason to look again, a high score is not a promise.",
+            "It never invents a number. If a command needs a figure it does not have, it asks you. `/yt-viral` reads public listings only and never logs in as you."
+          ]
+        },
+        { "type": "p", "size": "small", "text": "The repo is free and MIT-licensed, by Jake Schincariol. We are not affiliated with it; we use and recommend it." }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "What the whole system looks like *when it works*",
+    "lead": "People with jobs and families, once the niche, the format and the team were in place.",
+    "ids": ["noah", "pamela"]
+  },
+  "vsl": {
+    "title": "The plugin is the brain. *It is not the channel.*",
+    "body": [
+      "It will tell you what to make and why the last one died. It will not pick the niche to point it at, the format to repeat, or who makes the videos every week while you have a job. That is the other two thirds, and it is what the free training covers."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Script for video 4e1e (clone-6617 template_say) and the repo's own README (read 15 Dec 2026, 10.1k stars, 2.7k forks).",
+    "Screenshots: github.com/Jakeschincariol/youtube-agent-skill on a phone, 15 Dec 2026; Specimen's Popular tab, 12 Dec 2026.",
+    "Left out on purpose: the '$3,000-a-month strategist' line from the video (a claim we can't show on a page).",
+    "Proof: big-frontier/personal-brand/proof/pool.json (noah, pamela)."
+  ]
+}
