@@ -7,7 +7,10 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "guide:new": "node scripts/guide.mjs new",
+    "guide:pages": "node scripts/guide.mjs pages",
+    "guide:check": "node scripts/guide.mjs check"
   },
   "dependencies": {
     "@typeform/embed-react": "^5.0.0",

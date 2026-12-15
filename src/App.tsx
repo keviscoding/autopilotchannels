@@ -7,8 +7,7 @@ import WeeklyCall from './pages/WeeklyCall'
 import Webinar from './pages/Webinar'
 import WebinarConfirmed from './pages/WebinarConfirmed'
 import Toolkit from './pages/Toolkit'
-import YouTubeAgentSkill from './pages/guides/YouTubeAgentSkill'
-import SevenNiches from './pages/guides/SevenNiches'
+import GuideRoute from './pages/guides/GuideRoute'
 import FreeTrainingRegistration from './pages/FreeTrainingRegistration'
 import FreeTrainingWatch from './pages/FreeTrainingWatch'
 import Privacy from './pages/Privacy'
@@ -26,8 +25,7 @@ function App() {
         <Route path="/webinar" element={<Webinar />} />
         <Route path="/webinar/confirmed" element={<WebinarConfirmed />} />
         <Route path="/toolkit" element={<Toolkit />} />
-        <Route path="/guide/youtube-agent-skill" element={<YouTubeAgentSkill />} />
-        <Route path="/guide/7-niches" element={<SevenNiches />} />
+        <Route path="/guide/:slug" element={<GuideRoute />} />
         <Route path="/free-training" element={<FreeTrainingRegistration />} />
         <Route path="/free-training/watch" element={<FreeTrainingWatch />} />
         <Route path="/privacy" element={<Privacy />} />

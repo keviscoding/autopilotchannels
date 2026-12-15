@@ -1,0 +1,91 @@
+/** A lead-magnet guide is ONE JSON file in src/guides/specs/<slug>.json, shaped like GuideSpec.
+ *  Someone comments the video's keyword, chat33 DMs them /guide/<slug>?source=ig-<keyword>, and this page
+ *  delivers everything the video promised, with real screens and real proof, then ends on the VSL block.
+ *
+ *  Text fields take a small inline markup (see rich.tsx): **bold**, *green em*, `code`, [link](https://...).
+ *  Image paths are site paths (/guide/<slug>/img/x.jpg, /guide/_shared/...): the files live in public/.
+ *  `npm run guide:check` validates every spec, its redirect page and every image it names. */
+
+export type Img = {
+  src: string;
+  alt: string;
+  /** How the picture is framed: a phone (portrait screenshots), a browser window, or plain. */
+  frame?: 'phone' | 'browser' | 'plain';
+  caption?: string;
+  /** Optional link the picture opens (e.g. the real channel). */
+  href?: string;
+};
+
+export type Link = { label: string; href: string; icon?: string };
+
+export type Block =
+  | { type: 'p'; text: string; size?: 'lead' | 'small' }
+  | { type: 'steps'; items: { title: string; text?: string; copy?: { label?: string; text: string }; img?: Img }[] }
+  | { type: 'copy'; label?: string; text: string }
+  | { type: 'details'; summary: string; blocks: Block[] }
+  | { type: 'figure'; img: Img }
+  | { type: 'gallery'; items: Img[] }
+  | { type: 'split'; img: Img; blocks: Block[]; flip?: boolean }
+  | { type: 'cards'; items: { title: string; text: string; icon?: string; code?: string }[]; numbered?: boolean }
+  | { type: 'table'; head?: [string, string]; rows: [string, string][]; mono?: boolean }
+  | { type: 'board'; title: string; note?: string; items: { cmd: string; text: string; star?: boolean }[] }
+  | { type: 'callout'; title: string; icon?: string; paras: string[]; tone?: 'green' | 'sand' }
+  | { type: 'links'; items: Link[] }
+  | {
+      type: 'entries';
+      items: {
+        n?: string | number;
+        icon?: string;
+        title: string;
+        chips?: string[];
+        img?: Img;
+        rows?: { label: string; text: string; accent?: boolean }[];
+        links?: Link[];
+        more?: { label: string; links: Link[] };
+      }[];
+    }
+  | { type: 'proof'; ids: string[]; title?: string; lead?: string };
+
+export type Section = {
+  /** Anchor id (#id) and the label in "On this page". */
+  id: string;
+  title: string;
+  /** Short label for the contents list, if the title is long. */
+  nav?: string;
+  kicker?: string;
+  lead?: string;
+  tone?: 'paper' | 'sand';
+  blocks: Block[];
+};
+
+export type GuideSpec = {
+  slug: string;
+  /** The comment keyword this video uses (chat33 flow). Tracking tag defaults to ig-<keyword lowercase>. */
+  keyword: string;
+  source?: string;
+  /** The video this page belongs to: our job id and its title/hook, so a reader knows they are in the right place. */
+  video: { job: string; title: string; url?: string };
+  /** What the video promised, in one line. The page must deliver all of it. */
+  promise: string;
+  /** Date the figures and screenshots were taken, shown under the page. */
+  asOf: string;
+  meta: { title: string; description: string; ogImage?: string };
+  hero: {
+    kicker: string;
+    /** Use *word* for the green emphasis. */
+    title: string;
+    sub: string;
+    img?: Img;
+    /** Several phone screenshots fanned out instead of one picture. */
+    fan?: Img[];
+    /** Small facts under the hero, e.g. "Free · MIT". */
+    facts?: string[];
+  };
+  sections: Section[];
+  /** Real client results ("skin in the game"), from src/guides/proof.ts. Rendered just before the VSL. */
+  proof: { title: string; lead?: string; ids: string[] };
+  /** The end of every guide: one video card with a play button that opens the free training. */
+  vsl: { title: string; body: string[]; button?: string };
+  /** Where every fact came from (kept for us; rendered as a small note at the bottom). */
+  sources: string[];
+};
