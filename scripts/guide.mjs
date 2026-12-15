@@ -16,7 +16,12 @@ const SPECS = path.join(ROOT, 'src/guides/specs');
 const PUBLIC = path.join(ROOT, 'public');
 const SITE = 'https://headstartchannels.com';
 // Words that already fire a live chat33 flow (substring match), from handoffs/personal-brand-files/chat33-audit-2026-12-15.md.
-const LIVE_WORDS = ['money', 'clip', 'kids', 'doc', '3d', 'gta', 'roblox', 'recipe', 'history', 'whatif', 'cartoon', 'hours', 'headstart', 'scary', 'astra'];
+// Typo words on other flows count too (list_flows, 2026-12-15).
+const LIVE_WORDS = ['money', 'clip', 'kids', 'doc', 'dox', 'd0cs', 'documents', '3d', 'gta', 'roblox', 'recipe',
+  'history', 'histroy', 'hisory', 'histori', 'histry', 'whatif', 'cartoon', 'hours', 'headstart', 'head start',
+  'hedstart', 'headstar', 'headstay', 'headshort', 'headstrat', 'scary', 'astra'];
+// Typo words on a guide's own flow: they belong to that guide, so they never clash with it.
+const OWN_TYPOS = { niches: ['nitches', 'nichez', 'nichs'], skill: ['skil'] };
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const plain = (s) => String(s).replace(/\*\*|\*|`/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1');
@@ -105,6 +110,63 @@ function proofIds() {
 
 const BLOCK_TYPES = new Set(['p', 'steps', 'copy', 'details', 'figure', 'gallery', 'split', 'cards', 'table', 'board', 'callout', 'links', 'entries', 'proof']);
 
+// The QUALITY FLOOR (owner's kudos 2026-12-15 on /guide/7-niches and /guide/youtube-agent-skill; the full checklist
+// is in the workspace's handoffs/guide-pages.md). These are the parts a script can hold every page to.
+const HANDS_ON = new Set(['copy', 'board', 'entries']); // the reader does the thing from the video on the page
+const FLOOR = { images: 3, minWidth: 600, maxKB: 400, sources: 2, proofs: 2 };
+
+// width and height of a JPEG or PNG, read from its header
+function imageSize(file) {
+  const b = fs.readFileSync(file);
+  if (b.length > 24 && b.toString('ascii', 1, 4) === 'PNG') return { w: b.readUInt32BE(16), h: b.readUInt32BE(20) };
+  if (b[0] === 0xff && b[1] === 0xd8) {
+    let i = 2;
+    while (i + 9 < b.length) {
+      if (b[i] !== 0xff) { i++; continue; }
+      const m = b[i + 1];
+      if (m >= 0xc0 && m <= 0xcf && ![0xc4, 0xc8, 0xcc].includes(m)) return { w: b.readUInt16BE(i + 7), h: b.readUInt16BE(i + 5) };
+      i += 2 + b.readUInt16BE(i + 2);
+    }
+  }
+  return null;
+}
+
+// every object in the spec (images, blocks, links), depth first
+function* nodes(x) {
+  if (Array.isArray(x)) for (const v of x) yield* nodes(v);
+  else if (x && typeof x === 'object') {
+    yield x;
+    for (const v of Object.values(x)) yield* nodes(v);
+  }
+}
+
+function floor(spec, bad) {
+  const body = [spec.hero, spec.sections];
+  const imgs = [...nodes(body)].filter((o) => typeof o.src === 'string' && /^\/guide\/(?!_shared\/)/.test(o.src));
+  const distinct = [...new Set(imgs.map((o) => o.src))];
+  if (distinct.length < FLOOR.images) bad(`floor: ${distinct.length} real screenshots, the floor is ${FLOOR.images} (7-niches has 13)`);
+  for (const src of distinct) {
+    const f = path.join(PUBLIC, src);
+    if (!fs.existsSync(f) || !/\.(jpe?g|png)$/i.test(f)) continue;
+    const size = imageSize(f);
+    const kb = Math.round(fs.statSync(f).size / 1024);
+    if (size && size.w < FLOOR.minWidth) bad(`floor: ${src} is ${size.w} px wide, real screens are at least ${FLOOR.minWidth} (phone frames 720)`);
+    if (kb > FLOOR.maxKB) bad(`floor: ${src} is ${kb} KB, keep each image under ${FLOOR.maxKB} KB so it loads on a phone`);
+  }
+  if (!imgs.some((o) => o.href)) bad('floor: no screenshot taps through to the real thing (give one an "href")');
+  const types = new Set([...nodes(spec.sections)].filter((o) => typeof o.type === 'string').map((o) => o.type));
+  if (![...HANDS_ON].some((t) => types.has(t))) bad(`floor: no sandbox block (${[...HANDS_ON].join(', ')}): the reader must be able to do what the video showed, on the page`);
+  if ((spec.sources || []).length < FLOOR.sources) bad(`floor: ${(spec.sources || []).length} sources, name at least ${FLOOR.sources} (where every number and screen comes from)`);
+  if ((spec.proof?.ids || []).length < FLOOR.proofs) bad(`floor: ${(spec.proof?.ids || []).length} proof, the floor is ${FLOOR.proofs} real results that fit this page`);
+  if (!spec.proof?.title || !spec.vsl?.title) bad('floor: the proof and VSL sections need their own titles written for this page');
+  const og = spec.meta?.ogImage;
+  if (!og) bad('floor: no meta.ogImage (render the page top with og.py, 1200x630)');
+  else if (fs.existsSync(path.join(PUBLIC, og))) {
+    const size = imageSize(path.join(PUBLIC, og));
+    if (size && (size.w !== 1200 || size.h !== 630)) bad(`floor: ${og} is ${size.w}x${size.h}, the link preview must be 1200x630`);
+  }
+}
+
 function check() {
   const problems = [];
   const warn = [];
@@ -125,9 +187,13 @@ function check() {
     if (!/^[A-Z0-9]{2,20}$/.test(spec.keyword || '')) bad('keyword must be one word in capitals (A-Z, 0-9)');
     else {
       const k = spec.keyword.toLowerCase();
-      const clash = LIVE_WORDS.find((w) => w !== k && (k.includes(w) || w.includes(k)));
+      const others = [...LIVE_WORDS, ...Object.entries(OWN_TYPOS).filter(([own]) => own !== k).flatMap(([own, t]) => [own, ...t])];
+      const clash = others.find((w) => w !== k && (k.includes(w) || w.includes(k)));
       if (clash) bad(`keyword ${spec.keyword} overlaps the live chat33 word "${clash}" (substring match)`);
-      if (keywords.has(k)) bad(`keyword ${spec.keyword} is also used by ${keywords.get(k)}`);
+      for (const [other, f] of keywords) {
+        if (other === k) bad(`keyword ${spec.keyword} is also used by ${f}`);
+        else if (other.includes(k) || k.includes(other)) bad(`keyword ${spec.keyword} overlaps ${f}'s keyword (substring match)`);
+      }
       keywords.set(k, file);
     }
     if (spec.source && !/^[a-z0-9][a-z0-9_-]{0,60}$/.test(spec.source)) bad('source must be lowercase letters, digits, - or _');
@@ -163,7 +229,7 @@ function check() {
     const page = path.join(PUBLIC, 'guide', spec.slug, 'index.html');
     if (!fs.existsSync(page)) bad(`missing public/guide/${spec.slug}/index.html (run npm run guide:pages)`);
     else if (fs.readFileSync(page, 'utf8') !== pageHtml(spec)) bad(`public/guide/${spec.slug}/index.html is out of date (run npm run guide:pages)`);
-    if (!spec.meta?.ogImage) warn.push(`${where}: no meta.ogImage, the DM link preview falls back to the training thumbnail`);
+    floor(spec, bad);
     if (!problems.some((p) => p.startsWith(where))) {
       const src = spec.source || `ig-${(spec.keyword || '').toLowerCase()}`;
       console.log(`ok  ${spec.slug.padEnd(24)} keyword ${spec.keyword.padEnd(10)} DM link ${SITE}/guide/${spec.slug}?source=${src}`);
