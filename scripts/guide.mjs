@@ -16,7 +16,7 @@ const SPECS = path.join(ROOT, 'src/guides/specs');
 const PUBLIC = path.join(ROOT, 'public');
 const SITE = 'https://headstartchannels.com';
 // Words that already fire a live chat33 flow (substring match), from handoffs/personal-brand-files/chat33-audit-2026-12-15.md.
-const LIVE_WORDS = ['money', 'clip', 'kids', 'doc', '3d', 'gta', 'roblox', 'recipe', 'history', 'whatif', 'cartoon', 'hours', 'headstart', 'scary'];
+const LIVE_WORDS = ['money', 'clip', 'kids', 'doc', '3d', 'gta', 'roblox', 'recipe', 'history', 'whatif', 'cartoon', 'hours', 'headstart', 'scary', 'astra'];
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const plain = (s) => String(s).replace(/\*\*|\*|`/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1');
