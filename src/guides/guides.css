@@ -10,8 +10,13 @@
 .gd a:not(.btn):not(.gd-btn):not(.gd-vsl):not(.logo):not(.gd-fig__link) { color: var(--green-700); text-underline-offset: 3px; }
 
 /* Nav */
-.gd-nav .nav__inner { justify-content: space-between; }
+.gd-nav .nav__inner { justify-content: space-between; gap: 12px; }
+.gd-nav .logo__word { white-space: nowrap; }
+@media (max-width: 400px) {
+  .gd-nav__tag { display: none; }
+}
 .gd-nav__tag {
+  white-space: nowrap; flex: none;
   font-size: 13px; font-weight: 700; color: var(--green-800); background: var(--green-50);
   border: 1px solid var(--green-100); border-radius: 999px; padding: 6px 12px;
 }
