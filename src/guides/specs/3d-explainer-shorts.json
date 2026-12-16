@@ -1,0 +1,244 @@
+{
+  "slug": "3d-explainer-shorts",
+  "keyword": "EXPLAINER",
+  "video": {
+    "job": "3e49",
+    "title": "People are making these faceless 3D explainer shorts right now"
+  },
+  "promise": "The three-step workflow from the video, free: the idea prompt that bans the obvious, making the Short in ChannelRecipe, the one rule that sells the scale, how many to post, and the free training.",
+  "asOf": "16 December 2026",
+  "meta": {
+    "title": "How to make faceless 3D explainer Shorts: the free 3-step workflow | HeadStart Channels",
+    "description": "Every step and prompt from the video: find an untold true story with Claude, make the 3D Short in ChannelRecipe without learning 3D, add the scale rule, and post five to ten a week.",
+    "ogImage": "/guide/3d-explainer-shorts/og.jpg"
+  },
+  "hero": {
+    "kicker": "The 3-step workflow from the video",
+    "title": "Make a 3D explainer Short, *every step free*",
+    "sub": "Every step and every prompt from the video: an idea nobody has told, the Short made in ChannelRecipe without learning 3D, and the one rule that makes people stop scrolling.",
+    "fan": [
+      {
+        "src": "/guide/3d-explainer-shorts/img/zackd-shorts.jpg",
+        "alt": "Zack D. Films' Shorts tab: 30M subscribers, 4.3K videos; 3D Shorts at 1.5M and 3.2M views",
+        "frame": "phone",
+        "caption": "Zack D. Films, 16 Dec. Tap to open it.",
+        "href": "https://www.youtube.com/@zackdfilms/shorts"
+      },
+      {
+        "src": "/guide/3d-explainer-shorts/img/cr-zack-hero.jpg",
+        "alt": "ChannelRecipe: how to make videos like Zack D Films with AI; type a weird fact and Studio writes, fact-checks, directs the 3D shots, voices and cuts it vertical",
+        "frame": "phone",
+        "caption": "ChannelRecipe's 3D explainer page, 16 Dec. Tap to open it.",
+        "href": "https://channelrecipe.com/how-to-make-videos-like-zack-d-films"
+      },
+      {
+        "src": "/guide/3d-explainer-shorts/img/yt-ypp-today.jpg",
+        "alt": "YouTube Help: 1,000 subscribers with 4,000 watch hours in 12 months, or 10 million Shorts views in 90 days",
+        "frame": "phone",
+        "caption": "YouTube Help, 16 Dec. Tap to open it.",
+        "href": "https://support.google.com/youtube/answer/72851"
+      }
+    ],
+    "facts": [
+      "The idea prompt that bans the obvious",
+      "Made in ChannelRecipe, no 3D skills",
+      "The one rule that sells the scale"
+    ]
+  },
+  "sections": [
+    {
+      "id": "format",
+      "title": "The format, *in one look*",
+      "nav": "The format",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/3d-explainer-shorts/img/zackd-shorts.jpg",
+            "alt": "Zack D. Films' Shorts tab: 30M subscribers, 4.3K videos; 3D Shorts at 1.5M and 3.2M views",
+            "frame": "phone",
+            "caption": "Zack D. Films, 16 Dec. Tap to open it.",
+            "href": "https://www.youtube.com/@zackdfilms/shorts"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "One strange question, answered with 3D people acting it out, in under a minute."
+            },
+            {
+              "type": "p",
+              "text": "**Zack D. Films** made the format famous: 30M subscribers, and Shorts at 1.5M and 3.2M views on its tab today. Nobody on camera, just a narrator and the 3D."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "idea",
+      "title": "Step 1: an idea *nobody's told*",
+      "nav": "Step 1: the idea",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Paste three viral transcripts into Claude",
+              "text": "Open three explainer Shorts that took off, tap **...more** then **Show transcript**, and paste all three with this prompt. It bans the first 15 obvious ideas and finds untold true stories.",
+              "copy": {
+                "label": "The idea prompt",
+                "text": "Here are 3 transcripts of\nviral 3D explainer Shorts.\nFirst, list the 15 most\nobvious ideas in this niche.\nThose are banned.\nThen find 10 untold true\nstories in the same\npattern: one strange\nquestion each, with a\none-line hook."
+              }
+            },
+            {
+              "title": "Pick one, and ask for its weirdest detail",
+              "text": "The weirdest real detail is your punchline.",
+              "copy": {
+                "label": "Then ask",
+                "text": "Give me the weirdest\nreal-life detail of this\nstory, for the punchline."
+              }
+            },
+            {
+              "title": "Voice-note the idea in your own words",
+              "text": "Talk it through for a minute, paste the words into the same chat, and Claude writes the script.",
+              "copy": {
+                "label": "Your take into a script",
+                "text": "Here's my take on the idea,\nin my own words. Write a\n30-second script from it in\nthe style of the 3\ntranscripts. One strange\nquestion in the first line.\nMark every fact I need to\ncheck."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "make",
+      "title": "Step 2: make it in *ChannelRecipe*",
+      "nav": "Step 2: make it",
+      "lead": "Here's the cheat code: no 3D to learn and no rendering bottleneck.",
+      "blocks": [
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/3d-explainer-shorts/img/cr-zack-steps.jpg",
+            "alt": "The short answer: pick a weird specific fact, open 3D Explainer Shorts in Studio, type the topic and choose 15 to 60 seconds, let Studio render it, post it",
+            "frame": "phone",
+            "caption": "The steps on ChannelRecipe's page, 16 Dec. Tap to open it.",
+            "href": "https://channelrecipe.com/how-to-make-videos-like-zack-d-films"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "In **ChannelRecipe Studio**, go to Shorts and pick the **3D Explainer Shorts** recipe. Type the topic, or start from your own script, and choose 15 to 60 seconds."
+            },
+            {
+              "type": "p",
+              "text": "Studio directs every shot with 3D people and animals in real 3D sets, voices it, scores it and cuts it vertical."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Watch the first 10 seconds of the first try. If something turns into a blob, fix it with one line in **Extra instructions**, like this:"
+        },
+        {
+          "type": "copy",
+          "label": "Extra instructions",
+          "text": "Keep every object solid\nand recognisable. No\nmelting or morphing shapes."
+        }
+      ]
+    },
+    {
+      "id": "scale",
+      "title": "Step 3: *show the scale*",
+      "nav": "Step 3: the scale",
+      "blocks": [
+        {
+          "type": "p",
+          "size": "lead",
+          "text": "Open Extra instructions again and add one rule: show something we know next to it."
+        },
+        {
+          "type": "copy",
+          "label": "The scale rule",
+          "text": "Every time it passes\nsomething you know, show\nthat thing next to it: a\nbucket, a car, a house, a\nstadium."
+        },
+        {
+          "type": "p",
+          "text": "A wave means nothing on its own. A wave next to a house, people feel. Now you've got a full 30-second explainer."
+        }
+      ]
+    },
+    {
+      "id": "post",
+      "title": "Then post *five to ten a week*",
+      "nav": "Post",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/3d-explainer-shorts/img/yt-ypp-today.jpg",
+            "alt": "YouTube Help: 1,000 subscribers with 4,000 watch hours in 12 months, or 10 million Shorts views in 90 days",
+            "frame": "phone",
+            "caption": "YouTube Help, 16 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/72851"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "Shorts get a channel into the Partner Program with **1,000 subscribers and 10 million Shorts views in 90 days**."
+            },
+            {
+              "type": "p",
+              "text": "That's the bar until February 1st. For new channels after that, it's 20 million. Five to ten Shorts a week gives you 65 to 130 tries in 90 days. You don't need every one to hit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "callout",
+          "tone": "sand",
+          "icon": "shield-check",
+          "title": "What this workflow does, and what it doesn't",
+          "paras": [
+            "**Zack D. Films isn't ours.** We name it to describe the format, and we're not affiliated with it.",
+            "**Mike's 28 days are one channel's numbers, not a promise.** Most channels take longer, and plenty never earn.",
+            "**Shorts ad revenue has its own bar.** From February 1st, Shorts only share ad revenue on channels with 10 million Shorts views in the last 90 days.",
+            "**Check every fact.** Explainers live on true stories. Claude marks what to check: check it before you post.",
+            "**ChannelRecipe is a paid tool.** The prompts on this page work in any Claude chat for free."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Mike, *from the video*",
+    "lead": "Both screens are from the same 28 days, 10 March to 6 April 2026.",
+    "ids": [
+      "mike",
+      "mike_revenue"
+    ]
+  },
+  "vsl": {
+    "title": "Your first Short tonight. *The training shows you the rest.*",
+    "body": [
+      "You asked for the free training, so here it is. It covers what this page can't: picking your niche, the one format to repeat, and how to post every day while you keep your job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The workflow, the prompts' jobs (ban the first 15 obvious ideas, the weirdest real-life detail, the voice note), the 3D explainer recipe, the first-10-seconds check, the scale rule, five to ten a week and Mike: Kevis's script for video 3e49 (format-requests/20261216-100853-clone-3e49/lines.txt and preview.md).",
+    "Zack D. Films: its Shorts tab (30M subscribers, 4.3K videos), read 16 Dec 2026. We're not affiliated.",
+    "3D Explainer Shorts in ChannelRecipe Studio (pick a fact, 15 to 60 seconds, Studio writes, fact-checks, directs, voices and cuts it vertical): channelrecipe.com/how-to-make-videos-like-zack-d-films, read 16 Dec 2026. Extra instructions and starting from your own script: ChannelRecipe Studio.",
+    "1,000 subscribers with 10 million Shorts views in 90 days: YouTube Help answer 72851, read 16 Dec 2026. 20 million for new applicants and Shorts ad revenue from 10 million Shorts views in 90 days, from 1 Feb 2027: YouTube's blog post of 10 Aug 2026 (blog.youtube).",
+    "65 to 130: five to ten a week over about 13 weeks.",
+    "Proof: big-frontier/personal-brand/proof/pool.json (mike: headstart/mike-stats.mp4 and headstart/mike-revenue.png, cropped to the laptop screen)."
+  ]
+}
