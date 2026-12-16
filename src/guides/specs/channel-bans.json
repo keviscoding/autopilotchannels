@@ -1,0 +1,415 @@
+{
+  "slug": "channel-bans",
+  "keyword": "BANS",
+  "video": {
+    "job": "e0fd",
+    "title": "I Lost 5 YouTube Channels"
+  },
+  "promise": "The free training, plus the exact setup from the video: its own email, browser profile and proxy for every channel, and one manager login to run them all.",
+  "asOf": "16 December 2026",
+  "meta": {
+    "title": "I lost 5 YouTube channels. The setup I use now | HeadStart Channels",
+    "description": "The multi-channel setup from the video: its own email, browser profile and proxy per channel, one manager login for all of them, what YouTube's own rules say, and the free training.",
+    "ogImage": "/guide/channel-bans/og.jpg"
+  },
+  "hero": {
+    "kicker": "The setup from the video",
+    "title": "I lost 5 channels at once. *Here's the setup I use now.*",
+    "sub": "All five sat on one AdSense account and one email, and all five got demonetized together. Now every channel gets its own email, its own browser profile and its own proxy, and I run them all from one login as a manager. Here is the exact setup, what YouTube's own rules say, and the free training for the hard part: the videos.",
+    "fan": [
+      {
+        "src": "/guide/channel-bans/img/dolphin-profile.jpg",
+        "alt": "Dolphin Anty's own page: every profile shows a site the fingerprint of another real device, macOS 15 shown as Windows 11",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/channel-bans/img/yt-permissions-invite.jpg",
+        "alt": "YouTube Help: grant access to your channel. Settings, Permissions, Invite, pick the role, Send. Invites expire after 30 days",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/channel-bans/img/kevis-50-dollar-video.jpg",
+        "alt": "Kevis's video 'I Tried YouTube Automation With Only $50..' on YouTube, 2.9K views",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "4 pieces per channel",
+      "Free to start",
+      "Checked against YouTube's own help pages"
+    ]
+  },
+  "sections": [
+    {
+      "id": "what-happened",
+      "title": "What took *all five* at once",
+      "nav": "What happened",
+      "blocks": [
+        {
+          "type": "p",
+          "size": "lead",
+          "text": "I had five channels. All five ran on **one AdSense account and one email**, so YouTube worked out they were all coming from me, and all five got demonetized."
+        },
+        {
+          "type": "p",
+          "text": "YouTube doesn't publish how it ties channels together. Its own help page does say a channel can be terminated **for being linked to another terminated channel**, so the links are real. The ones you control are the login, the device, the connection and the payout. The setup below gives each channel its own."
+        },
+        {
+          "type": "table",
+          "head": [
+            "What ties channels together",
+            "What each channel gets"
+          ],
+          "rows": [
+            [
+              "The same email and login",
+              "Its own email"
+            ],
+            [
+              "The same browser and device",
+              "Its own browser profile"
+            ],
+            [
+              "The same connection (IP address)",
+              "Its own proxy"
+            ],
+            [
+              "Logging in to every channel yourself",
+              "Your one main email, invited as Manager"
+            ],
+            [
+              "The payout",
+              "Set up by YouTube's rule: one AdSense per payee name (the honest part, below)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "setup",
+      "title": "The setup, *one channel at a time*",
+      "nav": "The setup",
+      "lead": "The four pieces from the video, in the order you actually do them. The proxy goes in before you ever log in.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "icon": "monitor-smartphone",
+              "title": "Its own browser profile",
+              "chips": [
+                "Dolphin Anty",
+                "Free profiles to start",
+                "One per channel"
+              ],
+              "img": {
+                "src": "/guide/channel-bans/img/dolphin-profile.jpg",
+                "alt": "Dolphin Anty's own explanation: sites recognise a device by dozens of parameters, and each profile shows another real device's fingerprint",
+                "frame": "phone",
+                "caption": "Dolphin Anty's own page, 16 Dec. Tap to open it.",
+                "href": "https://dolphin-anty.com/"
+              },
+              "rows": [
+                {
+                  "label": "What it is.",
+                  "text": "A separate browser with its own fingerprint. To a website, each profile looks like a different computer."
+                },
+                {
+                  "label": "Why.",
+                  "text": "Sites recognise a device by dozens of details. One profile per channel keeps those details apart."
+                },
+                {
+                  "label": "Do it.",
+                  "text": "In Dolphin Anty: **Create profile**, name it after the channel, one profile per channel. Its site gives you 3 profiles free when you sign up.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "Watch me set one up (4:10)",
+                  "href": "https://www.youtube.com/watch?v=twQhoQFOeBo&t=250s",
+                  "icon": "play"
+                },
+                {
+                  "label": "Dolphin Anty",
+                  "href": "https://dolphin-anty.com/",
+                  "icon": "external-link"
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "icon": "globe",
+              "title": "Its own proxy",
+              "chips": [
+                "Residential",
+                "About $10 to start",
+                "Before the first login"
+              ],
+              "img": {
+                "src": "/guide/channel-bans/img/kevis-50-dollar-video.jpg",
+                "alt": "Kevis's walkthrough 'I Tried YouTube Automation With Only $50..' on YouTube",
+                "frame": "phone",
+                "caption": "My walkthrough. The proxy part starts at 5:40.",
+                "href": "https://www.youtube.com/watch?v=twQhoQFOeBo&t=340s"
+              },
+              "rows": [
+                {
+                  "label": "What it is.",
+                  "text": "A residential proxy gives the profile its own IP address, in the country you pick."
+                },
+                {
+                  "label": "Why.",
+                  "text": "So each channel connects from its own place, never from your home connection."
+                },
+                {
+                  "label": "Do it.",
+                  "text": "Get a residential proxy that doesn't change often, put it into that channel's profile and check it shows connected. **Never log in before the proxy is in.**",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "Watch the proxy part (5:40)",
+                  "href": "https://www.youtube.com/watch?v=twQhoQFOeBo&t=340s",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "icon": "mail",
+              "title": "Its own email",
+              "chips": [
+                "Free",
+                "Made inside the profile"
+              ],
+              "rows": [
+                {
+                  "label": "What it is.",
+                  "text": "A new Google account that owns this one channel and nothing else."
+                },
+                {
+                  "label": "Why.",
+                  "text": "One email across five channels is exactly how mine got tied together."
+                },
+                {
+                  "label": "Do it.",
+                  "text": "Start the channel's profile, then make the Gmail and the channel **from inside it**. That email only ever opens in this profile.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 4,
+              "icon": "user-cog",
+              "title": "You, as Manager",
+              "chips": [
+                "Built into YouTube Studio",
+                "Invites expire in 30 days"
+              ],
+              "img": {
+                "src": "/guide/channel-bans/img/yt-permissions-invite.jpg",
+                "alt": "YouTube Help: open the YouTube Studio app, tap your profile picture, Settings, Permissions, Invite, choose the role, Send Invitation",
+                "frame": "phone",
+                "caption": "YouTube's own steps, 16 Dec. Tap to open them.",
+                "href": "https://support.google.com/youtube/answer/9481328?hl=en"
+              },
+              "rows": [
+                {
+                  "label": "What it is.",
+                  "text": "Your one main email, invited to every channel with the **Manager** role."
+                },
+                {
+                  "label": "Why.",
+                  "text": "You run every channel from one place, and a channel's own email never has to leave its profile."
+                },
+                {
+                  "label": "Do it.",
+                  "text": "Inside the channel's profile: YouTube Studio › **Settings › Permissions › Invite** › your main email › Manager › Send. Then accept it from your main email the same day.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "YouTube's own steps",
+                  "href": "https://support.google.com/youtube/answer/9481328?hl=en",
+                  "icon": "external-link"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Keep one sheet per channel so nothing gets mixed up. Copy this into your notes and fill it in as you go:"
+        },
+        {
+          "type": "copy",
+          "label": "One channel's sheet",
+          "text": "CHANNEL: ______________\nNiche: ______________\nProfile name: ______________\nProxy country: ______________\nProxy in before 1st login: [ ]\nEmail: __________@gmail.com\nManager invited: ____\nManager accepted: ____\nPaid through: ______________\nFirst video: ____\nDay 60 check: ____"
+        }
+      ]
+    },
+    {
+      "id": "manager",
+      "title": "Which role to *give yourself*",
+      "nav": "The Manager role",
+      "lead": "YouTube has five levels of channel access. Manager is the one that lets you run the channel.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Role",
+            "What it can do (YouTube Help, 16 Dec)"
+          ],
+          "rows": [
+            [
+              "Owner",
+              "Everything, including deleting the channel. This is the channel's own email."
+            ],
+            [
+              "**Manager**",
+              "View all channel data, manage permissions, edit channel details, upload, publish and delete content. **Can't delete the channel.**"
+            ],
+            [
+              "Editor",
+              "Edit everything, upload and publish. Can't delete published content or manage permissions."
+            ],
+            [
+              "Editor (Limited)",
+              "Same as Editor, without revenue data."
+            ],
+            [
+              "Viewer",
+              "Can view everything, can't edit. A Limited version hides revenue."
+            ]
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "On a computer, or if the channel is a Brand Account",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "On a computer it's the same path: YouTube Studio › **Settings › Permissions › Invite**, then the email and the role."
+            },
+            {
+              "type": "p",
+              "text": "If the channel is still a Brand Account, YouTube asks you to migrate it to channel permissions first. An invite you don't accept expires after 30 days."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "gallery",
+          "items": [
+            {
+              "src": "/guide/channel-bans/img/yt-adsense-rule.jpg",
+              "alt": "YouTube Help: you can only have one AdSense account under the same payee name; you can monetize more than one channel with the same AdSense for YouTube account",
+              "frame": "phone",
+              "caption": "YouTube's AdSense rule, 16 Dec.",
+              "href": "https://support.google.com/youtube/answer/9914702?hl=en"
+            },
+            {
+              "src": "/guide/channel-bans/img/yt-circumvention.jpg",
+              "alt": "YouTube Help: if your channel is terminated, you are prohibited from using, possessing or creating any other YouTube channels",
+              "frame": "phone",
+              "caption": "YouTube's termination rule, 16 Dec.",
+              "href": "https://support.google.com/youtube/answer/2802168?hl=en"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "shield-check",
+          "title": "What this setup does, and what it doesn't",
+          "paras": [
+            "**One AdSense per payee name.** That's YouTube's rule: a duplicate account isn't approved and monetization gets turned off. Several channels *may* share one AdSense account. A second AdSense only comes with a second payee, a business for example, never a second account in your own name.",
+            "**It is not a way back after a termination.** If YouTube terminates a channel of yours, you're not allowed to use or create any other channel, and that covers the ones you already have. This setup is for running several clean channels side by side. If you were terminated, appeal it in YouTube Studio: you have a year.",
+            "**It doesn't make a weak video safe.** Separate setups keep good channels from being dragged down together. They don't protect a channel from its own videos.",
+            "**One or two channels? This isn't your problem yet.** Get one channel working first. The hard part is the video."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "videos",
+      "title": "The hard part is *the video*",
+      "nav": "Making the videos",
+      "lead": "Here's how I make them.",
+      "blocks": [
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/channel-bans/img/channelrecipe.jpg",
+            "alt": "ChannelRecipe: whole faceless YouTube videos, made by AI, in any style you want",
+            "frame": "phone",
+            "caption": "ChannelRecipe, 16 Dec. Tap to open it.",
+            "href": "https://channelrecipe.com/"
+          },
+          "blocks": [
+            {
+              "type": "cards",
+              "numbered": true,
+              "items": [
+                {
+                  "icon": "pen-line",
+                  "title": "Claude writes the script",
+                  "text": "Every script in the style of a winning channel: one already pulling views in your niche."
+                },
+                {
+                  "icon": "clapperboard",
+                  "title": "ChannelRecipe makes it",
+                  "text": "Every script becomes a full narrated video: the voice, the visuals and the edit."
+                },
+                {
+                  "icon": "moon",
+                  "title": "Queue a few overnight",
+                  "text": "So the whole thing runs without me."
+                },
+                {
+                  "icon": "calendar-check",
+                  "title": "Give it 60 days",
+                  "text": "A solid 60 days on each channel. Stick with it and you will make it. I have no doubt of that."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "What it looks like *when you stick with it*",
+    "lead": "People with jobs, once the setup and the system were in place.",
+    "ids": [
+      "leandro",
+      "noah"
+    ]
+  },
+  "vsl": {
+    "title": "The setup keeps your channels apart. *The training fills them.*",
+    "body": [
+      "You asked for the free training, so here it is. It covers what the setup can't: the niche to point each channel at, the one format to repeat, and a production system that keeps shipping it every week while you keep your job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Story and setup: Kevis's script for video e0fd (format-requests/20261216-094817-clone-e0fd/lines.txt), and his own walkthrough 'I Tried YouTube Automation With Only $50..' (youtube.com/watch?v=twQhoQFOeBo, about 4:10 to 8:40: a Dolphin Anty profile, a residential proxy that doesn't change often, the proxy in before signing in, about $10).",
+    "Channel permissions, the five roles and the 30-day invite: YouTube Help answer 9481328, read 16 Dec 2026.",
+    "One AdSense per payee name, several channels on one AdSense: YouTube Help answer 9914702, read 16 Dec 2026.",
+    "Terminations, circumvention and appeals for linked channels: YouTube Help answer 2802168, read 16 Dec 2026.",
+    "Dolphin Anty: its own site (dolphin-anty.com, 16 Dec 2026): 3 free profiles on sign-up, and its fingerprint card. We're not affiliated.",
+    "Left out on purpose: the original reel's 'same IP address' line, which isn't part of Kevis's story.",
+    "Proof: big-frontier/personal-brand/proof/pool.json (leandro, noah)."
+  ]
+}
