@@ -1,0 +1,371 @@
+{
+  "slug": "niche-tier-list",
+  "keyword": "TIERS",
+  "video": {
+    "job": "d453",
+    "title": "Ranking Faceless YouTube Niches"
+  },
+  "promise": "The free training, plus the whole tier list from the video, S to D, with the reason for each grade and a card to grade your own niche the same way.",
+  "asOf": "16 December 2026",
+  "meta": {
+    "title": "Faceless YouTube niches ranked, S tier to D tier | HeadStart Channels",
+    "description": "The full tier list from the video: eight faceless niches graded on what they pay and whether you can start before February, the one S-tier niche, YouTube's own rule behind the low grades, and a card to grade your own niche.",
+    "ogImage": "/guide/niche-tier-list/og.jpg"
+  },
+  "hero": {
+    "kicker": "The full tier list from the video",
+    "title": "Eight faceless niches, *ranked S to D*",
+    "sub": "I grade a niche on two things: what it pays, and whether you can start it before February. Here is every grade from the video with the reason behind it, what to do with each niche, YouTube's own rule behind the low grades, and a card to grade your own niche the same way.",
+    "fan": [
+      {
+        "src": "/guide/niche-tier-list/img/yt-gta6-today.jpg",
+        "alt": "YouTube search for GTA 6, uploaded today: new videos from the last few hours, one already at 1M views",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/niche-tier-list/img/yt-originality.jpg",
+        "alt": "YouTube's monetization rules: be your original creation; if you borrow content you need to change it significantly to make it your own",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/niche-tier-list/img/bitbybit-popular.jpg",
+        "alt": "Bit by Bit Explained's Popular tab: a tech explainer channel from my niche list",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "8 niches graded",
+      "Graded on 2 things",
+      "Checked against YouTube's own rules"
+    ]
+  },
+  "sections": [
+    {
+      "id": "how",
+      "title": "How I *grade* a niche",
+      "nav": "How I grade",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "What I ask",
+            "Why it matters"
+          ],
+          "rows": [
+            [
+              "**What does it pay?**",
+              "The money per 1,000 views. Two niches with the same views can pay very different amounts."
+            ],
+            [
+              "**Can you start it before February?**",
+              "On February 1st a new channel needs **8,000** watch hours to join the Partner Program, up from 4,000. Channels already in aren't affected."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "size": "small",
+          "text": "Then two tie-breakers from the list: how crowded the niche is, and whether small channels are blowing up in it right now. The pay figures below are mine, from channels I've seen; the honest part explains why they're ranges."
+        }
+      ]
+    },
+    {
+      "id": "tiers",
+      "title": "The list, *S to D*",
+      "nav": "The tier list",
+      "lead": "Best first. The same eight niches as the video, each with the reason for its grade and what I'd do with it.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": "S",
+              "icon": "flame",
+              "title": "What's blowing up this week",
+              "chips": [
+                "The only S",
+                "Any niche",
+                "Changes every week"
+              ],
+              "rows": [
+                {
+                  "label": "Why S.",
+                  "text": "I look for **small channels that hit a million views in 48 hours**. That's proof of what people want right now, and with Claude you can make your own video on it this week, in any niche. So the videos get views fast."
+                },
+                {
+                  "label": "Do it.",
+                  "text": "Every week, search the topics in your area and look for a small channel with one video far bigger than the channel itself. Make **your own take** on that topic, never a copy of the video.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": "A",
+              "icon": "gamepad-2",
+              "title": "GTA 6",
+              "chips": [
+                "Searched every day",
+                "Crowded",
+                "Needs your own angle"
+              ],
+              "img": {
+                "src": "/guide/niche-tier-list/img/yt-gta6-today.jpg",
+                "alt": "YouTube search for GTA 6 filtered to today: new videos 8 to 21 hours old, one at 1M views",
+                "frame": "phone",
+                "caption": "YouTube, \"GTA 6\" uploaded today, 16 Dec. Tap to run it.",
+                "href": "https://www.youtube.com/results?search_query=gta+6&sp=EgIIAg%253D%253D"
+              },
+              "rows": [
+                {
+                  "label": "Why A.",
+                  "text": "Gamers search new GTA 6 topics every single day, which puts it close to the top. But everyone can enter it: search it for today and new videos land every few hours."
+                },
+                {
+                  "label": "Do it.",
+                  "text": "Pick one angle nobody else owns, one kind of video, and stick to it. That's what makes a crowded niche yours.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": "A",
+              "icon": "tv",
+              "title": "Long entertainment videos",
+              "chips": [
+                "About $10 per 1,000 views",
+                "Long videos"
+              ],
+              "rows": [
+                {
+                  "label": "Why A.",
+                  "text": "They pay about **$10 per 1,000 views**, near the top of this list. But they have the smallest blow-up of the long videos, which is why it's not an S."
+                },
+                {
+                  "label": "Do it.",
+                  "text": "Go long on purpose: watch hours are exactly what the Partner Program counts.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": "A",
+              "icon": "cpu",
+              "title": "Tech",
+              "chips": [
+                "About $10–15 per 1,000 views",
+                "About four real channels"
+              ],
+              "img": {
+                "src": "/guide/niche-tier-list/img/bitbybit-popular.jpg",
+                "alt": "Bit by Bit Explained's Popular tab: tech explainers, top video 1.6M views",
+                "frame": "phone",
+                "caption": "Bit by Bit Explained, from my niche list (12 Dec). Tap to open it.",
+                "href": "https://www.youtube.com/@BitByBitExplained404/videos"
+              },
+              "rows": [
+                {
+                  "label": "Why A.",
+                  "text": "Only about four channels are really doing it, and it still pays about **$10 to $15 per 1,000 views**."
+                },
+                {
+                  "label": "Do it.",
+                  "text": "Explain one piece of tech people use and don't understand, and show it on screen, like the channel here.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Bit by Bit Explained",
+                  "href": "https://www.youtube.com/@BitByBitExplained404/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": "B",
+              "icon": "landmark",
+              "title": "History",
+              "chips": [
+                "About $8–12 per 1,000 views",
+                "Watched on TV"
+              ],
+              "img": {
+                "src": "/guide/niche-tier-list/img/yt-tv.jpg",
+                "alt": "YouTube's blog: YouTube now sees over a billion hours of watch time on TV every day",
+                "frame": "plain",
+                "caption": "YouTube's own blog, 10 Aug 2026. Tap to open it.",
+                "href": "https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/"
+              },
+              "rows": [
+                {
+                  "label": "Why B.",
+                  "text": "People literally watch long history videos on their TV, and it pays about **$8 to $12 per 1,000 views**. YouTube itself says it sees over a billion hours of TV watch time every day."
+                },
+                {
+                  "label": "Do it.",
+                  "text": "Make them long and made for the big screen: that's where history gets watched.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": "C+",
+              "icon": "paw-print",
+              "title": "Animal clips",
+              "chips": [
+                "Views come fast",
+                "Still needs a script"
+              ],
+              "rows": [
+                {
+                  "label": "Why C+.",
+                  "text": "The clips in this niche already get views fast, but a viral clip isn't enough. You still have to script it."
+                },
+                {
+                  "label": "Do it.",
+                  "text": "Write the story around the clip. YouTube's own rule, under the D tier, is why the clip alone won't do.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": "C+",
+              "icon": "star",
+              "title": "Celebrity",
+              "chips": [
+                "Too vague on its own"
+              ],
+              "rows": [
+                {
+                  "label": "Why C+.",
+                  "text": "It's too vague to be a niche on its own."
+                },
+                {
+                  "label": "Do it.",
+                  "text": "Niche it down to what people are watching right now: one person, one show, one story.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": "D",
+              "icon": "repeat",
+              "title": "Reposted clips",
+              "chips": [
+                "Anyone can start today",
+                "The most crowded"
+              ],
+              "img": {
+                "src": "/guide/niche-tier-list/img/yt-originality.jpg",
+                "alt": "YouTube's monetization rules: be your original creation; if you borrow content from someone else you need to change it significantly to make it your own; not mass-produced, generic or repetitive",
+                "frame": "phone",
+                "caption": "YouTube's monetization rules, 16 Dec. Tap to open them.",
+                "href": "https://support.google.com/youtube/answer/1311392"
+              },
+              "rows": [
+                {
+                  "label": "Why D.",
+                  "text": "Anyone can start them today, but almost every single faceless channel makes these videos. It's the most overcrowded niche on my list."
+                },
+                {
+                  "label": "The catch.",
+                  "text": "YouTube's rules for paid channels: if you borrow content from someone else, you need to **change it significantly to make it your own**. A reposted clip doesn't.",
+                  "accent": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grade",
+      "title": "Grade your own niche *the same way*",
+      "nav": "Grade your niche",
+      "lead": "Got a niche in mind that isn't on the list? Run it through the same questions. Copy this into your notes:",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "My niche, graded",
+          "text": "NICHE: ______________\nWhat it pays (per 1,000): $__\nStart before Feb 1? [ ]\nChannels really doing it: __\nSmall channel, 1M in 48h? [ ]\nMy own angle: ____________\nGRADE: S / A / B / C / D"
+        },
+        {
+          "type": "cards",
+          "items": [
+            {
+              "icon": "badge-dollar-sign",
+              "title": "Pays well, few doing it",
+              "text": "A tier. Tech is the example on the list."
+            },
+            {
+              "icon": "users",
+              "title": "Pays well, everyone's in",
+              "text": "A at best, and only with your own angle. GTA 6 is the example."
+            },
+            {
+              "icon": "flame",
+              "title": "Small channels blowing up in it",
+              "text": "That's the S: make your take this week."
+            },
+            {
+              "icon": "copy-x",
+              "title": "Mostly other people's clips",
+              "text": "D, whatever it pays: YouTube won't pay for it."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "The February change, in full",
+              "href": "/guide/monetize-before-february",
+              "icon": "calendar-clock"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "callout",
+          "tone": "sand",
+          "icon": "shield-check",
+          "title": "What a grade means, and what it doesn't",
+          "paras": [
+            "**The pay figures are mine, and they're ranges.** YouTube doesn't publish what a niche pays. It moves with where the viewers live, the time of year and how long the videos are.",
+            "**Made with Claude still has to be yours.** YouTube's rules ask for content that's original, not mass-produced, generic or repetitive. Your own take and angle are what make it yours.",
+            "**A grade isn't a promise.** Even an S-tier topic needs a good video. Most channels take longer than they hope, and plenty never earn."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "What it looks like *in the right niche*",
+    "lead": "People with jobs, once they picked a niche and stuck with it.",
+    "ids": [
+      "leandro",
+      "noah"
+    ]
+  },
+  "vsl": {
+    "title": "Pick the niche. *The training shows you the rest.*",
+    "body": [
+      "You asked for the free training, so here it is. It covers what a tier list can't: picking your niche, the one format to repeat, and the system that ships it every week while you keep your job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Every grade, the reasons and the pay figures: Kevis's script for video d453 (format-requests/20261216-095540-so-basically-i-m-d453/lines.txt). The pay figures are his estimates, not YouTube data.",
+    "GTA 6 search: YouTube, \"gta 6\" filtered to videos uploaded today, captured 16 Dec 2026. Third-party channels shown as public examples.",
+    "Tech example: Bit by Bit Explained's Popular tab, from Kevis's niche list of 12 Dec 2026 (handoffs/ugc-hub-files/7-niches-channels-1212.md).",
+    "TV watch time and the 1 Feb 2027 change (8,000 watch hours for new applicants, channels already in not affected): YouTube's blog post of 10 Aug 2026 (blog.youtube), read 16 Dec 2026.",
+    "Original content, borrowed content changed significantly, not mass-produced: YouTube channel monetization policies, YouTube Help answer 1311392, read 16 Dec 2026.",
+    "Proof: big-frontier/personal-brand/proof/pool.json (leandro, noah)."
+  ]
+}
