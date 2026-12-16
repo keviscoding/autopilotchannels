@@ -1,0 +1,246 @@
+{
+  "slug": "weekly-niche-research",
+  "keyword": "RESEARCH",
+  "video": {
+    "job": "0d0b",
+    "title": "How the right niche saved him"
+  },
+  "promise": "The weekly check from the video: how Claude finds small channels' million-view ideas from the last 48 hours, and how each one becomes a video with our own take, plus the free training.",
+  "asOf": "16 December 2026",
+  "meta": {
+    "title": "Find this week's million-view YouTube idea from small channels | HeadStart Channels",
+    "description": "The weekly check from the video: small channels, the last 48 hours, one video far bigger than the channel. The search, a real example from this week, the prompts that have Claude do it, how to make your own take, and the honest part.",
+    "ogImage": "/guide/weekly-niche-research/og.jpg"
+  },
+  "hero": {
+    "kicker": "The weekly check from the video",
+    "title": "Find this week's million-view idea, *then make it your own*",
+    "sub": "Everyone is using AI to copy the same videos, so last year's niche list is what everybody copies. What works is this week's data. Here is the check I have Claude run every week: small channels, the last 48 hours, one video far bigger than the channel. Then how we turn that idea into a video with our own take.",
+    "fan": [
+      {
+        "src": "/guide/weekly-niche-research/img/yt-whe-hero.jpg",
+        "alt": "Watch Historical Events: 5.75K subscribers, 21 videos; its Japan 2011 tsunami video at 1.1M views a day after upload, next to uploads at 662 to 15K views",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/weekly-niche-research/img/yt-search-week.jpg",
+        "alt": "YouTube search for tsunami set to This week: Watch Historical Events' Japan 2011 tsunami video at 1.1M views, uploaded 1 day ago",
+        "frame": "phone",
+        "caption": "YouTube, 16 Dec. Tap to run the same search.",
+        "href": "https://www.youtube.com/results?search_query=tsunami&sp=CAMSAggD"
+      },
+      {
+        "src": "/guide/weekly-niche-research/img/yt-originality.jpg",
+        "alt": "YouTube's monetization rules: your content should be your original creation; if you borrow content you need to change it significantly to make it your own",
+        "frame": "phone",
+        "caption": "YouTube's originality rule, 16 Dec. Tap to open it.",
+        "href": "https://support.google.com/youtube/answer/1311392"
+      }
+    ],
+    "facts": [
+      "Checked every week",
+      "Small channels, last 48 hours",
+      "Our own take on every idea"
+    ]
+  },
+  "sections": [
+    {
+      "id": "why",
+      "title": "Why only *this week's* data counts",
+      "nav": "Why this week",
+      "blocks": [
+        {
+          "type": "p",
+          "size": "lead",
+          "text": "A year ago you could pick a niche off a list and ride it. Now everyone uses AI to copy the exact same videos, and when viewers see the same video nonstop, they scroll past it in two seconds."
+        },
+        {
+          "type": "table",
+          "head": [
+            "What most people do",
+            "What we do"
+          ],
+          "rows": [
+            [
+              "Pick a niche off a list",
+              "Check what small channels did in the last 48 hours"
+            ],
+            [
+              "Copy the top video",
+              "Keep the idea, make it with our own take"
+            ],
+            [
+              "Upload more when views drop",
+              "Check again every single week"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "check",
+      "title": "The 48-hour check, *step by step*",
+      "nav": "The 48-hour check",
+      "lead": "Here it is by hand, on a real channel from this week. Further down is the prompt that has Claude do it for you.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Search a topic, set it to This week",
+              "text": "Search a topic in your niche, tap the filters icon and pick **This week**. The week's biggest videos show near the top. Look for one from the last 48 hours with far more views than you'd expect.",
+              "img": {
+                "src": "/guide/weekly-niche-research/img/yt-search-week.jpg",
+                "alt": "YouTube search for tsunami set to This week: Watch Historical Events' Japan 2011 tsunami video at 1.1M views, uploaded 1 day ago",
+                "frame": "phone",
+                "caption": "YouTube, 16 Dec. Tap to run the same search.",
+                "href": "https://www.youtube.com/results?search_query=tsunami&sp=CAMSAggD"
+              },
+              "copy": {
+                "label": "Or open this, with your topic in it",
+                "text": "https://www.youtube.com/results?search_query=YOUR+TOPIC&sp=CAMSAggD"
+              }
+            },
+            {
+              "title": "Open the channel and check its size",
+              "text": "Tap the channel's name. A small channel with one video far past the rest is the signal: the audience wants that idea, and hardly anyone has made it yet.",
+              "img": {
+                "src": "/guide/weekly-niche-research/img/yt-whe-latest.jpg",
+                "alt": "Watch Historical Events' Videos tab: 5.75K subscribers, 21 videos; the Japan tsunami video at 1.1M views in a day and the Lituya Bay video at 1.2M, next to uploads at 662 to 30K views",
+                "frame": "phone",
+                "caption": "Watch Historical Events, 16 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@WatchHistoricalEvents/videos"
+              }
+            },
+            {
+              "title": "Write down the idea, not the title",
+              "text": "**Watch Historical Events** has 5.75K subscribers and 21 videos. Its Japan 2011 tsunami video did **1.1M views in a day**, and the 1958 Lituya Bay one 1.2M in four days, while its other uploads sit at 662 to 30K views. The idea isn't \"history\". It's **the record-breaking waves, told like a story**: the costliest, the tallest. The channel posted the 2004 tsunami next."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claude",
+      "title": "Have Claude *run it every week*",
+      "nav": "With Claude",
+      "lead": "By hand it takes an hour a niche. This is how I have Claude do the checking.",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "Paste into Claude with what you found",
+          "text": "My niche: ____________\nVideos from the last 48h,\nfrom small channels:\n1. Title / views / age /\n   channel subscribers\n2. ...\n\nFor each: how many times\nbigger than that channel's\nusual video? Rank them.\nFor the top 3: the idea in\none line, and why people\nclicked."
+        },
+        {
+          "type": "p",
+          "text": "Want it as one command? `/yt-viral` in the free YouTube Agent Skill ranks a niche's videos by how far each beat its own channel's usual views, then says why it popped."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Set up the YouTube Agent Skill",
+              "href": "/guide/youtube-agent-skill?source=guide-research",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "take",
+      "title": "Make the video *with your own take*",
+      "nav": "Your own take",
+      "lead": "Copying the video is what everyone does, and it's why their views drop. Keep the idea and change everything else.",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "Then ask Claude for your take",
+          "text": "This idea got 1M+ views in\n48h on a small channel:\nIDEA: ________________\nTHEIR VIDEO: __________\n\nGive me 3 takes on the same\nidea that are NOT their\nvideo: another case, a new\nangle, or what they left\nout. Then write the script\nfor the best one, and mark\nevery fact I need to check."
+        },
+        {
+          "type": "cards",
+          "numbered": true,
+          "items": [
+            {
+              "icon": "copy-x",
+              "title": "Same idea, not the same video",
+              "text": "Their topic is fair game. Their script, their footage and their thumbnail aren't."
+            },
+            {
+              "icon": "search-check",
+              "title": "Check every fact",
+              "text": "Claude writes fast. You check each fact against a real source before it goes in."
+            },
+            {
+              "icon": "mic",
+              "title": "Add what only you know",
+              "text": "Your angle, your example, your opinion. That's the part a copy can't have."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "green",
+          "icon": "lightbulb",
+          "title": "For the tsunami channel, two takes we would check and test",
+          "paras": [
+            "**Not** another 2011 video. Instead: the 1960 Chile tsunami that crossed the whole Pacific and still reached Japan, or the Japanese village whose sea wall people called a waste, until 2011. Same idea, a story the channel hasn't told."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/weekly-niche-research/img/yt-originality.jpg",
+            "alt": "YouTube's monetization rules: your content should be your original creation; if you borrow content you need to change it significantly to make it your own",
+            "frame": "phone",
+            "caption": "YouTube's originality rule, 16 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/1311392"
+          }
+        },
+        {
+          "type": "callout",
+          "tone": "sand",
+          "icon": "shield-check",
+          "title": "What the weekly check does, and what it doesn't",
+          "paras": [
+            "**This week's winner can be gone next week.** That's why it's a weekly check, not a list.",
+            "**Their idea is fair game. Their video isn't.** YouTube wants your content to be your own creation, and anything you borrow changed significantly.",
+            "**A million views isn't money yet.** A new channel still has to get into the Partner Program, and from 1 February that takes 8,000 watch hours.",
+            "**Watch Historical Events isn't ours.** It's an example of the signal, found this week. We don't know what it earns."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Leandro and Mike, *from the video*",
+    "lead": "The screens behind the two results I talk about in the video.",
+    "ids": [
+      "leandro_ypp",
+      "mike"
+    ]
+  },
+  "vsl": {
+    "title": "Find the idea. *The training shows you the rest.*",
+    "body": [
+      "You asked for the free training, so here it is. It covers what the weekly check can't: picking your niche before February, the one format to repeat, and how to post every day while you keep your job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The weekly check, the story, Leandro and Mike: Kevis's script for video 0d0b (format-requests/20261216-095613-clone-0d0b/lines.txt).",
+    "YouTube search for \"tsunami\" set to This week, and Watch Historical Events' Videos tab (5.75K subscribers, 21 videos; the Japan 2011 tsunami video at 1.1M views a day after upload; the 1958 Lituya Bay video at 1.2M in four days; its other uploads 662 to 30K), read 16 Dec 2026. We're not affiliated with the channel.",
+    "/yt-viral: the YouTube Agent Skill's own README, via /guide/youtube-agent-skill.",
+    "Original content, borrowed content changed significantly: YouTube channel monetization policies, YouTube Help answer 1311392, read 16 Dec 2026.",
+    "8,000 watch hours for new applicants from 1 Feb 2027: YouTube's blog post of 10 Aug 2026 (blog.youtube), read 16 Dec 2026.",
+    "Leandro: his WhatsApp to Kevis with YouTube Studio's Partner Program welcome for his second channel, 15 Dec 2026, 11:08 AM. Mike: a frame of his own YouTube Studio screen recording, last 28 days (10 Mar to 6 Apr 2026)."
+  ]
+}
