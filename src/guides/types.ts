@@ -34,6 +34,7 @@ export type Block =
   | {
       type: 'entries';
       items: {
+        /** A number shows as #n (and anchors #n<n>); text, such as a tier letter, shows as written. */
         n?: string | number;
         icon?: string;
         title: string;

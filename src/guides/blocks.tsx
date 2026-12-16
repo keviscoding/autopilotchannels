@@ -272,9 +272,9 @@ function BlockView({ b }: { b: Block }) {
       return (
         <div className="gd-entries">
           {b.items.map((e, i) => (
-            <article className={'gd-entry' + (e.img ? ' gd-entry--img' : '')} key={i} id={e.n !== undefined ? `n${e.n}` : undefined}>
+            <article className={'gd-entry' + (e.img ? ' gd-entry--img' : '')} key={i} id={typeof e.n === 'number' ? `n${e.n}` : undefined}>
               <header className="gd-entry__head">
-                {e.n !== undefined && <span className="gd-entry__n">#{e.n}</span>}
+                {e.n !== undefined && <span className="gd-entry__n">{typeof e.n === 'number' ? `#${e.n}` : e.n}</span>}
                 <h3>
                   {e.icon && <Icon name={e.icon} />}
                   <span><Rich text={e.title} /></span>
