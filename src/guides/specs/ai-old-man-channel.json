@@ -1,0 +1,292 @@
+{
+  "slug": "ai-old-man-channel",
+  "keyword": "OLDMAN",
+  "video": {
+    "job": "edd3",
+    "title": "Eight videos ago, this channel had zero views"
+  },
+  "promise": "The channel from the video, and how to rebuild it with Claude: the title formula with its real titles, the three steps (transcripts, your voice note, HeyGen), doing real cases right, and the free training.",
+  "asOf": "16 December 2026",
+  "meta": {
+    "title": "The AI old man police-case channel: how to rebuild it with Claude | HeadStart Channels",
+    "description": "An AI host telling real police cases: 8 videos, one at 597K views. The title formula, the three steps from the video (transcripts into Claude, a voice note, HeyGen), sourcing real cases and the AI label.",
+    "ogImage": "/guide/ai-old-man-channel/og.jpg"
+  },
+  "hero": {
+    "kicker": "The channel from the video",
+    "title": "An AI old man telling real police cases. *Rebuild it with Claude.*",
+    "sub": "Eight videos, not one real face on camera. Here's the channel, its title formula, and the three steps from the video, with the prompts.",
+    "fan": [
+      {
+        "src": "/guide/ai-old-man-channel/img/frank-videos.jpg",
+        "alt": "Frank Lawson's Videos tab: an AI host telling real police cases, 3.42K subscribers, 8 videos of 25 to 38 minutes, one at 597K views",
+        "frame": "phone",
+        "caption": "Frank Lawson, 16 Dec. Tap to open it.",
+        "href": "https://www.youtube.com/@Frank_Lawson/videos"
+      },
+      {
+        "src": "/guide/ai-old-man-channel/img/frank-transcript.jpg",
+        "alt": "The transcript of Frank Lawson's top video, Chapter 1: The file on David Kingsley, with timestamps",
+        "frame": "browser",
+        "caption": "The top video's transcript, 16 Dec. Tap to open it.",
+        "href": "https://www.youtube.com/watch?v=nwELyRbYDAU"
+      },
+      {
+        "src": "/guide/ai-old-man-channel/img/yt-ai-disclosure.jpg",
+        "alt": "YouTube Help, Disclosing use of GenAI content: creators must disclose AI-generated or altered content that seems realistic, during upload",
+        "frame": "phone",
+        "caption": "YouTube Help, 16 Dec. Tap to open it.",
+        "href": "https://support.google.com/youtube/answer/14328491"
+      }
+    ],
+    "facts": [
+      "8 videos, one at 597K views",
+      "The title formula, from its real titles",
+      "3 steps: Claude, a voice note, HeyGen"
+    ]
+  },
+  "sections": [
+    {
+      "id": "channel",
+      "title": "The channel, *eight videos in*",
+      "nav": "The channel",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/ai-old-man-channel/img/frank-videos.jpg",
+            "alt": "Frank Lawson's Videos tab: an AI host telling real police cases, 3.42K subscribers, 8 videos of 25 to 38 minutes, one at 597K views",
+            "frame": "phone",
+            "caption": "Frank Lawson, 16 Dec. Tap to open it.",
+            "href": "https://www.youtube.com/@Frank_Lawson/videos"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "**Frank Lawson** is an AI host who opens the files on real US cases where police broke the law."
+            },
+            {
+              "type": "p",
+              "text": "Eight videos, 25 to 38 minutes each. The top one, **Guard Lifts a Cuffed Man by the Throat**, is at 597K views. The next two are at 192K and 101K."
+            },
+            {
+              "type": "p",
+              "text": "Not one real face on camera."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titles",
+      "title": "Every title: *the cop, what he did, the sentence*",
+      "nav": "The titles",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Who",
+            "What he did",
+            "The sentence"
+          ],
+          "rows": [
+            [
+              "Cop",
+              "Shoots an Unarmed Man in His Bed in 2 Seconds",
+              "Judge Gives Him NO PRISON!"
+            ],
+            [
+              "Deputy",
+              "Drives Around a Barricade With 2 Women Locked in a Cage",
+              "18 YEARS!"
+            ],
+            [
+              "Cop",
+              "Throws a Cooler at a Fleeing Man's Head",
+              "Then the Judge Says PRISON!"
+            ],
+            [
+              "Deputy",
+              "Gets 1 Year for Killing an Unarmed Man",
+              "Then the Feds Make It 12 YEARS!"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Ask Claude for real cases that fit, with the records to check:"
+        },
+        {
+          "type": "copy",
+          "label": "Real cases, ready-made titles",
+          "text": "Find 10 real US cases where\na cop or deputy broke the\nlaw and was sentenced. For\neach, write a title: who,\nwhat he did, then the\nsentence. List the court\nrecords and news reports\nI need to check."
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "title": "Rebuild it in *3 steps*",
+      "nav": "The 3 steps",
+      "lead": "One old man, one real case, one script from Claude.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Copy three top videos' transcripts into Claude",
+              "text": "Open the channel's three biggest videos, tap **...more** then **Show transcript**, and paste all three with this.",
+              "img": {
+                "src": "/guide/ai-old-man-channel/img/frank-transcript.jpg",
+                "alt": "The transcript of Frank Lawson's top video, Chapter 1: The file on David Kingsley, with timestamps",
+                "frame": "browser",
+                "caption": "The top video's transcript, 16 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/watch?v=nwELyRbYDAU"
+              },
+              "copy": {
+                "label": "Then type",
+                "text": "Learn the pacing, tone and\nstructure of these three\nscripts."
+              }
+            },
+            {
+              "title": "Record a 60-second voice note with your take",
+              "text": "Pick a case from Claude's list and say why it matters, in your own words. Paste the words in, and Claude writes a new script in that style.",
+              "copy": {
+                "label": "Your take into a script",
+                "text": "Here's my take on a new\ncase, in my own words.\nWrite a script in the style\nof the 3 transcripts. Use\nonly facts from court\nrecords and news reports,\nand list every source."
+              }
+            },
+            {
+              "title": "Open HeyGen and pick an old man avatar",
+              "text": "HeyGen has over 1,100 stock avatars of different ages. Pick an older man, paste the script, and it makes the whole video.",
+              "img": {
+                "src": "/guide/ai-old-man-channel/img/heygen-avatars.jpg",
+                "alt": "HeyGen: Create an AI Avatar; its AI avatar video generator turns any script into a talking-head video in minutes, with over 1,100 lifelike AI avatars",
+                "frame": "browser",
+                "caption": "HeyGen, 16 Dec. Tap to open it.",
+                "href": "https://www.heygen.com/avatars"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Real cases need *real sources*",
+      "nav": "Do it right",
+      "blocks": [
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/ai-old-man-channel/img/frank-sources.jpg",
+            "alt": "The same video's description: a list of news sources (CNY Central, NewsChannel 9 WSYR, CBS New York, NBC News and more) and How this was made: Made with AI, sounds or visuals were altered or fully generated",
+            "frame": "browser",
+            "caption": "Its description lists its sources and says Made with AI. Tap to open it.",
+            "href": "https://www.youtube.com/watch?v=nwELyRbYDAU"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Look at how Frank Lawson does it. Its top video lists its news sources, and its description says the narrator is an AI presenter, not a lawyer, judge or police officer."
+            },
+            {
+              "type": "p",
+              "text": "Do the same. These are real people. Every name, charge and sentence comes from court records or the news, and anyone not convicted is only accused."
+            }
+          ]
+        },
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/ai-old-man-channel/img/yt-ai-disclosure.jpg",
+            "alt": "YouTube Help, Disclosing use of GenAI content: creators must disclose AI-generated or altered content that seems realistic, during upload",
+            "frame": "phone",
+            "caption": "YouTube Help, 16 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/14328491"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "And tick **AI use** when you upload. YouTube requires creators to disclose AI content that seems realistic. Frank Lawson's top video carries the **Made with AI** label."
+            },
+            {
+              "type": "p",
+              "text": "YouTube's own page says disclosing alone won't limit a video's audience or its eligibility to earn money."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "february",
+      "title": "Why long videos, *before February*",
+      "nav": "Why long",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "These videos run 25 to 38 minutes, and long videos earn watch hours. A new channel needs 4,000 watch hours to get into the Partner Program until February 1st. After that, it's 8,000."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Long videos before February: the maths",
+              "href": "/guide/long-form?source=guide-oldman",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "Monetized before February: the plan",
+              "href": "/guide/monetize-before-february?source=guide-oldman",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "callout",
+          "tone": "sand",
+          "icon": "shield-check",
+          "title": "What this page can show you, and what it can't",
+          "paras": [
+            "**We can't show this channel's earnings.** Only its owner sees them, so this page sticks to its public views.",
+            "**Frank Lawson isn't ours.** It's a public example, checked on 16 Dec, and its numbers move every day.",
+            "**Real cases, real people.** A wrong name or a wrong sentence can hurt someone. Check every fact against the records before you post.",
+            "**HeyGen is a paid tool past its free start.** These videos run 25 minutes or more, so check how many minutes your plan makes.",
+            "**Leandro's result is his own second channel, not Frank Lawson.** Most channels take longer, and plenty never earn."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Two of our clients, *real screens*",
+    "lead": "Leandro is the student from the video. His second channel got into the Partner Program on 15 December.",
+    "ids": [
+      "leandro_ypp",
+      "noah"
+    ]
+  },
+  "vsl": {
+    "title": "Your first case tonight. *The training shows you the rest.*",
+    "body": [
+      "You asked for the free training, so here it is. It covers what this page can't: picking your niche, the one format to repeat, and how to post every day while you keep your job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The channel (AI old man, real police cases, eight videos), the title formula (the cop, what he did, then the sentence), the three steps (three transcripts into Claude with \"Learn the pacing, tone and structure of these three scripts\", a 60-second voice note, HeyGen with an old man avatar) and Leandro: Kevis's script for video edd3 (format-requests/20261216-110227-showcase-variation-edd3/lines.txt and preview.md).",
+    "Frank Lawson (@Frank_Lawson): its Videos tab (3.42K subscribers, 8 videos of 25 to 38 minutes (24:44 to 37:42); Guard Lifts a Cuffed Man by the Throat 597K, then 192K and 101K) and the top video's page (597,431 views, 4 Dec 2026; transcript, description, disclaimer, sources and the Made with AI label), read 16 Dec 2026. We're not affiliated.",
+    "HeyGen: heygen.com/avatars (an AI avatar video generator that turns a script into a talking-head video, over 1,100 avatars; stock avatars of different ages; get started for free), read 16 Dec 2026.",
+    "Disclosing realistic AI content, the AI use setting, and disclosure not limiting audience or earnings: YouTube Help answer 14328491, read 16 Dec 2026.",
+    "4,000 watch hours today, 8,000 for new applicants from 1 Feb 2027: YouTube Help answer 72851 and YouTube's blog post of 10 Aug 2026 (blog.youtube).",
+    "Proof: big-frontier/personal-brand/proof/pool.json (leandro_ypp: his WhatsApp with YouTube Studio's Partner Program welcome, 15 Dec 2026; noah)."
+  ]
+}
