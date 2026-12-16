@@ -1,0 +1,293 @@
+{
+  "slug": "faceless-content-system",
+  "keyword": "SYSTEM",
+  "video": {
+    "job": "cdb2",
+    "title": "Faceless YouTube with Claude: the niche, the script and the content system"
+  },
+  "promise": "Faceless YouTube with one tool, Claude: why most faceless channels earn nearly nothing, the two things the monetized ones get right (the niche and the script), and a starter content system in Claude, with every prompt and the free training.",
+  "asOf": "16 December 2026",
+  "meta": {
+    "title": "Faceless YouTube with Claude: the niche, the script and the system | HeadStart Channels",
+    "description": "Why most faceless channels make nearly nothing, what RPM is, how to find your niche with Claude, a script from your own take, and a starter content system in a Claude project.",
+    "ogImage": "/guide/faceless-content-system/og.jpg"
+  },
+  "hero": {
+    "kicker": "Every step from the video",
+    "title": "Faceless YouTube with one tool. *Set up the system first.*",
+    "sub": "Most faceless channels make nearly nothing. The ones that get monetized get two things right, the niche and the script, and a content system in Claude keeps both right every day.",
+    "fan": [
+      {
+        "src": "/guide/faceless-content-system/img/yt-rpm.jpg",
+        "alt": "YouTube Help, Understand ad revenue insights: RPM is how much money you've earned per 1,000 video views, from ads, memberships, YouTube Premium, Super Chat and Super Stickers",
+        "frame": "phone",
+        "caption": "YouTube Help, 16 Dec. Tap to read it.",
+        "href": "https://support.google.com/youtube/answer/9314357"
+      },
+      {
+        "src": "/guide/faceless-content-system/img/bitbybit-popular.jpg",
+        "alt": "Bit by Bit Explained's Popular tab: 27.5K subscribers, 39 videos; What Each Amount of VRAM Can Actually Handle at 1.7M views, Every Processing Unit Explained in 20 Minutes at 1M",
+        "frame": "phone",
+        "caption": "Bit by Bit Explained, Popular, 16 Dec. Tap to open it.",
+        "href": "https://www.youtube.com/@BitByBitExplained404/videos"
+      },
+      {
+        "src": "/guide/faceless-content-system/img/elevenlabs.jpg",
+        "alt": "ElevenLabs Text to Speech: high quality, human-like AI voices, with Generate speech for narration and 25,000+ expressive voices",
+        "frame": "phone",
+        "caption": "ElevenLabs, 16 Dec. Tap to open it.",
+        "href": "https://elevenlabs.io/text-to-speech"
+      }
+    ],
+    "facts": [
+      "RPM, and why the niche decides it",
+      "A script from your own take",
+      "A starter content system in Claude"
+    ]
+  },
+  "sections": [
+    {
+      "id": "truth",
+      "title": "The part *no one tells you*",
+      "nav": "The part no one tells you",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/faceless-content-system/img/yt-originality.jpg",
+            "alt": "YouTube's monetization rules: be your original creation; if you borrow content you need to change it significantly to make it your own",
+            "frame": "phone",
+            "caption": "YouTube Help, channel monetization policies. Tap to read them.",
+            "href": "https://support.google.com/youtube/answer/1311392"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "Most faceless channels make nearly nothing."
+            },
+            {
+              "type": "p",
+              "text": "And YouTube won't pay for lazy, mass-produced videos: to be monetized, your content has to be your own, and anything you borrow has to be changed enough to make it yours."
+            },
+            {
+              "type": "p",
+              "text": "The channels that get monetized before February get **two things** right."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "niche",
+      "title": "1. The niche is *everything*",
+      "nav": "The niche",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/faceless-content-system/img/yt-rpm.jpg",
+            "alt": "YouTube Help, Understand ad revenue insights: RPM is how much money you've earned per 1,000 video views, from ads, memberships, YouTube Premium, Super Chat and Super Stickers",
+            "frame": "phone",
+            "caption": "YouTube Help, 16 Dec. Tap to read it.",
+            "href": "https://support.google.com/youtube/answer/9314357"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "You get paid on **RPM**: how much you earn per 1,000 views. YouTube's help page explains it."
+            },
+            {
+              "type": "p",
+              "text": "It isn't the same for every video. YouTube lists why an ad might not show: the video isn't advertiser-friendly, or the viewer isn't who the advertiser wants to reach, or where they live. Who you reach changes what you earn."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "In the video I use rough ranges: about **$10 to $15** per 1,000 views for a faceless tech channel, and **$4 to $8** for entertainment. Your real RPM only shows in YouTube Studio once you're in the Partner Program."
+        },
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/faceless-content-system/img/bitbybit-popular.jpg",
+            "alt": "Bit by Bit Explained's Popular tab: 27.5K subscribers, 39 videos; What Each Amount of VRAM Can Actually Handle at 1.7M views, Every Processing Unit Explained in 20 Minutes at 1M",
+            "frame": "phone",
+            "caption": "Bit by Bit Explained, Popular, 16 Dec. Tap to open it.",
+            "href": "https://www.youtube.com/@BitByBitExplained404/videos"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "A faceless tech channel looks like this: **Bit by Bit Explained**, 27.5K subscribers and 39 videos, at 1.7M and 1M views on its top two."
+            },
+            {
+              "type": "p",
+              "text": "To find yours, ask Claude for small channels that just hit a million views. Turn on web search, then check every number on YouTube yourself."
+            }
+          ]
+        },
+        {
+          "type": "copy",
+          "label": "Find your niche",
+          "text": "Find me 5 videos from small\nchannels that got over 1\nmillion views in the last 48\nhours. Give me each link,\nthe channel's subscribers\nand its niche."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "5 faceless niches, a real channel for each",
+              "href": "/guide/5-faceless-niches?source=guide-system",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "script",
+      "title": "2. The script: *your take*",
+      "nav": "The script",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "An AI slop script kills your watch time in the first seven seconds. People clock it instantly."
+        },
+        {
+          "type": "p",
+          "text": "Your own take is what wins, because Claude writes the script from it and it sounds human: your opinion, your analogies. Record a **60-second voice note** of your take, or if you don't want to talk, type **five messy thoughts**."
+        }
+      ]
+    },
+    {
+      "id": "system",
+      "title": "Set up the *content system*",
+      "nav": "The content system",
+      "lead": "So every script is actually good, set it up once inside Claude. Here's a starter version.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Make a project for your channel",
+              "text": "In Claude, make a **project** and name it after your channel. Projects work on free accounts too, up to five.",
+              "img": {
+                "src": "/guide/faceless-content-system/img/claude-projects.jpg",
+                "alt": "Claude Help, What are projects: self-contained workspaces with their own chat histories and knowledge bases; available to all users, free accounts up to five projects",
+                "frame": "plain",
+                "caption": "Claude Help, 16 Dec. Tap to read it.",
+                "href": "https://support.claude.com/en/articles/9517075-what-are-projects"
+              }
+            },
+            {
+              "title": "Give it your niche's style",
+              "text": "Add the transcripts of three of this week's best videos in your niche to the project's **knowledge**. Claude reads them in every chat inside the project.",
+              "img": {
+                "src": "/guide/faceless-content-system/img/claude-knowledge.jpg",
+                "alt": "Claude Help, Project knowledge: upload documents to a project's knowledge base for Claude to use, and define project instructions to tailor its responses",
+                "frame": "plain",
+                "caption": "Claude Help, 16 Dec. Tap to read it.",
+                "href": "https://support.claude.com/en/articles/9517075-what-are-projects"
+              }
+            },
+            {
+              "title": "Add the instructions",
+              "text": "Paste this into the project's **instructions**, with your niche in the brackets:",
+              "copy": {
+                "label": "Project instructions",
+                "text": "You write scripts for my\nfaceless YouTube channel\nabout [your niche]. Learn\nthe style from the\ntranscripts in this\nproject. Every script\nstarts from my own take:\nkeep my opinions and my\nanalogies. Open on a hook,\nno intro. No hype words,\nno filler."
+              }
+            },
+            {
+              "title": "Every video: paste your take",
+              "text": "Start a new chat in the project, paste your voice note's words or your five thoughts, then this:",
+              "copy": {
+                "label": "Your take into a script",
+                "text": "Here's my take on [topic],\nin my own words. Write the\nscript from it. Keep what I\nthink and how I say it,\nand make the first 7\nseconds a hook."
+              }
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "How to grab a video's transcript",
+              "href": "/guide/any-niche-before-february?source=guide-system",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "voice",
+      "title": "Then ElevenLabs *voices it*",
+      "nav": "The voice",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/faceless-content-system/img/elevenlabs.jpg",
+            "alt": "ElevenLabs Text to Speech: high quality, human-like AI voices, with Generate speech for narration and 25,000+ expressive voices",
+            "frame": "phone",
+            "caption": "ElevenLabs, 16 Dec. Tap to open it.",
+            "href": "https://elevenlabs.io/text-to-speech"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "So in summary: Claude finds the niche and writes the script from your take, and **ElevenLabs** voices it like a real human."
+            },
+            {
+              "type": "p",
+              "text": "Paste the finished script into its text to speech and pick a voice. It has over 25,000 to choose from, so pick one that fits your niche and keep it on every video."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "callout",
+          "tone": "sand",
+          "icon": "shield-check",
+          "title": "What this does, and what it doesn't",
+          "paras": [
+            "**Most faceless channels never earn much.** That's the point of the video, and these steps don't change the odds on their own: most channels take longer than they hope, and plenty never earn.",
+            "**RPM ranges are rough.** YouTube doesn't publish RPM by niche, and it moves with who watches. Yours shows in YouTube Studio once you're in the Partner Program.",
+            "**This is a starter system.** It gets your scripts sounding like you. The full system is in the training.",
+            "**Noah's month is one channel's numbers**, not a typical result. Bit by Bit Explained and ElevenLabs aren't ours; we show them as public examples, checked on 16 December."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Noah, *from the video*",
+    "lead": "He works in IT and kept his job. And one more of our clients:",
+    "ids": [
+      "noah",
+      "leandro"
+    ]
+  },
+  "vsl": {
+    "title": "Your system, set up tonight. *The training shows you the full one.*",
+    "body": [
+      "You asked for the free training, so here it is. It walks through the full content system: the niche, scripts that sound like you, and how to post every day while you keep your job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The steps (most faceless channels make nearly nothing; the niche and the script; RPM per 1,000 views with the video's rough ranges of $10 to $15 for tech and $4 to $8 for entertainment; small channels that hit a million views; a 60-second voice note or five messy thoughts; Claude writes, ElevenLabs voices; a content system inside Claude) and Noah: Kevis's script for video cdb2 (format-requests/20261216-100120-so-basically-i-m-cdb2/lines.txt).",
+    "RPM and why an ad might not show: YouTube Help, Understand ad revenue insights (answer 9314357), read 16 Dec 2026. Originality: YouTube channel monetization policies (answer 1311392).",
+    "Projects, project knowledge and project instructions: Claude Help Center, What are projects? (article 9517075), read 16 Dec 2026. ElevenLabs Text to Speech page, read 16 Dec 2026.",
+    "Bit by Bit Explained (27.5K subscribers, 39 videos; 1.7M and 1M): its Videos tab sorted by Popular, read 16 Dec 2026. We're not affiliated with it or with ElevenLabs.",
+    "Proof: big-frontier/personal-brand/proof/pool.json (noah, leandro)."
+  ]
+}
