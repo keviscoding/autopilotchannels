@@ -1,0 +1,368 @@
+{
+  "slug": "b-roll-every-line",
+  "keyword": "BROLL",
+  "video": {
+    "job": "c124",
+    "title": "How B-roll saved me"
+  },
+  "promise": "How to back every line of every video with a B-roll that proves it, the way the new channel in the video was made, plus the free training.",
+  "asOf": "16 December 2026",
+  "meta": {
+    "title": "Back every line of a faceless video with B-roll that proves it | HeadStart Channels",
+    "description": "The B-roll rule from the video: every claim gets a B-roll that shows it, and every B-roll matches its line. Where to get footage you're allowed to use for free, a card to check every line, and the honest part.",
+    "ogImage": "/guide/b-roll-every-line/og.jpg"
+  },
+  "hero": {
+    "kicker": "The B-roll rule from the video",
+    "title": "Back every line with a B-roll *that proves it*",
+    "sub": "When you say something big with nothing on screen to show it, your viewer stops believing you. Here is the rule I use on every video, where to get footage you're allowed to use for free, a card to check every line before you post, and how ChannelRecipe places it for you.",
+    "fan": [
+      {
+        "src": "/guide/b-roll-every-line/img/commons-apollo.jpg",
+        "alt": "Wikimedia Commons video search for apollo 11 launch: 22 results, the first one NASA footage of the launch engines at 500 frames a second",
+        "frame": "phone",
+        "caption": "Wikimedia Commons, 16 Dec. Tap to search it.",
+        "href": "https://commons.wikimedia.org/w/index.php?search=apollo+11+launch&title=Special:MediaSearch&type=video"
+      },
+      {
+        "src": "/guide/b-roll-every-line/img/yt-blog-2027.jpg",
+        "alt": "YouTube's official blog: Partner Program updates for 2027, new applicants need 8,000 watch hours from February 1st",
+        "frame": "phone",
+        "caption": "The proof shot: YouTube's own post. Tap to open it.",
+        "href": "https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/"
+      },
+      {
+        "src": "/guide/b-roll-every-line/img/pexels-license.jpg",
+        "alt": "Pexels licence: all photos and videos are free to use, attribution is not required, and you can modify them",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "2 checks on every line",
+      "Free footage you're allowed to use",
+      "A card to check your next video"
+    ]
+  },
+  "sections": [
+    {
+      "id": "rule",
+      "title": "The rule: *every claim gets a B-roll*",
+      "nav": "The rule",
+      "lead": "When I edited my own videos I did this without thinking. When I handed the editing off, it faded, and good videos started dying. So we wrote it down as two checks on every line.",
+      "blocks": [
+        {
+          "type": "cards",
+          "numbered": true,
+          "items": [
+            {
+              "icon": "quote",
+              "title": "Does the line make a claim?",
+              "text": "A number, a date, a name, a \"biggest\", a \"this channel got\". If it does, the viewer has to see it, not just hear it."
+            },
+            {
+              "icon": "scan-eye",
+              "title": "Does the B-roll show it?",
+              "text": "Not something near it. The line says 1969, we see 1969. The line says 281K views, we see the 281K."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "The line says",
+            "The B-roll shows"
+          ],
+          "rows": [
+            [
+              "\"On February 1st YouTube doubles the watch hours.\"",
+              "YouTube's own post, with the 8,000 hours in it. **Not** a stock shot of someone on a laptop."
+            ],
+            [
+              "\"Apollo 11 left Earth on July 16, 1969.\"",
+              "The real launch, in NASA's own footage. **Not** just any rocket."
+            ],
+            [
+              "\"This channel has 354 subscribers and a 281K-view video.\"",
+              "The channel's page on its Popular tab, so both numbers are on screen."
+            ],
+            [
+              "\"Every search you make runs through rooms like this.\"",
+              "No claim to prove, so a clean stock shot of a server room is fine. It still has to match the line."
+            ]
+          ]
+        },
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/b-roll-every-line/img/yt-blog-2027.jpg",
+            "alt": "YouTube's official blog: Partner Program updates for 2027, new applicants need 8,000 watch hours from February 1st",
+            "frame": "phone",
+            "caption": "The proof shot: YouTube's own post. Tap to open it.",
+            "href": "https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "This is a proof shot. The line makes a claim, and the screen shows where the claim comes from. Your viewer doesn't have to trust you. They can read it."
+            },
+            {
+              "type": "p",
+              "text": "Screenshots of the real page count as B-roll. For YouTube, money and news topics they're the best B-roll there is, because nobody else's footage can prove your exact line."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "find",
+      "title": "Where to get B-roll *you're allowed to use*",
+      "nav": "Free footage",
+      "lead": "Three places, from the strongest proof to plain mood shots. All free.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "icon": "monitor-smartphone",
+              "title": "Your own screen",
+              "chips": [
+                "Strongest proof",
+                "Free"
+              ],
+              "rows": [
+                {
+                  "label": "Use it for.",
+                  "text": "Any line with a number or a source: a channel page, a post, a chart, a headline."
+                },
+                {
+                  "label": "Do it.",
+                  "text": "Open the source, zoom until the claim fills the screen, and screen-record a slow scroll down to the number.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "icon": "landmark",
+              "title": "Wikimedia Commons",
+              "chips": [
+                "Real events",
+                "Check each file"
+              ],
+              "img": {
+                "src": "/guide/b-roll-every-line/img/commons-apollo.jpg",
+                "alt": "Wikimedia Commons video search for apollo 11 launch: 22 results, the first one NASA footage of the launch engines at 500 frames a second",
+                "frame": "phone",
+                "caption": "Wikimedia Commons, 16 Dec. Tap to search it.",
+                "href": "https://commons.wikimedia.org/w/index.php?search=apollo+11+launch&title=Special:MediaSearch&type=video"
+              },
+              "rows": [
+                {
+                  "label": "Use it for.",
+                  "text": "Real footage of real events, places and animals. Search, then tap **Video**."
+                },
+                {
+                  "label": "The catch.",
+                  "text": "Every file has its own licence. Open the file page and read the box: NASA's own footage is public domain, other files may ask for credit."
+                },
+                {
+                  "label": "Do it.",
+                  "text": "Search the exact event in your line, like \"apollo 11 launch\", not \"rocket\".",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "Search Wikimedia Commons",
+                  "href": "https://commons.wikimedia.org/w/index.php?search=apollo+11+launch&title=Special:MediaSearch&type=video",
+                  "icon": "search"
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "icon": "film",
+              "title": "Pexels",
+              "chips": [
+                "Mood shots",
+                "No credit needed"
+              ],
+              "img": {
+                "src": "/guide/b-roll-every-line/img/pexels-search.jpg",
+                "alt": "Pexels video search for server room: 35.1K free videos, the first a close-up of glowing network cables",
+                "frame": "phone",
+                "caption": "Pexels, 16 Dec. Tap to search it.",
+                "href": "https://www.pexels.com/search/videos/server%20room/"
+              },
+              "rows": [
+                {
+                  "label": "Use it for.",
+                  "text": "Lines that don't make a claim: a server room, a city at night, hands on a keyboard."
+                },
+                {
+                  "label": "The licence.",
+                  "text": "Free to use and to edit, no credit needed. Don't show people in a bad light, and don't make it look like someone endorses you."
+                },
+                {
+                  "label": "Do it.",
+                  "text": "Search the thing in your line, not the feeling. \"Server room\", not \"technology\".",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "Read Pexels' licence",
+                  "href": "https://www.pexels.com/license/",
+                  "icon": "file-text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "items": [
+            {
+              "src": "/guide/b-roll-every-line/img/commons-pd.jpg",
+              "alt": "Wikimedia Commons file page: this file is in the public domain in the United States because it was solely created by NASA",
+              "frame": "phone",
+              "caption": "The licence box on the Apollo 11 file. Tap to open it.",
+              "href": "https://commons.wikimedia.org/wiki/File:Apollo_11_launch,_video_of_engines_at_500_fps_(camera_E-8).ogv"
+            },
+            {
+              "src": "/guide/b-roll-every-line/img/pexels-license.jpg",
+              "alt": "Pexels licence: what is allowed (free to use, no attribution needed, you can modify) and what is not allowed",
+              "frame": "phone",
+              "caption": "Pexels' licence, 16 Dec. Tap to open it.",
+              "href": "https://www.pexels.com/license/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "check",
+      "title": "Check every line *before you post*",
+      "nav": "The B-roll check",
+      "lead": "Run each line of your script through this before it goes to the edit. Copy it, fill it in, and don't post until every claim has its proof.",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "B-roll check, one line",
+          "text": "VIDEO: ______________\nLINE: _______________\nClaim in it? [ ]\nWhat it claims: _______\nViewer must see: ______\nB-roll: ______________\nFrom: screen / Commons /\n      Pexels / my own\nLicence checked? [ ]\nMatches the line? [ ]"
+        },
+        {
+          "type": "cards",
+          "numbered": true,
+          "items": [
+            {
+              "icon": "highlighter",
+              "title": "Mark the claims",
+              "text": "Go through the script and mark every number, date, name and \"biggest\". Those lines need proof."
+            },
+            {
+              "icon": "search",
+              "title": "Find the proof shot",
+              "text": "For each mark, open where the claim comes from and capture it."
+            },
+            {
+              "icon": "link-2",
+              "title": "Match it to the line",
+              "text": "The B-roll sits under the line it proves, not a sentence early or late."
+            },
+            {
+              "icon": "shield-check",
+              "title": "Check the licence",
+              "text": "Your own screen, a public-domain file or a free licence. Nothing ripped from someone else's video."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tool",
+      "title": "Or let ChannelRecipe *place it for you*",
+      "nav": "ChannelRecipe",
+      "lead": "This is the tool we make our videos with.",
+      "blocks": [
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/b-roll-every-line/img/cr-broll-doc.jpg",
+            "alt": "ChannelRecipe's B-Roll Documentary style: narration over stock footage with smooth zoom effects, the workhorse format for history, science and education",
+            "frame": "plain",
+            "caption": "ChannelRecipe's B-Roll Documentary style, 16 Dec. Tap to open it.",
+            "href": "https://channelrecipe.com/"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "Pick a style like **B-Roll Documentary** and ChannelRecipe turns your script into a full narrated video, with footage placed under the lines and smooth zooms on it."
+            },
+            {
+              "type": "p",
+              "text": "Run the card above on it all the same. The tool places the footage. Making sure every claim is proved is still your job, and it is the part that makes people believe you."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/b-roll-every-line/img/yt-originality.jpg",
+            "alt": "YouTube's monetization rules: your content should be your original creation; if you borrow content you need to change it significantly to make it your own",
+            "frame": "phone",
+            "caption": "YouTube's originality rule, 16 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/1311392"
+          }
+        },
+        {
+          "type": "callout",
+          "tone": "sand",
+          "icon": "shield-check",
+          "title": "What B-roll does, and what it doesn't",
+          "paras": [
+            "**It doesn't save a weak script.** B-roll proves what you say. If what you say isn't interesting, proving it won't help.",
+            "**Clips from other people's videos aren't yours to use.** YouTube wants your content to be your own, changed significantly if you borrow anything. Your own screen, public-domain files and free licences keep you clear.",
+            "**Check each file.** On Commons the licence is per file. Pexels' licence has a short list of what's not allowed. Read it once.",
+            "**The channel in the video is one channel, in its first month.** It's what happened when every line was backed. It isn't a promise of what yours will make."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "What it looks like *when the videos land*",
+    "lead": "Real clients of ours, with their channel details blurred.",
+    "ids": [
+      "pamela",
+      "noah"
+    ]
+  },
+  "vsl": {
+    "title": "Back every line. *The training shows you the rest.*",
+    "body": [
+      "You asked for the free training, so here it is. It covers what B-roll can't: the niche to start in before February, the one format to copy exactly, and how to make a video a day while you keep your job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The rule, the story and the new channel: Kevis's script for video c124 (format-requests/20261216-095711-let-s-make-let-c124/lines.txt).",
+    "Wikimedia Commons: the video search for \"apollo 11 launch\" (22 results) and the file page of \"Apollo 11 launch, video of engines at 500 fps (camera E-8)\", public domain in the United States as a work of NASA, read 16 Dec 2026.",
+    "Pexels: its licence page (free to use and to modify, attribution not required, and the list of what is not allowed) and the video search for \"server room\", read 16 Dec 2026. We're not affiliated.",
+    "8,000 watch hours for new applicants from 1 Feb 2027: YouTube's blog post of 10 Aug 2026 (blog.youtube), read 16 Dec 2026.",
+    "The Real Math (354 subscribers, top video 281K views): its Popular tab, from Kevis's niche list on /guide/7-niches.",
+    "Original content, borrowed content changed significantly: YouTube channel monetization policies, YouTube Help answer 1311392, read 16 Dec 2026.",
+    "B-Roll Documentary style: channelrecipe.com, read 16 Dec 2026."
+  ]
+}
