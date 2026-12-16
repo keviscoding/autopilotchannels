@@ -1,0 +1,317 @@
+{
+  "slug": "long-form",
+  "keyword": "LONGFORM",
+  "video": {
+    "job": "ae51",
+    "title": "You only have 47 days left to monetize"
+  },
+  "promise": "The long-video plan from the video: what changes on February 1st, why to skip Shorts, a documentary channel that did it with one video this week, the two Claude prompts, the maths, and the free training.",
+  "asOf": "16 December 2026",
+  "meta": {
+    "title": "47 days to monetize: skip Shorts, go long, use Claude | HeadStart Channels",
+    "description": "What changes on February 1st, why long videos beat Shorts for the new bar, a 5K-subscriber documentary channel with a 1.7M-view video this week, the Claude prompts to reverse-engineer it, and why one good video can be enough.",
+    "ogImage": "/guide/long-form/og.jpg"
+  },
+  "hero": {
+    "kicker": "The long-video plan from the video",
+    "title": "47 days left. *Skip Shorts and go long.*",
+    "sub": "From February 1st, a new channel needs twice the watch hours to get monetized. Here's why long videos are the way in, a documentary channel that just showed it, and the two prompts that have Claude reverse-engineer what's working.",
+    "fan": [
+      {
+        "src": "/guide/long-form/img/od-videos.jpg",
+        "alt": "OriginsDocus' Videos tab: 5.26K subscribers, 11 videos; Everyone Is Hunting This Man, 28:29, at 1.7M views in 7 days while the others have 627 to 3.2K",
+        "frame": "phone",
+        "caption": "OriginsDocus, 16 Dec. Tap to open it.",
+        "href": "https://www.youtube.com/@Originsdocus/videos"
+      },
+      {
+        "src": "/guide/long-form/img/od-transcript.jpg",
+        "alt": "The transcript panel of Everyone Is Hunting This Man, opening: I wish you wouldn't keep talking about me as a mysterious shadowy figure",
+        "frame": "phone",
+        "caption": "Show transcript on its top video, 16 Dec. Tap to open it.",
+        "href": "https://www.youtube.com/watch?v=3kV5Vcu5ofg"
+      },
+      {
+        "src": "/guide/long-form/img/yt-ypp-today.jpg",
+        "alt": "YouTube Help: 1,000 subscribers with 4,000 watch hours in 12 months, or 10 million Shorts views in 90 days; watch hours from the Shorts feed don't count",
+        "frame": "phone",
+        "caption": "YouTube Help, 16 Dec. Tap to open it.",
+        "href": "https://support.google.com/youtube/answer/72851"
+      }
+    ],
+    "facts": [
+      "What changes on February 1st",
+      "A small channel, one 1.7M-view video",
+      "The two Claude prompts, ready to copy"
+    ]
+  },
+  "sections": [
+    {
+      "id": "deadline",
+      "title": "47 days, *then it doubles*",
+      "nav": "The deadline",
+      "blocks": [
+        {
+          "type": "p",
+          "size": "lead",
+          "text": "From today, 16 December, there are **47 days** until February 1st. Then the watch hours a new channel needs double."
+        },
+        {
+          "type": "table",
+          "head": [
+            "To join the Partner Program",
+            "Today → new channels from 1 Feb 2027"
+          ],
+          "rows": [
+            [
+              "Subscribers",
+              "**1,000** → still **1,000**"
+            ],
+            [
+              "Long videos",
+              "**4,000** watch hours in 12 months → **8,000** in 365 days"
+            ],
+            [
+              "Shorts",
+              "**10 million** Shorts views in 90 days → **20 million**"
+            ]
+          ]
+        },
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/long-form/img/yt-blog-2027.jpg",
+            "alt": "YouTube's blog post announcing the new Partner Program thresholds for new applicants from February 1, 2027",
+            "frame": "phone",
+            "caption": "YouTube's blog, 10 Aug 2026. Tap to open it.",
+            "href": "https://blog.youtube/"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "YouTube announced it in August. Channels already in the Partner Program aren't affected. Everyone else needs twice the hours."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shorts",
+      "title": "Skip Shorts, *go long*",
+      "nav": "Skip Shorts",
+      "blocks": [
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/long-form/img/yt-ypp-today.jpg",
+            "alt": "YouTube Help: 1,000 subscribers with 4,000 watch hours in 12 months, or 10 million Shorts views in 90 days; watch hours from the Shorts feed don't count",
+            "frame": "phone",
+            "caption": "YouTube Help, 16 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/72851"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "Watch hours from the Shorts feed **don't count** toward the hours."
+            },
+            {
+              "type": "p",
+              "text": "So Shorts only get you in one way: 20 million Shorts views in 90 days from February. Long videos earn the hours, and every minute someone watches counts."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "items": [
+            {
+              "icon": "smartphone",
+              "title": "Shorts",
+              "text": "20 million views in 90 days, and the views from the Shorts feed don't add a single watch hour."
+            },
+            {
+              "icon": "monitor-play",
+              "title": "Long videos",
+              "text": "8,000 hours. On a ten-minute video, that's one video that takes off. The maths is below."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "niche",
+      "title": "A long niche you can start today: *documentaries*",
+      "nav": "The niche",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/long-form/img/od-videos.jpg",
+            "alt": "OriginsDocus' Videos tab: 5.26K subscribers, 11 videos; Everyone Is Hunting This Man, 28:29, at 1.7M views in 7 days while the others have 627 to 3.2K",
+            "frame": "phone",
+            "caption": "OriginsDocus, 16 Dec. Tap to open it.",
+            "href": "https://www.youtube.com/@Originsdocus/videos"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "**OriginsDocus** makes long documentaries about money, tech and power. 5.26K subscribers, 11 videos."
+            },
+            {
+              "type": "p",
+              "text": "Most of its videos sit between 627 and 3,200 views. Then \"Everyone Is Hunting This Man\", **28 minutes long**, passed **1.7M views in a week**."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/long-form/img/od-description.jpg",
+            "alt": "Everyone Is Hunting This Man: 1,778,817 views, uploaded Dec 9, 2026, a documentary about who Satoshi Nakamoto might be",
+            "frame": "plain",
+            "caption": "The same video: 1,778,817 views since 9 Dec. Tap to open it.",
+            "href": "https://www.youtube.com/watch?v=3kV5Vcu5ofg"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Nobody on camera. One story everyone has heard of and nobody has solved. That's the kind of idea Claude can help you find."
+        }
+      ]
+    },
+    {
+      "id": "claude",
+      "title": "Reverse-engineer it *with Claude*",
+      "nav": "With Claude",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Copy the channel's titles",
+              "text": "Open a documentary channel in your niche, tap **Videos**, then **Popular**. Copy the titles with their views: the big ones and the small ones. The gap is what Claude learns from."
+            },
+            {
+              "title": "Copy the scripts of its top videos",
+              "text": "Open each of the top three, tap **...more** under the title, then **Show transcript**, and copy it.",
+              "img": {
+                "src": "/guide/long-form/img/od-transcript.jpg",
+                "alt": "The transcript panel of Everyone Is Hunting This Man, opening: I wish you wouldn't keep talking about me as a mysterious shadowy figure",
+                "frame": "phone",
+                "caption": "Show transcript on its top video, 16 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/watch?v=3kV5Vcu5ofg"
+              }
+            },
+            {
+              "title": "Paste it all into Claude and ask what goes viral",
+              "text": "It finds which ideas went more viral, and gives you this week's ideas with titles.",
+              "copy": {
+                "label": "Ask Claude",
+                "text": "Read these titles and\nscripts. Understand what\nkind of video ideas go more\nviral than others.\n\nBased on this, give me 10\nvideo ideas that would go\nviral this week, and the\ntitles for them. Not their\nvideos: new stories in the\nsame pattern."
+              }
+            },
+            {
+              "title": "Have Claude write the script in that style",
+              "text": "Pick the idea you like best. Then add your own take before you make it.",
+              "copy": {
+                "label": "Then the script",
+                "text": "Write the script for idea\n#__ in the same style as\nthese scripts. About ten\nminutes long, around 1,500\nwords. Open with a hook in\nthe first seven seconds.\nMark every fact I need to\ncheck."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maths",
+      "title": "Why one good video *is enough*",
+      "nav": "The maths",
+      "blocks": [
+        {
+          "type": "p",
+          "size": "lead",
+          "text": "8,000 hours is 480,000 minutes. On a ten-minute video, that's not as far as it sounds."
+        },
+        {
+          "type": "table",
+          "head": [
+            "If each view watches",
+            "Views you need for 8,000 hours"
+          ],
+          "rows": [
+            [
+              "3 of the 10 minutes",
+              "160,000"
+            ],
+            [
+              "5 of the 10 minutes",
+              "96,000"
+            ],
+            [
+              "7 of the 10 minutes",
+              "about 69,000"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "We can't see OriginsDocus' watch time. But even if each of its 1.78M views watched only 3 minutes of the 28, that's about **89,000 hours** from one video."
+        },
+        {
+          "type": "callout",
+          "tone": "green",
+          "icon": "calendar-check",
+          "title": "Then post every day",
+          "paras": [
+            "You don't need every video to work. You need one to take off before February 1st."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "callout",
+          "tone": "sand",
+          "icon": "shield-check",
+          "title": "What this plan does, and what it doesn't",
+          "paras": [
+            "**You still need 1,000 subscribers.** The hours are only half of it, on both sides of February 1st.",
+            "**Only public watch hours count.** YouTube calls them qualified public watch hours, and hours from the Shorts feed aren't part of them.",
+            "**Most videos won't take off.** OriginsDocus has ten videos under 3,200 views and one hit. That's normal, and it's why you post every day.",
+            "**OriginsDocus isn't ours.** It's a public example, checked on 16 Dec. We don't know its watch time or what it earns.",
+            "**Claude's ideas are a start, not the video.** Take the topic, never their video. YouTube wants your videos to be your own creation."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Noah and Mike, *real screens*",
+    "lead": "Noah is the client from the video. He kept his 9-5 the whole time.",
+    "ids": [
+      "noah",
+      "mike"
+    ]
+  },
+  "vsl": {
+    "title": "47 days. *The training shows you the rest.*",
+    "body": [
+      "You asked for the free training, so here it is. It covers what this page can't: picking your niche, the one format to repeat, and how to post every day while you keep your job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "47 days, skip Shorts, documentaries, the Claude prompt, one good video and Noah: Kevis's script for video ae51 (format-requests/20261216-100838-write-a-new-variation-ae51/lines.txt). 47 days counts from 16 Dec 2026 to 1 Feb 2027.",
+    "Today's bar (1,000 subscribers with 4,000 watch hours in 12 months, or 10 million Shorts views in 90 days) and Shorts-feed hours not counting: YouTube Help answer 72851, read 16 Dec 2026.",
+    "8,000 watch hours in the last 365 days or 20 million Shorts views for new applicants from 1 Feb 2027, and no change for creators already in the program: YouTube's blog post of 10 Aug 2026 (blog.youtube), read 16 Dec 2026.",
+    "OriginsDocus: its Videos tab (5.26K subscribers, 11 videos, 627 to 3.2K views on all but one) and its video \"Everyone Is Hunting This Man\" (28:29, 1,778,817 views, uploaded 9 Dec 2026, its transcript panel), read 16 Dec 2026. We're not affiliated.",
+    "The maths: 8,000 hours × 60 = 480,000 minutes; 480,000 ÷ 3, 5 and 7 minutes a view; 1,778,817 views × 3 minutes ÷ 60 ≈ 89,000 hours. An illustration, not its real watch time.",
+    "Proof: big-frontier/personal-brand/proof/pool.json (noah, mike)."
+  ]
+}
