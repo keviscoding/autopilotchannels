@@ -1,0 +1,302 @@
+{
+  "slug": "ai-avatar-channel",
+  "keyword": "AVATAR",
+  "video": {
+    "job": "65b7",
+    "title": "This channel got 101,553 views in 48 hours, but the person talking isn't real"
+  },
+  "promise": "The AI-host channel from the video, and how we'd take a channel like it from zero to monetized before February 1st: one niche, one idea, one script from scratch with a curiosity hook, the AI host, and the free training.",
+  "asOf": "16 December 2026",
+  "meta": {
+    "title": "101,553 views in 48 hours with an AI host: how to start yours | HeadStart Channels",
+    "description": "Our student's AI-avatar channel got 101,553 views in 48 hours. One niche, one idea, one script from scratch with a curiosity hook in the first 7 seconds: the prompts, the AI host and the free training.",
+    "ogImage": "/guide/ai-avatar-channel/og.jpg"
+  },
+  "hero": {
+    "kicker": "The channel from the video",
+    "title": "101,553 views in 48 hours. *The host isn't real.*",
+    "sub": "Our student Leandro's channel is hosted by an AI avatar. Here's how we'd take a channel like it from zero to monetized before February 1st, with the prompts.",
+    "fan": [
+      {
+        "src": "/guide/ai-avatar-channel/img/frank-transcript.jpg",
+        "alt": "The transcript of Frank Lawson's top video: at 0:04, Last December, I watched you beat my father to death on camera",
+        "frame": "browser",
+        "caption": "Another AI-host channel: its opening line at 0:04. Tap to open it.",
+        "href": "https://www.youtube.com/watch?v=nwELyRbYDAU"
+      },
+      {
+        "src": "/guide/ai-avatar-channel/img/heygen-avatars.jpg",
+        "alt": "HeyGen: Create an AI Avatar; its AI avatar video generator turns any script into a talking-head video in minutes, with over 1,100 lifelike AI avatars",
+        "frame": "browser",
+        "caption": "HeyGen, 16 Dec. Tap to open it.",
+        "href": "https://www.heygen.com/avatars"
+      },
+      {
+        "src": "/guide/ai-avatar-channel/img/yt-ai-disclosure.jpg",
+        "alt": "YouTube Help, Disclosing use of GenAI content: creators must disclose AI-generated or altered content that seems realistic, during upload",
+        "frame": "phone",
+        "caption": "YouTube Help, 16 Dec. Tap to open it.",
+        "href": "https://support.google.com/youtube/answer/14328491"
+      }
+    ],
+    "facts": [
+      "One niche, one idea, one script",
+      "A curiosity hook in the first 7 seconds",
+      "The AI host, done right"
+    ]
+  },
+  "sections": [
+    {
+      "id": "channel",
+      "title": "His channel, *and it's AI*",
+      "nav": "The channel",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/ai-avatar-channel/img/leandro-chart.jpg",
+            "alt": "Leandro's channel insights, channel details blurred: 236.9K views in 28 days on a line that sits flat and then shoots up, 101,553 views in 48 hours, 606 subscribers",
+            "frame": "browser",
+            "caption": "Leandro's AI-avatar channel, his own screen, 13 Dec."
+          }
+        },
+        {
+          "type": "p",
+          "size": "lead",
+          "text": "Leandro made a channel for older viewers where the person talking is an AI avatar."
+        },
+        {
+          "type": "p",
+          "text": "In his last 28 days it got **236.9K views and 7.2K watch hours**. **101,553** of those views came in 48 hours. The line sits flat, then shoots up."
+        },
+        {
+          "type": "p",
+          "text": "But views don't pay you until you're in the Partner Program. So here's how we'd take a channel like this from zero to monetized before February 1st."
+        }
+      ]
+    },
+    {
+      "id": "one",
+      "title": "It's all about *one*",
+      "nav": "One",
+      "blocks": [
+        {
+          "type": "cards",
+          "items": [
+            {
+              "icon": "target",
+              "title": "One niche",
+              "text": "Pick one audience and stay there. Every video is for them."
+            },
+            {
+              "icon": "lightbulb",
+              "title": "One idea",
+              "text": "One idea a video. Not three ideas stitched together."
+            },
+            {
+              "icon": "file-pen-line",
+              "title": "One script, from scratch",
+              "text": "Written new for that idea, not copied from another channel."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Not sure which niche? The tier list",
+              "href": "/guide/niche-tier-list?source=guide-avatar",
+              "icon": "arrow-right"
+            }
+          ]
+        },
+        {
+          "type": "copy",
+          "label": "Ideas for your niche",
+          "text": "I'm starting a faceless\nchannel with an AI host for\n[your niche]. Give me 10\nvideo ideas this audience\nwould stop scrolling for.\nOne line each."
+        }
+      ]
+    },
+    {
+      "id": "hook",
+      "title": "Have Claude write every script, *hook first*",
+      "nav": "The hook",
+      "lead": "Every script opens with a curiosity hook in the first seven seconds.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Pick one idea, and Claude writes it from scratch",
+              "text": "Paste the idea you'd click on yourself with this prompt.",
+              "copy": {
+                "label": "The script",
+                "text": "Write a script from scratch\nfor this idea. The first 7\nseconds are a curiosity\nhook: open a question the\nviewer needs answered, and\ndon't answer it until the\nend. Short, spoken\nsentences, for one host\ntalking to camera."
+              }
+            },
+            {
+              "title": "Ask for more openings",
+              "text": "The first seven seconds decide if they stay. Get options, and read each one out loud.",
+              "copy": {
+                "label": "Then ask",
+                "text": "Give me 5 other first 7\nseconds for this script.\nEach opens a different\nquestion."
+              }
+            }
+          ]
+        },
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/ai-avatar-channel/img/frank-transcript.jpg",
+            "alt": "The transcript of Frank Lawson's top video: at 0:04, Last December, I watched you beat my father to death on camera",
+            "frame": "browser",
+            "caption": "Another AI-host channel: its opening line at 0:04. Tap to open it.",
+            "href": "https://www.youtube.com/watch?v=nwELyRbYDAU"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Here's one from another AI-host channel. Four seconds in: *\"Last December, I watched you beat my father to death on camera.\"*"
+            },
+            {
+              "type": "p",
+              "text": "You don't know who's talking or why. You have to keep watching to find out. That's the hook."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "host",
+      "title": "The host *is AI*",
+      "nav": "The AI host",
+      "blocks": [
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/ai-avatar-channel/img/heygen-avatars.jpg",
+            "alt": "HeyGen: Create an AI Avatar; its AI avatar video generator turns any script into a talking-head video in minutes, with over 1,100 lifelike AI avatars",
+            "frame": "browser",
+            "caption": "HeyGen, 16 Dec. Tap to open it.",
+            "href": "https://www.heygen.com/avatars"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Tools like **HeyGen** turn a script into a talking-head video with an AI avatar. It has over 1,100 stock avatars, and it can make one from a single photo."
+            },
+            {
+              "type": "p",
+              "text": "We show HeyGen as one way to do it. It isn't necessarily what Leandro used."
+            }
+          ]
+        },
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/ai-avatar-channel/img/yt-ai-disclosure.jpg",
+            "alt": "YouTube Help, Disclosing use of GenAI content: creators must disclose AI-generated or altered content that seems realistic, during upload",
+            "frame": "phone",
+            "caption": "YouTube Help, 16 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/14328491"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "When the host looks real, tick **AI use** when you upload. YouTube requires creators to disclose AI content that seems realistic."
+            },
+            {
+              "type": "p",
+              "text": "YouTube's own page says disclosing alone won't limit a video's audience or its eligibility to earn money."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "one-or-two",
+      "title": "You need *one or two*",
+      "nav": "One or two",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/ai-avatar-channel/img/frank-videos.jpg",
+            "alt": "Frank Lawson's Videos tab: an AI host telling real police cases, 3.42K subscribers, 8 videos of 25 to 38 minutes, one at 597K views",
+            "frame": "phone",
+            "caption": "Frank Lawson, an AI-host channel, 16 Dec. Tap to open it.",
+            "href": "https://www.youtube.com/@Frank_Lawson/videos"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "You don't need every video to go viral. You need one or two."
+            },
+            {
+              "type": "p",
+              "text": "Frank Lawson, another AI-host channel, has eight videos. One is at 597K views. The next two are at 192K and 101K."
+            },
+            {
+              "type": "p",
+              "text": "To get into the Partner Program you need 1,000 subscribers and 4,000 watch hours in 12 months. For new channels from February 1st, it's 8,000."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Monetized before February: the plan",
+              "href": "/guide/monetize-before-february?source=guide-avatar",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "callout",
+          "tone": "sand",
+          "icon": "shield-check",
+          "title": "What this page shows, and what it doesn't",
+          "paras": [
+            "**Leandro's numbers here are views and watch hours, not money.** We don't show earnings for this channel.",
+            "**His second channel is the one YouTube accepted into the Partner Program,** on 15 December. That's the screen below.",
+            "**One or two hits is the aim, not a promise.** Most channels take longer, and plenty never earn.",
+            "**Disclose your AI host.** YouTube requires it for realistic AI content.",
+            "**Frank Lawson and HeyGen aren't ours.** We show them as public examples."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Leandro, *from the video*",
+    "lead": "Two of his channels: the AI-avatar one from the video, and his second channel.",
+    "ids": [
+      "leandro",
+      "leandro_ypp"
+    ]
+  },
+  "vsl": {
+    "title": "Your first script tonight. *The training shows you the rest.*",
+    "body": [
+      "You asked for the free training, so here it is. It covers what this page can't: picking your niche, the one format to repeat, and how to post every day while you keep your job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The channel (an AI avatar host), the plan (one niche, one idea, one script from scratch; Claude writes every script with a curiosity hook in the first seven seconds; you need one or two hits) and Leandro's numbers: Kevis's script for video 65b7 (format-requests/20261216-095338-clone-65b7/lines.txt).",
+    "Leandro: his own YouTube Studio insights, dated 13 Dec 2026 (236.9K views, 7.2K watch hours, 101,553 views in 48 hours, 606 subscribers), channel details blurred; his second channel's Partner Program welcome, 15 Dec 2026. Proof pool: big-frontier/personal-brand/proof/pool.json (leandro, leandro_ypp).",
+    "Frank Lawson (@Frank_Lawson): its Videos tab and its top video's transcript, read 16 Dec 2026. We're not affiliated.",
+    "HeyGen: heygen.com/avatars (script to talking-head video, over 1,100 avatars, photo avatars), read 16 Dec 2026. We're not affiliated.",
+    "Disclosing realistic AI content: YouTube Help answer 14328491, read 16 Dec 2026. 1,000 subscribers and 4,000 watch hours in 12 months: YouTube Help answer 72851; 8,000 for new applicants from 1 Feb 2027: YouTube's blog post of 10 Aug 2026 (blog.youtube)."
+  ]
+}
