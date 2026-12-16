@@ -21,7 +21,7 @@ const LIVE_WORDS = ['money', 'clip', 'kids', 'doc', 'dox', 'd0cs', 'documents', 
   'history', 'histroy', 'hisory', 'histori', 'histry', 'whatif', 'cartoon', 'hours', 'headstart', 'head start',
   'hedstart', 'headstar', 'headstay', 'headshort', 'headstrat', 'scary', 'astra'];
 // Typo words on a guide's own flow: they belong to that guide, so they never clash with it.
-const OWN_TYPOS = { niches: ['nitches', 'nichez', 'nichs'], skill: ['skil'], monetize: ['monetise'], broll: ['b-roll'], startnow: ['start now'] };
+const OWN_TYPOS = { niches: ['nitches', 'nichez', 'nichs'], skill: ['skil'], monetize: ['monetise'], broll: ['b-roll'], startnow: ['start now'], masterclass: ['master class'] };
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const plain = (s) => String(s).replace(/\*\*|\*|`/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1');
