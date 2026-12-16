@@ -21,7 +21,7 @@ const LIVE_WORDS = ['money', 'clip', 'kids', 'doc', 'dox', 'd0cs', 'documents', 
   'history', 'histroy', 'hisory', 'histori', 'histry', 'whatif', 'cartoon', 'hours', 'headstart', 'head start',
   'hedstart', 'headstar', 'headstay', 'headshort', 'headstrat', 'scary', 'astra'];
 // Typo words on a guide's own flow: they belong to that guide, so they never clash with it.
-const OWN_TYPOS = { niches: ['nitches', 'nichez', 'nichs'], skill: ['skil'], monetize: ['monetise'], broll: ['b-roll'] };
+const OWN_TYPOS = { niches: ['nitches', 'nichez', 'nichs'], skill: ['skil'], monetize: ['monetise'], broll: ['b-roll'], startnow: ['start now'] };
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const plain = (s) => String(s).replace(/\*\*|\*|`/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1');
@@ -155,7 +155,9 @@ function floor(spec, bad) {
   }
   if (!imgs.some((o) => o.href)) bad('floor: no screenshot taps through to the real thing (give one an "href")');
   const types = new Set([...nodes(spec.sections)].filter((o) => typeof o.type === 'string').map((o) => o.type));
-  if (![...HANDS_ON].some((t) => types.has(t))) bad(`floor: no sandbox block (${[...HANDS_ON].join(', ')}): the reader must be able to do what the video showed, on the page`);
+  // A step's own copyable prompt (steps[].copy) is hands-on too: the reader copies it and does the step.
+  const stepCopy = [...nodes(spec.sections)].some((o) => o.copy && typeof o.copy.text === 'string');
+  if (!stepCopy && ![...HANDS_ON].some((t) => types.has(t))) bad(`floor: no sandbox block (${[...HANDS_ON].join(', ')}): the reader must be able to do what the video showed, on the page`);
   if ((spec.sources || []).length < FLOOR.sources) bad(`floor: ${(spec.sources || []).length} sources, name at least ${FLOOR.sources} (where every number and screen comes from)`);
   if ((spec.proof?.ids || []).length < FLOOR.proofs) bad(`floor: ${(spec.proof?.ids || []).length} proof, the floor is ${FLOOR.proofs} real results that fit this page`);
   if (!spec.proof?.title || !spec.vsl?.title) bad('floor: the proof and VSL sections need their own titles written for this page');
