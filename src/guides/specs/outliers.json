@@ -1,0 +1,293 @@
+{
+  "slug": "outliers",
+  "keyword": "OUTLIER",
+  "video": {
+    "job": "21a5",
+    "title": "If you post every day and one video gets 10,000 views, that's an outlier"
+  },
+  "promise": "The two moves from the video for when one video beats the rest: post it again in 3 to 5 versions, and take its structure to new subtopics. With the Claude prompts, a real channel doing both, and the free training.",
+  "asOf": "16 December 2026",
+  "meta": {
+    "title": "Got an outlier video? Do these two things next | HeadStart Channels",
+    "description": "When one video gets ten times your usual views: post 3 to 5 versions of it, then have Claude script its structure on new subtopics. Prompts, a real channel doing both, and the free training.",
+    "ogImage": "/guide/outliers/og.jpg"
+  },
+  "hero": {
+    "kicker": "The two moves from the video",
+    "title": "One video beat the rest? *Do these two things*",
+    "sub": "An outlier is a proven idea. Here's how to post it again in new versions, and how to turn its structure into a run of new videos, with the prompts for Claude.",
+    "fan": [
+      {
+        "src": "/guide/outliers/img/t5g-sequels.jpg",
+        "alt": "T5G's videos: 50 INSANE Details In GTA 6 at 5.3M views three weeks ago, then 40 INSANE Details In GTA 6 #2 at 1.1M two weeks ago; 30 Secrets & Easter Eggs #2 and #3 at 1.3M and 1.5M; 50 RAREST & UNIQUE Cars at 2M and 25 RAREST & UNIQUE Weapons at 260K",
+        "frame": "phone",
+        "caption": "T5G's Videos tab, 16 Dec. Tap to open it.",
+        "href": "https://www.youtube.com/@T5G2/videos"
+      },
+      {
+        "src": "/guide/outliers/img/od-videos.jpg",
+        "alt": "OriginsDocus' Videos tab: 5.26K subscribers, 11 videos; Everyone Is Hunting This Man, 28:29, at 1.7M views in 7 days while the others have 627 to 3.2K",
+        "frame": "phone",
+        "caption": "OriginsDocus, 16 Dec. Tap to open it.",
+        "href": "https://www.youtube.com/@Originsdocus/videos"
+      },
+      {
+        "src": "/guide/outliers/img/t5g-latest.jpg",
+        "alt": "T5G's latest videos: 40 INSANE Details In GTA 6 #3, 100+ Secrets & Easter Eggs, 25 EVIL Mechanics, 30 INSANE Secrets & Easter Eggs, 40 HIDDEN MECHANICS, 25 Ways GTA 6 TROLLED Players",
+        "frame": "phone",
+        "caption": "T5G's newest videos, 16 Dec. Tap to open it.",
+        "href": "https://www.youtube.com/@T5G2/videos"
+      }
+    ],
+    "facts": [
+      "How to spot your outlier",
+      "3 to 5 versions, the prompt included",
+      "Its structure on new subtopics"
+    ]
+  },
+  "sections": [
+    {
+      "id": "what",
+      "title": "What an *outlier* is",
+      "nav": "What it is",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/outliers/img/od-videos.jpg",
+            "alt": "OriginsDocus' Videos tab: 5.26K subscribers, 11 videos; Everyone Is Hunting This Man, 28:29, at 1.7M views in 7 days while the others have 627 to 3.2K",
+            "frame": "phone",
+            "caption": "OriginsDocus, 16 Dec. Tap to open it.",
+            "href": "https://www.youtube.com/@Originsdocus/videos"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "If every video gets 1,000 views and one gets 10,000, that one is an outlier."
+            },
+            {
+              "type": "p",
+              "text": "Here's one on a small channel: OriginsDocus' **Everyone Is Hunting This Man** is at 1.7M views. Its other ten videos have 627 to 3.2K."
+            },
+            {
+              "type": "p",
+              "text": "To find yours, open your channel's **Videos** tab and tap **Popular**. Anything far above your usual views is your outlier. Then do two things."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "versions",
+      "title": "Move 1: post it again, *3 to 5 times*",
+      "nav": "Move 1: versions",
+      "lead": "It's a proven winning concept, so post it in as many versions as you can.",
+      "blocks": [
+        {
+          "type": "cards",
+          "items": [
+            {
+              "icon": "lock",
+              "title": "Keep the idea and the hook",
+              "text": "That's what people clicked for. Don't touch it."
+            },
+            {
+              "icon": "pencil-line",
+              "title": "New first sentence",
+              "text": "The hook's idea stays, the words change."
+            },
+            {
+              "icon": "captions",
+              "title": "New caption",
+              "text": "A new title and caption, so it reads as a new video."
+            },
+            {
+              "icon": "film",
+              "title": "New B-roll",
+              "text": "New pictures under every line."
+            }
+          ]
+        },
+        {
+          "type": "copy",
+          "label": "Five versions of your outlier",
+          "text": "Here's the script of my\nvideo that got 10 times my\nusual views. Keep the idea\nand the hook. Write 5 new\nversions: each with a new\nfirst sentence and a new\ncaption. Then list the new\nB-roll each one needs."
+        },
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/outliers/img/t5g-sequels.jpg",
+            "alt": "T5G's videos: 50 INSANE Details In GTA 6 at 5.3M views three weeks ago, then 40 INSANE Details In GTA 6 #2 at 1.1M two weeks ago; 30 Secrets & Easter Eggs #2 and #3 at 1.3M and 1.5M; 50 RAREST & UNIQUE Cars at 2M and 25 RAREST & UNIQUE Weapons at 260K",
+            "frame": "phone",
+            "caption": "T5G's Videos tab, 16 Dec. Tap to open it.",
+            "href": "https://www.youtube.com/@T5G2/videos"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "**T5G** does this in the open. Its **50 INSANE Details In GTA 6** hit 5.3M views three weeks ago. Then came **#2**, at 1.1M, and this week **#3**."
+            },
+            {
+              "type": "p",
+              "text": "Same with **30 Secrets & Easter Eggs In GTA 6**: 2.2M, then #2 at 1.3M and #3 at 1.5M."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/outliers/img/yt-originality.jpg",
+            "alt": "YouTube's monetization rules: be your original creation; not mass-produced, generic or repetitive",
+            "frame": "phone",
+            "caption": "YouTube's originality rule, 16 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/1311392"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Each version needs its own words and pictures. YouTube doesn't pay for mass-produced or repetitive videos, so never post the same video twice."
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "title": "Move 2: same structure, *new subtopic*",
+      "nav": "Move 2: structure",
+      "lead": "Take the structure of the viral video and have Claude script it on different subtopics.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Subtopic",
+            "The title"
+          ],
+          "rows": [
+            [
+              "**Physics** (your outlier)",
+              "15 hidden physics details nobody found in GTA 6"
+            ],
+            [
+              "Police",
+              "15 hidden police details nobody found in GTA 6"
+            ],
+            [
+              "Weather",
+              "15 hidden weather details nobody found in GTA 6"
+            ],
+            [
+              "Map",
+              "15 hidden map details nobody found in GTA 6"
+            ]
+          ]
+        },
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/outliers/img/t5g-latest.jpg",
+            "alt": "T5G's latest videos: 40 INSANE Details In GTA 6 #3, 100+ Secrets & Easter Eggs, 25 EVIL Mechanics, 30 INSANE Secrets & Easter Eggs, 40 HIDDEN MECHANICS, 25 Ways GTA 6 TROLLED Players",
+            "frame": "phone",
+            "caption": "T5G's newest videos, 16 Dec. Tap to open it.",
+            "href": "https://www.youtube.com/@T5G2/videos"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "T5G again: **40 HIDDEN MECHANICS**, **25 EVIL Mechanics**, **25 Ways GTA 6 TROLLED Players**. One kind of list, a new subtopic each time."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Paste your outlier into Claude",
+              "text": "Open the video, tap **...more** then **Show transcript**, and paste it with this prompt.",
+              "copy": {
+                "label": "Its structure, new subtopics",
+                "text": "Here's the transcript of\nmy outlier. Write down its\nstructure: the title\npattern, the hook, how each\npoint is built and the\nending. Then give me 15 new\ntitles in that structure,\neach on a new subtopic."
+              }
+            },
+            {
+              "title": "Pick a title, and Claude scripts it",
+              "text": "Pick the subtopic you'd click on yourself.",
+              "copy": {
+                "label": "Then ask",
+                "text": "Script the title I pick in\nexactly that structure.\nSame hook pattern, new\nfacts. Mark every fact I\nneed to check."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "title": "Then keep going",
+      "nav": "Next",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Every version and every new subtopic is another try at the next outlier. To find a niche worth doing this in, and to get monetized before February:"
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Monetized before February: the plan",
+              "href": "/guide/monetize-before-february?source=guide-outlier",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "Find what went viral in your niche this week",
+              "href": "/guide/weekly-niche-research?source=guide-outlier",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "callout",
+          "tone": "sand",
+          "icon": "shield-check",
+          "title": "What this does, and what it doesn't",
+          "paras": [
+            "**A version of a winner is still a guess.** T5G's 50 RAREST & UNIQUE Cars In GTA 6 has 2M views. Its 25 RAREST & UNIQUE Weapons, 260K.",
+            "**Change each version for real.** Near-copies are the repetitive content YouTube won't pay for.",
+            "**T5G is a big channel**, with 1.53M subscribers. Your outlier will be smaller. It only has to beat *your* usual views.",
+            "**T5G and OriginsDocus aren't ours.** We show them as public examples.",
+            "**Mike's 28 days are one channel's numbers, not a promise.** Most channels take longer, and plenty never earn."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Mike, *from the video*",
+    "lead": "Both screens are from the same 28 days, 10 March to 6 April 2026.",
+    "ids": [
+      "mike",
+      "mike_revenue"
+    ]
+  },
+  "vsl": {
+    "title": "Found your outlier? *The training shows you the rest.*",
+    "body": [
+      "You asked for the free training, so here it is. It covers what this page can't: picking your niche, the one format to repeat, and how to post every day while you keep your job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The outlier (1,000 views a day, one at 10,000), the two moves (3 to 5 versions with a new first sentence, caption and B-roll; the structure on new subtopics, with the GTA 6 hidden-details example) and Mike: Kevis's script for video 21a5 (format-requests/20261216-101224-clone-21a5/lines.txt).",
+    "OriginsDocus: its Videos tab (5.26K subscribers, 11 videos; Everyone Is Hunting This Man at 1.7M, the rest 627 to 3.2K), read 16 Dec 2026.",
+    "T5G (@T5G2, 1.53M subscribers, 605 videos): its Videos tab, Latest, read 16 Dec 2026. 50 INSANE Details In GTA 6 5.3M (3 weeks), #2 1.1M (2 weeks), #3 97K (13 hours); 30 Secrets & Easter Eggs In GTA 6 2.2M, #2 1.3M, #3 1.5M; 50 RAREST & UNIQUE Cars 2M; 25 RAREST & UNIQUE Weapons 260K. We're not affiliated.",
+    "Mass-produced or repetitive content isn't monetized: YouTube channel monetization policies, support.google.com/youtube/answer/1311392, read 16 Dec 2026.",
+    "Proof: big-frontier/personal-brand/proof/pool.json (mike: headstart/mike-stats.mp4 and headstart/mike-revenue.png, cropped to the laptop screen)."
+  ]
+}
