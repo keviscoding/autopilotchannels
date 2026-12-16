@@ -1,0 +1,336 @@
+{
+  "slug": "masterclass",
+  "keyword": "MASTERCLASS",
+  "video": {
+    "job": "04f9",
+    "title": "The free masterclass: monetized before February 1st"
+  },
+  "promise": "The whole method from the video, free: this week's niche, the one research prompt for Claude, the style to copy and the one to leave, your own take turned into a script, the edit, and the free training.",
+  "asOf": "16 December 2026",
+  "meta": {
+    "title": "The free masterclass: get monetized before February 1st with Claude | HeadStart Channels",
+    "description": "Every step from the video, free: find this week's winners, the research prompt that teaches Claude your niche, copying a channel's style without its topic, turning your own voice note into a script, and the edit.",
+    "ogImage": "/guide/masterclass/og.jpg"
+  },
+  "hero": {
+    "kicker": "The free masterclass from the video",
+    "title": "Monetized before February 1st, *every step free*",
+    "sub": "Here's everything from the video in one place: the niche, the research prompt for Claude, the style to copy, your own take turned into a script, and the edit. Copy the prompts as you go.",
+    "fan": [
+      {
+        "src": "/guide/masterclass/img/truthly-videos.jpg",
+        "alt": "Truthly's Videos tab: 56.9K subscribers, 20 videos; This Image Is Scientifically Impossible at 1.1M views, 6 days old",
+        "frame": "phone",
+        "caption": "Truthly, 16 Dec. Tap to open it.",
+        "href": "https://www.youtube.com/@truthlystudios/videos"
+      },
+      {
+        "src": "/guide/masterclass/img/truthly-transcript.jpg",
+        "alt": "YouTube's transcript panel for Truthly's video, opening with: This image caused the largest mass conversion to Christianity in recorded history",
+        "frame": "phone",
+        "caption": "Show transcript on Truthly's video, 16 Dec. Tap to open it.",
+        "href": "https://www.youtube.com/watch?v=S49wNu45Bw8"
+      },
+      {
+        "src": "/guide/masterclass/img/cr-clone-hero.jpg",
+        "alt": "ChannelRecipe's clone page: paste a channel's link and Studio learns the look, the pacing, the captions and the music",
+        "frame": "phone",
+        "caption": "ChannelRecipe's clone page, 16 Dec. Tap to open it.",
+        "href": "https://channelrecipe.com/clone-youtube-channel-style"
+      }
+    ],
+    "facts": [
+      "The research prompt, ready to copy",
+      "Your own take, turned into a script",
+      "Edited in a viral channel's style"
+    ]
+  },
+  "sections": [
+    {
+      "id": "niche",
+      "title": "A niche that's working *this week*",
+      "nav": "This week's niche",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/masterclass/img/truthly-videos.jpg",
+            "alt": "Truthly's Videos tab: 56.9K subscribers, 20 videos; This Image Is Scientifically Impossible at 1.1M views, 6 days old",
+            "frame": "phone",
+            "caption": "Truthly, 16 Dec. Tap to open it.",
+            "href": "https://www.youtube.com/@truthlystudios/videos"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "Not last month's. Look for a small channel with one video far past its size."
+            },
+            {
+              "type": "p",
+              "text": "**Truthly** has 56.9K subscribers and 20 videos. \"This Image Is Scientifically Impossible\" passed **1.1M views in 6 days**. That gap is the signal."
+            },
+            {
+              "type": "p",
+              "text": "Find five like it in your niche: search YouTube, then **Filters**, upload date **This week**, sort by **View count**."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "The full 48-hour check, step by step",
+              "href": "/guide/weekly-niche-research?source=guide-masterclass",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prompt",
+      "title": "Feed Claude *five winners*",
+      "nav": "The prompt",
+      "lead": "Paste all five into one Claude chat. Each part teaches it something different.",
+      "blocks": [
+        {
+          "type": "cards",
+          "items": [
+            {
+              "icon": "file-text",
+              "title": "Their scripts",
+              "text": "Teach Claude how videos in that niche are written."
+            },
+            {
+              "icon": "type",
+              "title": "Their titles",
+              "text": "Teach Claude how the titles are written."
+            },
+            {
+              "icon": "trending-up",
+              "title": "Their views",
+              "text": "Teach Claude which ideas go more viral."
+            },
+            {
+              "icon": "message-circle",
+              "title": "Their top comments",
+              "text": "Show what thousands of people want to watch next."
+            }
+          ]
+        },
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/masterclass/img/truthly-transcript.jpg",
+            "alt": "YouTube's transcript panel for Truthly's video, opening with: This image caused the largest mass conversion to Christianity in recorded history",
+            "frame": "phone",
+            "caption": "Show transcript on Truthly's video, 16 Dec. Tap to open it.",
+            "href": "https://www.youtube.com/watch?v=S49wNu45Bw8"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "Getting a transcript takes ten seconds."
+            },
+            {
+              "type": "p",
+              "text": "Open the video, tap **...more** under the title, then **Show transcript**. Copy it all and paste it into Claude with the title, the views and the channel's subscribers."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/masterclass/img/truthly-comments.jpg",
+            "alt": "The same video's comments: 1.1M views in 6 days and 1,981 comments, the top ones from viewers saying what the video meant to them",
+            "frame": "browser",
+            "caption": "1,981 comments under it, 16 Dec. Tap to open it.",
+            "href": "https://www.youtube.com/watch?v=S49wNu45Bw8"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Then copy its top comments too. Under Truthly's video, 1,981 people wrote what it meant to them. That's your next ten ideas, in their words."
+        },
+        {
+          "type": "copy",
+          "label": "The research prompt",
+          "text": "Here are 5 videos from small\nchannels in my niche that\njust passed 1M views. For\neach: title, views, channel\nsubscribers, transcript and\ntop 10 comments.\n\n1. Learn how these scripts\nare written.\n2. Learn how the titles are\nwritten.\n3. Rank which ideas went most\nviral for their channel size.\n4. From the comments, list\nwhat people want to watch\nnext.\n\nRules:\n- Judge only by the last 48\nhours. Older wins are out of\ndate.\n- Never copy a title one to\none. Take the topic, never\ntheir video, and tell it my\nown way.\n- Find angles people want to\nwatch right now.\n\nThen give me 10 video ideas."
+        },
+        {
+          "type": "p",
+          "size": "small",
+          "text": "You don't need to know every niche. You think I know every niche I enter? No. The five winners teach Claude the niche."
+        }
+      ]
+    },
+    {
+      "id": "style",
+      "title": "Copy the style, *never the topic*",
+      "nav": "The style",
+      "lead": "Copy a viral channel's look and editing. Never copy a recycled AI topic.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/masterclass/img/crush-copies.jpg",
+            "alt": "YouTube search for what if your crush moved into your house: the original at 1.7M, then a look-alike at 156K a day after upload, then a reaction video",
+            "frame": "browser",
+            "caption": "YouTube, 16 Dec: one title, copy after copy. Tap to run it.",
+            "href": "https://www.youtube.com/results?search_query=what+if+your+crush+moved+into+your+house"
+          }
+        },
+        {
+          "type": "p",
+          "text": "One \"What if your crush moved in\" video hit 1.7M, and now the search is full of copies. If 20 channels make the same video, all 20 have a problem."
+        },
+        {
+          "type": "p",
+          "text": "When you find a channel whose style you like, give Claude three of its viral transcripts in the same chat, and have it learn how they're written."
+        },
+        {
+          "type": "copy",
+          "label": "Learn the style",
+          "text": "These are 3 transcripts from\nthe channel whose style I\nwant. Learn how it writes:\nthe hook, the sentence length,\nthe pacing, how each part\nends. Don't write yet. Tell\nme the style in 10 bullet\npoints."
+        }
+      ]
+    },
+    {
+      "id": "script",
+      "title": "Your take, *in your words*",
+      "nav": "The script",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Record a quick voice note with your own take",
+              "text": "Talk for a minute about the idea, messy is fine. Then paste the words into the same Claude chat. Your phone's voice typing writes them out for you."
+            },
+            {
+              "title": "Have Claude turn it into a script",
+              "text": "In your words, in the style it learned, with a curiosity hook in the first seven seconds.",
+              "copy": {
+                "label": "Your take into a script",
+                "text": "Here's my raw take on the\nidea. Turn it into a script\nin my words, in the style you\nlearned. Open with a curiosity\nhook in the first 7 seconds,\nno violence. Mark every fact\nI need to check."
+              }
+            },
+            {
+              "title": "Tell it what sounds like you",
+              "text": "Go through the script. Mark which parts sound like you, which parts sound like AI slop, and which parts to drop.",
+              "copy": {
+                "label": "Your feedback",
+                "text": "Sounds like me: ____\nSounds like AI slop: ____\nDrop: ____\nRewrite with that, and keep\nmy words where you can."
+              }
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "green",
+          "icon": "lightbulb",
+          "title": "A curiosity hook, no violence",
+          "paras": [
+            "Truthly's title is the shape: \"This Image Is Scientifically Impossible\". It makes you ask why, and it doesn't need anyone getting hurt."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edit",
+      "title": "Edit it in *that channel's style*",
+      "nav": "The edit",
+      "blocks": [
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/masterclass/img/cr-clone-steps.jpg",
+            "alt": "How to clone a channel's style in 5 steps: find a channel, paste its link into Studio or into Claude Code with /channelrecipe:clone-style, look at the preview, keep the style, type your titles",
+            "frame": "phone",
+            "caption": "The 5 steps on ChannelRecipe's clone page, 16 Dec. Tap to open it.",
+            "href": "https://channelrecipe.com/clone-youtube-channel-style"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "When you're done with your feedback, the edit."
+            },
+            {
+              "type": "p",
+              "text": "In **ChannelRecipe Studio**, or in **Claude Code** with `/channelrecipe:clone-style`, paste the channel's link. Studio watches its videos and learns the look, the pacing, the captions and the music."
+            },
+            {
+              "type": "p",
+              "text": "Keep the style, then start a video **from your own script**. Studio makes the voice, the scenes and the edit in that look."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "green",
+          "icon": "calendar-check",
+          "title": "Then export it and post",
+          "paras": [
+            "One or two a day on YouTube. That's the whole method."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/masterclass/img/yt-originality.jpg",
+            "alt": "YouTube's monetization rules: be your original creation; not mass-produced, generic or repetitive",
+            "frame": "phone",
+            "caption": "YouTube's originality rule, 16 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/1311392"
+          }
+        },
+        {
+          "type": "callout",
+          "tone": "sand",
+          "icon": "shield-check",
+          "title": "What this method does, and what it doesn't",
+          "paras": [
+            "**A style isn't anyone's property. Their videos are.** Take the look and the topic; never their footage, voice, script or brand. YouTube wants your videos to be your own creation.",
+            "**Truthly isn't ours.** It's a public example of the signal, checked on 16 Dec. We don't know what it earns.",
+            "**Monetized before February isn't a promise.** From 1 February a new channel needs 8,000 watch hours in a year to get into the Partner Program.",
+            "**ChannelRecipe is a paid tool.** The prompts on this page work in any Claude chat for free."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Two of our clients, *real screens*",
+    "lead": "Leandro's second channel got into the Partner Program on 15 December. Noah kept his IT job the whole time.",
+    "ids": [
+      "leandro_ypp",
+      "noah"
+    ]
+  },
+  "vsl": {
+    "title": "Every step, free. *The training shows you the rest.*",
+    "body": [
+      "You asked for the free training, so here it is. It covers what this page can't: picking your niche, the one format to repeat, and how to post every day while you keep your job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The method, the four things the five winners teach Claude, the 48 hours, the two rules, the voice note, the hook and the edit: Kevis's script for video 04f9 (format-requests/20261216-100639-clone-04f9/lines.txt).",
+    "Truthly: its Videos tab (56.9K subscribers, 20 videos), and its video \"This Image Is Scientifically Impossible (Our Lady of Guadalupe)\" (1,126,829 views, uploaded 9 Dec 2026, 1,981 comments, the transcript panel), read 16 Dec 2026. We're not affiliated.",
+    "Look-alikes: YouTube search for \"what if your crush moved into your house\", 16 Dec 2026 (Zack Mils' original at 1.7M, Durag World's at 156K a day after upload).",
+    "Cloning a style, in Studio or in Claude Code with /channelrecipe:clone-style: channelrecipe.com/clone-youtube-channel-style, read 16 Dec 2026. Starting a video from your own script: ChannelRecipe Studio's Create page (\"Start with a title or your own script\").",
+    "8,000 watch hours in the last 365 days for new applicants from 1 Feb 2027, up from 4,000: YouTube's blog post of 10 Aug 2026 (blog.youtube), read 16 Dec 2026.",
+    "Original content, not mass-produced or repetitive: YouTube channel monetization policies, YouTube Help answer 1311392, read 16 Dec 2026."
+  ]
+}
