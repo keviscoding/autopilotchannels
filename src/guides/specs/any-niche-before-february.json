@@ -1,0 +1,265 @@
+{
+  "slug": "any-niche-before-february",
+  "keyword": "FEBRUARY",
+  "video": {
+    "job": "1b62",
+    "title": "Claude just killed YouTube: enter any niche before February 1st"
+  },
+  "promise": "How to enter any niche with Claude and get monetized before February 1st: this week's outliers, Claude learning how they write, ideas with the obvious banned, your voice note into a script, and the comments trick, with every prompt and the free training.",
+  "asOf": "16 December 2026",
+  "meta": {
+    "title": "Enter any YouTube niche with Claude before February 1st | HeadStart Channels",
+    "description": "Every step from the video: this week's outliers, Claude learning your niche's writing style, ideas with the 15 obvious ones banned, your voice note into a script, and the comments trick for your next videos.",
+    "ogImage": "/guide/any-niche-before-february/og.jpg"
+  },
+  "hero": {
+    "kicker": "Every step from the video",
+    "title": "Enter any niche *with Claude*",
+    "sub": "And get monetized before February 1st. Here's exactly how we'd do it, with every prompt from the video and the trick that hands you your next ideas.",
+    "fan": [
+      {
+        "src": "/guide/any-niche-before-february/img/zack-popular.jpg",
+        "alt": "Zack Mils' Videos tab sorted by Popular: 75.8K subscribers, 25 videos; What If Your CRUSH Moved Into Your HOUSE? 1.7M, I Had a DATE With Tokyo's DRIFT QUEEN 1.1M, What If Your CRUSH Became Your STEPSISTER? 1M",
+        "frame": "phone",
+        "caption": "Zack Mils, Popular, 16 Dec. Tap to open it.",
+        "href": "https://www.youtube.com/@zackmils/videos"
+      },
+      {
+        "src": "/guide/any-niche-before-february/img/yt-search-week.jpg",
+        "alt": "YouTube search for tsunami set to This week: Watch Historical Events' Japan 2011 tsunami video at 1.1M views, uploaded 1 day ago",
+        "frame": "phone",
+        "caption": "YouTube, 16 Dec. Tap to run the same search.",
+        "href": "https://www.youtube.com/results?search_query=tsunami&sp=CAMSAggD"
+      },
+      {
+        "src": "/guide/any-niche-before-february/img/od-transcript.jpg",
+        "alt": "The transcript panel of OriginsDocus' Everyone Is Hunting This Man, opening: I wish you wouldn't keep talking about me as a mysterious shadowy figure",
+        "frame": "phone",
+        "caption": "Show transcript on a 1.7M-view video, 16 Dec. Tap to open it.",
+        "href": "https://www.youtube.com/watch?v=3kV5Vcu5ofg"
+      }
+    ],
+    "facts": [
+      "This week's outliers, learnt by Claude",
+      "Ideas with the obvious banned",
+      "The comments trick for your next videos"
+    ]
+  },
+  "sections": [
+    {
+      "id": "outliers",
+      "title": "Step 1: this week's *outliers*",
+      "nav": "Step 1: outliers",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/any-niche-before-february/img/yt-search-week.jpg",
+            "alt": "YouTube search for tsunami set to This week: Watch Historical Events' Japan 2011 tsunami video at 1.1M views, uploaded 1 day ago",
+            "frame": "phone",
+            "caption": "YouTube, 16 Dec. Tap to run the same search.",
+            "href": "https://www.youtube.com/results?search_query=tsunami&sp=CAMSAggD"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "Go on YouTube and find this week's outliers in your niche: videos far above their channel's usual views."
+            },
+            {
+              "type": "p",
+              "text": "Search a topic, set the filter to **This week** and sort by **view count**. Watch Historical Events, a channel with under 6K subscribers, has a tsunami video that hit 1.1M views in a day."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "The full 48-hour check, step by step",
+              "href": "/guide/weekly-niche-research?source=guide-february",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "style",
+      "title": "Step 2: Claude learns *how they write*",
+      "nav": "Step 2: the style",
+      "blocks": [
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/any-niche-before-february/img/od-transcript.jpg",
+            "alt": "The transcript panel of OriginsDocus' Everyone Is Hunting This Man, opening: I wish you wouldn't keep talking about me as a mysterious shadowy figure",
+            "frame": "phone",
+            "caption": "Show transcript on a 1.7M-view video, 16 Dec. Tap to open it.",
+            "href": "https://www.youtube.com/watch?v=3kV5Vcu5ofg"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Open three of them, tap **...more** then **Show transcript**, and paste all three into Claude."
+            },
+            {
+              "type": "p",
+              "text": "That gives Claude your niche's writing style, so your scripts don't sound like AI slop."
+            }
+          ]
+        },
+        {
+          "type": "copy",
+          "label": "Then type",
+          "text": "Learn the writing style of\nthese three transcripts."
+        }
+      ]
+    },
+    {
+      "id": "ideas",
+      "title": "Step 3: ideas that work *this week*",
+      "nav": "Step 3: ideas",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In the same chat, ask for ideas. Ban the first 15 obvious ones, get titles in proven frameworks, and ask for the weirdest real detail for the punchline."
+        },
+        {
+          "type": "copy",
+          "label": "Ideas, obvious ones banned",
+          "text": "Give me new viral ideas\nthat would work this week.\nBan your first 15 obvious\nones. Put each title in a\nproven framework from these\nvideos, and give me the\nweirdest real detail for\nthe punchline."
+        }
+      ]
+    },
+    {
+      "id": "script",
+      "title": "Step 4: your take, *Claude's script*",
+      "nav": "Step 4: script",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Record a 30-second voice note of your own take, paste the words in, and Claude writes it at four words a second: about 2,400 words for a 10-minute video."
+        },
+        {
+          "type": "copy",
+          "label": "Your take into a script",
+          "text": "Here's my take, in my own\nwords. Write the script at\nfour words a second. Open\non a curiosity hook, with\nno violence in the first 7\nseconds."
+        },
+        {
+          "type": "p",
+          "text": "Why no violence up front: in YouTube Studio a yellow dollar sign means limited ads, and YouTube's ad guidelines name the first seven seconds. The screens and the exact rules are here:"
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Keep the first 7 seconds clean",
+              "href": "/guide/claude-youtube-video?source=guide-february",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "comments",
+      "title": "The trick: *read their comments*",
+      "nav": "The trick",
+      "lead": "Go to a breakout channel's three most popular videos and read the top comments.",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/any-niche-before-february/img/zack-popular.jpg",
+            "alt": "Zack Mils' Videos tab sorted by Popular: 75.8K subscribers, 25 videos; What If Your CRUSH Moved Into Your HOUSE? 1.7M, I Had a DATE With Tokyo's DRIFT QUEEN 1.1M, What If Your CRUSH Became Your STEPSISTER? 1M",
+            "frame": "phone",
+            "caption": "Zack Mils, Popular, 16 Dec. Tap to open it.",
+            "href": "https://www.youtube.com/@zackmils/videos"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Here's one: **Zack Mils**, 75.8K subscribers and 25 videos. On its Popular tab, the top three are at 1.7M, 1.1M and 1M."
+            },
+            {
+              "type": "p",
+              "text": "Under them, the high-like comments are viewers asking for videos:"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/any-niche-before-february/img/zack-comment-581.jpg",
+            "alt": "A top comment under What If Your CRUSH Moved Into Your HOUSE?, 581 likes: do a part 2 where chloe's house breaks down again, with the plot spelled out",
+            "frame": "plain",
+            "caption": "Under the 1.7M video. Names blurred by us. Tap to open it.",
+            "href": "https://www.youtube.com/watch?v=oX0MtuZYxa0"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/any-niche-before-february/img/zack-comment-378.jpg",
+            "alt": "A comment under What If Your CRUSH Became Your STEPSISTER?, 378 likes and a heart from the creator: can you make the part 2 of that drifting queen girls story",
+            "frame": "plain",
+            "caption": "Under the 1M video, with the creator's heart. Names blurred by us. Tap to open it.",
+            "href": "https://www.youtube.com/watch?v=kna1AzWpJ2U"
+          }
+        },
+        {
+          "type": "p",
+          "text": "That's people telling you exactly what they want next. Paste them into Claude for your next scripts."
+        },
+        {
+          "type": "copy",
+          "label": "Comments into ideas",
+          "text": "Here are the top comments\nfrom a channel's 3 most\npopular videos. Pull out\nevery video request, sort\nthem by likes, and turn the\ntop 10 into titles in my\nniche."
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "callout",
+          "tone": "sand",
+          "icon": "shield-check",
+          "title": "What this does, and what it doesn't",
+          "paras": [
+            "**Learn the style, don't copy the words.** Your script needs its own idea and its own lines.",
+            "**Comments are ideas, not a promise.** A requested video can still flop. Most channels take longer than they hope, and plenty never earn.",
+            "**Zack Mils makes animated stories for a young audience.** We show it for the comments trick, not as a niche to copy.",
+            "**Zack Mils, Watch Historical Events and OriginsDocus aren't ours.** We show them as public examples, checked on 16 Dec. We blurred the commenters' names."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Leandro, *from the video*",
+    "lead": "He joined about three weeks ago. Two of his channels:",
+    "ids": [
+      "leandro",
+      "leandro_ypp"
+    ]
+  },
+  "vsl": {
+    "title": "Your niche, starting tonight. *The training shows you the rest.*",
+    "body": [
+      "You asked for the free training, so here it is. It covers what this page can't: picking your niche, the one format to repeat, and how to post every day while you keep your job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The steps (this week's outliers; three transcripts with \"Learn the writing style of these three transcripts\"; \"Give me new viral ideas that would work this week\" with the first 15 obvious ones banned, proven title frameworks and the weirdest real detail; a 30-second voice note at four words a second with a violence-free curiosity hook; a breakout channel's three most popular videos and their high-like comments) and Leandro: Kevis's script for video 1b62 (format-requests/20261216-095509-clone-1b62/lines.txt and preview.md).",
+    "Watch Historical Events: YouTube search for tsunami set to This week, sorted by views, and its Videos tab (5.84K subscribers), read 16 Dec 2026. OriginsDocus: the transcript of Everyone Is Hunting This Man, read 16 Dec 2026.",
+    "Zack Mils (@zackmils): its Videos tab sorted by Popular (75.8K subscribers, 25 videos; 1.7M, 1.1M, 1M) and the top comments under What If Your CRUSH Moved Into Your HOUSE? (581 likes) and What If Your CRUSH Became Your STEPSISTER? (378 likes, creator's heart), read 16 Dec 2026. Commenters' names and pictures blurred by us. We're not affiliated with any of these channels.",
+    "About 2,400 words: four words a second for 600 seconds. The yellow dollar sign and the first-seven-seconds rule: YouTube Help answers 9208564 and 6162278, shown on /guide/claude-youtube-video.",
+    "Proof: big-frontier/personal-brand/proof/pool.json (leandro, leandro_ypp)."
+  ]
+}
