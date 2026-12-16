@@ -1,0 +1,422 @@
+{
+  "slug": "monetize-before-february",
+  "keyword": "MONETIZE",
+  "video": {
+    "job": "f6d1",
+    "title": "Losing 12 YouTube Channels"
+  },
+  "promise": "The free training, plus the setup from the video (its own email, GoLogin profile and proxy for every channel) and why the videos need to be monetized before February.",
+  "asOf": "16 December 2026",
+  "meta": {
+    "title": "Run 12 YouTube channels without losing all 12 | HeadStart Channels",
+    "description": "The setup from the video: its own email, GoLogin profile and proxy for every channel, what changes for new channels on February 1st, how to make a video a day for each, and the free training.",
+    "ogImage": "/guide/monetize-before-february/og.jpg"
+  },
+  "hero": {
+    "kicker": "The setup from the video",
+    "title": "Run 12 channels without losing all 12. *Then get them paid before February.*",
+    "sub": "Open them all on one laptop, one IP address and one email, and when one gets taken down YouTube can link the rest to you. Here is the setup from the video: its own email, its own GoLogin profile and its own proxy for every channel. Then the part that gets them paid: what changes on February 1st, and how I make a video a day for every channel.",
+    "fan": [
+      {
+        "src": "/guide/monetize-before-february/img/gologin-isolated.jpg",
+        "alt": "GoLogin's own page: every browser profile is isolated, with its own cookies, storage, fingerprint and location, like a separate computer",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/monetize-before-february/img/yt-blog-2027.jpg",
+        "alt": "YouTube's blog: new creators applying for YPP will need 8,000 qualified watch hours in the last 365 days, or 20 million Shorts views in 90 days; creators already in YPP aren't affected",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/monetize-before-february/img/yt-ypp-today.jpg",
+        "alt": "YouTube Help today: 1,000 subscribers with 4,000 qualified watch hours in 12 months, or 10 million Shorts views in 90 days",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "3 pieces per channel",
+      "GoLogin: 3 profiles free",
+      "Checked against YouTube's own pages"
+    ]
+  },
+  "sections": [
+    {
+      "id": "linked",
+      "title": "Why one ban can take *all twelve*",
+      "nav": "Why they go down together",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Open twelve channels on the same laptop, from the same IP address and with the same email, and every one of them points back to one person: you. YouTube doesn't publish exactly how it connects channels. Its own help page is clear that it does."
+        },
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/monetize-before-february/img/yt-linked.jpg",
+            "alt": "YouTube Help: if your channel was terminated due to being linked to another terminated channel, you may submit an appeal in YouTube Studio",
+            "frame": "plain",
+            "caption": "YouTube Help, 16 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/2802168"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "A channel can be terminated **for being linked to another terminated channel**. So when one goes, the rest can follow it."
+            },
+            {
+              "type": "p",
+              "size": "small",
+              "text": "If that happens to a channel that broke no rules, YouTube lets you appeal in YouTube Studio."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "What ties channels together",
+            "What each channel gets"
+          ],
+          "rows": [
+            [
+              "The same laptop: one browser, one fingerprint, one set of cookies",
+              "Its own **GoLogin profile**"
+            ],
+            [
+              "The same IP address: your home connection",
+              "Its own **proxy**"
+            ],
+            [
+              "The same email and login",
+              "Its own **email**, made inside its profile"
+            ],
+            [
+              "Opening every channel from one place",
+              "Each channel only ever opens in its own profile"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "setup",
+      "title": "The setup, *one channel at a time*",
+      "nav": "The setup",
+      "lead": "The three pieces from the video, in the order you do them. All three are in place before the channel's first login.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "icon": "monitor-smartphone",
+              "title": "Its own GoLogin profile",
+              "chips": [
+                "GoLogin",
+                "3 profiles free",
+                "One per channel"
+              ],
+              "img": {
+                "src": "/guide/monetize-before-february/img/gologin-isolated.jpg",
+                "alt": "GoLogin's own page: every browser profile is isolated, with its own cookies, storage, fingerprint and location",
+                "frame": "phone",
+                "caption": "GoLogin's own page, 16 Dec. Tap to open it.",
+                "href": "https://gologin.com/"
+              },
+              "rows": [
+                {
+                  "label": "What it is.",
+                  "text": "A separate browser for each channel. In GoLogin's words, each profile has its own cookies, storage, fingerprint and location, *like a separate computer*."
+                },
+                {
+                  "label": "Why.",
+                  "text": "In a normal browser, every account you open shares one fingerprint and one cookie jar. Twelve profiles look like twelve computers."
+                },
+                {
+                  "label": "Do it.",
+                  "text": "In GoLogin, make a **new profile** and name it after the channel: one profile per channel. The free plan covers 3 profiles with no card. Twelve channels needs a paid plan.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "GoLogin",
+                  "href": "https://gologin.com/",
+                  "icon": "external-link"
+                },
+                {
+                  "label": "GoLogin's plans",
+                  "href": "https://gologin.com/pricing/",
+                  "icon": "external-link"
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "icon": "globe",
+              "title": "Its own proxy",
+              "chips": [
+                "Built in or your own",
+                "Residential",
+                "In before the first login"
+              ],
+              "img": {
+                "src": "/guide/monetize-before-february/img/gologin-proxy.jpg",
+                "alt": "GoLogin's own page: use built-in GoLogin proxies to set each account's location, or add your own proxy in one click",
+                "frame": "phone",
+                "caption": "GoLogin's own page, 16 Dec: each profile with its own location.",
+                "href": "https://gologin.com/"
+              },
+              "rows": [
+                {
+                  "label": "What it is.",
+                  "text": "A proxy gives the profile its own IP address, in the country you choose."
+                },
+                {
+                  "label": "Why.",
+                  "text": "So no two channels connect from the same place, and none of them from your home Wi-Fi."
+                },
+                {
+                  "label": "Do it.",
+                  "text": "Use GoLogin's built-in proxy for that profile, or add your own residential one. One per channel, and one that doesn't change often. Skip free public proxy lists: anyone can use those addresses. **Never open the channel before the proxy is in.** My walkthrough below does this step in Dolphin Anty; it works the same way.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "My proxy walkthrough (5:40)",
+                  "href": "https://www.youtube.com/watch?v=twQhoQFOeBo&t=340s",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "icon": "mail",
+              "title": "Its own email",
+              "chips": [
+                "Free",
+                "Made inside its profile"
+              ],
+              "rows": [
+                {
+                  "label": "What it is.",
+                  "text": "A new Google account that owns this one channel and nothing else."
+                },
+                {
+                  "label": "Why.",
+                  "text": "One email across twelve channels is the plainest link of all."
+                },
+                {
+                  "label": "Do it.",
+                  "text": "Open the channel's profile first, then make the Gmail and the channel **from inside it**. Turn on 2-Step Verification while you're there: YouTube asks for it before a channel can join the Partner Program. That email only ever opens in that profile.",
+                  "accent": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "shield-check",
+          "title": "The one rule",
+          "paras": [
+            "Every channel opens only in its own profile. Never log into two of them in the same place, not even once to check something. That way one ban never takes the rest down with it."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Twelve channels is a lot to keep straight. Keep one card per channel: copy this into your notes and fill it in as you go."
+        },
+        {
+          "type": "copy",
+          "label": "One channel's card",
+          "text": "CHANNEL #__: ____________\nNiche: ______________\nGoLogin profile: _________\nProxy country: ___________\nProxy in before login: [ ]\nEmail: _________@gmail.com\n2-Step Verification: [ ]\nFirst video: ____\nVideos posted: ____\nApplied to YPP: ____"
+        }
+      ]
+    },
+    {
+      "id": "february",
+      "title": "Why *before February*",
+      "nav": "The February change",
+      "lead": "The video says the hard part is getting the channels monetized before February. Here's why, in YouTube's own words.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "To join the YouTube Partner Program today, a channel needs **1,000 subscribers** plus one of the two lines below. On February 1st the second number doubles for new channels."
+        },
+        {
+          "type": "table",
+          "head": [
+            "To join the Partner Program",
+            "Today → new applicants from 1 Feb 2027"
+          ],
+          "rows": [
+            [
+              "Long videos",
+              "**4,000** watch hours in the last 12 months → **8,000** in the last 365 days"
+            ],
+            [
+              "Shorts",
+              "**10 million** Shorts views in the last 90 days → **20 million**"
+            ],
+            [
+              "Channels already in",
+              "Not affected: YouTube says the update won't impact creators already in the program"
+            ]
+          ]
+        },
+        {
+          "type": "gallery",
+          "items": [
+            {
+              "src": "/guide/monetize-before-february/img/yt-blog-2027.jpg",
+              "alt": "YouTube's blog, 10 Aug 2026: new creators applying for YPP will need 8,000 qualified watch hours in the last 365 days, or 20 million qualified Shorts views in the last 90 days",
+              "frame": "phone",
+              "caption": "YouTube's own blog, 10 Aug 2026. Tap to open it.",
+              "href": "https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/"
+            },
+            {
+              "src": "/guide/monetize-before-february/img/yt-ypp-today.jpg",
+              "alt": "YouTube Help, 16 Dec 2026: 1,000 subscribers with 4,000 qualified watch hours in 12 months, or with 10 million qualified Shorts views in 90 days",
+              "frame": "phone",
+              "caption": "YouTube Help today, 16 Dec. Tap to open it.",
+              "href": "https://support.google.com/youtube/answer/72851"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "calendar-clock",
+          "title": "What that means for each channel",
+          "paras": [
+            "**A channel that's in before February 1st isn't affected.** After that, a new channel needs twice the watch hours.",
+            "**Apply the day a channel qualifies.** YouTube says reviews typically take about a month.",
+            "**Long videos do the work.** Watch hours from the Shorts feed don't count toward the 4,000, and from February 1st Shorts only share ad revenue on channels with 10 million Shorts views in the last 90 days.",
+            "**Before you apply:** 2-Step Verification on, advanced features on, and an AdSense for YouTube account (the honest part below covers AdSense).",
+            "**Already in the program?** Accept the updated terms in YouTube Studio by January 31st to keep fully monetizing."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Most brand-new channels won't reach 4,000 hours in six weeks. That's the point of running several: you only need one or two to break out. And a channel that misses February isn't dead. It needs 8,000 hours instead."
+        }
+      ]
+    },
+    {
+      "id": "videos",
+      "title": "One a day, *on every channel*",
+      "nav": "Making the videos",
+      "lead": "Twelve channels at one a day is 84 videos a week. Here's how I make that many.",
+      "blocks": [
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/monetize-before-february/img/channelrecipe.jpg",
+            "alt": "ChannelRecipe: whole faceless YouTube videos, made by AI, in any style you want",
+            "frame": "phone",
+            "caption": "ChannelRecipe, 16 Dec. Tap to open it.",
+            "href": "https://channelrecipe.com/"
+          },
+          "blocks": [
+            {
+              "type": "cards",
+              "numbered": true,
+              "items": [
+                {
+                  "icon": "mic",
+                  "title": "I brain-dump my take",
+                  "text": "A few messy lines on the topic, in my own words. The one part only I can do."
+                },
+                {
+                  "icon": "pen-line",
+                  "title": "Claude writes the script",
+                  "text": "Every video on every channel, from my take, in the style of a winning channel in that niche."
+                },
+                {
+                  "icon": "clapperboard",
+                  "title": "Claude Code makes it",
+                  "text": "With ChannelRecipe, each script becomes a full narrated video: the voice, the visuals and the edit."
+                },
+                {
+                  "icon": "gauge",
+                  "title": "About 80% automated",
+                  "text": "That's how much of the process runs without me. The take at the start is mine."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "size": "lead",
+          "text": "Post one a day on each channel until February. You only need one or two to go viral. I have no doubt of that."
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "gallery",
+          "items": [
+            {
+              "src": "/guide/monetize-before-february/img/yt-circumvention.jpg",
+              "alt": "YouTube Help: circumvention of channel termination. If your channel is terminated you're prohibited from using, owning or creating any other channel, including channels you already have",
+              "frame": "phone",
+              "caption": "YouTube's termination rule, 16 Dec. Tap to open it.",
+              "href": "https://support.google.com/youtube/answer/2802168"
+            },
+            {
+              "src": "/guide/monetize-before-february/img/yt-adsense-rule.jpg",
+              "alt": "YouTube Help: you can only have one AdSense account under the same payee name; you can monetize more than one channel using the same AdSense for YouTube account",
+              "frame": "phone",
+              "caption": "YouTube's AdSense rule, 16 Dec. Tap to open it.",
+              "href": "https://support.google.com/youtube/answer/9914702"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "sand",
+          "icon": "shield-check",
+          "title": "What this setup does, and what it doesn't",
+          "paras": [
+            "**It keeps clean channels apart. It isn't a way back.** If YouTube terminates a channel of yours, you're not allowed to use or create any other channel, and that covers the ones you already have. Wrongly linked? Appeal in YouTube Studio.",
+            "**One AdSense per payee name.** That's YouTube's rule: a duplicate account isn't approved and monetization gets turned off. Several channels *may* share one AdSense account. A second only comes with a second payee, a business for example, never a second account in your own name.",
+            "**It doesn't make a weak video safe.** YouTube reviews each channel as a whole before it lets it in.",
+            "**Twelve is a lot.** Unless you're running a dozen channels at once, linked bans will never touch you. Get one or two working first."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "What it looks like *when one takes off*",
+    "lead": "People with jobs and families, once the setup and the system were in place.",
+    "ids": [
+      "leandro",
+      "pamela"
+    ]
+  },
+  "vsl": {
+    "title": "The setup keeps them apart. *The training gets them paid.*",
+    "body": [
+      "You asked for the free training, so here it is. It covers what the setup can't: the niche to point each channel at, the one format to repeat, and how to keep shipping a video a day while you keep your job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Story, the setup and the one-a-day plan: Kevis's script for video f6d1 (format-requests/20261216-095021-so-basically-i-m-f6d1/lines.txt).",
+    "GoLogin: its own home page and plans page, read 16 Dec 2026 (each profile's own cookies, storage, fingerprint and location; built-in or your own proxy; a free plan of up to 3 profiles, no card). We're not affiliated.",
+    "The proxy walkthrough is Kevis's own video (youtube.com/watch?v=twQhoQFOeBo, from 5:40), which does the same step in Dolphin Anty.",
+    "Linked terminations, appeals and circumvention: YouTube Help answer 2802168, read 16 Dec 2026.",
+    "Today's Partner Program bar, Shorts-feed hours not counting, 2-Step Verification, about a month to review, and the updated terms by 31 Jan 2027: YouTube Help answer 72851, read 16 Dec 2026.",
+    "8,000 watch hours or 20 million Shorts views for new applicants, no change for creators already in the program, and Shorts ad revenue from 10 million Shorts views in 90 days, all from 1 Feb 2027: YouTube's blog post of 10 Aug 2026 (blog.youtube), read 16 Dec 2026.",
+    "One AdSense per payee name: YouTube Help answer 9914702, read 16 Dec 2026.",
+    "84 a week: 12 channels × 7 days.",
+    "Proof: big-frontier/personal-brand/proof/pool.json (leandro, pamela)."
+  ]
+}
