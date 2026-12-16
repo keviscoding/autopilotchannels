@@ -36,7 +36,7 @@ export const PROOF: Record<string, Proof> = {
   leandro: {
     id: 'leandro',
     who: 'Leandro, Brazil',
-    line: 'About a month in. His channel for older viewers: 236.9K views and 7.2K watch hours in 28 days, 101,553 of those views in 48 hours.',
+    line: 'About three weeks after joining. His channel for older viewers: 236.9K views and 7.2K watch hours in 28 days, 101,553 of those views in 48 hours.',
     img: '/guide/_shared/proof/leandro-insights.jpg',
     alt: "Leandro's channel insights: 236.9K views, 7.2K watch hours, 101,553 views in 48 hours",
   },

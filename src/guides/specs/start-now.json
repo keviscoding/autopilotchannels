@@ -1,0 +1,284 @@
+{
+  "slug": "start-now",
+  "keyword": "STARTNOW",
+  "video": {
+    "job": "7590",
+    "title": "26 days ago, this channel didn't exist"
+  },
+  "promise": "Where to start before February 1st: the channel from the video checked today, the niche to start instead, the three steps with Claude and ChannelRecipe, and the free training.",
+  "asOf": "16 December 2026",
+  "meta": {
+    "title": "Where to start a faceless YouTube channel before February 1st | HeadStart Channels",
+    "description": "The channel from the video, checked today, and why I wouldn't copy it. The niche I'd start before February instead, why long videos get you to 8,000 hours, the three steps with Claude and ChannelRecipe, and the honest part.",
+    "ogImage": "/guide/start-now/og.jpg"
+  },
+  "hero": {
+    "kicker": "The start-now plan from the video",
+    "title": "Where to start, *before February 1st*",
+    "sub": "The channel at the start of the video is a great story, but it isn't the one to copy. Here it is checked today, why I'd leave it alone, the niche I'd start before February instead, and the three steps with Claude and ChannelRecipe.",
+    "fan": [
+      {
+        "src": "/guide/start-now/img/zack-popular.jpg",
+        "alt": "Zack Mils' Popular tab: 75.7K subscribers, 25 videos; top video What If Your CRUSH Moved Into Your HOUSE? at 1.7M views",
+        "frame": "phone",
+        "caption": "Zack Mils, 16 Dec. Tap to open it.",
+        "href": "https://www.youtube.com/@zackmils/videos"
+      },
+      {
+        "src": "/guide/start-now/img/zack-about.jpg",
+        "alt": "Zack Mils' About panel: made for teens and young adults (13+), joined Nov 2, 2026, 75.7K subscribers, 25 videos, 11,647,959 views",
+        "frame": "phone",
+        "caption": "Zack Mils' own About panel, 16 Dec.",
+        "href": "https://www.youtube.com/@zackmils"
+      },
+      {
+        "src": "/guide/start-now/img/frank-videos.jpg",
+        "alt": "Frank Lawson's Videos tab: an AI host telling real police cases, 3.42K subscribers, 8 videos of 30 to 37 minutes, one at 597K views",
+        "frame": "phone",
+        "caption": "Frank Lawson, 16 Dec. Tap to open it.",
+        "href": "https://www.youtube.com/@Frank_Lawson/videos"
+      }
+    ],
+    "facts": [
+      "The channel from the video, checked today",
+      "A niche you can still start before Feb 1",
+      "3 steps with Claude and ChannelRecipe"
+    ]
+  },
+  "sections": [
+    {
+      "id": "channel",
+      "title": "The channel from the video, *checked today*",
+      "nav": "The channel",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/start-now/img/zack-popular.jpg",
+            "alt": "Zack Mils' Popular tab: 75.7K subscribers, 25 videos; top video What If Your CRUSH Moved Into Your HOUSE? at 1.7M views",
+            "frame": "phone",
+            "caption": "Zack Mils, 16 Dec. Tap to open it.",
+            "href": "https://www.youtube.com/@zackmils/videos"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "**Zack Mils** joined YouTube on 2 November. When I made the video it had 16 videos and 41,000 subscribers. Today it has **25 videos, 75.7K subscribers and 11.6M views**."
+            },
+            {
+              "type": "p",
+              "text": "Its top video, \"What If Your CRUSH Moved Into Your HOUSE?\", is at **1.7M**. Animated stories told in second person, one guy in a blue beanie, nobody on camera."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dont-copy",
+      "title": "Why I wouldn't *copy this one*",
+      "nav": "Don't copy it",
+      "lead": "Same format, every video. That's a winning format, until everyone is making it.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/start-now/img/crush-copies.jpg",
+            "alt": "YouTube search for what if your crush moved into your house: Zack Mils' original at 1.7M, then Durag World's look-alike at 156K a day after upload, then a reaction video",
+            "frame": "browser",
+            "caption": "YouTube, 16 Dec: its top title, searched. Tap to run it.",
+            "href": "https://www.youtube.com/results?search_query=what+if+your+crush+moved+into+your+house"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Search its top title today. Right under the original sits a look-alike from yesterday at 156K, then reaction videos. Further down the same search: Mikey at 610K, Possiblo at 247K and Ifgloam at 221K, all crush-moves-in stories. The format is out, and a new channel would be late to it."
+        },
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/start-now/img/zack-about.jpg",
+            "alt": "Zack Mils' About panel: made for teens and young adults (13+), joined Nov 2, 2026, 75.7K subscribers, 25 videos, 11,647,959 views",
+            "frame": "phone",
+            "caption": "Zack Mils' own About panel, 16 Dec.",
+            "href": "https://www.youtube.com/@zackmils"
+          },
+          "blocks": [
+            {
+              "type": "cards",
+              "items": [
+                {
+                  "icon": "users",
+                  "title": "It's made for teens",
+                  "text": "The channel says so itself: teens and young adults, 13+. I'd rather build for older viewers. They sit through long videos, and long videos are how you get to the hours."
+                },
+                {
+                  "icon": "calendar-clock",
+                  "title": "The bar doubles on February 1st",
+                  "text": "From then, a new channel needs **8,000 watch hours** in the last 365 days to get monetized, up from 4,000. A crowded format makes that harder."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "niche",
+      "title": "The niche I'd start *before then*",
+      "nav": "The niche",
+      "lead": "Every video is an AI avatar telling older viewers a story, and the videos are long. My client Leandro did 7.2K watch hours in 28 days doing exactly this.",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/start-now/img/frank-videos.jpg",
+            "alt": "Frank Lawson's Videos tab: an AI host telling real police cases, 3.42K subscribers, 8 videos of 30 to 37 minutes, one at 597K views",
+            "frame": "phone",
+            "caption": "Frank Lawson, 16 Dec. Tap to open it.",
+            "href": "https://www.youtube.com/@Frank_Lawson/videos"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "Here's a public channel in the same family: **Frank Lawson**, an AI host telling real police cases."
+            },
+            {
+              "type": "p",
+              "text": "3.42K subscribers and 8 videos, each 30 to 37 minutes long, and one is at **597K views**. Nobody real on camera."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "If each view watches",
+            "Views you need for 8,000 hours"
+          ],
+          "rows": [
+            [
+              "4 minutes",
+              "120,000"
+            ],
+            [
+              "12 minutes",
+              "40,000"
+            ],
+            [
+              "20 minutes",
+              "24,000"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "size": "small",
+          "text": "Simple maths: 8,000 hours is 480,000 minutes. That's why I say make them long. One long video that takes off can get you there on its own. Only watch time on public long videos counts, not the Shorts feed."
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "title": "The three steps, *with Claude*",
+      "nav": "The 3 steps",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Paste the top videos' transcripts into Claude",
+              "text": "Open a channel in your niche, tap **Popular**, and open its top three videos. Under each description tap **Show transcript**, copy it, and paste all three into Claude.",
+              "copy": {
+                "label": "Then ask Claude",
+                "text": "These are the 3 top videos\nof a channel in my niche.\nWhich ideas get the views,\nand why? Then give me 10\nnew ideas in the same\npattern, not the same\nstories."
+              }
+            },
+            {
+              "title": "Type five messy thoughts of your own",
+              "text": "Pick one idea and type what you think about it, messy, in your own words. Then Claude writes the script from your thoughts in the style of the top videos, so it doesn't sound like AI slop.",
+              "copy": {
+                "label": "Your thoughts, then the script",
+                "text": "My idea: ______________\nMy 5 thoughts, messy:\n1. ____________________\n2. ____________________\n3. ____________________\n4. ____________________\n5. ____________________\nWrite a long script from\nthese, in the style of the\n3 transcripts. Keep my\nthoughts, and mark every\nfact I need to check."
+              }
+            },
+            {
+              "title": "Paste it into ChannelRecipe and Cook",
+              "text": "Pick a style like **Avatar + Illustrations**, paste the script, and go through the steps to the last one, **Cook**. It makes the whole video: the voice, the visuals and the edit. The card says about 15 minutes a video.",
+              "img": {
+                "src": "/guide/start-now/img/cr-avatar.jpg",
+                "alt": "ChannelRecipe's Avatar + Illustrations style: an AI talking-head presenter with illustration B-roll, zero camera work, 1 credit, about 15 minutes",
+                "frame": "plain",
+                "caption": "ChannelRecipe's Avatar + Illustrations style, 16 Dec. Tap to open it.",
+                "href": "https://channelrecipe.com/"
+              }
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "green",
+          "icon": "calendar-check",
+          "title": "Then post every day",
+          "paras": [
+            "You don't need them all to go viral, just one or two. Nothing's stopping you tonight."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/start-now/img/yt-originality.jpg",
+            "alt": "YouTube's monetization rules: be your original creation; not mass-produced, generic or repetitive",
+            "frame": "phone",
+            "caption": "YouTube's originality rule, 16 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/1311392"
+          }
+        },
+        {
+          "type": "callout",
+          "tone": "sand",
+          "icon": "shield-check",
+          "title": "What this plan does, and what it doesn't",
+          "paras": [
+            "**Zack Mils and Frank Lawson aren't ours.** They're public examples, checked on 16 Dec, and their numbers move every day.",
+            "**An AI avatar is fine. A lazy video isn't.** YouTube won't pay for mass-produced or repetitive videos. Your own thoughts in every script are what make it yours.",
+            "**Leandro's 7.2K hours is one channel's 28 days.** It shows the niche works. It isn't a promise of what yours will do.",
+            "**Cooking a video uses credits.** ChannelRecipe is a paid tool, and each video uses one."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Leandro and Mike, *from the video*",
+    "lead": "The screens behind the two results I mention in the video.",
+    "ids": [
+      "leandro",
+      "mike"
+    ]
+  },
+  "vsl": {
+    "title": "Start tonight. *The training shows you the rest.*",
+    "body": [
+      "You asked for the free training, so here it is. It covers what this page can't: picking your niche, the one format to repeat, and how to post every day while you keep your job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The channel, the niche, the three steps, Leandro and Mike: Kevis's script for video 7590 (format-requests/20261216-100715-write-a-new-variation-7590/lines.txt). The video's numbers for Zack Mils (16 videos, 41,000 subscribers, 1.1M on the top video) are from a creator's post of 5 Dec 2026.",
+    "Zack Mils: its Popular tab and About panel (joined 2 Nov 2026, 25 videos, 75.7K subscribers, 11,647,959 views; made for teens and young adults, 13+), read 16 Dec 2026. We're not affiliated.",
+    "Look-alikes: YouTube search for \"what if your crush moved into your house\", 16 Dec 2026 (Durag World at 156K a day after upload; further down Mikey 610K, Possiblo 247K, Ifgloam 221K).",
+    "Frank Lawson: its Videos tab (3.42K subscribers, 8 videos of 30 to 37 minutes, top video 597K views), read 16 Dec 2026. We're not affiliated.",
+    "8,000 watch hours in the last 365 days for new applicants from 1 Feb 2027, up from 4,000: YouTube's blog post of 10 Aug 2026 (blog.youtube), read 16 Dec 2026.",
+    "Avatar + Illustrations (1 credit, about 15 minutes) and Cook as the last step: channelrecipe.com and the ChannelRecipe app, 16 Dec 2026.",
+    "Original content, not mass-produced or repetitive: YouTube channel monetization policies, YouTube Help answer 1311392, read 16 Dec 2026."
+  ]
+}
