@@ -59,6 +59,13 @@ export const PROOF: Record<string, Proof> = {
     img: '/guide/_shared/proof/mike-analytics.jpg',
     alt: "Mike's YouTube Studio: 85.5M views, 320.8K watch hours and +27.6K subscribers in 28 days",
   },
+  mike_revenue: {
+    id: 'mike_revenue',
+    who: 'Mike, United Kingdom',
+    line: '$16,427.30 in estimated revenue in the same 28 days, 10 March to 6 April 2026.',
+    img: '/guide/_shared/proof/mike-revenue.jpg',
+    alt: "Mike's YouTube Studio on his laptop: estimated revenue $16,427.30 and +27.6K subscribers, Mar 10 to Apr 6, 2026, last 28 days",
+  },
 };
 
 export const PROOF_NOTE =
