@@ -1,0 +1,290 @@
+{
+  "slug": "claude-youtube-video",
+  "keyword": "DEADLINE",
+  "video": {
+    "job": "1ad8",
+    "title": "Claude just killed YouTube"
+  },
+  "promise": "How to make a whole YouTube video with Claude and get monetized before February 1st: the 48-hour search, the ban-the-obvious prompt, your voice note into a script, the comments, a clean first seven seconds, the 48-hour trick, and the free training.",
+  "asOf": "16 December 2026",
+  "meta": {
+    "title": "Make a whole YouTube video with Claude before February 1st | HeadStart Channels",
+    "description": "Every step from the video: five viral videos from the last 48 hours, three transcripts into Claude with the obvious ideas banned, your voice note into a script, a clean first 7 seconds, and the 48-hour trick.",
+    "ogImage": "/guide/claude-youtube-video/og.jpg"
+  },
+  "hero": {
+    "kicker": "Every step from the video",
+    "title": "Make a whole YouTube video *with Claude*",
+    "sub": "And get monetized before February 1st. Here's exactly how we'd start, with every prompt from the video and the real screens behind each step.",
+    "fan": [
+      {
+        "src": "/guide/claude-youtube-video/img/yt-search-week.jpg",
+        "alt": "YouTube search for tsunami set to This week: Watch Historical Events' Japan 2011 tsunami video at 1.1M views, uploaded 1 day ago",
+        "frame": "phone",
+        "caption": "YouTube, 16 Dec. Tap to run the same search.",
+        "href": "https://www.youtube.com/results?search_query=tsunami&sp=CAMSAggD"
+      },
+      {
+        "src": "/guide/claude-youtube-video/img/truthly-transcript.jpg",
+        "alt": "YouTube's transcript panel for Truthly's video, opening with: This image caused the largest mass conversion to Christianity in recorded history",
+        "frame": "phone",
+        "caption": "The first line of a video at 1.1M views, 16 Dec. Tap to open it.",
+        "href": "https://www.youtube.com/watch?v=S49wNu45Bw8"
+      },
+      {
+        "src": "/guide/claude-youtube-video/img/yt-icons.jpg",
+        "alt": "YouTube's monetization icon guide: the green On icon means the video is eligible for most ads; the yellow Limited icon means it doesn't meet all the advertiser-friendly guidelines, so brands can opt out and it may earn less",
+        "frame": "browser",
+        "caption": "YouTube Help, 16 Dec. Tap to open it.",
+        "href": "https://support.google.com/youtube/answer/9208564"
+      }
+    ],
+    "facts": [
+      "Find 5 videos from the last 48 hours",
+      "Ban the obvious, find an untold story",
+      "The 48-hour trick for your titles"
+    ]
+  },
+  "sections": [
+    {
+      "id": "find",
+      "title": "Step 1: five videos from *the last 48 hours*",
+      "nav": "Step 1: find",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/claude-youtube-video/img/yt-search-week.jpg",
+            "alt": "YouTube search for tsunami set to This week: Watch Historical Events' Japan 2011 tsunami video at 1.1M views, uploaded 1 day ago",
+            "frame": "phone",
+            "caption": "YouTube, 16 Dec. Tap to run the same search.",
+            "href": "https://www.youtube.com/results?search_query=tsunami&sp=CAMSAggD"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "Find five videos from the last 48 hours, on small channels, with over a million views."
+            },
+            {
+              "type": "p",
+              "text": "Search a topic, set the filter to **This week** and sort by **view count**. Here's one: Watch Historical Events, a channel with 5.75K subscribers, put up a Japan 2011 tsunami video that hit 1.1M views in a day."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "The full 48-hour check, step by step",
+              "href": "/guide/weekly-niche-research?source=guide-deadline",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ban",
+      "title": "Step 2: three transcripts, *ban the obvious*",
+      "nav": "Step 2: ban",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Open three of them, tap **...more** then **Show transcript**, and paste all three into Claude with this. It makes Claude ban its first 15 obvious ideas and find an untold true story nobody's posted yet."
+        },
+        {
+          "type": "copy",
+          "label": "Ban the obvious",
+          "text": "Here are 3 transcripts of\nviral videos from the last\n48 hours. Ban your first 15\nobvious ideas and find me\nan untold true story like\nthese."
+        }
+      ]
+    },
+    {
+      "id": "script",
+      "title": "Step 3: your voice note, *Claude's script*",
+      "nav": "Step 3: script",
+      "blocks": [
+        {
+          "type": "p",
+          "size": "lead",
+          "text": "Record a 30-second voice note of the idea in your own words, paste the words in, and Claude writes the script."
+        },
+        {
+          "type": "copy",
+          "label": "Your take into a script",
+          "text": "Here's my take on the idea,\nin my own words. Write the\nscript at four words a\nsecond. Open on a paradox,\nwith zero intro. The first\n7 seconds: a curiosity\nhook, no violence."
+        },
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/claude-youtube-video/img/truthly-transcript.jpg",
+            "alt": "YouTube's transcript panel for Truthly's video, opening with: This image caused the largest mass conversion to Christianity in recorded history",
+            "frame": "phone",
+            "caption": "The first line of a video at 1.1M views, 16 Dec. Tap to open it.",
+            "href": "https://www.youtube.com/watch?v=S49wNu45Bw8"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Four words a second is about 2,400 words for a 10-minute video."
+            },
+            {
+              "type": "p",
+              "text": "Zero intro looks like this. Truthly's video at 1.1M views starts on its first word: *\"This image caused the largest mass conversion to Christianity in recorded history.\"* No hello, no channel name."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "comments",
+      "title": "Any niche: *read the comments*",
+      "nav": "The comments",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/claude-youtube-video/img/truthly-comments.jpg",
+            "alt": "The same video's comments: 1.1M views in 6 days and 1,981 comments, the top ones from viewers saying what the video meant to them",
+            "frame": "browser",
+            "caption": "1,981 comments under it, 16 Dec. Tap to open it.",
+            "href": "https://www.youtube.com/watch?v=S49wNu45Bw8"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "It works in any niche, even one you know nothing about. The top comments tell you what people want next."
+            },
+            {
+              "type": "p",
+              "text": "Copy the top comments from your three videos and ask Claude:"
+            }
+          ]
+        },
+        {
+          "type": "copy",
+          "label": "What they want next",
+          "text": "Here are the top comments\nunder these videos. What do\nviewers want to see next?\nGive me 10 video ideas\nfrom them."
+        }
+      ]
+    },
+    {
+      "id": "clean",
+      "title": "Keep the first 7 seconds *clean*",
+      "nav": "First 7 seconds",
+      "blocks": [
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/claude-youtube-video/img/yt-icons.jpg",
+            "alt": "YouTube's monetization icon guide: the green On icon means the video is eligible for most ads; the yellow Limited icon means it doesn't meet all the advertiser-friendly guidelines, so brands can opt out and it may earn less",
+            "frame": "browser",
+            "caption": "YouTube Help, 16 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/9208564"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "In YouTube Studio a **yellow** dollar sign means limited ads. The video doesn't meet all of YouTube's advertiser-friendly guidelines, so brands can opt out and it may earn less. **Green** means it's eligible for most ads."
+            },
+            {
+              "type": "p",
+              "text": "YouTube's ad guidelines single out the first seven seconds: graphic game violence there gets no ad earnings. And blood, violence or injury as the focal point, without context, isn't suitable for ads."
+            },
+            {
+              "type": "p",
+              "text": "So open on curiosity, not violence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trick",
+      "title": "The trick: *only the last 48 hours*",
+      "nav": "The trick",
+      "blocks": [
+        {
+          "type": "p",
+          "size": "lead",
+          "text": "Tell Claude to use only the last 48 hours of data. Then say: don't copy titles one to one, find angles people want to watch right now."
+        },
+        {
+          "type": "copy",
+          "label": "The 48-hour trick",
+          "text": "Use only the last 48 hours\nof data, max. Don't copy\ntitles one to one. Find\nangles people want to watch\nright now."
+        },
+        {
+          "type": "p",
+          "text": "That way, even people who watched the originals click on yours."
+        }
+      ]
+    },
+    {
+      "id": "one-or-two",
+      "title": "You need *one or two*",
+      "nav": "One or two",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "You don't need every video to go viral. You need one or two. To get into the Partner Program a channel needs 1,000 subscribers and 4,000 watch hours in 12 months. For new channels from February 1st, it's 8,000."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Monetized before February: the plan",
+              "href": "/guide/monetize-before-february?source=guide-deadline",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "callout",
+          "tone": "sand",
+          "icon": "shield-check",
+          "title": "What this does, and what it doesn't",
+          "paras": [
+            "**Claude writes, you check.** An untold true story still has to be true. Check every fact before you post.",
+            "**A clean opening doesn't guarantee green.** YouTube judges the whole video, and some topics get limited ads wherever they sit.",
+            "**One or two hits is the aim, not a promise.** Most channels take longer, and plenty never earn.",
+            "**Watch Historical Events and Truthly aren't ours.** We show them as public examples, checked on 16 Dec."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Leandro, *from the video*",
+    "lead": "7.2K watch hours in 28 days on one channel, and his second channel accepted into the Partner Program.",
+    "ids": [
+      "leandro",
+      "leandro_ypp"
+    ]
+  },
+  "vsl": {
+    "title": "Your first script tonight. *The training shows you the rest.*",
+    "body": [
+      "You asked for the free training, so here it is. It covers what this page can't: picking your niche, the one format to repeat, and how to post every day while you keep your job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The steps (five videos from the last 48 hours on small channels over a million views; three transcripts with the obvious ideas banned; a 30-second voice note; four words a second, a paradox open, zero intro; the top comments; a violence-free first seven seconds; the 48-hour trick; one or two hits) and Leandro: Kevis's script for video 1ad8 (format-requests/20261216-095513-so-basically-i-m-1ad8/lines.txt and preview.md).",
+    "Watch Historical Events: YouTube search for tsunami set to This week, sorted by views (5.75K subscribers; the Japan 2011 tsunami video at 1.1M views a day after upload), read 16 Dec 2026. Truthly: This Image Is Scientifically Impossible (1.1M views, 1,981 comments) and its transcript, read 16 Dec 2026. We're not affiliated with either.",
+    "Yellow (Limited) and green (On) icons: YouTube Help, Monetization icon guide for YouTube Studio, answer 9208564, read 16 Dec 2026.",
+    "Graphic game violence in the thumbnail or first seven seconds gets no ad earnings; blood, violence or injury as the focal point without context isn't suitable for advertising: YouTube's Advertiser-friendly content guidelines, answer 6162278 (Violence), read 16 Dec 2026.",
+    "1,000 subscribers and 4,000 watch hours in 12 months: YouTube Help answer 72851; 8,000 for new applicants from 1 Feb 2027: YouTube's blog post of 10 Aug 2026 (blog.youtube). About 2,400 words: four words a second for 600 seconds.",
+    "Proof: big-frontier/personal-brand/proof/pool.json (leandro, leandro_ypp)."
+  ]
+}
