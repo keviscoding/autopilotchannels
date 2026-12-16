@@ -1,0 +1,377 @@
+{
+  "slug": "5-faceless-niches",
+  "keyword": "FACELESS",
+  "video": {
+    "job": "fd4f",
+    "title": "5 faceless YouTube niches you can still monetize before February"
+  },
+  "promise": "Five faceless YouTube niches you can still monetize before February, each with a real small channel that broke out, and the Claude prompt that finds the next ones, with the free training.",
+  "asOf": "16 December 2026",
+  "meta": {
+    "title": "5 faceless YouTube niches you can still monetize before February | HeadStart Channels",
+    "description": "True crime narration, GTA 6 documentaries, AI-avatar channels for older viewers, stickman videos and AI news: a real small channel for each, and the Claude prompt that finds the next ones.",
+    "ogImage": "/guide/5-faceless-niches/og.jpg"
+  },
+  "hero": {
+    "kicker": "The five from the video",
+    "title": "5 faceless niches you can *still monetize before February*",
+    "sub": "Each one with a real small channel that broke out, checked on 16 December, and the Claude prompt I use to find them.",
+    "fan": [
+      {
+        "src": "/guide/5-faceless-niches/img/sectionvi-popular.jpg",
+        "alt": "SECTION VI's Popular tab: 11.2K subscribers, 32 videos; GTA 6's Ending Isn't an Ending (The Hard Drive Theory) at 3.6M views, THE GTA 6 MULTIVERSE at 990K",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@SECTIONVI/videos"
+      },
+      {
+        "src": "/guide/5-faceless-niches/img/stickman-hogwarts.jpg",
+        "alt": "Stickman Hogwarts' Popular tab: 46.8K subscribers, 204 videos; All 11 Wizarding Schools in Harry Potter EXPLAINED in Detail at 3.3M, What Happens To EVERY Wizard After Hogwarts? at 1.6M",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@StickmanHogwarts/videos"
+      },
+      {
+        "src": "/guide/5-faceless-niches/img/abundant-future.jpg",
+        "alt": "Abundant Future's Popular tab: 9.82K subscribers, 62 videos; The Singularity, Year by Year: What Happens to You at 970K views in 7 days",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@AbundantFutureAI/videos"
+      }
+    ],
+    "facts": [
+      "A real small channel for each",
+      "What makes each one work",
+      "The prompt that finds the next ones"
+    ]
+  },
+  "sections": [
+    {
+      "id": "niches",
+      "title": "The *5 niches*",
+      "nav": "The 5 niches",
+      "lead": "Each is a small channel with a breakout video. Tap a screen to open the channel.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "icon": "search",
+              "title": "True crime narration",
+              "chips": [
+                "4.73K subscribers",
+                "2 videos",
+                "1M on one video",
+                "47-minute documentaries"
+              ],
+              "img": {
+                "src": "/guide/5-faceless-niches/img/missing-files.jpg",
+                "alt": "The Missing Files' Videos tab: 4.73K subscribers, 2 videos; The Abduction and Escape of Jayme Closs at 1M views and The Abduction And Escape Of Midsi Sanchez at 132K (thumbnails blurred)",
+                "frame": "phone",
+                "href": "https://www.youtube.com/@themissingfiles-truecrime/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**The Missing Files** tells one abduction case at a time, start to finish. Its two videos: “The Abduction and Escape of Jayme Closs” (1M) and “The Abduction And Escape Of Midsi Sanchez” (132K)."
+                },
+                {
+                  "label": "Why it works.",
+                  "text": "Two videos, and one is at a million. True crime viewers stay for the whole story: these run 47 and 55 minutes, and long videos are what stack watch hours."
+                },
+                {
+                  "label": "Make it yours.",
+                  "text": "One real case per video, told in order from public records and news reports, in your own words. Pick cases with an ending people can follow.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See The Missing Files",
+                  "href": "https://www.youtube.com/@themissingfiles-truecrime/videos",
+                  "icon": "play"
+                },
+                {
+                  "label": "Why long videos, and how to make one",
+                  "href": "/guide/long-form?source=guide-faceless",
+                  "icon": "arrow-right"
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "icon": "gamepad-2",
+              "title": "GTA 6 documentaries",
+              "chips": [
+                "11.2K subscribers",
+                "32 videos",
+                "3.6M on one video"
+              ],
+              "img": {
+                "src": "/guide/5-faceless-niches/img/sectionvi-popular.jpg",
+                "alt": "SECTION VI's Popular tab: 11.2K subscribers, 32 videos; GTA 6's Ending Isn't an Ending (The Hard Drive Theory) at 3.6M views, THE GTA 6 MULTIVERSE at 990K",
+                "frame": "phone",
+                "href": "https://www.youtube.com/@SECTIONVI/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**SECTION VI** makes GTA 6 theory documentaries. Top: “GTA 6's Ending Isn't an Ending (The Hard Drive Theory)” (3.6M), then “THE GTA 6 MULTIVERSE: Every Ending Explained” (990K)."
+                },
+                {
+                  "label": "Why it works.",
+                  "text": "GTA 6 is the game everyone is talking about, and people want its story, secrets and theories explained. A 20-minute theory is a documentary: game footage plus your script."
+                },
+                {
+                  "label": "Make it yours.",
+                  "text": "One theory, one secret or one hidden detail per video, 15 to 20 minutes. Your script and your angle are what make it yours, not the footage.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See SECTION VI",
+                  "href": "https://www.youtube.com/@SECTIONVI/videos",
+                  "icon": "play"
+                },
+                {
+                  "label": "One video beat the rest? Do these two things",
+                  "href": "/guide/outliers?source=guide-faceless",
+                  "icon": "arrow-right"
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "icon": "user-round",
+              "title": "AI-avatar channels for older viewers",
+              "chips": [
+                "3.43K subscribers",
+                "8 videos",
+                "597K on one video",
+                "an AI host"
+              ],
+              "img": {
+                "src": "/guide/5-faceless-niches/img/frank-latest.jpg",
+                "alt": "Frank Lawson's Videos tab: an AI host telling real police cases, 3.43K subscribers, 8 videos of 25 to 38 minutes, one at 597K views",
+                "frame": "phone",
+                "href": "https://www.youtube.com/@Frank_Lawson/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**Frank Lawson** is an AI host, an older man, who opens real police cases from public sources. Top: “Guard Lifts a Cuffed Man by the Throat — The Camera He Thought Was OFF Saw It!” (597K)."
+                },
+                {
+                  "label": "Why it works.",
+                  "text": "A calm, older host telling a long case suits viewers who settle in for half an hour. Eight videos of 25 to 38 minutes, and one is near 600K."
+                },
+                {
+                  "label": "Make it yours.",
+                  "text": "Make your host with an AI avatar tool, write each case from public sources, and tick YouTube's AI disclosure box when you upload.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Frank Lawson",
+                  "href": "https://www.youtube.com/@Frank_Lawson/videos",
+                  "icon": "play"
+                },
+                {
+                  "label": "Rebuild an AI old-man channel with Claude",
+                  "href": "/guide/ai-old-man-channel?source=guide-faceless",
+                  "icon": "arrow-right"
+                }
+              ]
+            },
+            {
+              "n": 4,
+              "icon": "pencil",
+              "title": "Stickman videos",
+              "chips": [
+                "46.8K subscribers",
+                "204 videos",
+                "3.3M on one video"
+              ],
+              "img": {
+                "src": "/guide/5-faceless-niches/img/stickman-hogwarts.jpg",
+                "alt": "Stickman Hogwarts' Popular tab: 46.8K subscribers, 204 videos; All 11 Wizarding Schools in Harry Potter EXPLAINED in Detail at 3.3M, What Happens To EVERY Wizard After Hogwarts? at 1.6M",
+                "frame": "phone",
+                "href": "https://www.youtube.com/@StickmanHogwarts/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**Stickman Hogwarts** explains the Harry Potter world with stick figures and simple icons. Its Popular tab: “All 11 Wizarding Schools in Harry Potter EXPLAINED in Detail” (3.3M), “What Happens To EVERY Wizard After Hogwarts?” (1.6M)."
+                },
+                {
+                  "label": "Why it works.",
+                  "text": "Stick figures are quick to draw and easy to follow, so the script carries the video. And the format travels: Stickman Soprano does the same for The Sopranos, with 2.86K subscribers and 184K on its top video."
+                },
+                {
+                  "label": "Make it yours.",
+                  "text": "Pick one world people already love (a show, a book series, a game) and explain one part of it in detail, every video.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Stickman Hogwarts",
+                  "href": "https://www.youtube.com/@StickmanHogwarts/videos",
+                  "icon": "play"
+                }
+              ],
+              "more": {
+                "label": "The same format on another show (2.86K subscribers, 184K on one video)",
+                "links": [
+                  {
+                    "label": "Stickman Soprano",
+                    "href": "https://www.youtube.com/@StickmanSoprano/videos"
+                  }
+                ]
+              }
+            },
+            {
+              "n": 5,
+              "icon": "newspaper",
+              "title": "AI news",
+              "chips": [
+                "9.82K subscribers",
+                "62 videos",
+                "970K in 7 days"
+              ],
+              "img": {
+                "src": "/guide/5-faceless-niches/img/abundant-future.jpg",
+                "alt": "Abundant Future's Popular tab: 9.82K subscribers, 62 videos; The Singularity, Year by Year: What Happens to You at 970K views in 7 days",
+                "frame": "phone",
+                "href": "https://www.youtube.com/@AbundantFutureAI/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**Abundant Future** explains what AI is building and what it means for ordinary people. Top: “The Singularity, Year by Year: What Happens to You” (970K, a week old)."
+                },
+                {
+                  "label": "Why it works.",
+                  "text": "There's always a new model to cover, so you never run out of topics. Its next videos sit at 90K and 184K; the one about you, the viewer, went to 970K in a week."
+                },
+                {
+                  "label": "Make it yours.",
+                  "text": "Cover each big AI release for ordinary people: what it does, and what it changes for them. Plain words, no hype.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Abundant Future",
+                  "href": "https://www.youtube.com/@AbundantFutureAI/videos",
+                  "icon": "play"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "find",
+      "title": "How I found them: *small channels, big views*",
+      "nav": "How to find them",
+      "blocks": [
+        {
+          "type": "p",
+          "size": "lead",
+          "text": "I check small channels that just got a million views. Open Claude, turn on web search, and paste this:"
+        },
+        {
+          "type": "copy",
+          "label": "The prompt from the video",
+          "text": "Find me 5 videos from small\nchannels that got over 1\nmillion views in the last 48\nhours. Give me each link,\nthe channel's subscribers\nand its niche."
+        },
+        {
+          "type": "p",
+          "text": "Claude can get a number wrong, so open each link and check the views and the subscribers on YouTube yourself."
+        },
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/5-faceless-niches/img/yt-search-week.jpg",
+            "alt": "YouTube search for tsunami set to This week: Watch Historical Events' Japan 2011 tsunami video at 1.1M views, uploaded 1 day ago",
+            "frame": "phone",
+            "caption": "YouTube, 16 Dec. Tap to run the same search.",
+            "href": "https://www.youtube.com/results?search_query=tsunami&sp=CAMSAggD"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "**No Claude? YouTube does it too.** Search a topic, set **Upload date** to **This week** and sort by **View count**."
+            },
+            {
+              "type": "p",
+              "text": "Then open the channel. A small channel with a huge video means the audience is there before the channel is."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Find this week's million-view idea, step by step",
+              "href": "/guide/weekly-niche-research?source=guide-faceless",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "7 more faceless niches, with their channels",
+              "href": "/guide/7-niches?source=guide-faceless",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "What changes on February 1st",
+              "href": "/guide/monetize-before-february?source=guide-faceless",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "callout",
+          "tone": "sand",
+          "icon": "shield-check",
+          "title": "What this shows, and what it doesn't",
+          "paras": [
+            "**Not all five are past a million.** On 16 December three had a video over 1M; Frank Lawson's top was at 597K and Abundant Future's at 970K.",
+            "**We can't see their earnings.** Only each channel's owner can, so this page sticks to public views and subscribers.",
+            "**A good niche isn't a guarantee.** YouTube decides who gets into the Partner Program, most channels take longer than they hope, and plenty never earn.",
+            "**These channels aren't ours.** We show them as public examples, checked on 16 December. We blurred the photos on The Missing Files' videos."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "People we *work with*",
+    "lead": "Two of our clients, with their numbers:",
+    "ids": [
+      "noah",
+      "leandro"
+    ]
+  },
+  "vsl": {
+    "title": "Pick your niche tonight. *The training shows you the rest.*",
+    "body": [
+      "You asked for the free training, so here it is. It covers what this page can't: choosing between these niches, the one format to repeat, and how to post every day while you keep your job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The five niches (true crime narration, GTA 6 documentaries, AI-avatar channels for older viewers, stickman videos, AI news), how they were found and the prompt \"Find me 5 videos from small channels that got over 1 million views in the last 48 hours\": Kevis's script for video fd4f (format-requests/20261216-095923-so-basically-i-m-fd4f/lines.txt and preview.md).",
+    "The Missing Files (4.73K subscribers, 2 videos: 1M and 132K), SECTION VI (11.2K subscribers, 32 videos; 3.6M and 990K), Frank Lawson (3.43K subscribers, 8 videos; 597K), Stickman Hogwarts (46.8K subscribers, 204 videos; 3.3M and 1.6M), Stickman Soprano (2.86K subscribers; 184K) and Abundant Future (9.82K subscribers, 62 videos; 970K in 7 days, then 184K and 90K): each channel's Videos tab on YouTube, read 16 Dec 2026. We're not affiliated with any of them.",
+    "YouTube search with Upload date set to This week and sorted by View count, read 16 Dec 2026.",
+    "Proof: big-frontier/personal-brand/proof/pool.json (noah, leandro)."
+  ]
+}
