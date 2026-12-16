@@ -31,14 +31,33 @@ export const PROOF: Record<string, Proof> = {
     video: { src: '/pamela-stats.mp4', poster: '/pamela-poster.jpg' },
     alt: "Pamela's YouTube Studio on a call: 40.3M views and $10,212.36 in 28 days",
   },
-  // Added 2026-12-15 (posts chat, Kevis's new win). Blurred: channel name, avatar, thumbnails. Never claim an RPM or
-  // "monetized" for him on a page until Kevis says it on the record.
+  // Added 2026-12-15 (posts chat, Kevis's new win). Blurred: channel name, avatar, thumbnails. Never claim an RPM for
+  // him. Monetized is on screen for his SECOND channel only (leandro_ypp below); never say this channel is monetized.
   leandro: {
     id: 'leandro',
     who: 'Leandro, Brazil',
     line: 'About a month in. His channel for older viewers: 236.9K views and 7.2K watch hours in 28 days, 101,553 of those views in 48 hours.',
     img: '/guide/_shared/proof/leandro-insights.jpg',
     alt: "Leandro's channel insights: 236.9K views, 7.2K watch hours, 101,553 views in 48 hours",
+  },
+  // Added 2026-12-16 (RESEARCH page). His own WhatsApp to Kevis: YouTube Studio's Partner Program welcome, 15 Dec 2026,
+  // "that second channel rn". The screen names no channel: it is his SECOND channel, not the one in 'leandro' above.
+  // Profile photo left in, Kevis's call for WhatsApp win proof (proof pool, 2026-12-15).
+  leandro_ypp: {
+    id: 'leandro_ypp',
+    who: 'Leandro, Brazil',
+    line: 'Three weeks after joining, YouTube accepted his second channel into the Partner Program. He sent us the welcome the same day.',
+    img: '/guide/_shared/proof/leandro-ypp.jpg',
+    alt: "Leandro's WhatsApp: 'that second channel rn' and YouTube Studio's notice, Welcome to YouTube Partner Program, Dec 15, 2026",
+  },
+  // Added 2026-12-16 (RESEARCH page). A frame of his own screen recording (proof pool: headstart/mike-stats.mp4, the pool's
+  // crop, so his burned-in captions are out); his avatar is already blurred in the recording. 28 days = 10 Mar to 6 Apr 2026.
+  mike: {
+    id: 'mike',
+    who: 'Mike, United Kingdom',
+    line: '85.5M views, 320.8K watch hours and 27.6K new subscribers in his last 28 days.',
+    img: '/guide/_shared/proof/mike-analytics.jpg',
+    alt: "Mike's YouTube Studio: 85.5M views, 320.8K watch hours and +27.6K subscribers in 28 days",
   },
 };
 
