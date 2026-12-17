@@ -1,0 +1,261 @@
+{
+  "slug": "in-this-town-roblox",
+  "keyword": "TOWN",
+  "video": {
+    "job": "d308",
+    "title": "How these Roblox In This Town videos are made"
+  },
+  "promise": "How the Roblox In This Town videos everyone's asking about are made, and how I'd do it: one Claude chat, the style in ChannelRecipe, the steady-views check, and the free training.",
+  "asOf": "17 December 2026",
+  "meta": {
+    "title": "How Roblox In This Town videos are made | HeadStart Channels",
+    "description": "In this town, candy is illegal. Here's how these Roblox Shorts are made, the exact Claude prompts for your first 20 ideas, the style in ChannelRecipe, and the check that matters.",
+    "ogImage": "/guide/in-this-town-roblox/og.jpg"
+  },
+  "hero": {
+    "kicker": "Every step from the video",
+    "title": "How these Roblox *In This Town* videos are made",
+    "sub": "Everyone's asking. Here's how I'd do it: one Claude chat, the style in ChannelRecipe, and one check before you commit.",
+    "fan": [
+      {
+        "src": "/guide/in-this-town-roblox/img/cr-clone-hero.jpg",
+        "alt": "ChannelRecipe's clone page: paste a channel's link and Studio learns the look, the pacing, the captions and the music",
+        "frame": "phone",
+        "caption": "ChannelRecipe's clone page. Tap to open it.",
+        "href": "https://channelrecipe.com/clone-youtube-channel-style"
+      },
+      {
+        "src": "/guide/in-this-town-roblox/img/town-search.jpg",
+        "alt": "YouTube search for in this town roblox shorts: In This Town, You Respawn 3.4M views (Jie GamingStudio); In This Town, Candy Is Illegal 245K (In This Town, 9 days ago); 50K (Coolinferno); In this town, everyone is gay, except ME 1.3M (WistDojo)",
+        "frame": "phone",
+        "caption": "YouTube search, 17 Dec. Tap to run it.",
+        "href": "https://www.youtube.com/results?search_query=in+this+town+roblox+shorts"
+      },
+      {
+        "src": "/guide/in-this-town-roblox/img/cannon-popular.jpg",
+        "alt": "cannonanimates' Shorts tab sorted by Popular: 204K subscribers, 80 videos; 21M views, 16M views",
+        "frame": "phone",
+        "caption": "cannonanimates, Popular, 17 Dec. Tap to open it.",
+        "href": "https://www.youtube.com/@cannonanimates/shorts"
+      }
+    ],
+    "facts": [
+      "The exact Claude prompts",
+      "The style in ChannelRecipe",
+      "Steady views, not one lucky hit"
+    ]
+  },
+  "sections": [
+    {
+      "id": "niche",
+      "title": "The niche: *In This Town*",
+      "nav": "The niche",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/in-this-town-roblox/img/town-search.jpg",
+            "alt": "YouTube search for in this town roblox shorts: In This Town, You Respawn 3.4M views (Jie GamingStudio); In This Town, Candy Is Illegal 245K (In This Town, 9 days ago); 50K (Coolinferno); In this town, everyone is gay, except ME 1.3M (WistDojo)",
+            "frame": "phone",
+            "caption": "YouTube search, 17 Dec. Tap to run it.",
+            "href": "https://www.youtube.com/results?search_query=in+this+town+roblox+shorts"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "Roblox Shorts that all open the same way: **\"In this town...\"** and one strange rule."
+            },
+            {
+              "type": "p",
+              "text": "Search it and they're everywhere: 3.4M views on In This Town, You Respawn, 1.3M on another, and 245K for a channel called In This Town, posted 9 days ago."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "items": [
+            {
+              "icon": "map-pin",
+              "title": "One rule for the whole town",
+              "text": "Candy is illegal. A game of tag is deadly. Everyone lives on a giant clock. The rule is the hook."
+            },
+            {
+              "icon": "users",
+              "title": "A Roblox cast",
+              "text": "Animated Roblox characters play the story, so there's no filming and no face."
+            },
+            {
+              "icon": "captions",
+              "title": "A short story with captions",
+              "text": "A few seconds of setup, the rule plays out, and the captions carry it on a muted phone."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claude",
+      "title": "Step 1: *one Claude chat*",
+      "nav": "Step 1: Claude",
+      "blocks": [
+        {
+          "type": "p",
+          "size": "lead",
+          "text": "Search **Roblox** on YouTube, tap **Filters**, pick **Shorts** and **This month**, and copy the 30 biggest titles with their views. Paste them into Claude:"
+        },
+        {
+          "type": "copy",
+          "label": "What the top ones share",
+          "text": "Here are this month's 30\nbiggest Roblox Shorts, with\ntheir titles and views. What\ndo the top ones share?"
+        },
+        {
+          "type": "copy",
+          "label": "20 new ideas",
+          "text": "Now give me 20 new ideas\nlike them. Skip anything\nthey've already made."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Find this week's million-view idea",
+              "href": "/guide/weekly-niche-research?source=guide-town",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "style",
+      "title": "Step 2: the style in *ChannelRecipe*",
+      "nav": "Step 2: the style",
+      "blocks": [
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/in-this-town-roblox/img/cr-clone-steps.jpg",
+            "alt": "How to clone a channel's style in 5 steps: find a channel, paste its link into Studio or into Claude Code with /channelrecipe:clone-style, look at the preview, keep the style, type your titles",
+            "frame": "phone",
+            "caption": "The 5 steps on ChannelRecipe's clone page. Tap to open it.",
+            "href": "https://channelrecipe.com/clone-youtube-channel-style"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Put a winning channel in **ChannelRecipe**: in Studio, or in Claude Code with `/channelrecipe:clone-style`, paste its link."
+            },
+            {
+              "type": "p",
+              "text": "Studio watches its videos and learns the look, the pacing, the captions and the music. Keep the style, type your titles, and you're in today."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "check",
+      "title": "Step 3: check for *steady views*",
+      "nav": "Step 3: the check",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/in-this-town-roblox/img/cannon-popular.jpg",
+            "alt": "cannonanimates' Shorts tab sorted by Popular: 204K subscribers, 80 videos; 21M views, 16M views",
+            "frame": "phone",
+            "caption": "cannonanimates, Popular, 17 Dec. Tap to open it.",
+            "href": "https://www.youtube.com/@cannonanimates/shorts"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Before you commit, make sure it's a niche, not one lucky hit. Open a channel's **Shorts** tab and tap **Popular**."
+            },
+            {
+              "type": "p",
+              "text": "cannonanimates makes In This Town Shorts: 204K subscribers, 80 videos, and its Popular tab runs 21M, 16M, 15M, then 9.8M, 9.7M and 9.6M. That's steady."
+            },
+            {
+              "type": "p",
+              "text": "If only one video took off and the rest are flat, keep looking."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "One video beat the rest? Do these two things",
+              "href": "/guide/outliers?source=guide-town",
+              "icon": "arrow-right"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "sand",
+          "icon": "target",
+          "title": "You don't need to play Roblox",
+          "paras": [
+            "I don't know every niche I enter. Pick one niche, and execute."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/in-this-town-roblox/img/yt-originality.jpg",
+            "alt": "YouTube's monetization rules: be your original creation; not mass-produced, generic or repetitive",
+            "frame": "phone",
+            "caption": "YouTube's originality rule. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/1311392"
+          },
+          "blocks": [
+            {
+              "type": "callout",
+              "tone": "sand",
+              "icon": "shield-check",
+              "title": "What this does, and what it doesn't",
+              "paras": [
+                "**Take the format, not their videos.** Your own stories, script and voice. YouTube pays for videos that are your own creation.",
+                "**These channels aren't ours,** and neither is Roblox. They're public examples, checked on 17 December. We don't know what they earn.",
+                "**Shorts ad revenue has its own bar.** From 1 February 2027, Shorts only share ad revenue on channels with 10 million Shorts views in the last 90 days.",
+                "**Mike's 28 days are one channel's numbers,** not a promise. Most channels take longer, and plenty never earn.",
+                "**ChannelRecipe is a paid tool.** The prompts on this page work in any Claude chat for free."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Mike, *from the video*",
+    "lead": "Both screens are from the same 28 days, 10 March to 6 April 2026.",
+    "ids": [
+      "mike",
+      "mike_revenue"
+    ]
+  },
+  "vsl": {
+    "title": "Your first video, this week. *The training shows you the rest.*",
+    "body": [
+      "You asked for the free training, so here it is. It covers what this page can't: picking your niche, the one format to repeat, and how to post every day while you keep your job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The steps (one Claude chat: paste this month's 30 biggest Roblox Shorts with titles and views, ask what the top ones share, then 20 new ideas skipping anything already made; a winning channel in ChannelRecipe; steady views, not one lucky hit; you don't need to play Roblox) and Mike: Kevis's script for video d308 (format-requests/20261217-103158-you-re-going-to-3508d308/lines.txt).",
+    "YouTube search for \"in this town roblox shorts\" (3.4M Jie GamingStudio, 1.3M WistDojo, 245K In This Town; cannonanimates' In This Town, A Game Of Tag Is Deadly 5.5M and Everyone Lives On A Giant Clock 2M) and cannonanimates' Shorts tab sorted by Popular (204K subscribers, 80 videos; 21M, 16M, 15M, 9.8M, 9.7M, 9.6M), read 17 Dec 2026. We're not affiliated with them or with Roblox.",
+    "ChannelRecipe's clone page (channelrecipe.com/clone-youtube-channel-style), read 16 Dec 2026. YouTube channel monetization policies (answer 1311392). Shorts ad revenue from 10 million Shorts views in 90 days, from 1 Feb 2027: YouTube's blog post of 10 Aug 2026 (blog.youtube).",
+    "Proof: big-frontier/personal-brand/proof/pool.json (mike: headstart/mike-stats.mp4 and headstart/mike-revenue.png, cropped to the laptop screen)."
+  ]
+}
