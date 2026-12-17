@@ -1,0 +1,278 @@
+{
+  "slug": "3d-how-it-works",
+  "keyword": "CUTAWAY",
+  "video": {
+    "job": "78ef",
+    "title": "How 3D how-it-works videos are made, and how to enter the niche with Claude"
+  },
+  "promise": "How the 3D how-it-works videos everyone's asking about are made, and how to enter the niche with Claude: the exact prompt, the style in ChannelRecipe, the steady-views check, and the free training.",
+  "asOf": "17 December 2026",
+  "meta": {
+    "title": "How 3D how-it-works videos are made, and how to enter the niche | HeadStart Channels",
+    "description": "Exploded Works takes everyday things apart in 3D. Here's how these videos are built, the exact Claude prompt for your first 20 ideas, the style in ChannelRecipe, and the check that matters.",
+    "ogImage": "/guide/3d-how-it-works/og.jpg"
+  },
+  "hero": {
+    "kicker": "Every step from the video",
+    "title": "How these 3D how-it-works videos *are made*",
+    "sub": "Everyone's asking about them. Here's how I'd enter the niche: one Claude chat, the style, and one check before you commit.",
+    "fan": [
+      {
+        "src": "/guide/3d-how-it-works/img/cr-clone-hero.jpg",
+        "alt": "ChannelRecipe's clone page: paste a channel's link and Studio learns the look, the pacing, the captions and the music",
+        "frame": "phone",
+        "caption": "ChannelRecipe's clone page. Tap to open it.",
+        "href": "https://channelrecipe.com/clone-youtube-channel-style"
+      },
+      {
+        "src": "/guide/3d-how-it-works/img/ew-popular.jpg",
+        "alt": "Exploded Works' Videos tab sorted by Popular: How things work, taken apart in 3D; 42.3K subscribers, 24 videos; How the Internet Actually Works (3D Animation) 842K views, How WiFi Actually Works 839K, How a Plane Works 781K",
+        "frame": "phone",
+        "caption": "Exploded Works, Popular, 17 Dec. Tap to open it.",
+        "href": "https://www.youtube.com/@explodedworks/videos"
+      },
+      {
+        "src": "/guide/3d-how-it-works/img/yt-originality.jpg",
+        "alt": "YouTube's monetization rules: be your original creation; not mass-produced, generic or repetitive",
+        "frame": "phone",
+        "caption": "YouTube's originality rule. Tap to open it.",
+        "href": "https://support.google.com/youtube/answer/1311392"
+      }
+    ],
+    "facts": [
+      "The exact Claude prompt",
+      "The style in ChannelRecipe",
+      "Steady views, not one lucky hit"
+    ]
+  },
+  "sections": [
+    {
+      "id": "niche",
+      "title": "The niche: *how everyday things work*",
+      "nav": "The niche",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/3d-how-it-works/img/ew-popular.jpg",
+            "alt": "Exploded Works' Videos tab sorted by Popular: How things work, taken apart in 3D; 42.3K subscribers, 24 videos; How the Internet Actually Works (3D Animation) 842K views, How WiFi Actually Works 839K, How a Plane Works 781K",
+            "frame": "phone",
+            "caption": "Exploded Works, Popular, 17 Dec. Tap to open it.",
+            "href": "https://www.youtube.com/@explodedworks/videos"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "**Exploded Works**: how things work, taken apart in 3D."
+            },
+            {
+              "type": "p",
+              "text": "42.3K subscribers and 24 videos. On its Popular tab: How the Internet Actually Works (842K), How WiFi Actually Works (839K), How a Plane Works (781K)."
+            },
+            {
+              "type": "p",
+              "text": "On 16 December our niche finder had its typical new video at **369K, up from 38K**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "made",
+      "title": "How the videos *are made*",
+      "nav": "How they are made",
+      "lead": "Watch one and the recipe is simple to see:",
+      "blocks": [
+        {
+          "type": "cards",
+          "items": [
+            {
+              "icon": "box",
+              "title": "Clean 3D, cut open",
+              "text": "Simple 3D models, a house cut in half, a plane with its parts labelled. Nothing is filmed."
+            },
+            {
+              "icon": "route",
+              "title": "One thing, start to end",
+              "text": "The internet video follows one message from a phone in New York to a computer in London and back."
+            },
+            {
+              "icon": "list-ordered",
+              "title": "Built in chapters",
+              "text": "10 to 30 minutes, in chapters: introduction, how data travels, the cables under the sea, how they're laid."
+            },
+            {
+              "icon": "mic",
+              "title": "One calm narrator",
+              "text": "One voice explains every step, with numbers and labels on screen as it goes."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/3d-how-it-works/img/ew-chapters.jpg",
+            "alt": "The chapters of How the Internet Actually Works: Introduction 0:00, How data travels 0:46, Underwater infrastructure 3:24, Laying the cables 4:15",
+            "frame": "plain",
+            "caption": "Its top video, built in chapters. Tap to open it.",
+            "href": "https://www.youtube.com/watch?v=rMnwg7vwxKA"
+          }
+        },
+        {
+          "type": "p",
+          "text": "**Why it works:** 3D keeps most people out, and every everyday thing is a topic: the internet, WiFi, a plane, fuel, electricity, your trash."
+        }
+      ]
+    },
+    {
+      "id": "claude",
+      "title": "Step 1: *one Claude chat*",
+      "nav": "Step 1: Claude",
+      "blocks": [
+        {
+          "type": "p",
+          "size": "lead",
+          "text": "Open Claude and type:"
+        },
+        {
+          "type": "copy",
+          "label": "The prompt from the video",
+          "text": "Give me 20 new how-it-works\nideas about everyday things,\nlike Exploded Works' How\nWiFi Actually Works. Skip\nany topic they've already\nmade."
+        },
+        {
+          "type": "p",
+          "text": "Then pick one and get its outline:"
+        },
+        {
+          "type": "copy",
+          "label": "Your first video",
+          "text": "Take idea #1. Follow one\nthing from start to end, in\nchapters. Give me the\nchapters, the hook and the\nfacts I need to check."
+        },
+        {
+          "type": "p",
+          "text": "How-it-works videos live on being right, so check every fact Claude gives you before it goes in a script."
+        }
+      ]
+    },
+    {
+      "id": "style",
+      "title": "Step 2: the style in *ChannelRecipe*",
+      "nav": "Step 2: the style",
+      "blocks": [
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/3d-how-it-works/img/cr-clone-steps.jpg",
+            "alt": "How to clone a channel's style in 5 steps: find a channel, paste its link into Studio or into Claude Code with /channelrecipe:clone-style, look at the preview, keep the style, type your titles",
+            "frame": "phone",
+            "caption": "The 5 steps on ChannelRecipe's clone page. Tap to open it.",
+            "href": "https://channelrecipe.com/clone-youtube-channel-style"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Put Exploded Works in **ChannelRecipe**: in Studio, or in Claude Code with `/channelrecipe:clone-style`, paste the channel's link."
+            },
+            {
+              "type": "p",
+              "text": "Studio watches its videos and learns the look, the pacing, the captions and the music. Keep the style, type your titles, and you're in today."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "check",
+      "title": "Step 3: check for *steady views*",
+      "nav": "Step 3: the check",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Before you commit, make sure it's a niche, not one lucky hit. Open the channel's **Popular** tab: Exploded Works' top five are all between 626K and 842K, and they came out over the last two months."
+        },
+        {
+          "type": "p",
+          "text": "If only one video took off and the rest are flat, keep looking."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "One video beat the rest? Do these two things",
+              "href": "/guide/outliers?source=guide-cutaway",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "Find this week's million-view idea",
+              "href": "/guide/weekly-niche-research?source=guide-cutaway",
+              "icon": "arrow-right"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "sand",
+          "icon": "target",
+          "title": "You don't need to know engineering",
+          "paras": [
+            "I don't know every niche I enter. Claude does the research, you check the facts. Pick one niche, and execute."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/3d-how-it-works/img/yt-originality.jpg",
+            "alt": "YouTube's monetization rules: be your original creation; not mass-produced, generic or repetitive",
+            "frame": "phone",
+            "caption": "YouTube's originality rule. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/1311392"
+          },
+          "blocks": [
+            {
+              "type": "callout",
+              "tone": "sand",
+              "icon": "shield-check",
+              "title": "What this does, and what it doesn't",
+              "paras": [
+                "**Take the style, not their videos.** Your own topics, script and voice. YouTube pays for videos that are your own creation.",
+                "**Exploded Works isn't ours.** It's a public example, checked on 17 December. We don't know what it earns or which tools it uses.",
+                "**Noah's month is one channel's numbers**, not a typical result. Most channels take longer, and plenty never earn.",
+                "**ChannelRecipe is a paid tool.** The prompts on this page work in any Claude chat for free."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Noah, *from the video*",
+    "lead": "He works in IT and kept his 9 to 5. And one more of our clients:",
+    "ids": [
+      "noah",
+      "leandro"
+    ]
+  },
+  "vsl": {
+    "title": "Your first video, this week. *The training shows you the rest.*",
+    "body": [
+      "You asked for the free training, so here it is. It covers what this page can't: picking your niche, the one format to repeat, and how to post every day while you keep your job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The steps (one Claude chat with \"give me 20 new how-it-works ideas about everyday things, like their How WiFi Actually Works\"; 3D keeps most people out and every everyday thing is a topic; Exploded Works in ChannelRecipe; steady views, not one lucky hit; you don't need to know engineering), Exploded Works at 369K a video up from 38K, and Noah: Kevis's script for video 78ef (format-requests/20261217-104233-niche-list-variation-78ef/lines.txt). 369K and 38K: his niche finder's list of 16 Dec (batch 11).",
+    "Exploded Works (@explodedworks): its Videos tab sorted by Popular (42.3K subscribers, 24 videos; 842K, 839K, 781K, 779K, 626K) and How the Internet Actually Works (842,233 views; its description and chapters), read 17 Dec 2026. We're not affiliated with it.",
+    "ChannelRecipe's clone page (channelrecipe.com/clone-youtube-channel-style), read 16 Dec 2026. YouTube channel monetization policies (answer 1311392).",
+    "Proof: big-frontier/personal-brand/proof/pool.json (noah, leandro)."
+  ]
+}
