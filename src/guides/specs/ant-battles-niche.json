@@ -1,0 +1,230 @@
+{
+  "slug": "ant-battles-niche",
+  "keyword": "SIMS",
+  "video": {
+    "job": "909a",
+    "title": "The niche I'd start, step by step with Claude"
+  },
+  "promise": "The niche I'd start (ant battles, like Dr. Ants), and the five steps with Claude: every prompt, the thumbnail, the script, the follow-ups, and the free training.",
+  "asOf": "17 December 2026",
+  "meta": {
+    "title": "The niche I'd start, step by step with Claude | HeadStart Channels",
+    "description": "Ant battles: Dr. Ants does 2M views with 7 videos. The five steps with Claude, every prompt ready to copy: reverse engineer the channel, this week's ideas, the thumbnail, the script and the follow-ups.",
+    "ogImage": "/guide/ant-battles-niche/og.jpg"
+  },
+  "hero": {
+    "kicker": "Every step from the video",
+    "title": "The niche I'd start, *step by step with Claude*",
+    "sub": "Ant battles: 1,000 ants against a maze, a flood, a predator. Here's the niche, and the five steps with Claude, every prompt ready to copy.",
+    "fan": [
+      {
+        "src": "/guide/ant-battles-niche/img/tg-popular.jpg",
+        "alt": "TerraGreen's Videos tab sorted by Popular: 4.81M subscribers, 62 videos; 1,000 Ants vs. Natural Disasters 33M views",
+        "frame": "phone",
+        "caption": "TerraGreen, Popular, 17 Dec. Tap to see its ant videos.",
+        "href": "https://www.youtube.com/@TerraGreen1/videos"
+      },
+      {
+        "src": "/guide/ant-battles-niche/img/da-videos.jpg",
+        "alt": "Dr. Ants' Videos tab: 30.8K subscribers, 7 videos; 100 Antlions VS 1000 Mosquitos WAR 2M views, 456 Ants VS Squid Game 938K, 1000 Ants Vs Deadly Predators 1.5M, 1000 Ants Vs Shooting Fish 1.9M",
+        "frame": "phone",
+        "caption": "Dr. Ants, 17 Dec. Tap to open it.",
+        "href": "https://www.youtube.com/@dr-ants/videos"
+      },
+      {
+        "src": "/guide/ant-battles-niche/img/da-transcript.jpg",
+        "alt": "The transcript of Dr. Ants' top video in YouTube: Chapter 1, Ant lions and sugar traps: These are ant lions...",
+        "frame": "plain",
+        "caption": "The transcript of its top video. Tap to open it.",
+        "href": "https://www.youtube.com/watch?v=1Vzgg5BtMRI"
+      }
+    ],
+    "facts": [
+      "The niche and its numbers",
+      "Every prompt, ready to copy",
+      "The thumbnail and the script"
+    ]
+  },
+  "sections": [
+    {
+      "id": "niche",
+      "title": "The niche: *ant battles*",
+      "nav": "The niche",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/ant-battles-niche/img/da-videos.jpg",
+            "alt": "Dr. Ants' Videos tab: 30.8K subscribers, 7 videos; 100 Antlions VS 1000 Mosquitos WAR 2M views, 456 Ants VS Squid Game 938K, 1000 Ants Vs Deadly Predators 1.5M, 1000 Ants Vs Shooting Fish 1.9M",
+            "frame": "phone",
+            "caption": "Dr. Ants, 17 Dec. Tap to open it.",
+            "href": "https://www.youtube.com/@dr-ants/videos"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "**Dr. Ants**: ants against a challenge, about 15 minutes a video."
+            },
+            {
+              "type": "p",
+              "text": "30.8K subscribers and only **7 videos**. Its videos tab reads 2M, 1.9M, 1.7M and 1.5M views."
+            },
+            {
+              "type": "p",
+              "text": "My niche finder found it on 16 December: its biggest numbers so far."
+            }
+          ]
+        },
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/ant-battles-niche/img/tg-popular.jpg",
+            "alt": "TerraGreen's Videos tab sorted by Popular: 4.81M subscribers, 62 videos; 1,000 Ants vs. Natural Disasters 33M views",
+            "frame": "phone",
+            "caption": "TerraGreen, Popular, 17 Dec. Tap to see its ant videos.",
+            "href": "https://www.youtube.com/@TerraGreen1/videos"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "The format isn't new. **TerraGreen** made it famous: 4.81M subscribers, and 1,000 Ants vs. Natural Disasters alone has 33M views."
+            },
+            {
+              "type": "p",
+              "text": "So the demand is proven, and Dr. Ants shows a 7-video channel can still get in."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "title": "Five steps *with Claude*",
+      "nav": "The five steps",
+      "lead": "One Claude chat, start to finish. Every prompt is ready to copy.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Reverse engineer the channel",
+              "text": "Open its top videos. Under each, tap **...more**, then **Show transcript**, and copy it. Paste the transcripts into one Claude chat, then ask:",
+              "img": {
+                "src": "/guide/ant-battles-niche/img/da-transcript.jpg",
+                "alt": "The transcript of Dr. Ants' top video in YouTube: Chapter 1, Ant lions and sugar traps: These are ant lions...",
+                "frame": "plain",
+                "caption": "The transcript of its top video. Tap to open it.",
+                "href": "https://www.youtube.com/watch?v=1Vzgg5BtMRI"
+              },
+              "copy": {
+                "label": "Reverse engineer it",
+                "text": "These are transcripts of a\nchannel's top videos. Reverse\nengineer it: which ideas go\nmore viral, and why? Look at\nthe hook, the challenge and\nthe ending."
+              }
+            },
+            {
+              "title": "Ask for this week's ideas",
+              "text": "Ask for ideas that would go viral this week, each with a title.",
+              "copy": {
+                "label": "This week's ideas",
+                "text": "Give me 10 video ideas that\nwould go viral this week, each\nwith a title, in the style of\nthe winners above."
+              }
+            },
+            {
+              "title": "Make the thumbnail with AI",
+              "text": "Once you like a title, make its thumbnail with an AI image tool. Without a good thumbnail, nobody clicks. Ask Claude for the picture first:",
+              "copy": {
+                "label": "The thumbnail",
+                "text": "Describe a thumbnail for\n[title]: one clear picture,\nbig and simple, readable on a\nphone, at most 3 words on it."
+              }
+            },
+            {
+              "title": "Ask for the script",
+              "text": "Now the script, shaped like the winning scripts. And boom, it's done.",
+              "copy": {
+                "label": "The script",
+                "text": "Write the script for\n[title]. Shape it like the\nwinning transcripts: same\nhook length, same build, same\nkind of ending."
+              }
+            },
+            {
+              "title": "Double down on what works",
+              "text": "When a video pops off, screenshot its numbers and paste the screenshot back into the same chat.",
+              "copy": {
+                "label": "The follow-ups",
+                "text": "This video did best. Give me\n10 follow-up ideas that\ndouble down on what worked."
+              }
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "One video beat the rest? Do these two things",
+              "href": "/guide/outliers?source=guide-sims",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "Find this week's million-view idea",
+              "href": "/guide/weekly-niche-research?source=guide-sims",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/ant-battles-niche/img/yt-originality.jpg",
+            "alt": "YouTube's monetization rules: be your original creation; not mass-produced, generic or repetitive",
+            "frame": "phone",
+            "caption": "YouTube's originality rule. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/1311392"
+          },
+          "blocks": [
+            {
+              "type": "callout",
+              "tone": "sand",
+              "icon": "shield-check",
+              "title": "What this does, and what it doesn't",
+              "paras": [
+                "**Make your own videos.** Take the format, never someone else's footage, voice or script. YouTube pays for videos that are your own creation.",
+                "**Dr. Ants and TerraGreen aren't ours.** Dr. Ants puts TerraGreen's name in its titles; they're separate channels. We don't know how Dr. Ants makes its videos or what it earns.",
+                "**Seven videos is a small sample.** Check a niche's numbers yourself before you commit.",
+                "**The results below are examples, not typical.** Most channels take longer, and plenty never earn."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Real results, *from our clients*",
+    "lead": "Two of the channels we've built with people who kept their jobs:",
+    "ids": [
+      "noah",
+      "leandro"
+    ]
+  },
+  "vsl": {
+    "title": "Your first video, this week. *The training shows you the rest.*",
+    "body": [
+      "You asked for the free training, so here it is. It covers what this page can't: picking your niche, the one format to repeat, and how to post every day while you keep your job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The niche and the five steps (transcripts into Claude, reverse engineer which ideas go more viral and why, ideas for this week with titles, an AI thumbnail, the script shaped like the winners, paste your winner back for follow-ups; the channel has only 7 videos): Kevis's script for video 909a (format-requests/20261217-103030-clone-5139909a/lines.txt). His niche finder's list of 16 Dec (batch 11): Dr. Ants, 30K subscribers, 7 videos, biggest numbers found so far.",
+    "Dr. Ants (@dr-ants): its Videos tab (30.8K subscribers, 7 videos; 2M, 1.9M, 1.7M, 1.5M, 938K) and the transcript of 100 Antlions VS 1000 Mosquitos WAR (2,040,640 views), read 17 Dec 2026. TerraGreen (@TerraGreen1): its Videos tab sorted by Popular (4.81M subscribers; 1,000 Ants vs. Natural Disasters 33M, 1,000 Ants vs. Obstacles 26M), read 17 Dec 2026. We're not affiliated with either.",
+    "YouTube channel monetization policies (answer 1311392).",
+    "Proof: big-frontier/personal-brand/proof/pool.json (noah, leandro)."
+  ]
+}
