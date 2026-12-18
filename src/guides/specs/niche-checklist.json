@@ -1,0 +1,630 @@
+{
+  "slug": "niche-checklist",
+  "keyword": "CHECKLIST",
+  "video": {
+    "job": "course-variants-1218 (V3 live find, V9 banger to flop)",
+    "title": "We found a winning niche live"
+  },
+  "promise": "The checklist I run before I enter any niche, every check with its test (consistent views, the banger-to-flop ratio, failing competitors = red flag, entry barrier, emergence, why it works, monetizable), and the live find, Millennial History, run through all of it.",
+  "asOf": "18 December 2026",
+  "meta": {
+    "title": "The checklist I run before I enter any niche | HeadStart Channels",
+    "description": "My niche checklist from the course, word for word: consistent views, the banger-to-flop ratio (6:0 vs 2:3), failing competitors as a red flag, entry barrier, emergence, why it works, monetizable. Then every check run on the niche I found live, with its real numbers.",
+    "ogImage": "/guide/niche-checklist/og.jpg"
+  },
+  "hero": {
+    "kicker": "The checklist from the video",
+    "title": "The checklist I run *before I enter any niche*",
+    "sub": "Straight from my own doc in the course, with a one-line test for each check. Then every check run on the niche I found live, Millennial History, with what I saw on screen and what the channel looks like on 18 December.",
+    "img": {
+      "src": "/guide/niche-checklist/img/checklist-doc.jpg",
+      "alt": "My checklist doc in the course: videos are getting consistent views on average (not random outliers); recent videos are consistent views on average, 7:1 banger to flop ratio; has competitors; can find at least +2 competitors doing well; can't find any failing competitors doing similar quality (and recipe) (CRUCIAL); somewhat of an entry barrier? [not required]; is this niche in its emergence stage?; the recipe/format is clear and we know why it's working & its audience; monetizable? (obviously, lol)",
+      "frame": "browser",
+      "caption": "My checklist, on screen in the course at 31:02. Tap to watch.",
+      "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=1862s"
+    },
+    "facts": [
+      "9 checks + 1 bonus, tick them off",
+      "6:0 vs 2:3, explained",
+      "The live find, checked 18 Dec"
+    ]
+  },
+  "sections": [
+    {
+      "id": "checklist",
+      "title": "My niche checklist, *tick it as you go*",
+      "nav": "The checklist",
+      "lead": "Open the channel you're checking in another tab and go down the list. In the course I say it straight: as a beginner, you need to bring up that checklist and look at it while you research.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "niche-checks",
+          "title": "Before I enter a niche",
+          "note": "Your ticks are saved in this browser only. Checking a second niche? Untick and start again.",
+          "items": [
+            {
+              "title": "Videos get consistent views on average",
+              "text": "Not random outliers. One 3M-view video in a row of 10K ones tells you nothing: it could be a news story or a lucky search."
+            },
+            {
+              "title": "The recent ones too, at about 7:1 banger to flop",
+              "text": "This week's and this month's uploads, not videos from three months ago. Of the newest videos, about seven should pop for every one that flops."
+            },
+            {
+              "title": "It has competitors",
+              "text": "If the format is two weeks old or more, search for it. You are not the first person who saw that niche."
+            },
+            {
+              "title": "At least 2 competitors doing well",
+              "text": "Other channels making the same kind of video and getting views too: an even stronger green flag."
+            },
+            {
+              "title": "No failing competitors of similar quality (crucial)",
+              "text": "If others made the same videos, just as well, and they're not performing, that's the views you'll get. Red flag: forget that niche. Cheap copies don't count."
+            },
+            {
+              "title": "Somewhat of an entry barrier (not required)",
+              "text": "Something lazy copies can't do in one click, like buying body-cam footage. It keeps a niche working for years."
+            },
+            {
+              "title": "It's in its emergence stage",
+              "text": "The format started working recently and it's still working this week. Not mass adoption, not saturated (the four phases are below)."
+            },
+            {
+              "title": "The recipe is clear: you know why it works, and who watches",
+              "text": "Watch the videos, read the comments. If you can't say why they're watching, just forget about it."
+            },
+            {
+              "title": "Monetizable",
+              "text": "Long videos: an extension like vidIQ or NexLev can show if a channel is monetized. Shorts: no tool can tell you."
+            },
+            {
+              "title": "Bonus, the fastest way to monetize: 10:1 and under 30 videos",
+              "text": "A small channel where almost nothing flops means so much demand and not enough supply."
+            }
+          ]
+        },
+        {
+          "type": "copy",
+          "label": "The checklist as text, to keep next to your research",
+          "text": "MY NICHE CHECKLIST\n[ ] Videos get consistent views on average (not random outliers)\n[ ] Recent videos too: about 7:1 banger to flop\n[ ] Has competitors\n[ ] At least 2 competitors doing well\n[ ] Can't find ANY failing competitors doing similar quality (and recipe)  <- CRUCIAL\n[ ] Somewhat of an entry barrier? (not required)\n[ ] The niche is in its emergence stage\n[ ] The recipe/format is clear: I know why it's working and who watches\n[ ] Monetizable\nFastest way to monetize: banger to flop 10:1 (ideal), fewer than 30 videos posted (ideal)"
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "The checklist in my course (22:49)",
+              "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=1369s",
+              "icon": "play"
+            },
+            {
+              "label": "Why you keep it open while you research (48:28)",
+              "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=2908s",
+              "icon": "play"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phases",
+      "title": "First: *where is the niche?*",
+      "nav": "The four phases",
+      "tone": "sand",
+      "lead": "Every format goes through four phases. Most of the checklist is really asking one question: is this one in phase two?",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/niche-checklist/img/phases-ratio.jpg",
+            "alt": "The bottom of my doc: 1. Pioneers, 2. Emergence (early first movers), where we wanna be, 3. Mass adoption, 4. Saturated. Then: Banger to flop ratio + small channel, fastest way to monetize: banger to flop ratio 10:1 (ideal), videos posted less than 30 (ideal). Banger to flop ratio explains the phenomenon of a winning format: if it's high, the competitor has found a winning format with so much demand and not enough supply, and usually it's the fastest way to monetize.",
+            "frame": "browser",
+            "caption": "The bottom of the same doc, in the course at 33:15. Tap to watch.",
+            "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=1995s"
+          }
+        },
+        {
+          "type": "cards",
+          "numbered": true,
+          "items": [
+            {
+              "title": "Pioneers",
+              "text": "They test a bunch of stuff: lots of trial and error, and most of it won't work. When one strikes gold, they'll always have the advantage. If you have the stomach for it, try it, but it's not what I recommend for most beginners."
+            },
+            {
+              "title": "Emergence: *where you want to be*",
+              "text": "You're the second mover. You spot the moment a pioneer has struck gold, a consistent, repeatable format, while it's clearly still working this week. You get the views and the channel authority of an early mover."
+            },
+            {
+              "title": "Mass adoption",
+              "text": "The views slowly dwindle even though they're making the same videos, and competitor research shows a lot more channels doing it. It's about to be saturated: the audience has seen so many of those videos."
+            },
+            {
+              "title": "Saturated",
+              "text": "The easiest tell: YouTube automation tutorials covering the niche, especially the \"use this one Claude skill to make these videos\" kind. Once it's reached that phase, it's over. Forget about that niche."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**What striking gold looks like:** they were not getting views, not getting views, then boom, a video gets views, then another, then another, and the person who watched the first would watch the next. That's a part of the market where a lot of people want this content and not enough people are making it."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Pioneers vs second movers (16:47)",
+              "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=1007s",
+              "icon": "play"
+            },
+            {
+              "label": "How you know it's saturated (22:05)",
+              "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=1325s",
+              "icon": "play"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ratio",
+      "title": "Banger to flop: *6:0 vs 2:3*",
+      "nav": "Banger to flop",
+      "lead": "The check that tells you if a format is real or just a good week. Open the channel's Videos tab, take its newest uploads, and count the ones that popped against the ones that flopped.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/niche-checklist/img/ratio-good.jpg",
+            "alt": "A channel of 3D plane breakdowns, all six newest videos performing: Why the F-82 Looked Like Two Fighters Joined Together 125K views (7 days ago), Why Did the Spirit of St. Louis Have No Front Window? 877K (2 weeks), Why America Never Built a Bigger Military Helicopter 182K (3 weeks), Why This 70-Year-Old Spy Plane Is Still Irreplaceable 178K (4 weeks), Why the Boeing 377 Failed 274K (1 month), The First Plane to Break the Sound Barrier 218K (1 month). Caption: Good banger to flop ratio. Pretty much 6:0",
+            "frame": "browser",
+            "caption": "**6:0.** Six videos, six that performed: 125K to 877K. In the course at 34:34. Tap to watch.",
+            "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=2074s"
+          }
+        },
+        {
+          "type": "p",
+          "text": "In my words: \"The banger to flop ratio is literally six to zero. They're all performing, and there's a reason.\" Detailed 3D breakdowns of planes people care about. There's such a pool of viewers waiting to be served this content that **even a weaker idea still performs**: the format carries it. This is what an emergence phase looks like."
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/niche-checklist/img/ratio-bad.jpg",
+            "alt": "A workout channel's five newest videos: How To Get Insane Grip Strength 10K views (2 days ago), How I Forced My Shoulders To Grow 265K (8 days), How To Force Your Skinny Arms To Grow 1.7M (12 days), How To Force Your Forearms To Grow 64K (2 weeks), How To Build An Insane V-Taper Body 10K (3 weeks). Caption: Bad banger to flop ratio. 2:3",
+            "frame": "browser",
+            "caption": "**2:3.** Two hits (1.7M, 265K), three flops (64K, 10K, 10K). In the course at 33:30. Tap to watch.",
+            "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=2010s"
+          }
+        },
+        {
+          "type": "p",
+          "text": "The 1.7M video makes you want to jump in right now. Don't: there's no consistency, he's just having a really good week. And when I did the competitor research on it, other channels were already doing the exact same thing, so it was already in mass adoption."
+        },
+        {
+          "type": "table",
+          "head": [
+            "What you count",
+            "What it means"
+          ],
+          "rows": [
+            [
+              "**6:0**, every new video performs",
+              "A winning format with an audience waiting for it. The views are consistent, so the baseline is high."
+            ],
+            [
+              "**7:1**, the line on my checklist",
+              "Recent videos are consistent on average. One flop in eight is normal."
+            ],
+            [
+              "**10:1 on under 30 videos**",
+              "The ideal: a small channel where almost nothing flops. Usually the fastest way to monetize."
+            ],
+            [
+              "**2:3**, bangers next to flops",
+              "No consistency, so probably not an emergence-phase niche."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "size": "small",
+          "text": "A banger is big next to the channel's other videos. In these two examples the bangers were 125K and up and the flops 10K to 64K."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Banger to flop in my course (33:08)",
+              "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=1988s",
+              "icon": "play"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "checks",
+      "title": "The other checks, *the way I explain them*",
+      "nav": "Each check explained",
+      "tone": "sand",
+      "lead": "Each one with the exact moment in the course where I explain it.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "icon": "flag",
+              "title": "Failing competitors = *red flag*",
+              "chips": [
+                "Crucial"
+              ],
+              "rows": [
+                {
+                  "label": "The test",
+                  "text": "Find channels making the same videos as the one you're copying, at the same quality. Are they getting views?"
+                },
+                {
+                  "label": "Why",
+                  "text": "If there's that much demand and not enough supply, competitors wouldn't be failing. If they're all failing, that's what your channel would look like. There's no magic: just look at the data.",
+                  "accent": true
+                },
+                {
+                  "label": "Can't find any?",
+                  "text": "If the format is two weeks old and you can't find a single competitor, that's a red flag too: they tried what you're about to do and flopped so hard you can't even find them. If it was only discovered a few days ago, there may simply be none yet."
+                },
+                {
+                  "label": "Doesn't count",
+                  "text": "Competitors doing bad-quality videos. You don't care about those."
+                }
+              ],
+              "links": [
+                {
+                  "label": "Failing competitors (22:58)",
+                  "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=1378s",
+                  "icon": "play"
+                },
+                {
+                  "label": "The red flag (26:26)",
+                  "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=1586s",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "icon": "shield",
+              "title": "An entry barrier",
+              "chips": [
+                "Not required"
+              ],
+              "rows": [
+                {
+                  "label": "The test",
+                  "text": "Does making these videos take something most people won't do, like interviewing someone for every video?"
+                },
+                {
+                  "label": "The example",
+                  "text": "The body-cam niche. It's been working for years: there are always new cases, and you have to keep buying and requesting footage from police departments, with emails in place. That barrier keeps the slop channels out.",
+                  "accent": true
+                },
+                {
+                  "label": "No barrier?",
+                  "text": "You can still earn from the channel for a long time if you play your cards right, but think in terms of more channels: reinvest what one earns into the next."
+                }
+              ],
+              "links": [
+                {
+                  "label": "Entry barrier and body cam (28:00)",
+                  "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=1680s",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "icon": "lightbulb",
+              "title": "You know *why it's working*",
+              "rows": [
+                {
+                  "label": "The test",
+                  "text": "Watch their videos and say, in one sentence, who's watching and why."
+                },
+                {
+                  "label": "Why",
+                  "text": "Even if you're prompting Claude, you still have to lead Claude. If you don't understand why it works, Claude will give you bad content. Become your audience.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "Why it's working (31:01)",
+                  "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=1861s",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "icon": "badge-dollar-sign",
+              "title": "Monetizable",
+              "rows": [
+                {
+                  "label": "Long videos",
+                  "text": "With an extension like vidIQ or NexLev you can usually see if a channel is monetized."
+                },
+                {
+                  "label": "Shorts",
+                  "text": "You can't tell. Some tools pretend they can, but it's random. And from **1 February 2027**, Shorts only share ad revenue on channels with **10 million Shorts views in the last 90 days**.",
+                  "accent": true
+                },
+                {
+                  "label": "Watch out",
+                  "text": "Templated videos that all look the same are the kind of channel YouTube often doesn't monetize. In the course I skip one like that partly for this reason."
+                }
+              ],
+              "links": [
+                {
+                  "label": "Monetizable (31:54)",
+                  "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=1914s",
+                  "icon": "play"
+                },
+                {
+                  "label": "The templated channel I skipped (51:03)",
+                  "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=3063s",
+                  "icon": "play"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live-find",
+      "title": "The live find: *Millennial History*",
+      "nav": "The live find",
+      "lead": "A few minutes into scrolling, I stopped on this channel: \"Hold on. Hold on. We're onto something. We might be cooking.\" Here's what I saw, and every check run on it.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/niche-checklist/img/mh-beats.jpg",
+            "alt": "Millennial History's older uploads in the course: rap beats from 4 years ago, Off-Kilter 852 views, Barz 925, Assassin 817, Graveyard 764, 1957 644, Madness 2K",
+            "frame": "browser",
+            "caption": "**Before:** rap beats from 4 years ago, at 644 to 2K views. \"This guy has been uploading bad content.\" Tap to watch.",
+            "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=3270s"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/niche-checklist/img/mh-turn.jpg",
+            "alt": "Millennial History's Videos tab in the course: Why Every Kid Had This Exact Same Rug 354K (7 days ago), Why Every School Served the Same Pizza 575K (10 days), Did Macaulay Culkin Buy the Home Alone House? 1.1M (13 days), What Happened to Grocery Store Coupon Machines? 133K (2 weeks); before them, One-Hit Wonders From the 90s That Still Make Millions 2K (4 weeks) and TLC Turned Down Britney's First Hit 2.1K (1 month)",
+            "frame": "browser",
+            "caption": "**The turn:** \"Two weeks ago. Two freaking weeks ago.\" Then 133K, 1.1M, 575K, 354K. Tap to open the channel.",
+            "href": "https://www.youtube.com/@millennialhistoryofficial/videos"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/niche-checklist/img/mh-comments.jpg",
+            "alt": "Comments under Why Every Doctors Office Had This Thing, 150 comments: Lmao I still play with them at doctors offices. I'm 37. (74 likes)",
+            "frame": "browser",
+            "caption": "The comments are viewers telling their own stories: \"I'm 37.\" Tap to open the video.",
+            "href": "https://www.youtube.com/watch?v=t32AFJ7A_88"
+          }
+        },
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/course-prompts/img/mh-videos.jpg",
+            "alt": "Millennial History's Videos tab on 18 Dec 2026: 63.3K subscribers, 275 videos; newest, Why Soda Caps Stopped Giving Free Drinks, 130K views, 1 day ago",
+            "frame": "phone",
+            "caption": "Millennial History, 18 Dec. Tap to open it.",
+            "href": "https://www.youtube.com/@millennialhistoryofficial/videos"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "On 18 Dec it's still going: **8 nostalgia videos, 8 past 100K.**"
+            },
+            {
+              "type": "p",
+              "text": "From the coupon machines two weeks ago to Why Soda Caps Stopped Giving Free Drinks yesterday: 139K, 1.2M, 636K, 376K, 189K, 105K, 519K and 131K. About **3.3M views** between them, on a channel that joined YouTube in 2017."
+            },
+            {
+              "type": "p",
+              "text": "The doctor's office video was 13 hours old with 40K views when I opened it in the course. On 18 Dec it has **519K**."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "The check",
+            "Millennial History"
+          ],
+          "rows": [
+            [
+              "Consistent views",
+              "**Yes.** Every nostalgia video is between 105K and 1.2M."
+            ],
+            [
+              "Recent, banger to flop",
+              "**8:0**, all from the last two weeks. The two videos just before them got 2.7K and 4.5K."
+            ],
+            [
+              "Emergence stage",
+              "**Yes.** The format is about two weeks old. \"It would have been a bad niche if they'd been posting this kind of video for a long time\": then they'd already have the trust for it."
+            ],
+            [
+              "Why it works, who watches",
+              "**Yes.** Nostalgia essays for people who grew up in the '90s: \"it's literally making videos for those people\", and they answer in the comments."
+            ],
+            [
+              "Under 30 videos",
+              "**275 in total, but only 10 since it stopped posting beats**, 8 of them this format."
+            ],
+            [
+              "Monetizable",
+              "**Likely.** Long videos (6 to 12 minutes) about American childhoods. I didn't check its monetization on screen: run vidIQ or NexLev on it."
+            ],
+            [
+              "Entry barrier",
+              "**Low.** No footage to buy, no interviews. Not required, but expect others to try it."
+            ],
+            [
+              "Competitors",
+              "**Not checked on camera.** We ran it on 18 Dec, right below."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "My call in the course: \"This is a winning format that we just found in a few minutes of niche research. I would say it's shortlisted, and I would absolutely do this.\" **Shortlisted, not entered.** I don't jump on the first one I find."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Watch the live find (54:19)",
+              "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=3259s",
+              "icon": "play"
+            },
+            {
+              "label": "Every prompt I ran on it",
+              "href": "/guide/course-prompts?source=guide-checklist",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "competitors",
+      "title": "The check I didn't run on camera: *competitors*",
+      "nav": "Competitors, checked 18 Dec",
+      "tone": "sand",
+      "lead": "By 18 Dec the format was over two weeks old, and my own rule says that's when you must look for competitors. So we did, the same way you can.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Search the format's own words on YouTube.",
+              "text": "We searched **why every 90s kid had**, then tapped **Filters** and set Upload date to **This month**."
+            },
+            {
+              "title": "Open every channel making the same kind of video.",
+              "text": "Read its Videos tab: subscribers, video count, and the views on its newest uploads."
+            },
+            {
+              "title": "Judge the quality before the numbers.",
+              "text": "Watch one video from each. Same quality and same recipe as the channel you're copying? Then its numbers count."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "Channel found, 18 Dec",
+            "What we found"
+          ],
+          "rows": [
+            [
+              "A related channel, started 22 Oct 2026",
+              "3.14K subscribers, 33 videos. \"The Real Reason Americans Stopped…\" essays: a related recipe, not the same. Its last 12: **126K and 63K**, the other ten 1K to 18K."
+            ],
+            [
+              "A copy, started 7 Dec 2026",
+              "5 videos, **67 views in total** (1 to 29 each), on titles like \"Why Every 90s Kid Had Glow-in-the-Dark Stars\"."
+            ],
+            [
+              "A copy with 4 subscribers",
+              "13 videos. \"Things Every 90s American Kid Had That Disappeared Forever\": **0 to 6 views** on each of its last five."
+            ],
+            [
+              "A copy with 25 subscribers",
+              "107 videos. \"Only 90s Kids Had These\": **1 to 144 views** on its last 12."
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "So is it a red flag?",
+          "icon": "flag",
+          "tone": "green",
+          "paras": [
+            "**Maybe, and that's exactly what the check is for.** New channels on the same kind of title are sitting at a handful of views. If they're the same quality and the same recipe, that's the views you'd get, and you forget the niche. If they're cheap copies, they don't count.",
+            "**Watch one video from each before you decide.** The numbers only tell you where to look. That's why the course says shortlist, then decide later with a clear head."
+          ]
+        },
+        {
+          "type": "p",
+          "size": "small",
+          "text": "These are examples of what the check turns up, not a judgement of anyone's videos, so we don't name the small channels. Run the search yourself and you'll find them. We're not affiliated with any of them, or with Millennial History."
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "nav": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "What a checklist can't promise",
+          "icon": "info",
+          "tone": "sand",
+          "paras": [
+            "**Passing every check raises your odds. It guarantees nothing.** The market is the real test: whatever you think is the best idea, you make it and the market tells you.",
+            "**Shortlist, don't jump.** Save every niche that passes, then come back to the list a few hours later with a clear head and pick one. One niche at a time, especially as a beginner.",
+            "**Millennial History is an example, not a pick.** It was the live find in my course. By the time you read this, more channels will have tried it, so run the checks again on the day you decide."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "How I shortlist (1:00:09)",
+              "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=3609s",
+              "icon": "play"
+            },
+            {
+              "label": "Watch the full course",
+              "href": "https://www.youtube.com/watch?v=S1XsTgwZzos",
+              "icon": "play"
+            },
+            {
+              "label": "7 niches to check first",
+              "href": "/guide/7-niches?source=guide-checklist",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Where a niche that works *can take you*",
+    "lead": "Two of my students, with their real YouTube screens.",
+    "ids": [
+      "pamela",
+      "leandro"
+    ]
+  },
+  "vsl": {
+    "title": "The checklist says *yes or no*. The training shows you where to look.",
+    "body": [
+      "This page is how I judge a niche. The free training covers the rest: finding niches that are working right now, and the one format to repeat until it pays."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The checklist, the four phases, banger to flop (6:0, 2:3, 7:1, 10:1, under 30 videos), failing competitors, the body-cam entry barrier, why it's working, monetizable, and the live find with every quote: my full course, The NEW Way to Do YouTube Automation With GPT-6.3 Astra (Full Course), youtube.com/watch?v=S1XsTgwZzos, uploaded 14 Dec 2026 (1:49:50). The screens are frames of that recording at 31:02, 33:15, 33:20, 33:30, 54:35, 54:50 and 55:40; the quotes are tidied from what I said, same meaning.",
+    "The 6:0 and 2:3 channels are screenshots inside my own doc, as shown in the course; the numbers are read off them. Their channel names aren't on screen, so they aren't named here.",
+    "Millennial History (@millennialhistoryofficial), read 18 Dec 2026: 63.3K subscribers, 275 videos, joined 7 Dec 2017; newest videos 131K (1 day), 519K (5 days), 105K (6 days), 189K (9 days), 376K (12 days), 636K, 1.2M and 139K (2 weeks), then 2.7K and 4.5K (1 month), then beats from 1 to 3 years ago. In the course (recorded a few days earlier) the same videos showed 40K (13 hours), 136K, 354K, 575K, 1.1M, 133K, 2K and 2.1K, and Why Every Doctors Office Had This Thing showed 150 comments. We're not affiliated with the channel.",
+    "Competitor check, 18 Dec 2026: YouTube search \"why every 90s kid had\", Upload date This month; then each channel's Videos and About pages. Four channels, left unnamed on purpose: 3.14K subscribers / 33 videos (joined 22 Oct 2026); 5 videos / 67 views (joined 7 Dec 2026); 4 subscribers / 13 videos; 25 subscribers / 107 videos.",
+    "Shorts ad revenue from 10 million Shorts views in 90 days, from 1 Feb 2027: YouTube's blog post of 10 Aug 2026 (blog.youtube), as on /guide/from-zero-plan.",
+    "Proof: big-frontier/personal-brand/proof/pool.json (pamela: her YouTube Studio on a call; leandro: his channel insights, blurred)."
+  ]
+}

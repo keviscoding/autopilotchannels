@@ -1,0 +1,397 @@
+{
+  "slug": "idea-check",
+  "keyword": "IDEAS",
+  "video": {
+    "job": "course-variants-1218/v4-idea-check",
+    "title": "AI gives everyone the same video idea"
+  },
+  "promise": "How I check every video idea an AI gives me before I make it: search it, drop it if the exact title is out, and read a big Short on the same thing as demand.",
+  "asOf": "18 December 2026",
+  "meta": {
+    "title": "Check your AI video idea before you make it | HeadStart Channels",
+    "description": "The 60-second check from my full course: search the exact title, drop it if it's out, and read a 904K-view Short on the same topic as demand. With the real idea I checked, the screens, and a box that builds your searches.",
+    "ogImage": "/guide/idea-check/og.jpg"
+  },
+  "hero": {
+    "kicker": "The idea check from the video",
+    "title": "AI gives everyone *the same video idea*",
+    "sub": "So before you make one, search it. Here's the exact check I ran in my full course, on a real idea, with what the search showed and what I decided. Type your own idea below and the searches build themselves.",
+    "img": {
+      "src": "/guide/idea-check/img/search.jpg",
+      "alt": "YouTube search for Why Every '90s Kid Drank From This Exact Cup in the course: no video with that title (vidIQ: In Title 0/3), and second in the results a Short, 8 Forgotten drinks that 90s kids still remember, 904K views, 2 months old, 527 VPH, from History Decoded Hub (50.5K subscribers)",
+      "frame": "browser",
+      "caption": "My search in the course, at 1:16:11. Tap to open the 904K Short.",
+      "href": "https://www.youtube.com/shorts/tijxpZOdFCk"
+    },
+    "facts": [
+      "Search first, make second",
+      "A real idea, checked live",
+      "Builds your searches as you type"
+    ]
+  },
+  "sections": [
+    {
+      "id": "why",
+      "title": "Your AI idea *isn't only yours*",
+      "nav": "Why search",
+      "lead": "\"So many people are using LLMs, and you think it gave you some crazy unique idea. It's actually giving that to a lot of people.\"",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/idea-check/img/idea.jpg",
+            "alt": "Google AI Studio, Gemini 4 Neon: 5. 12 High-Conviction Video Ideas to Launch & Pop Off. Idea 1, highlighted: Why Every '90s Kid Drank From This Exact Cup (or Why This Exact Paper Cup Was Everywhere), with its thumbnail and adult twist; idea 2: Why Every School Gym Had This Exact Parachute",
+            "frame": "browser",
+            "caption": "The idea I picked, in Google AI Studio. Course, 1:15:02.",
+            "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=4502s"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "In the course, Gemini gave me 12 video ideas for a nostalgia niche. I liked the first one: **Why Every '90s Kid Drank From This Exact Cup.**"
+            },
+            {
+              "type": "p",
+              "text": "It's good at titles because it has so much YouTube data. That's also the problem: everyone asking it about the same niche gets ideas from the same data. So the idea doesn't go into a script until I've searched it."
+            },
+            {
+              "type": "p",
+              "text": "Do this with **every** idea that comes from ChatGPT, Gemini, Claude or any other AI."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "label": "Watch it in the course (1:15:02)",
+                  "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=4502s",
+                  "icon": "play"
+                },
+                {
+                  "label": "The prompt that gave me these ideas",
+                  "href": "/guide/course-prompts?source=guide-ideas",
+                  "icon": "arrow-right"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "check",
+      "title": "Check your idea *in 60 seconds*",
+      "nav": "Check yours",
+      "tone": "sand",
+      "lead": "Type the title your AI gave you. Copy each search into YouTube, then tick through the rules below with what you see.",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "Your idea check",
+          "note": "Paste each one into YouTube's normal search bar, like I did in the course: Shorts and long videos show up in the same results.",
+          "fields": [
+            {
+              "key": "idea",
+              "label": "The title your AI gave you",
+              "placeholder": "Why Every '90s Kid Drank From This Exact Cup"
+            },
+            {
+              "key": "topic",
+              "label": "Its topic in 3-5 words",
+              "placeholder": "90s kids drinks"
+            }
+          ],
+          "items": [
+            {
+              "title": "Search the exact title",
+              "where": "YouTube search bar · paste it as it is · look for **the same title** in the results",
+              "text": "{idea}",
+              "at": "1:15:15",
+              "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=4515s"
+            },
+            {
+              "title": "Search it again in quotes",
+              "where": "Same search bar · the quotes ask YouTube for those exact words, a stricter version of search 1",
+              "text": "\"{idea}\""
+            },
+            {
+              "title": "Search the topic",
+              "where": "Same search bar · scroll past the first screen · look for **a Short or video with big views** on the same thing",
+              "text": "{topic}",
+              "at": "1:16:11",
+              "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=4571s"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "id": "ideacheck",
+          "title": "What the search tells you",
+          "note": "Your ticks are saved in this browser only.",
+          "items": [
+            {
+              "title": "I searched the idea before writing a word of the script.",
+              "text": "Every idea from an AI, every time."
+            },
+            {
+              "title": "The exact title isn't out yet.",
+              "text": "If it is, drop the idea. \"If it's been done, don't do it. You want to fill gaps, you don't want to just copy other people.\""
+            },
+            {
+              "title": "Close titles are fine.",
+              "text": "For my cup idea, the closest was Before Paper Cups, Everyone Drank From the Same Cup. Same objects, different video. Only the exact idea is a no."
+            },
+            {
+              "title": "There's a big video on the same thing.",
+              "text": "That's demand: YouTube already knows who watches it. Mine was a Short with 904K views."
+            },
+            {
+              "title": "It's still getting views right now.",
+              "text": "That Short was still getting 527 views an hour when I searched (vidIQ's VPH, views per hour). You want demand now, not years ago."
+            },
+            {
+              "title": "My model channel showed up in the results too.",
+              "text": "Then YouTube already links your idea to its audience, so your video can be suggested next to those videos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "example",
+      "title": "One idea, *checked live*",
+      "nav": "My example",
+      "lead": "Here's the cup idea going through the check in the course, screen by screen.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "I searched the exact title.",
+              "text": "**Why Every '90s Kid Drank From This Exact Cup**, pasted straight into YouTube. vidIQ's panel on the right said the words were in the title of **0 of the top 3** results.",
+              "img": {
+                "src": "/guide/idea-check/img/search.jpg",
+                "alt": "The search results for Why Every '90s Kid Drank From This Exact Cup: a Short with 2K views, then 8 Forgotten drinks that 90s kids still remember (904K, 2mo ago, 527 VPH), then Millennial History's Why Every Kid Got This Medicine (137K, 4d ago, 797 VPH); vidIQ's Search Term Statistics: highest views 137.0k, average views 59.7k, In Title 0/3",
+                "frame": "browser",
+                "caption": "Nothing with my title. Course, 1:15:37.",
+                "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=4537s"
+              }
+            },
+            {
+              "title": "No exact copy, so the idea is still open.",
+              "text": "\"We don't see an exact replica, which means it's not been done. If it's been done, the exact title, forget about the idea.\""
+            },
+            {
+              "title": "Then I spotted the demand.",
+              "text": "Second in the results: **8 Forgotten drinks that 90s kids still remember**, a Short with **904K views** in two months, still getting **527 views an hour**. YouTube already has data on who watches this. On 18 December it's at **911,571 views**.",
+              "img": {
+                "src": "/guide/idea-check/img/short.jpg",
+                "alt": "Close-up of the result: 8 Forgotten drinks that 90s kids still remember #historytok #nostalgia, 904K views, 2mo ago, 527 VPH, 70.5x, History Decoded Hub, 50.5K subscribers; above it a Short with 2K views",
+                "frame": "browser",
+                "caption": "904K views and 527 an hour. Tap to open the Short (911,571 views on 18 Dec).",
+                "href": "https://www.youtube.com/shorts/tijxpZOdFCk"
+              }
+            },
+            {
+              "title": "And my model channel was right under it.",
+              "text": "The same search pulled up Millennial History's new video, **Why Every Kid Got This Medicine**: 137K views in 4 days. YouTube linked my idea to the exact audience I want, so when I post, it can suggest my video to the people watching these."
+            },
+            {
+              "title": "Decision: make it.",
+              "text": "\"This is a cracked out idea. You didn't have to do YouTube automation for 10 years to think of an idea like this. You just had to know the right things.\""
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "What the search showed",
+            "What I did"
+          ],
+          "rows": [
+            [
+              "My exact title: **0 of the top 3** results",
+              "Kept the idea: it's a gap"
+            ],
+            [
+              "A Short on the same thing: **904K views**, 527 an hour",
+              "Read it as demand, not competition"
+            ],
+            [
+              "My model channel's new video: **137K in 4 days**",
+              "Expect suggested traffic next to it"
+            ]
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Watch the whole check (1:15:15)",
+              "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=4515s",
+              "icon": "play"
+            },
+            {
+              "label": "Open the 904K Short",
+              "href": "https://www.youtube.com/shorts/tijxpZOdFCk",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "taken",
+      "title": "When the exact title *is* out",
+      "nav": "A taken title",
+      "tone": "sand",
+      "lead": "The same niche, a few minutes earlier in the course: a channel that posted the exact title of a video that was already working.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/idea-check/img/pizza-original.jpg",
+            "alt": "Millennial History's Videos tab in the course: Why Every Kid Had This Exact Same Rug 354K views (7d ago), Why Every School Served the Same Pizza 575K views (10d ago, 232 VPH), Did Macaulay Culkin Buy the Home Alone House 1.1M (13d ago)",
+            "frame": "browser",
+            "caption": "**The original.** Millennial History, Why Every School Served the Same Pizza: 575K views in 10 days. Tap to open it (636,433 on 18 Dec).",
+            "href": "https://www.youtube.com/watch?v=vJJO2eLyt0k"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/idea-check/img/pizza-copy.jpg",
+            "alt": "The Storeroom Files' videos in the course: Why Every School Served the Same Pizza... 2 views, 7d ago; 10 Foods That Were Banned Around the World 0 views; When America's Milk Was Killing Children 6 views; The Forgotten History of the World's Most Precious Commodity 0 views",
+            "frame": "browser",
+            "caption": "**The copy.** The Storeroom Files, the same title three days later: 2 views. Tap to open it (3 views on 18 Dec).",
+            "href": "https://www.youtube.com/watch?v=PyW8oXaaCB4"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Gemini flagged it by itself in the niche breakdown: \"Copycats are already trying to clone him.\" My reaction on camera was less polite: **how stupid do you have to be to make the exact same title?**"
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/idea-check/img/copycat-note.jpg",
+            "alt": "Google AI Studio, section 3, The Non-American Reality Check: Copycats are already trying to clone him. For example, a channel called The Storeroom Files literally uploaded Why Every School Served the Same Pizza... three days after Millennial History with almost the exact same chapter beats, and got essentially zero traction",
+            "frame": "browser",
+            "caption": "Gemini's breakdown pointing at the copy. Course, 1:10:05.",
+            "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=4205s"
+          }
+        },
+        {
+          "type": "p",
+          "size": "small",
+          "text": "To be fair to the copy: I also said that channel looked shadow banned and its packaging was weak, so the title isn't the only reason it got nothing. But a copy starts behind the video it copied, and that's never where you want to start."
+        }
+      ]
+    },
+    {
+      "id": "breakdown",
+      "title": "Before the ideas: *the niche breakdown*",
+      "nav": "Niche breakdown",
+      "lead": "The ideas came out of one Google AI Studio chat that broke the niche down first. Two parts of that breakdown are worth stealing for every idea you check.",
+      "blocks": [
+        {
+          "type": "cards",
+          "numbered": true,
+          "items": [
+            {
+              "title": "Why the niche works",
+              "text": "It isn't plain nostalgia. Gemini called it a glitch-in-the-matrix documentary: a viewer sees an object they grew up with and wonders why everyone had the exact same one, in Ohio and in Texas."
+            },
+            {
+              "title": "What these viewers watch next",
+              "text": "It read YouTube's suggested videos around the channel: Folkwell's Why Your Grandparents Kept Their Living Room Off-Limits (215K views), Weird History Food (267K) and more. That's where my ideas came from."
+            },
+            {
+              "title": "Memories, not facts",
+              "text": "Scrape r/Millennials, r/nostalgia, r/90s and r/GenX for the top upvoted micro-memories (what it smelled like, what parents yelled about) and put 3-4 in the first 45 seconds."
+            }
+          ]
+        },
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/idea-check/img/persona.jpg",
+            "alt": "Google AI Studio: 2. Match the narrator persona. Notice his narration isn't a booming, dramatic AI documentary voice. It's conversational, dry, peer-to-peer, like a 36-year-old friend telling you a wild rabbit hole he fell down last night. Hire an American millennial voice actor (or use a conversational human-sounding read, not movie trailer AI). Below it, 4. Audience Data: What These Viewers Actually Watch Next",
+            "frame": "browser",
+            "caption": "The narrator tip. Course, 1:12:58.",
+            "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=4378s"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "**Match the narrator's persona.** \"Sound like who is watching. Sound like a 35-year-old American guy.\""
+            },
+            {
+              "type": "p",
+              "text": "Not a booming AI documentary voice and not a movie trailer. A friend telling you about a rabbit hole he fell down last night. Hire an American millennial voice actor, or use a conversational, human-sounding voice."
+            },
+            {
+              "type": "copy",
+              "label": "Paste into your voice or script prompt",
+              "text": "Narrator: sounds like the people watching, a 35-year-old American guy. Conversational, dry, peer-to-peer, like a friend telling you about a wild rabbit hole he fell down last night. Not a booming, dramatic AI documentary voice and not a movie trailer voice."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "The niche breakdown prompt, ready to copy",
+              "href": "/guide/course-prompts?source=guide-ideas",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "Watch the breakdown (1:08:51)",
+              "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=4131s",
+              "icon": "play"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "What a search can't tell you",
+          "icon": "info",
+          "tone": "sand",
+          "paras": [
+            "**A search doesn't prove your video will work.** It only stops you making a copy of something that's already out. The script, the voice, the thumbnail and the niche still decide the views.",
+            "**A big Short is a sign, not a promise.** 904K views on a Short means people want the topic. It doesn't mean your long video on it gets the same.",
+            "**Search results change.** The same title can be free today and taken next week, and what you see depends on your account. Search right before you start, not when you first saved the idea."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Noah and Mike, *real channels, real screens*",
+    "lead": "Two of my students' YouTube Studio screens, last 28 days.",
+    "ids": [
+      "noah",
+      "mike"
+    ]
+  },
+  "vsl": {
+    "title": "The search tells you an idea is free. *The training shows you where to put it.*",
+    "body": [
+      "A checked idea only works in a niche that's working right now. The free training covers that part, and the one format to repeat until it pays."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The check, the cup idea, the search results and every quote: my full course, The NEW Way to Do YouTube Automation With GPT-6.3 Astra (Full Course), youtube.com/watch?v=S1XsTgwZzos, uploaded 14 Dec 2026. The screens are frames of that recording at 1:15:05 (the 12 ideas), 1:16:38 (the search, 904K / 527 VPH / 70.5x / 50.5K subscribers, and Millennial History's 137K in 4 days), 1:11:02 and 1:11:26 (the pizza original at 575K and the copy at 2 views), 1:10:16 (Gemini's copycat note) and 1:13:45 (the narrator tip). Quotes are tidied from what I said, same meaning.",
+    "vidIQ figures (VPH = views per hour, In Title 0/3, the 70.5x score) are vidIQ's own estimates, as its browser extension showed them on my screen in the course.",
+    "Live counts read on the videos' YouTube pages, 18 Dec 2026: History Decoded Hub, 8 Forgotten drinks that 90s kids still remember (youtube.com/shorts/tijxpZOdFCk, posted 1 Oct 2026): 911,571 views. Millennial History, Why Every School Served the Same Pizza (posted 2 Dec 2026): 636,433. The Storeroom Files, Why Every School Served the Same Pizza... (posted 5 Dec 2026): 3. We're not affiliated with any of these channels.",
+    "Proof: big-frontier/personal-brand/proof/pool.json (noah: his YouTube Studio, 28 days; mike: his YouTube Studio, 10 Mar to 6 Apr 2026)."
+  ]
+}
