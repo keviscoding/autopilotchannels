@@ -1,0 +1,498 @@
+{
+  "slug": "custom-feed-niches",
+  "keyword": "FEED",
+  "video": {
+    "job": "course-variants-1218-v1-feed",
+    "title": "YouTube's custom feed is a niche finder"
+  },
+  "promise": "The exact prompts I type into YouTube's custom feed: the 30+ Americans one, the hobby one and the dead-channel one, why that audience means high RPMs, the under-100K-subs and posted-in-the-last-month rules, and how to restart a dead channel.",
+  "asOf": "18 December 2026",
+  "meta": {
+    "title": "YouTube's custom feed is a niche finder: my exact prompts | HeadStart Channels",
+    "description": "The prompts I type into YouTube's custom feed to find niches 30+ Americans watch, the checks before you shortlist a channel (under 100K subs, posted in the last month), real finds checked on 18 Dec, and how to restart a dead channel.",
+    "ogImage": "/guide/custom-feed-niches/og.jpg"
+  },
+  "hero": {
+    "kicker": "The prompts from the video",
+    "title": "YouTube's custom feed is *a niche finder*",
+    "sub": "Straight from my full course: the exact words I type into YouTube's custom feed to find what 30+ Americans watch, the checks before you keep a channel, and how to restart a dead channel with it. Fill in your audience below and every prompt is ready to copy.",
+    "img": {
+      "src": "/guide/custom-feed-niches/img/feed-box.jpg",
+      "alt": "YouTube Home with the + Custom feed button and my saved feeds (Gen X Spare Time, Viral Faceless Shorts, Animated Docs, Faceless Explainers, Breakout Essays, Gaming), the panel Add a custom feed for any topic or mood, and my first prompt: So I'm looking for niches where niches that are 30-year-old only a thirty year old and above. Americans would watch on their spare time.",
+      "frame": "browser",
+      "caption": "My first prompt in the course. Tap to watch from 39:45.",
+      "href": "https://youtu.be/S1XsTgwZzos?t=2385"
+    },
+    "facts": [
+      "3 prompts to copy",
+      "6 checks before you shortlist",
+      "Real finds, checked 18 Dec"
+    ]
+  },
+  "sections": [
+    {
+      "id": "open",
+      "title": "Where the *custom feed* is",
+      "nav": "Open it",
+      "lead": "It's a new YouTube feature, built to help you find content you want to watch. Turn it around and it shows you what any audience is watching right now.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Open your YouTube **Home** feed",
+              "text": "I'm on a computer in the course."
+            },
+            {
+              "title": "Click **+ Custom feed**",
+              "text": "It's the first button in the row above your videos, left of **All**."
+            },
+            {
+              "title": "Describe the viewers, then press Enter",
+              "text": "Type it, or just talk to it: I dictate mine. The three prompts I use are in the next section."
+            },
+            {
+              "title": "Keep it as a feed you can come back to",
+              "text": "Mine stays in that row as **30+ American Niches**. If you hit the feed limit, delete an old one to make room (that happened to me at 38:25)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Why this beats a niche finder",
+          "icon": "radar",
+          "tone": "green",
+          "paras": [
+            "Niche finders are only a database: you depend on how often they update it. This is **straight from YouTube**, so it's always the latest data: what those viewers are being shown and clicking *today*."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Watch this part (course, 37:25)",
+              "href": "https://youtu.be/S1XsTgwZzos?t=2245",
+              "icon": "play"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prompts",
+      "title": "The three prompts, *ready for your audience*",
+      "nav": "The prompts",
+      "tone": "sand",
+      "lead": "These are the words I typed on screen. Fill in the age, a hobby and (for a dead channel) what your channel makes; every prompt updates as you type.",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "Your custom feed prompts",
+          "note": "Paste each one into **+ Custom feed** and press Enter. Under the box YouTube suggests add-ons like *...Uploaded within the last month*: tap one to narrow the feed.",
+          "fields": [
+            {
+              "key": "age",
+              "label": "The viewers' age (for a dead channel: your audience's age from YouTube Studio)",
+              "placeholder": "thirty year old"
+            },
+            {
+              "key": "hobby",
+              "label": "A hobby they love (sports, cars, finance, knitting...)",
+              "placeholder": "sports"
+            },
+            {
+              "key": "content",
+              "label": "What your channel makes, in a few words",
+              "placeholder": "streamer content"
+            }
+          ],
+          "items": [
+            {
+              "title": "What 30+ Americans watch",
+              "where": "YouTube Home · **+ Custom feed** · say **videos**, not niches, and **entertainment** to get faceless-style results",
+              "text": "So I'm looking for entertainment videos that only a {age} and above Americans would watch on their spare time.",
+              "at": "39:45",
+              "href": "https://youtu.be/S1XsTgwZzos?t=2385",
+              "img": {
+                "src": "/guide/custom-feed-niches/img/entertainment.jpg",
+                "alt": "The custom feed with my prompt So I'm looking for entertainment videos that only a thirty year old and above americans would watch on their spare time, Your feed is ready, and the first results: The Year the 2000s Ended by NationSquid, 174K views, 12 days ago; I Tried Living As A 1990's Man For A Week by Buff Dudes, 2.9M views, 1 year ago",
+                "frame": "browser",
+                "caption": "This version gave me the nostalgia feed (course, 41:55)."
+              }
+            },
+            {
+              "title": "Add a hobby",
+              "where": "Same feed · edit the description · end with **Uploaded in the last month** so you only see demand from now",
+              "text": "So I'm looking for entertainment videos that only a {age} and above Americans that love {hobby} would watch on their spare time. Uploaded in the last month",
+              "at": "46:44",
+              "href": "https://youtu.be/S1XsTgwZzos?t=2804",
+              "img": {
+                "src": "/guide/custom-feed-niches/img/sports-prompt.jpg",
+                "alt": "The custom feed box: So I'm looking for entertainment videos that only a thirty year old and above americans that love sports would watch on their spare time. Uploaded in the last month; YouTube's suggestions under it: ...On classic NFL rivalries, ...That are over 20 minutes long, ...Excluding loud debate shows, ...In full 4K resolution",
+                "frame": "browser",
+                "caption": "The sports version as I typed it (course, 47:52)."
+              }
+            },
+            {
+              "title": "Restart a dead channel",
+              "where": "Same box · use **your** audience's age and **your** channel's content · details in *Restart a dead channel* below",
+              "text": "So I'm looking for entertainment videos that a {age} in America that likes {content} would watch on their spare time.",
+              "at": "43:26",
+              "href": "https://youtu.be/S1XsTgwZzos?t=2606"
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "Why I say *videos*, not *niches*",
+          "blocks": [
+            {
+              "type": "figure",
+              "img": {
+                "src": "/guide/custom-feed-niches/img/first-try.jpg",
+                "alt": "My first try, So I'm looking for niches where niches that are 30-year-old only a thirty year old and above. Americans would watch on their spare time, returned 27 NEW Faceless YouTube Niches For 2027 (One Person Business, 34K views, 65.4K subscribers) and Why is the Bermuda Triangle still killing people? (2.1M views, 205K subscribers)",
+                "frame": "browser",
+                "caption": "First try: \"niches\" got me videos about faceless YouTube niches (course, 40:40).",
+                "href": "https://youtu.be/S1XsTgwZzos?t=2423"
+              }
+            },
+            {
+              "type": "p",
+              "text": "The custom feed isn't really a niche finder: it's built to give **you** what you'd want to watch, and it knows I watch a lot of YouTube-automation videos. So the word *niches* pulled that straight back in. Describe the **videos** those viewers watch instead, and add **entertainment** so it leans to the faceless kind."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finds",
+      "title": "What it found *in a few minutes*",
+      "nav": "Real finds",
+      "lead": "Three leads from my two feeds in the course, with the numbers on my screen then and on the live channel today. Tap any to open the real video.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "I Love Data: *1.3K subs, 543K views*",
+              "chips": [
+                "1.3K subscribers",
+                "543K views",
+                "5 days old"
+              ],
+              "img": {
+                "src": "/guide/custom-feed-niches/img/ilovedata-card.jpg",
+                "alt": "In my 30+ feed: Famous American Stores That Disappeared by I Love Data, 543K views, 5 days ago, 1.3K subscribers, next to Working the checkout at Barnes and Noble in 1997 by Vampire Robot, 1.7M views, 3 years ago, 214K subscribers",
+                "frame": "browser",
+                "caption": "In the 30+ feed (course, 42:28). Tap to open the video.",
+                "href": "https://www.youtube.com/watch?v=Uofld2XqlwM"
+              },
+              "rows": [
+                {
+                  "label": "The video",
+                  "text": "Famous American Stores That Disappeared: about **400x** more views than the channel has subscribers."
+                },
+                {
+                  "label": "Live, 18 Dec",
+                  "text": "747K views, 1.39K subscribers, 25 videos."
+                },
+                {
+                  "label": "My call",
+                  "text": "**Passed.** It's the same template video after video and most of them barely get views (see the checks below): hit-and-miss, with a demonetization risk.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "Open the video",
+                  "href": "https://www.youtube.com/watch?v=Uofld2XqlwM",
+                  "icon": "play"
+                },
+                {
+                  "label": "I Love Data's Videos tab",
+                  "href": "https://www.youtube.com/@lLoveData/videos",
+                  "icon": "external-link"
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "title": "Millennial History: *shortlisted*",
+              "chips": [
+                "59.6K subscribers",
+                "354K views",
+                "7 days old"
+              ],
+              "img": {
+                "src": "/guide/custom-feed-niches/img/rug-card.jpg",
+                "alt": "In my 30+ feed: Why Every Kid Had This Exact Same Rug by Millennial History, 354K views, 7 days ago, 59.6K subscribers, next to 2016 Millennial Nostalgia Cringe by ItalianBach, 1.1M views, 10 months ago, 1.61M subscribers",
+                "frame": "browser",
+                "caption": "In the 30+ feed (course, 45:12). Tap to open the video.",
+                "href": "https://www.youtube.com/watch?v=n7ig5tfpVa4"
+              },
+              "rows": [
+                {
+                  "label": "The video",
+                  "text": "Why Every Kid Had This Exact Same Rug. The channel switched from beats to nostalgia essays only weeks ago, and they keep popping off."
+                },
+                {
+                  "label": "Live, 18 Dec",
+                  "text": "376K views on the rug video, 63.3K subscribers; its newest, Why Soda Caps Stopped Giving Free Drinks, has 131K in a day."
+                },
+                {
+                  "label": "My call",
+                  "text": "**Shortlisted.** A winning format found in a few minutes of niche research: \"I would absolutely do this.\"",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "Open the video",
+                  "href": "https://www.youtube.com/watch?v=n7ig5tfpVa4",
+                  "icon": "play"
+                },
+                {
+                  "label": "Every prompt I used to make a video for it",
+                  "href": "/guide/course-prompts?source=guide-feed",
+                  "icon": "arrow-right"
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "title": "Adam Wienckowski: *from the sports feed*",
+              "chips": [
+                "4K subscribers",
+                "1.2M views",
+                "3 weeks old"
+              ],
+              "img": {
+                "src": "/guide/custom-feed-niches/img/adam-card.jpg",
+                "alt": "In my 30+ sports feed: How a College Football Star Became FBI's Most Wanted by Adam Wienckowski, 1.2M views, 3 weeks ago, 4K subscribers, next to Army & Navy Joins Forces To Take On Pat McAfee's $1 Million Kicking Challenge by The Pat McAfee Show, 257K views, 3.02M subscribers",
+                "frame": "browser",
+                "caption": "In the sports feed (course, 47:52). Tap to open the video.",
+                "href": "https://www.youtube.com/watch?v=Y36C82dkvKs"
+              },
+              "rows": [
+                {
+                  "label": "The video",
+                  "text": "How a College Football Star Became FBI's Most Wanted: about **300x** more views than subscribers."
+                },
+                {
+                  "label": "Live, 18 Dec",
+                  "text": "1.3M views, 4.23K subscribers, only 7 videos; two more of them passed 800K."
+                },
+                {
+                  "label": "Your call",
+                  "text": "I opened it in a new tab to check later. Run it through the six checks below yourself.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "Open the video",
+                  "href": "https://www.youtube.com/watch?v=Y36C82dkvKs",
+                  "icon": "play"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "size": "small",
+          "text": "The subscriber counts on the cards come from the vidIQ browser extension (course, 42:05). Without it, open the channel to see them. We're not affiliated with any of these channels."
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "title": "Check every lead *before you shortlist it*",
+      "nav": "The checks",
+      "tone": "sand",
+      "lead": "The feed hands you leads. These are the checks I run on each one in the course. Tick them off as you go.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "feedchecks",
+          "title": "Six checks for each channel",
+          "note": "Your ticks are saved in this browser only. Set a time each day, open every lead in a new tab and go through this list next to it.",
+          "items": [
+            {
+              "title": "Under 100K subscribers",
+              "text": "Under 60K is even better. Skip anything above 200K-300K: a big channel has a brand and an audience, so it's never a level playing field. (45:13)"
+            },
+            {
+              "title": "The video was posted in the last month",
+              "text": "I only click videos from the last month, \"'cause I want demand now\", not videos from years ago. (46:17)"
+            },
+            {
+              "title": "Its views are consistent lately, not one lucky hit",
+              "text": "You want the window where a channel starts getting consistent views, and you join that window. (49:26)"
+            },
+            {
+              "title": "Not the same template video after video",
+              "text": "Templated channels are usually the type YouTube doesn't monetize. That's why I passed on I Love Data. (51:43)"
+            },
+            {
+              "title": "The comments are your audience",
+              "text": "On Millennial History the viewers talk about their own lives (\"I'm 37\"). That's the 30+ audience you searched for. (55:37)"
+            },
+            {
+              "title": "You can say why it works",
+              "text": "The same format every time, and you understand why viewers click it. (51:21)"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/custom-feed-niches/img/ilovedata-videos.jpg",
+            "alt": "I Love Data's Videos tab in the course: How Big Were History's Greatest Empires? 225 views, The Shortest Wars in History 68 views, The Most Popular Arcade Games of All Time 272 views, The Best-Selling Albums in American History 1.3K views, Which TV Finale Had the Biggest Audience Ever? 152K views, How Much Did It Cost to Make? 559 views",
+            "frame": "browser",
+            "caption": "Why I passed on I Love Data: 225, 68, 272 views, then one 152K (course, 51:12). Tap to see the channel today.",
+            "href": "https://www.youtube.com/@lLoveData/videos"
+          }
+        },
+        {
+          "type": "p",
+          "text": "On 18 Dec, **19 of I Love Data's 25 videos** had under 1,000 views, while one had 747K. One viral video is a lead; a run of them is a niche."
+        }
+      ]
+    },
+    {
+      "id": "rpm",
+      "title": "Why *30+ Americans* means high RPMs",
+      "nav": "Why 30+ Americans",
+      "lead": "Most people pick a topic and hope the money follows. This flips it: you pick the audience first.",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "In my words, from the course",
+          "icon": "quote",
+          "tone": "green",
+          "paras": [
+            "\"Because we searched what thirty year old plus Americans would watch, when we found these niches, that means our RPMs is going to be insanely high.\" (53:46)",
+            "You get to separate out and find **the audience you want to make videos for**. That's what the prompts above do."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Hobbies work the same way. Finance niches usually have high RPMs, but they get saturated pretty quick (48:40). And you don't have to make videos about things you don't care about: put in something you actually like, even knitting, and YouTube shows you what those viewers are watching right now (46:59)."
+        },
+        {
+          "type": "p",
+          "size": "small",
+          "text": "RPM is what you earn per 1,000 views. \"High\" here is my estimate from running channels, not a figure: RPM moves with the niche, where the viewers live and how long the videos are, and you only see yours in YouTube Studio once you're in the Partner Program."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Watch the RPM part (course, 53:46)",
+              "href": "https://youtu.be/S1XsTgwZzos?t=3226",
+              "icon": "play"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "restart",
+      "title": "Got a dead channel? *Restart it*",
+      "nav": "Restart a channel",
+      "tone": "sand",
+      "lead": "If your channel's views have died, or you've run out of ideas, the same box tells you what your existing viewers want next.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Get your audience's age",
+              "text": "In YouTube Studio, open your channel's audience statistics and see how old your viewers are."
+            },
+            {
+              "title": "Describe your content in a few words",
+              "text": "Mine in the example was \"streamer content\"."
+            },
+            {
+              "title": "Put both in prompt 3 above and press Enter",
+              "text": "The feed shows what that audience already watches, and finds other content those same people also watch."
+            },
+            {
+              "title": "Pick what you'd make for the viewers you already have",
+              "text": "YouTube wants them to keep clicking, so it shows the videos that are statistically proven for people like them. That's the best data you'll get."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Watch this part (course, 43:26)",
+              "href": "https://youtu.be/S1XsTgwZzos?t=2606",
+              "icon": "play"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "nav": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "What the custom feed doesn't do for you",
+          "icon": "info",
+          "tone": "sand",
+          "paras": [
+            "**It's a feed, not a niche finder.** It mixes in what *you* watch: my first try came back full of faceless-YouTube videos. Expect to reword it a few times.",
+            "**It gives leads, not niches.** Of the three above I passed on one, shortlisted one and left one to check. You still open every channel and run the six checks.",
+            "**High RPM is a direction, not a number.** Nobody can promise what a niche will pay until your own channel is in the Partner Program."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Watch the full course",
+              "href": "https://www.youtube.com/watch?v=S1XsTgwZzos",
+              "icon": "play"
+            },
+            {
+              "label": "Watch the custom-feed part (37:25)",
+              "href": "https://youtu.be/S1XsTgwZzos?t=2245",
+              "icon": "play"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Older viewers, *real channels*",
+    "lead": "Leandro's channel is made for older viewers, the audience this page searches for. Noah's numbers are from his own YouTube Studio.",
+    "ids": [
+      "leandro",
+      "noah"
+    ]
+  },
+  "vsl": {
+    "title": "The feed finds the niche. That's *one part of three*.",
+    "body": [
+      "This page gives you the audience and the niche. The free training covers what turns a niche into income: the one format to repeat until it pays, and how the videos get made."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The prompts, the checks and every course screen: my full course, The NEW Way to Do YouTube Automation With GPT-6.3 Astra (Full Course), youtube.com/watch?v=S1XsTgwZzos, uploaded 14 Dec 2026. The custom feed is at 37:25-44:20, the checks at 45:13-46:25 and 49:14-52:30, the RPM point at 53:46-54:13, the comments at 55:37. The screens are frames of that recording at 40:22, 40:40, 41:55, 42:28, 45:12, 47:52 and 51:12; their numbers are as they were on my screen that day. The prompts are what I typed on screen (I dropped a stray \"uploaded within the last 3.\" from the sports one); the dead-channel prompt is the one I said out loud at 43:44, with blanks where I said \"30 year old\" and \"streamer content\".",
+    "I Love Data (@lLoveData), Videos tab read 18 Dec 2026: 1.39K subscribers, 25 videos; Famous American Stores That Disappeared 747K views (10 days); 19 of the 25 videos under 1,000 views. youtube.com/@lLoveData",
+    "Millennial History (@millennialhistoryofficial), Videos tab read 18 Dec 2026: 63.3K subscribers, 275 videos; Why Every Kid Had This Exact Same Rug 376K (12 days); Why Soda Caps Stopped Giving Free Drinks 131K (1 day). youtube.com/@millennialhistoryofficial",
+    "Adam Wienckowski (@AdamWienckowski), Videos tab read 18 Dec 2026: 4.23K subscribers, 7 videos; How a College Football Star Became FBI's Most Wanted 1.3M (3 weeks); How Pablo Escobar Killed Colombian Football 857K; The FBI Hunt for Tom Brady's $500K Super Bowl Jersey 803K. youtube.com/@AdamWienckowski",
+    "\"About 400x\" and \"about 300x\" are views divided by subscribers from the course screens (543K ÷ 1.3K, 1.2M ÷ 4K). We're not affiliated with any channel named here.",
+    "Proof: big-frontier/personal-brand/proof/pool.json (leandro: his channel insights, blurred; noah: his YouTube Studio, last 28 days)."
+  ]
+}
