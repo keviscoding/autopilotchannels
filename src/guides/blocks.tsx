@@ -122,6 +122,156 @@ function Board({ b }: { b: Extract<Block, { type: 'board' }> }) {
   );
 }
 
+/** The video's prompts, filled in with the reader's own channel link and idea as they type. */
+function Kit({ b }: { b: Extract<Block, { type: 'kit' }> }) {
+  const [vals, setVals] = useState<Record<string, string>>({});
+  const fill = (t: string) =>
+    t.replace(/\{(\w+)\}/g, (m, k: string) => {
+      const f = b.fields.find((x) => x.key === k);
+      if (!f) return m;
+      const v = (vals[k] || '').trim();
+      return v || `[${f.placeholder}]`;
+    });
+  return (
+    <div className="gd-kit">
+      <div className="gd-board__top">
+        <span className="gd-board__dots" aria-hidden="true"><i /><i /><i /></span>
+        <span>{b.title}</span>
+      </div>
+      <div className="gd-kit__fields">
+        {b.fields.map((f) => (
+          <label className="gd-kit__field" key={f.key}>
+            <span>{f.label}</span>
+            <input
+              type="text"
+              inputMode={f.key === 'link' ? 'url' : 'text'}
+              autoCapitalize="off"
+              autoCorrect="off"
+              spellCheck={false}
+              placeholder={f.placeholder}
+              value={vals[f.key] || ''}
+              onChange={(e) => setVals((v) => ({ ...v, [f.key]: e.target.value }))}
+            />
+          </label>
+        ))}
+      </div>
+      {b.note && <p className="gd-board__note"><Rich text={b.note} /></p>}
+      <ol className="gd-kit__list">
+        {b.items.map((it, i) => (
+          <li className="gd-kit__item" key={i}>
+            <div className="gd-kit__head">
+              <span className="gd-kit__n">{i + 1}</span>
+              <div>
+                <h3><Rich text={it.title} /></h3>
+                <p className="gd-kit__where"><Rich text={it.where} /></p>
+              </div>
+            </div>
+            <CopyBox label="Copy the prompt" text={fill(it.text)} />
+            {it.href && (
+              <a className="gd-kit__watch" href={it.href} target="_blank" rel="noreferrer">
+                <Icon name="play" /> Watch me run it in the course{it.at ? ` at ${it.at}` : ''}
+              </a>
+            )}
+            {it.img && <Shot img={it.img} />}
+          </li>
+        ))}
+      </ol>
+    </div>
+  );
+}
+
+function useStored(key: string): [Record<number, boolean>, (v: Record<number, boolean>) => void] {
+  const [v, setV] = useState<Record<number, boolean>>({});
+  useEffect(() => {
+    try {
+      const raw = window.localStorage.getItem(key);
+      if (raw) setV(JSON.parse(raw));
+    } catch {
+      /* private mode or blocked storage: ticks just don't persist */
+    }
+  }, [key]);
+  const save = (next: Record<number, boolean>) => {
+    setV(next);
+    try {
+      window.localStorage.setItem(key, JSON.stringify(next));
+    } catch {
+      /* ignore */
+    }
+  };
+  return [v, save];
+}
+
+/** A plan the reader ticks off as they go. */
+function Checklist({ b }: { b: Extract<Block, { type: 'checklist' }> }) {
+  const [done, setDone] = useStored(`gd-check-${b.id}`);
+  const n = b.items.filter((_, i) => done[i]).length;
+  return (
+    <div className="gd-check">
+      <div className="gd-check__top">
+        <b>{b.title}</b>
+        <span className="gd-check__count">{n} of {b.items.length} done</span>
+      </div>
+      <div className="gd-check__bar" aria-hidden="true"><i style={{ width: `${(100 * n) / b.items.length}%` }} /></div>
+      <ul>
+        {b.items.map((it, i) => (
+          <li key={i} className={done[i] ? 'is-done' : ''}>
+            <label>
+              <input type="checkbox" checked={!!done[i]} onChange={() => setDone({ ...done, [i]: !done[i] })} />
+              <span className="gd-check__box" aria-hidden="true"><Icon name="check" /></span>
+              <span className="gd-check__txt">
+                <b><Rich text={it.title} /></b>
+                {it.text && <span><Rich text={it.text} /></span>}
+              </span>
+            </label>
+          </li>
+        ))}
+      </ul>
+      {b.note && <p className="gd-check__note"><Rich text={b.note} /></p>}
+    </div>
+  );
+}
+
+const money = (x: number) =>
+  '$' + (x >= 100 ? Math.round(x).toLocaleString('en-US') : x.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }));
+
+/** The video's maths, with the reader's own numbers. */
+function Calc({ b }: { b: Extract<Block, { type: 'calc' }> }) {
+  const [views, setViews] = useState(b.views.toLocaleString('en-US'));
+  const [rpm, setRpm] = useState(String(b.rpm));
+  const v = Math.max(0, Number(views.replace(/[^0-9.]/g, '')) || 0);
+  const r = Math.max(0, Number(rpm.replace(/[^0-9.]/g, '')) || 0);
+  return (
+    <div className="gd-calc">
+      <b className="gd-calc__title">{b.title}</b>
+      <div className="gd-calc__row">
+        <label>
+          <span>Views</span>
+          <input type="text" inputMode="numeric" value={views} onChange={(e) => setViews(e.target.value)} />
+        </label>
+        <span className="gd-calc__x" aria-hidden="true">×</span>
+        <label>
+          <span>$ per 1,000 views</span>
+          <input type="text" inputMode="decimal" value={rpm} onChange={(e) => setRpm(e.target.value)} />
+        </label>
+      </div>
+      {b.presets && (
+        <div className="gd-calc__presets">
+          {b.presets.map((p) => (
+            <button type="button" key={p.label} onClick={() => setViews(p.views.toLocaleString('en-US'))} className={v === p.views ? 'is-on' : ''}>
+              {p.label}
+            </button>
+          ))}
+        </div>
+      )}
+      <div className="gd-calc__out" aria-live="polite">
+        <span>{v.toLocaleString('en-US')} views ÷ 1,000 × ${r} =</span>
+        <strong>{money((v / 1000) * r)}</strong>
+      </div>
+      {b.note && <p className="gd-calc__note"><Rich text={b.note} /></p>}
+    </div>
+  );
+}
+
 function ProofCards({ ids }: { ids: string[] }) {
   const items = ids.map((id) => PROOF[id]).filter(Boolean);
   return (
@@ -251,6 +401,12 @@ function BlockView({ b }: { b: Block }) {
       );
     case 'board':
       return <Board b={b} />;
+    case 'kit':
+      return <Kit b={b} />;
+    case 'checklist':
+      return <Checklist b={b} />;
+    case 'calc':
+      return <Calc b={b} />;
     case 'callout':
       return (
         <div className={'gd-callout' + (b.tone === 'sand' ? ' gd-callout--sand' : '')}>

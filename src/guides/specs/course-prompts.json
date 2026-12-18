@@ -1,0 +1,310 @@
+{
+  "slug": "course-prompts",
+  "keyword": "PROMPTS",
+  "video": {
+    "job": "course-reel-1218",
+    "title": "From an empty prompt box to a finished faceless video, straight from my full course"
+  },
+  "promise": "Every prompt I used in the video, step by step: the niche analysis, studying the channel's style, the script, the edit with code, and the fix for a first render that came out wrong.",
+  "asOf": "18 December 2026",
+  "meta": {
+    "title": "Every prompt from my full course, step by step | HeadStart Channels",
+    "description": "The six prompts from the video, in order: niche analysis in Google AI Studio, study the style, the script, the thumbnail, the edit in pure code on GPT 6.3 Astra, and the fix for an over-animated first render.",
+    "ogImage": "/guide/course-prompts/og.jpg"
+  },
+  "hero": {
+    "kicker": "Every prompt from the video",
+    "title": "Every prompt I used, *from an empty box to a finished video*",
+    "sub": "Straight from my full course. Paste your model channel's link below and every prompt fills itself in, in the order I ran them, with the exact moment in the course where you can watch me do it.",
+    "img": {
+      "src": "/guide/course-prompts/img/p2-astra.jpg",
+      "alt": "Higgsfield Supercomputer with GPT 6.3 Astra selected: the Millennial History videos link, then: I want to make videos like this, and I need you to learn, study the styles of this channel... use pure code to make the videos. Also study the music design, the motion graphics and the style aesthetics.",
+      "frame": "browser",
+      "caption": "Prompt 2 on my screen, in the course at 1:20:20. Tap to watch.",
+      "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=4820s"
+    },
+    "facts": [
+      "6 prompts, in order",
+      "Google AI Studio + GPT 6.3 Astra",
+      "Each one linked to the course"
+    ]
+  },
+  "sections": [
+    {
+      "id": "model",
+      "title": "Start from *a model channel*",
+      "nav": "The model channel",
+      "lead": "Every prompt starts from one channel that's already winning. In the course I used Millennial History.",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/course-prompts/img/mh-videos.jpg",
+            "alt": "Millennial History's Videos tab on 18 Dec 2026: 63.3K subscribers, 275 videos; newest, Why Soda Caps Stopped Giving Free Drinks, 130K views, 1 day ago",
+            "frame": "phone",
+            "caption": "Millennial History, 18 Dec. Tap to open it.",
+            "href": "https://www.youtube.com/@millennialhistoryofficial/videos"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "Stories behind the things millennials grew up with. **63.3K subscribers**, and its newest video hit **130K views in a day**."
+            },
+            {
+              "type": "p",
+              "text": "I found it with YouTube's custom feed in a few minutes of scrolling: a small channel whose new nostalgia format had started popping off in the last two weeks. That's what you want, a format that's working *right now*, not one lucky video."
+            },
+            {
+              "type": "p",
+              "text": "Don't copy my channel. Find yours the same way, then paste its **Videos** link into the box below."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "label": "How I found it (course, 37:13)",
+                  "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=2233s",
+                  "icon": "play"
+                },
+                {
+                  "label": "7 niches to start from",
+                  "href": "/guide/7-niches?source=guide-prompts",
+                  "icon": "arrow-right"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/course-prompts/img/mh-list.jpg",
+            "alt": "More Millennial History videos on 18 Dec: Why Every Kid Had This Exact Same Rug 376K views (12 days ago), Why Every School Served the Same Pizza 636K (2 weeks ago), Did Macaulay Culkin Buy the Home Alone House 1.2M (2 weeks ago), What Happened to Grocery Store Coupon Machines 139K",
+            "frame": "phone",
+            "caption": "Same channel, a scroll down: 376K, 636K, 1.2M, all from the last two weeks."
+          }
+        }
+      ]
+    },
+    {
+      "id": "prompts",
+      "title": "The six prompts, *in order*",
+      "nav": "The prompts",
+      "tone": "sand",
+      "lead": "Paste your model channel's link and your video idea. Every prompt below updates as you type, ready to copy.",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "Your prompts",
+          "note": "Prompts 1 and 3 run in the same Google AI Studio chat; 2, 5 and 6 in the same Higgsfield chat. Keep each chat open so it remembers what it learned.",
+          "fields": [
+            {
+              "key": "link",
+              "label": "Your model channel's Videos link",
+              "placeholder": "https://www.youtube.com/@channel/videos"
+            },
+            {
+              "key": "idea",
+              "label": "Your video idea (the title)",
+              "placeholder": "your video's title"
+            }
+          ],
+          "items": [
+            {
+              "title": "Analyse the niche",
+              "where": "Google AI Studio · a Gemini model · turn on **URL context** (and Grounding with Google Search) · Thinking level High",
+              "text": "{link}\n\nI want to enter this niche. This channel started recently and you can see it's crushing it. I want to understand why it's working.\n\nAnalyse this niche: watch the videos and read the comments if you can. Use audience psychology and skin in the game, and tell me what you think about this niche and why it's working.\n\nThen use the audience data to work out what these viewers would probably watch next. What video ideas can we make next that the people who watch these videos would also watch? We want to be the channel in this niche, and we want it to start popping off exactly like this one.",
+              "at": "1:04:30",
+              "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=3870s",
+              "img": {
+                "src": "/guide/course-prompts/img/p1-aistudio.jpg",
+                "alt": "Google AI Studio: the Millennial History videos link, then the niche prompt: I want you to analyze this niche, watch the videos, read the comments if you can... What video ideas can we make next that the people that watch those videos would also watch",
+                "frame": "browser",
+                "caption": "Prompt 1 as I typed it, with URL context on."
+              }
+            },
+            {
+              "title": "Study the channel's style",
+              "where": "Higgsfield · Supercomputer · **GPT 6.3 Astra** · leave **Ask before generating** on",
+              "text": "{link}\n\nI want to make videos like this. I need you to learn and study the style of this channel. After you do that, I'm going to give you a new video idea, and I need you to use pure code to make the video.\n\nGo ahead and study it. Also study the music design, the motion graphics and the style aesthetics.",
+              "at": "1:20:08",
+              "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=4808s",
+              "img": {
+                "src": "/guide/course-prompts/img/p2-astra.jpg",
+                "alt": "Higgsfield Supercomputer, GPT 6.3 Astra: the channel link and the study-the-style prompt, with Ask before generating on",
+                "frame": "browser",
+                "caption": "Prompt 2, typed into GPT 6.3 Astra."
+              }
+            },
+            {
+              "title": "Write the script",
+              "where": "Back in the **same AI Studio chat** as prompt 1 · put the idea you picked first",
+              "text": "{idea}\n\nI love this idea. I think we should make this video first. Using everything you've learned, write the script for me in the same duration as the model channel. Do not make it shorter: the same average duration as the model channel.\n\nWrite the script in a remarkable style that will appeal to this audience. Use skin in the game to understand what would actually resonate with them.",
+              "at": "1:24:10",
+              "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=5050s",
+              "img": {
+                "src": "/guide/course-prompts/img/p3-script.jpg",
+                "alt": "Google AI Studio: Why Every '90s Kid Drank From This Exact Cup, then: can you please go ahead and write the script for me in the same duration as the model channel, do not make it shorter... write the script in a remarkable style that will appeal to the audience",
+                "frame": "browser",
+                "caption": "Prompt 3, under the idea I picked."
+              }
+            },
+            {
+              "title": "Make the thumbnail",
+              "where": "Higgsfield · Image · **Nano Banana 3** · 16:9, 4 outputs, Thinking level High, 4K · drag in a screenshot of a thumbnail you love (and a photo of the real object)",
+              "text": "Look at this YouTube video. I really love that thumbnail, it absolutely popped off. I want you to learn from that thumbnail style. After you learn from it, use what you learned to make me the thumbnail for my title. The title is below.\n\n{idea}",
+              "at": "1:27:29",
+              "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=5249s"
+            },
+            {
+              "title": "Edit the whole video with code",
+              "where": "The **same Higgsfield chat** as prompt 2 · paste your full script under it",
+              "text": "Really good insights. Now I want you to use the editing style and everything you've learned, the music design, the sound design, everything, to edit this video next. I'm giving you the script below.\n\nUse a voiceover that sounds like someone between their thirties and forties, obviously an American. It should sound very conversational and friendly.\n\nI want you to do everything with code. You're really good with motion graphics, so do everything with code and do everything end to end.\n\n[paste your full script here]",
+              "at": "1:29:43",
+              "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=5383s",
+              "img": {
+                "src": "/guide/course-prompts/img/p4-edit.jpg",
+                "alt": "Higgsfield, GPT 6.3 Astra: the end of the edit prompt, a voiceover between their thirties and 40s, obviously an American, conversational and friendly... do everything with code and do everything end-to-end, with the script attached as a TXT file",
+                "frame": "browser",
+                "caption": "Prompt 5, the script attached as a file."
+              }
+            },
+            {
+              "title": "Fix the first render",
+              "where": "Watch the first render all the way through first · then send this in the same chat",
+              "text": "Good animations, but it was over-animated, and you completely missed the idea of what this channel does when it makes its videos. There's archival B-roll. There's a kind of nostalgic editing that really makes you feel like you're living in the moment. I need you to copy that style.\n\nGo out of your way to get B-roll from YouTube or wherever else you need to get archival B-roll, to put together the taste that actually makes these videos work. Right now there's no continuity and it feels out of touch. B-roll is incredibly important.\n\nThe background music sounds generic too. If you need to understand their style better, download a lot of their videos, watch them bit by bit and break them down to frames, so you understand completely why they work and how your visuals should look.",
+              "at": "1:41:58",
+              "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=6118s",
+              "img": {
+                "src": "/guide/course-prompts/img/p5-fix.jpg",
+                "alt": "Higgsfield chat: the fix prompt, good animations but it was over animated... There's archival b-roll... go out of your way to get B-rolls on YouTube... B-rolls are incredibly important; under it, Something went wrong: this model isn't responding right now",
+                "frame": "browser",
+                "caption": "Prompt 6. The model didn't answer the first time, so I sent it again."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "renders",
+      "title": "Why prompt 6 *matters*",
+      "nav": "First vs fixed",
+      "lead": "My first render came out over-animated, and I showed it on camera anyway. This is the part most tutorials cut.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/course-prompts/img/render-first.jpg",
+            "alt": "The first render from GPT 6.3 Astra: a cartoon paper cup in front of a neon Roller City sign, captioned Friday Night / 1996, at 0:10 of 18:17",
+            "frame": "browser",
+            "caption": "**First render.** Animated graphics from top to bottom, no archival footage.",
+            "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=6060s"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/course-prompts/img/render-fixed.jpg",
+            "alt": "After the fix prompt: real black-and-white archival footage of an office from the 1950s, with my camera bubble in the corner",
+            "frame": "browser",
+            "caption": "**After prompt 6.** Real archival B-roll, like the model channel.",
+            "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=6490s"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Animations alone made it look like every other AI video. The model channel works because of **concrete things**: old encyclopedias, articles, archival clips from the '90s. Those are what put the viewer back in the moment, so that's what the fix asks for."
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "Where each prompt runs",
+      "nav": "The tools",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Tool",
+            "How I set it up in the course"
+          ],
+          "rows": [
+            [
+              "[Google AI Studio](https://aistudio.google.com)",
+              "A Gemini model, **URL context on** so it can open the channel link, Thinking level High. It isn't free: I topped up my API key with about $5."
+            ],
+            [
+              "[Higgsfield](https://higgsfield.ai) Supercomputer",
+              "Model **GPT 6.3 Astra**. Leave **Ask before generating** on so you can check its plan before it spends credits. Ask for code, so it builds the video itself instead of using Higgsfield's video generators."
+            ],
+            [
+              "Higgsfield Image",
+              "**Nano Banana 3** for the thumbnail: 16:9, 4 outputs, Thinking level High, 4K."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "size": "small",
+          "text": "Model names, settings and the $5 are as they were in the course on 14 Dec 2026. Higgsfield charges credits for every render."
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "nav": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "What these prompts don't do for you",
+          "icon": "info",
+          "tone": "sand",
+          "paras": [
+            "**They don't pick the niche.** A great prompt on a dead niche still gets no views. The model channel has to be winning right now, and the course spends its first hour on that.",
+            "**You still have to watch and lead it.** My first render failed. Prompt 6 only exists because I watched it to the end and said exactly what was missing.",
+            "**Check the facts and the idea.** Gemini can make things up, so fact-check the script. Then search your title on YouTube: lots of people ask the same AI for ideas, so if the exact video already exists, drop it."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Watch the full course",
+              "href": "https://www.youtube.com/watch?v=S1XsTgwZzos",
+              "icon": "play"
+            },
+            {
+              "label": "Check your idea isn't taken (course, 1:15:15)",
+              "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=4515s",
+              "icon": "play"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Leandro, *three weeks in*",
+    "lead": "My student Leandro, three weeks after joining.",
+    "ids": [
+      "leandro",
+      "leandro_ypp"
+    ]
+  },
+  "vsl": {
+    "title": "The prompts are *one part of three*.",
+    "body": [
+      "These prompts make the video. The free training covers the two parts that decide whether anyone watches it: picking a niche that's working right now, and the one format to repeat until it pays."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The six prompts, the settings, the $5 top-up and both renders: my full course, The NEW Way to Do YouTube Automation With GPT-6.3 Astra (Full Course), youtube.com/watch?v=S1XsTgwZzos, uploaded 14 Dec 2026 (1:49:50). The screens are frames of that recording at 1:06:02, 1:20:58, 1:25:10, 1:31:12, 1:44:10, 1:41:00 and 1:48:10. The prompt texts here are tidied from what I typed and said, same meaning.",
+    "Millennial History (@millennialhistoryofficial), Videos tab read 18 Dec 2026: 63.3K subscribers, 275 videos; Why Soda Caps Stopped Giving Free Drinks 130K (1 day), Why Every Kid Had This Exact Same Rug 376K (12 days), Why Every School Served the Same Pizza 636K, Did Macaulay Culkin Buy the Home Alone House 1.2M (2 weeks). We're not affiliated with the channel.",
+    "Proof: big-frontier/personal-brand/proof/pool.json (leandro: his channel insights, blurred; leandro_ypp: his WhatsApp with YouTube's Partner Program welcome, 15 Dec 2026)."
+  ]
+}
