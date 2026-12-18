@@ -1,0 +1,544 @@
+{
+  "slug": "from-zero-plan",
+  "keyword": "FROMZERO",
+  "video": {
+    "job": "605bcbb3",
+    "title": "This is how I'd get rich from zero in 2027"
+  },
+  "promise": "The exact step-by-step system from the video, from zero: three videos from this week with 10x more views than subs, a new channel, the ban-the-obvious prompt, your voice note into a script at four words a second, ElevenLabs and an editor, this week's viral ideas and titles, 30 days of posting, and the maths.",
+  "asOf": "18 December 2026",
+  "meta": {
+    "title": "From zero on YouTube in 2027: the whole plan, step by step | HeadStart Channels",
+    "description": "Every step from the video: find three videos from this week with 10x more views than subs, start a channel, the three Claude prompts, your voice note into a script, ElevenLabs, 30 days of posting, and the maths with your own numbers.",
+    "ogImage": "/guide/from-zero-plan/og.jpg"
+  },
+  "hero": {
+    "kicker": "The full walkthrough from the video",
+    "title": "How I'd start *from zero* on YouTube in 2027",
+    "sub": "Every step from the video, in order, with the three prompts to copy, real channels you can check today, and the maths with your own numbers. Tick each step off as you go.",
+    "fan": [
+      {
+        "src": "/guide/from-zero-plan/img/mobile-fruits.jpg",
+        "alt": "Mobile Fruits' Videos tab on 18 Dec 2026: 5.81K subscribers, 6 videos; What Happened to EVERY Toca Boca App? 769K views, 4 days ago; Mobile Games That Were Secretly... 241K views, 1 day ago",
+        "frame": "phone",
+        "caption": "Mobile Fruits, 18 Dec. Tap to open the video.",
+        "href": "https://www.youtube.com/watch?v=SGJHIyf7ORU"
+      },
+      {
+        "src": "/guide/from-zero-plan/img/left-alone.jpg",
+        "alt": "Left Alone's Videos tab on 18 Dec 2026: 909 subscribers, 6 videos; What Happens When 2 Tigers Evolve on Separate Islands for 5 Million Years, 490K views, 4 days ago; What Happens When 2 Bears Are Left on 2 Islands, 48K views, 20 hours ago",
+        "frame": "phone",
+        "caption": "Left Alone, 18 Dec. Tap to open the video.",
+        "href": "https://www.youtube.com/watch?v=W3AVs_xf84k"
+      },
+      {
+        "src": "/guide/from-zero-plan/img/platform-autopsy.jpg",
+        "alt": "Platform Autopsy's Videos tab on 18 Dec 2026: 4.63K subscribers, 10 videos; The Billionaire South Africa Can't Explain, 317K views, 4 days ago",
+        "frame": "phone",
+        "caption": "Platform Autopsy, 18 Dec. Tap to open the video.",
+        "href": "https://www.youtube.com/watch?v=WP7ro77GUXM"
+      }
+    ],
+    "facts": [
+      "9 steps, tick them off",
+      "3 prompts to copy",
+      "Real channels, checked 18 Dec"
+    ]
+  },
+  "sections": [
+    {
+      "id": "plan",
+      "title": "The whole plan, *on one page*",
+      "nav": "The plan",
+      "lead": "This is everything the video walks through. Each step is explained below; tick it off when it's done.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "fromzero",
+          "title": "From zero, step by step",
+          "note": "Your ticks are saved in this browser only.",
+          "items": [
+            {
+              "title": "Find three videos from this week with 10x more views than subs",
+              "text": "Below: three I found today."
+            },
+            {
+              "title": "Create a brand new YouTube channel"
+            },
+            {
+              "title": "Open a new Claude chat and paste their three transcripts"
+            },
+            {
+              "title": "Paste the prompt that bans the 15 most obvious ideas",
+              "text": "Claude gives you fresh angles nobody's covered yet."
+            },
+            {
+              "title": "Pick one and talk it into Voice Memos for 45 seconds",
+              "text": "Slang, jokes, a messy ramble: your choice."
+            },
+            {
+              "title": "Claude turns it into a script in your words",
+              "text": "Four words a second, straight in, no intro."
+            },
+            {
+              "title": "Voice it with ElevenLabs, then get it edited"
+            },
+            {
+              "title": "Ask Claude for this week's viral ideas and titles"
+            },
+            {
+              "title": "Post one video every day for at least 30 days"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "find",
+      "title": "Step 1: three videos with *10x more views than subs*",
+      "nav": "Step 1: find",
+      "lead": "A small channel getting far more views than it has subscribers means YouTube is pushing that video to new people. That's an idea that's already proven.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "Left Alone: *540x*",
+              "chips": [
+                "909 subscribers",
+                "490K views",
+                "4 days old"
+              ],
+              "img": {
+                "src": "/guide/from-zero-plan/img/left-alone.jpg",
+                "alt": "Left Alone's Videos tab on 18 Dec 2026: 909 subscribers, 6 videos; What Happens When 2 Tigers Evolve on Separate Islands for 5 Million Years, 490K views, 4 days ago; What Happens When 2 Bears Are Left on 2 Islands, 48K views, 20 hours ago",
+                "frame": "phone",
+                "caption": "Left Alone, 18 Dec. Tap to open the video.",
+                "href": "https://www.youtube.com/watch?v=W3AVs_xf84k"
+              },
+              "rows": [
+                {
+                  "label": "The video",
+                  "text": "What Happens When 2 Tigers Evolve on Separate Islands for 5 Million Years (10:08)."
+                },
+                {
+                  "label": "The maths",
+                  "text": "490,000 views ÷ 909 subscribers = about **540x**. The channel has only 6 videos.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "Open the video",
+                  "href": "https://www.youtube.com/watch?v=W3AVs_xf84k",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "title": "Mobile Fruits: *130x*",
+              "chips": [
+                "5.81K subscribers",
+                "769K views",
+                "4 days old"
+              ],
+              "img": {
+                "src": "/guide/from-zero-plan/img/mobile-fruits.jpg",
+                "alt": "Mobile Fruits' Videos tab on 18 Dec 2026: 5.81K subscribers, 6 videos; What Happened to EVERY Toca Boca App? 769K views, 4 days ago; Mobile Games That Were Secretly... 241K views, 1 day ago",
+                "frame": "phone",
+                "caption": "Mobile Fruits, 18 Dec. Tap to open the video.",
+                "href": "https://www.youtube.com/watch?v=SGJHIyf7ORU"
+              },
+              "rows": [
+                {
+                  "label": "The video",
+                  "text": "What Happened to EVERY Toca Boca App? (16:45). The next one hit 241K in a day."
+                },
+                {
+                  "label": "The maths",
+                  "text": "769,000 ÷ 5,810 = about **130x**.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "Open the video",
+                  "href": "https://www.youtube.com/watch?v=SGJHIyf7ORU",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "title": "Platform Autopsy: *68x*",
+              "chips": [
+                "4.63K subscribers",
+                "317K views",
+                "4 days old"
+              ],
+              "img": {
+                "src": "/guide/from-zero-plan/img/platform-autopsy.jpg",
+                "alt": "Platform Autopsy's Videos tab on 18 Dec 2026: 4.63K subscribers, 10 videos; The Billionaire South Africa Can't Explain, 317K views, 4 days ago",
+                "frame": "phone",
+                "caption": "Platform Autopsy, 18 Dec. Tap to open the video.",
+                "href": "https://www.youtube.com/watch?v=WP7ro77GUXM"
+              },
+              "rows": [
+                {
+                  "label": "The video",
+                  "text": "The Billionaire South Africa Can't Explain (20:37)."
+                },
+                {
+                  "label": "The maths",
+                  "text": "317,000 ÷ 4,630 = about **68x**.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "Open the video",
+                  "href": "https://www.youtube.com/watch?v=WP7ro77GUXM",
+                  "icon": "play"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Search your topic on YouTube.",
+              "text": "Tap **Filters**, set Upload date to **This week**, and sort by **view count**."
+            },
+            {
+              "title": "Open the channel behind each big video.",
+              "text": "Its subscriber count is under its name. Divide the views by the subscribers: 10 or more and it goes on your list."
+            },
+            {
+              "title": "Stop at three, from the same kind of video.",
+              "text": "Three channels in one style tell you the format works. One video on its own tells you nothing: it could be a news story or a lucky search."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "size": "small",
+          "text": "These three are examples I found on 18 Dec to show the check, not niches I'm telling you to copy."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "The weekly check, step by step",
+              "href": "/guide/weekly-niche-research?source=guide-fromzero",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "How I find them in my course (37:13)",
+              "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=2233s",
+              "icon": "play"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "channel",
+      "title": "Step 2: a *brand new* channel",
+      "nav": "Step 2: the channel",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/from-zero-plan/img/yt-create-channel.jpg",
+            "alt": "YouTube Help, Create a personal channel: sign in, click your profile picture then Settings, go to Account and select Add or manage channel(s), click Create a channel, choose a profile picture, name and handle, click Create channel",
+            "frame": "phone",
+            "caption": "YouTube Help, 18 Dec. Tap to read it.",
+            "href": "https://support.google.com/youtube/answer/1646861"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "It takes two minutes: **profile picture → Settings → Add or manage channel(s) → Create a channel**."
+            },
+            {
+              "type": "p",
+              "text": "From my course: your first channel can go on your own Google account, even one you only ever watched on. Don't spend a day on a logo and banner. Brand it once you've had your first 1,000 views."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "label": "Account setup in my course (1:34:54)",
+                  "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=5694s",
+                  "icon": "play"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ideas",
+      "title": "Steps 3 and 4: three transcripts, *ban the obvious*",
+      "nav": "Steps 3-4: ideas",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "On each of your three videos, tap **...more** under the title, then **Show transcript**, and copy it. Open a **new Claude chat**, paste all three, then this:"
+        },
+        {
+          "type": "copy",
+          "label": "Prompt 1: ban the obvious",
+          "text": "Here are 3 viral transcripts from my niche. Ban the 15 most obvious video ideas, then give me 10 untold angles that fit this same style."
+        },
+        {
+          "type": "p",
+          "text": "Why ban 15? Because the first ideas any AI gives you are the ones it's already given everyone else watching this. The angles after them are the ones nobody's covered yet."
+        }
+      ]
+    },
+    {
+      "id": "script",
+      "title": "Steps 5 and 6: your voice, *Claude's script*",
+      "nav": "Steps 5-6: script",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Pick the angle you like and talk it into Voice Memos for 45 seconds.",
+              "text": "Slang, jokes, a messy ramble: it doesn't matter. What matters is that it's *yours*."
+            },
+            {
+              "title": "Paste the voice note's words into Claude with this.",
+              "copy": {
+                "label": "Prompt 2: your words into a script",
+                "text": "Turn this voice note into a video script using my exact words and tone. Write it at four words per second and skip any intro."
+              }
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "Four words a second is",
+            "Words in the script"
+          ],
+          "rows": [
+            [
+              "A 45-second video",
+              "about 180"
+            ],
+            [
+              "A 10-minute video",
+              "about 2,400"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Everyone watching the video will copy the same steps, so your script has to sound like you, not like Claude. That's what the voice note is for."
+        }
+      ]
+    },
+    {
+      "id": "voice",
+      "title": "Step 7: *voice it*, then get it edited",
+      "nav": "Step 7: voice + edit",
+      "blocks": [
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/faceless-content-system/img/elevenlabs.jpg",
+            "alt": "ElevenLabs Text to Speech: high quality, human-like AI voices, with Generate speech for narration and 25,000+ expressive voices",
+            "frame": "phone",
+            "caption": "ElevenLabs, 16 Dec. Tap to open it.",
+            "href": "https://elevenlabs.io/text-to-speech"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "Paste the script into **ElevenLabs Text to Speech**, pick a voice, and generate."
+            },
+            {
+              "type": "p",
+              "text": "Pick a voice that sounds like your viewers' friend, not a movie trailer. In my course I go for a calm, conversational voice the same age as the audience, never the dramatic AI documentary voice everyone uses."
+            },
+            {
+              "type": "p",
+              "text": "Then hand the voiceover to a cheap, money-motivated editor who makes it clean and ready to post."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "label": "The voice, in my course (1:13:05)",
+                  "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=4385s",
+                  "icon": "play"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "title": "Step 8: *this week's* ideas and titles",
+      "nav": "Step 8: next ideas",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In the same chat, paste a winning channel's titles and scripts, then this. Claude works out which of their ideas go more viral than others and writes this week's ideas, with titles."
+        },
+        {
+          "type": "copy",
+          "label": "Prompt 3: this week's viral ideas",
+          "text": "I want to reverse engineer this channel. Read the title, read the scripts, understand what kind of video ideas go more viral than others. Based on this, give me video ideas that would go viral this week. And also give me the titles for them."
+        },
+        {
+          "type": "p",
+          "text": "Before you make one, search its title on YouTube. Lots of people ask AI for ideas; if that exact video already exists, skip it."
+        }
+      ]
+    },
+    {
+      "id": "post",
+      "title": "Step 9: every day, *for 30 days*",
+      "nav": "Step 9: post",
+      "blocks": [
+        {
+          "type": "p",
+          "size": "lead",
+          "text": "Post one video every day for at least 30 days. Each one starts from an idea that's already proven, so you're not guessing."
+        },
+        {
+          "type": "details",
+          "summary": "Making long videos instead?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "For long videos, my course says post **every other day**, not every day. Channels pumping out a long video daily tell YouTube how easy their videos are to make."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "label": "Why, in my course (1:01:15)",
+                  "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=3675s",
+                  "icon": "play"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math",
+      "title": "The maths, *with your numbers*",
+      "nav": "The maths",
+      "tone": "sand",
+      "lead": "The video's maths: 33 cents per 1,000 views, so 3 million views brings in about a thousand dollars. Change either number and see.",
+      "blocks": [
+        {
+          "type": "calc",
+          "title": "Views × what YouTube pays per 1,000",
+          "views": 3000000,
+          "rpm": 0.33,
+          "presets": [
+            {
+              "label": "100K",
+              "views": 100000
+            },
+            {
+              "label": "1M",
+              "views": 1000000
+            },
+            {
+              "label": "3M, the video",
+              "views": 3000000
+            },
+            {
+              "label": "10M",
+              "views": 10000000
+            }
+          ],
+          "note": "33 cents is the video's low, round number. YouTube doesn't publish one rate."
+        },
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/faceless-content-system/img/yt-rpm.jpg",
+            "alt": "YouTube Help, Understand ad revenue insights: RPM is how much money you've earned per 1,000 video views, from ads, memberships, YouTube Premium, Super Chat and Super Stickers",
+            "frame": "phone",
+            "caption": "YouTube Help, 16 Dec. Tap to read it.",
+            "href": "https://support.google.com/youtube/answer/9314357"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "What you earn per 1,000 views is your **RPM**. It only shows in YouTube Studio once you're in the Partner Program, and it moves with your niche, where your viewers live and how long your videos are."
+            },
+            {
+              "type": "p",
+              "text": "From **1 February 2027**, Shorts only share ad revenue on channels with **10 million Shorts views in the last 90 days**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "nav": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "What this plan can't promise",
+          "icon": "info",
+          "tone": "sand",
+          "paras": [
+            "**Data raises your odds; it doesn't guarantee views.** A proven idea still needs a good script, a good voice and a good title.",
+            "**30 days is a start, not a finish line.** Most channels take longer than a month to take off, and plenty never do.",
+            "**The students below are examples, not what's typical.** They're real, and they put in the work every day."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Noah, Mike and Pamela, *from the video*",
+    "lead": "The three channels from the end of the video, with their real YouTube Studio screens.",
+    "ids": [
+      "noah",
+      "mike_revenue",
+      "pamela"
+    ]
+  },
+  "vsl": {
+    "title": "This page is the plan. *The training shows you the rest.*",
+    "body": [
+      "You commented for the full walkthrough, so here it is. The free training goes deeper on the part that decides everything: picking a niche that's working right now, and the one format to repeat until it pays."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The steps, the three prompts (as typed on screen), four words a second, ElevenLabs, the editor, 30 days, 33 cents per 1,000 views and 3 million views ≈ $1,000, and Noah, Mike and Pamela: Kevis's script for video 605bcbb3 (format-requests/20261218-115539-so-we-re-going-605bcbb3, lines.txt and preview.md).",
+    "Left Alone (@leftalone-3: 909 subscribers, 6 videos; 2 Tigers 490K, 4 days), Mobile Fruits (@MobileFruits: 5.81K, 6 videos; Toca Boca 769K, 4 days; Mobile Games 241K, 1 day) and Platform Autopsy (@PlatformAutopsy: 4.63K, 10 videos; The Billionaire South Africa Can't Explain 317K, 4 days): their Videos tabs, read 18 Dec 2026. Found with YouTube search, Upload date This week, sorted by view count. We're not affiliated with them.",
+    "Course notes (personal account first, brand after 1,000 views; the conversational voice; every other day for long videos; the custom feed): Kevis's full course, youtube.com/watch?v=S1XsTgwZzos, at 37:13, 1:01:15, 1:13:05 and 1:34:54.",
+    "YouTube Help: Create a YouTube channel (answer 1646861), read 18 Dec 2026; RPM (answer 9314357), read 16 Dec 2026. Shorts ad revenue from 10 million Shorts views in 90 days, from 1 Feb 2027: YouTube's blog post of 10 Aug 2026 (blog.youtube).",
+    "Proof: big-frontier/personal-brand/proof/pool.json (noah, mike: headstart/mike-revenue.png, pamela)."
+  ]
+}

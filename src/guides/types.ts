@@ -45,7 +45,28 @@ export type Block =
         more?: { label: string; links: Link[] };
       }[];
     }
-  | { type: 'proof'; ids: string[]; title?: string; lead?: string };
+  | { type: 'proof'; ids: string[]; title?: string; lead?: string }
+  /** The video's prompts in order, filled in live with the reader's own inputs: {key} in a prompt's text is replaced by
+   *  the field with that key (or its placeholder in [brackets] while it is empty). Each prompt can link to the exact
+   *  moment it was run in the source video. */
+  | {
+      type: 'kit';
+      title: string;
+      note?: string;
+      fields: { key: string; label: string; placeholder: string }[];
+      items: { title: string; where: string; text: string; at?: string; href?: string; img?: Img }[];
+    }
+  /** A tickable plan. Ticks stay in this browser (localStorage, if it is allowed) under the block's id. */
+  | { type: 'checklist'; id: string; title: string; note?: string; items: { title: string; text?: string }[] }
+  /** Views times $ per 1,000 views, with the video's own numbers as the start values. */
+  | {
+      type: 'calc';
+      title: string;
+      note?: string;
+      views: number;
+      rpm: number;
+      presets?: { label: string; views: number }[];
+    };
 
 export type Section = {
   /** Anchor id (#id) and the label in "On this page". */

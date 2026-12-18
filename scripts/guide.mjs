@@ -21,7 +21,7 @@ const LIVE_WORDS = ['money', 'clip', 'kids', 'doc', 'dox', 'd0cs', 'documents', 
   'history', 'histroy', 'hisory', 'histori', 'histry', 'whatif', 'cartoon', 'hours', 'headstart', 'head start',
   'hedstart', 'headstar', 'headstay', 'headshort', 'headstrat', 'scary', 'astra'];
 // Typo words on a guide's own flow: they belong to that guide, so they never clash with it.
-const OWN_TYPOS = { niches: ['nitches', 'nichez', 'nichs'], skill: ['skil'], monetize: ['monetise'], broll: ['b-roll'], startnow: ['start now'], masterclass: ['master class'], longform: ['long form'] };
+const OWN_TYPOS = { niches: ['nitches', 'nichez', 'nichs'], skill: ['skil'], monetize: ['monetise'], broll: ['b-roll'], startnow: ['start now'], masterclass: ['master class'], longform: ['long form'], prompts: ['prompt'], fromzero: ['from zero'] };
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const plain = (s) => String(s).replace(/\*\*|\*|`/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1');
@@ -108,11 +108,11 @@ function proofIds() {
   return new Set([...src.matchAll(/^\s{2}([a-z0-9_]+): \{$/gm)].map((m) => m[1]));
 }
 
-const BLOCK_TYPES = new Set(['p', 'steps', 'copy', 'details', 'figure', 'gallery', 'split', 'cards', 'table', 'board', 'callout', 'links', 'entries', 'proof']);
+const BLOCK_TYPES = new Set(['p', 'steps', 'copy', 'details', 'figure', 'gallery', 'split', 'cards', 'table', 'board', 'callout', 'links', 'entries', 'proof', 'kit', 'checklist', 'calc']);
 
 // The QUALITY FLOOR (owner's kudos 2026-12-15 on /guide/7-niches and /guide/youtube-agent-skill; the full checklist
 // is in the workspace's handoffs/guide-pages.md). These are the parts a script can hold every page to.
-const HANDS_ON = new Set(['copy', 'board', 'entries']); // the reader does the thing from the video on the page
+const HANDS_ON = new Set(['copy', 'board', 'entries', 'kit', 'checklist', 'calc']); // the reader does the thing from the video on the page
 const FLOOR = { images: 3, minWidth: 600, maxKB: 400, sources: 2, proofs: 2 };
 
 // width and height of a JPEG or PNG, read from its header
