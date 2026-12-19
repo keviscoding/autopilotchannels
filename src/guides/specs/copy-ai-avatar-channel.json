@@ -1,0 +1,408 @@
+{
+  "slug": "copy-ai-avatar-channel",
+  "keyword": "PRESENTER",
+  "video": {
+    "job": "b72011d3",
+    "title": "This faceless AI avatar channel got 236.9K views in just 28 days (Here's how to copy it with AI)"
+  },
+  "promise": "The six steps from the video to copy an AI avatar channel like Leandro's: an AI host for older viewers, ideas that already went viral, thumbnails people click, editors, 20 minutes a day, monetized; and the free training.",
+  "asOf": "19 December 2026",
+  "meta": {
+    "title": "236.9K views in 28 days with an AI host: the 6 steps to copy it | HeadStart Channels",
+    "description": "Our student's AI-avatar channel for older viewers got 236.9K views in 28 days. The six steps from the video, with real AI-host channels, the prompts that find ideas that already went viral and a checklist you can tick.",
+    "ogImage": "/guide/copy-ai-avatar-channel/og.jpg"
+  },
+  "hero": {
+    "kicker": "The six steps from the video",
+    "title": "236.9K views in 28 days. *Here's how to copy it.*",
+    "sub": "Our student Leandro's channel for older viewers is hosted by an AI avatar. These are the six steps from the video, with real channels, the prompts and a checklist you can tick.",
+    "img": {
+      "src": "/guide/ai-avatar-channel/img/leandro-chart.jpg",
+      "alt": "Leandro's channel insights, channel details blurred: 236.9K views in 28 days on a line that sits flat and then shoots up, 101,553 views in 48 hours, 606 subscribers",
+      "frame": "browser",
+      "caption": "Leandro's AI-avatar channel, his own screen, 13 Dec."
+    },
+    "facts": [
+      "An AI host for older viewers",
+      "Ideas that already went viral",
+      "Editors do the work, you give it 20 minutes"
+    ]
+  },
+  "sections": [
+    {
+      "id": "older",
+      "title": "Step 1: an AI host *for older viewers*",
+      "nav": "Older viewers",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/copy-ai-avatar-channel/img/conner-popular.jpg",
+            "alt": "James J. Conner's Videos tab sorted by Popular: an older pitmaster host, 14.5K subscribers, 53 videos; NEVER Wrap Your Brisket Again, 882K views, 3 months ago; Most People Cook Beans WRONG, 534K views; Folks Paid for This Bacon Even After It Was Banned, 448K views",
+            "frame": "phone",
+            "caption": "James J. Conner, sorted by Popular, 19 Dec. Tap to open it.",
+            "href": "https://www.youtube.com/@jamesjconner/videos"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "Make your host a 50 or 60-something with authority: a pitmaster, a gardener, an antique restorer."
+            },
+            {
+              "type": "p",
+              "text": "Older people speak slowly and take natural pauses. That suits today's AI avatars. A young, fast-talking host makes the AI voice blur, and younger viewers have a radar for AI."
+            },
+            {
+              "type": "p",
+              "text": "**James J. Conner** is one I show in my own training as an AI host: \"sixty years on one pit\" in Texas. The channel started in August. Its top three videos are at **882K, 534K and 448K views**."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "items": [
+            {
+              "icon": "users",
+              "title": "45 to 65, in the US, UK, Canada, Australia",
+              "text": "They want patient, deep explanations, not hyperactive edits."
+            },
+            {
+              "icon": "wallet",
+              "title": "They have money",
+              "text": "Fewer ad blockers, and they're the ones who buy the guide you link in the description."
+            },
+            {
+              "icon": "mic",
+              "title": "The host explains",
+              "text": "One person talking to camera, teaching what they know. Not a vlog."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "The same idea with Leandro's numbers: the AI host guide",
+              "href": "/guide/ai-avatar-channel?source=guide-presenter",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ideas",
+      "title": "Step 2: ideas that *already went viral*",
+      "nav": "Viral ideas",
+      "blocks": [
+        {
+          "type": "p",
+          "size": "lead",
+          "text": "Don't copy other AI avatar channels. Then you're copying a copy, in the most crowded pool there is."
+        },
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/copy-ai-avatar-channel/img/southern-popular.jpg",
+            "alt": "SouthernFrugalMomma's Videos tab sorted by Popular: a real person, 222K subscribers, 1.1K videos; $20 Thanksgiving Dinner Budget At The Dollar Tree, 986K views; $25 Grocery Budget Feeds My Family 50 Individual Meals, 617K views; Amazingly Easy Finger Foods For Christmas, 585K views",
+            "frame": "phone",
+            "caption": "SouthernFrugalMomma, a real person, sorted by Popular, 19 Dec. Tap to open it.",
+            "href": "https://www.youtube.com/@SouthernFrugalMomma/videos"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Copy **real older creators** instead: people with real authority who already pull views every week."
+            },
+            {
+              "type": "p",
+              "text": "SouthernFrugalMomma is a real person. Budget meals, **222K subscribers**, and her top videos are at **986K, 617K and 585K views**. That proves older viewers watch this."
+            },
+            {
+              "type": "p",
+              "text": "Take her topics and title shapes, and give them to an AI host before anyone in the AI space does."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Sort their channel by Popular",
+              "text": "Videos tab, then **Popular**. The top ones are what this audience already clicked. Make your own version of those."
+            },
+            {
+              "title": "Find small channels with big views",
+              "text": "Open a private window so your own history doesn't steer it. Play one of their top videos and click the small channels in the suggested videos that have big views."
+            },
+            {
+              "title": "Let ChatGPT search for you",
+              "text": "Use ChatGPT in **agent mode**, not chat. It opens YouTube in its own browser and brings back real links and view counts you can check. Fill in the boxes below and copy the prompts."
+            }
+          ]
+        },
+        {
+          "type": "kit",
+          "title": "Your idea prompts",
+          "note": "Type in your niche and the channels you found. The prompts fill in as you type.",
+          "fields": [
+            {
+              "key": "niche",
+              "label": "Your niche",
+              "placeholder": "budget cooking"
+            },
+            {
+              "key": "real",
+              "label": "A real older creator in that niche",
+              "placeholder": "SouthernFrugalMomma"
+            },
+            {
+              "key": "host",
+              "label": "Who your AI host is",
+              "placeholder": "a 65-year-old grandmother from Georgia"
+            }
+          ],
+          "items": [
+            {
+              "title": "Find the outliers",
+              "where": "ChatGPT · **agent mode** · it browses YouTube itself",
+              "text": "Research live YouTube data. Find me the top 5 outlier videos from the last 30 days by established human creators in {niche}, in traditional niches older viewers watch. For each one give me the link, the views, the channel's subscribers and why it worked. No faceless or AI channels."
+            },
+            {
+              "title": "Turn them into your channel",
+              "where": "Same chat · attach screenshots of their Popular videos",
+              "text": "{real} is a real person with a real audience. It proves older viewers already watch this. I want to take their proven topics and title shapes and turn them into an AI avatar channel, hosted by {host}. Give me 3 names for the host that sound like someone you'd trust and buy from, and 20 video ideas in the same title shapes."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Found an outlier? Do these two things next",
+              "href": "/guide/outliers?source=guide-presenter",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thumbnails",
+      "title": "Step 3: thumbnails *people click*",
+      "nav": "Thumbnails",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/copy-ai-avatar-channel/img/stanton-thumbs.jpg",
+            "alt": "Stanton Hankins's popular videos: the same older host in every thumbnail, with two to four words on top: THE UNWRITTEN CODE, THE MIDDLE IS SCORCHED, DON'T GIVE YOURSELF AWAY, NEVER COMBINE THESE TWO!, WORTH EVERY PENNY, TOP 20 CIGARS; 29K to 68K views each",
+            "frame": "browser",
+            "caption": "Stanton Hankins, another AI host from my training, sorted by Popular, 19 Dec. Tap to open it.",
+            "href": "https://www.youtube.com/@StantonHankinsCigars/videos"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Stanton Hankins, the host of a cigar channel, is in every thumbnail. A few big words on top, one object, and the same look every time. His top video is at **163K views**."
+        },
+        {
+          "type": "cards",
+          "items": [
+            {
+              "icon": "search",
+              "title": "Copy what's working now",
+              "text": "Only thumbnails from the last six months, with 30K+ views and three times the channel's usual."
+            },
+            {
+              "icon": "repeat",
+              "title": "Keep what made it work",
+              "text": "The face, the object, the layout. Change the words to fit your own title."
+            },
+            {
+              "icon": "layers",
+              "title": "Don't reinvent",
+              "text": "If a niche's thumbnails all look alike, that's the style its audience clicks."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "My thumbnail prompt, with every other prompt from the course",
+              "href": "/guide/course-prompts?source=guide-presenter",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "editors",
+      "title": "Step 4: hire editors, *don't edit it yourself*",
+      "nav": "Editors",
+      "blocks": [
+        {
+          "type": "p",
+          "size": "lead",
+          "text": "Leave the edit to people who've edited videos for a living."
+        },
+        {
+          "type": "cards",
+          "items": [
+            {
+              "icon": "graduation-cap",
+              "title": "Learn each step once",
+              "text": "Script, voice, host, edit, thumbnail. Know them well enough to judge the work you get back."
+            },
+            {
+              "icon": "user-check",
+              "title": "Then hand them over",
+              "text": "An editor who's done it for years works faster and better than you will in your first months."
+            },
+            {
+              "icon": "badge-alert",
+              "title": "Not the cheapest gig",
+              "text": "A cheap Fiverr edit usually costs you the views. Pay for someone who knows the format."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "title": "Step 5: keep your job, *20 minutes a day*",
+      "nav": "20 minutes",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Once editors do the work, you're the boss of the channel. You pick the idea, check the script and approve the edit. That fits in 20 minutes a day."
+        },
+        {
+          "type": "p",
+          "text": "Noah works in IT and kept his job the whole time. He gives it **about 15 to 20 minutes a day**. His last 28 days: **$6,727.73 and 698.6K views**. That's his screen below."
+        }
+      ]
+    },
+    {
+      "id": "monetized",
+      "title": "Step 6: upload and *get monetized*",
+      "nav": "Monetized",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/copy-ai-avatar-channel/img/ypp-thresholds.jpg",
+            "alt": "YouTube Help, How you can become eligible: 1. Get 1,000 subscribers with 4,000 qualified watch hours in the last 12 months, or 2. Get 1,000 subscribers with 10 million qualified Shorts views in the last 90 days",
+            "frame": "phone",
+            "caption": "YouTube Help, 19 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/72851"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "To get into the Partner Program you need **1,000 subscribers and 4,000 watch hours** in 12 months. For new applicants from February 1st, YouTube says it's 8,000."
+            },
+            {
+              "type": "p",
+              "text": "When you upload, tick **AI use**. YouTube requires it when an AI host looks real, and disclosing alone doesn't limit your views or your earnings."
+            },
+            {
+              "type": "p",
+              "text": "Leandro's views came first. His second channel got into the Partner Program on 15 December."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Monetized before February: the plan",
+              "href": "/guide/monetize-before-february?source=guide-presenter",
+              "icon": "arrow-right"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "id": "presenter-steps",
+          "title": "Your six steps",
+          "note": "Your ticks are saved in this browser only.",
+          "items": [
+            {
+              "title": "Pick your host: a 50 or 60-something with authority",
+              "text": "A pitmaster, a gardener, an antique restorer. Slow speech, natural pauses."
+            },
+            {
+              "title": "Find a real older creator with proven views",
+              "text": "Sort their channel by Popular. Not an AI channel."
+            },
+            {
+              "title": "Run the two prompts above in ChatGPT agent mode",
+              "text": "Outliers first, then the host's name and 20 ideas."
+            },
+            {
+              "title": "Copy thumbnails that work right now",
+              "text": "Last six months, 30K+ views, three times the channel's usual."
+            },
+            {
+              "title": "Hire an editor who's done it for a living"
+            },
+            {
+              "title": "Give it 20 minutes a day",
+              "text": "Pick the idea, check the script, approve the edit."
+            },
+            {
+              "title": "Upload with AI use ticked, every day"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "callout",
+          "tone": "sand",
+          "icon": "shield-check",
+          "title": "What this page shows, and what it doesn't",
+          "paras": [
+            "**Leandro's numbers here are views and watch hours, not money.** His second channel is the one YouTube accepted into the Partner Program.",
+            "**Most channels take longer than 28 days, and plenty never earn.** These steps are how we'd do it, not a promise.",
+            "**James J. Conner and Stanton Hankins aren't ours.** I show them in my own training as AI-host channels; that's my read of their videos, not something they've told us.",
+            "**SouthernFrugalMomma is a real person, and not ours either.** She's here to show demand. Copy topics and title shapes, never her videos or scripts.",
+            "**Disclose your AI host.** YouTube requires it for realistic AI content."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Leandro and Noah, *for real*",
+    "lead": "Leandro's AI-avatar channel from the video, and Noah, who kept his IT job.",
+    "ids": [
+      "leandro",
+      "noah"
+    ]
+  },
+  "vsl": {
+    "title": "Six steps on one page. *The training shows you the rest.*",
+    "body": [
+      "You asked for the free training, so here it is. It covers what this page can't: picking your niche, the one format to repeat, and how to post every day while you keep your job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The six steps (an AI avatar channel for older viewers, ideas that already went viral, thumbnails, editors, 20 minutes a day, monetized) and Leandro's numbers: Kevis's script for video b72011d3 (format-requests/20261219-085831-clone-b72011d3).",
+    "The older host (50/60+ authority, slow speech suits AI voices, younger viewers' radar for AI, 45-65 in tier-one countries), cross-niche arbitrage from real older creators, ChatGPT agent mode, and James J. Conner and Stanton Hankins as AI-host examples: Kevis's Loom 'AI Avatar YouTube Strategy That Works', 9 Oct 2026, and 'Choosing Niches for AI Avatar Channels'. Thumbnails (last six months, 30K+ views, 3x outliers, keep what worked, don't reinvent): his Loom 'THUMBNAIL VIRAL PSYCHOLOGY', 3 Sep 2026.",
+    "Leandro: his own YouTube Studio insights, 13 Dec 2026 (236.9K views, 7.2K watch hours, 101,553 views in 48 hours), channel details blurred; his second channel's Partner Program welcome, 15 Dec 2026. Noah: his own Studio screen. Proof pool: big-frontier/personal-brand/proof/pool.json (leandro, noah).",
+    "James J. Conner (@jamesjconner), Stanton Hankins (@StantonHankinsCigars) and SouthernFrugalMomma (@SouthernFrugalMomma): their Videos tabs sorted by Popular and their About pages, read 19 Dec 2026. We're not affiliated with any of them.",
+    "1,000 subscribers and 4,000 watch hours in 12 months: YouTube Help answer 72851, read 19 Dec 2026; 8,000 for new applicants from 1 Feb 2027: YouTube's blog post of 10 Aug 2026. Disclosing realistic AI content: YouTube Help answer 14328491."
+  ]
+}
