@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Watch this before your call — HeadStart Channels</title>
+    <meta name="description" content="You're booked. Watch this before your HeadStart call." />
+    <link rel="canonical" href="https://headstartchannels.com/#/prep" />
+    <!-- Clean URL for the post-booking link. The app uses hash routing, so send
+         people to the hash route while keeping any query string. DigitalOcean
+         only serves a real file here; there is no catchall, so this page has
+         to exist in the build. -->
+    <script>
+      (function () {
+        var qs = window.location.search || '';
+        window.location.replace('/#/prep' + qs);
+      })();
+    </script>
+    <meta http-equiv="refresh" content="0;url=/#/prep" />
+  </head>
+  <body>
+    <p style="font-family: system-ui, sans-serif; padding: 24px">
+      Taking you to the video. <a href="/#/prep">Continue</a>.
+    </p>
+  </body>
+</html>
