@@ -195,7 +195,7 @@ function check() {
       for (const [other, f] of keywords) {
         const shared = [spec.takesKeywordFrom, readSpec(f).takesKeywordFrom].some((s) => s && (s === f.replace(/\.json$/, '') || s === file.replace(/\.json$/, '')));
         if (other === k && !shared) bad(`keyword ${spec.keyword} is also used by ${f}`);
-        else if (other.includes(k) || k.includes(other)) bad(`keyword ${spec.keyword} overlaps ${f}'s keyword (substring match)`);
+        else if (other !== k && (other.includes(k) || k.includes(other))) bad(`keyword ${spec.keyword} overlaps ${f}'s keyword (substring match)`);
       }
       keywords.set(k, file);
     }
