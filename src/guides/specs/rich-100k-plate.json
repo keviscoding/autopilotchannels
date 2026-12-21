@@ -1,0 +1,434 @@
+{
+  "slug": "rich-100k-plate",
+  "keyword": "PLATE",
+  "video": {
+    "job": "426C",
+    "title": "This is Rich: 19, in college, and his YouTube 100K plate"
+  },
+  "promise": "My full 23-minute interview with Rich, plus the method from the video: picking the right videos, the right account and the right Shorts.",
+  "asOf": "21 December 2026",
+  "meta": {
+    "title": "Rich's 100K plate: the full interview and his method | HeadStart Channels",
+    "description": "My full 23-minute interview with Rich, 19 and in college in Canada, plus his method line by line: why hacks don't stick, the same subject across channels, the account, 45 to 58 second Shorts and the daily sweep, each on a real screen.",
+    "ogImage": "/guide/rich-100k-plate/og.jpg"
+  },
+  "hero": {
+    "kicker": "The full interview, as promised",
+    "title": "Rich is 19. His *100K plate* just arrived.",
+    "sub": "He's still in college in Canada, and he's making serious money from Shorts. My full interview with him is right below, then his method from the video, line by line, each step on a real screen.",
+    "facts": [
+      "The full 23-minute interview",
+      "His method, line by line",
+      "Every step on a real screen"
+    ],
+    "fan": [
+      {
+        "src": "/guide/rich-100k-plate/img/redline-popular.jpg",
+        "alt": "Redline Geography's Popular tab: 7.81K subscribers, 60 videos, top video 319K",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@RedlineTerritory/videos"
+      },
+      {
+        "src": "/guide/rich-100k-plate/img/historymarche-47s-short.jpg",
+        "alt": "HistoryMarche's 47-second Short on Rome after Edessa, 39K likes, 1,018 comments",
+        "frame": "phone",
+        "href": "https://www.youtube.com/shorts/wFIjDbrd5RM"
+      },
+      {
+        "src": "/guide/rich-100k-plate/img/odd-atlas-popular.jpg",
+        "alt": "Odd Atlas Files' Popular tab: 10.1K subscribers, 34 videos, top video 390K",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@OddAtlasFiles/videos"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "interview",
+      "title": "My full interview *with Rich*",
+      "nav": "The full interview",
+      "lead": "23 minutes, start to finish: how he started, what he picks, and his own Studio on screen.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/rich-100k-plate/img/rich-interview.jpg",
+            "alt": "Kevis and Rich laughing on a video call, from Kevis's 23-minute interview with Rich on YouTube",
+            "frame": "browser",
+            "caption": "Kevis Unfiltered on YouTube, 22:57. Tap to watch.",
+            "href": "https://www.youtube.com/watch?v=nMcltSa9_vw"
+          }
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Watch the full interview",
+              "href": "https://www.youtube.com/watch?v=nMcltSa9_vw",
+              "icon": "play"
+            },
+            {
+              "label": "His Studio, at 7:30",
+              "href": "https://www.youtube.com/watch?v=nMcltSa9_vw&t=450s",
+              "icon": "play"
+            },
+            {
+              "label": "The $3.2K Short, at 10:20",
+              "href": "https://www.youtube.com/watch?v=nMcltSa9_vw&t=620s",
+              "icon": "play"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hacks",
+      "title": "Every hack out there, and *nothing stuck*",
+      "nav": "Why hacks don't stick",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/rich-100k-plate/img/growth-hacks-search.jpg",
+            "alt": "YouTube search for youtube growth hacks: YouTube Algorithm 2026 - What Creators Need to Know from YouTube Insider and YouTube Creators, 201K views, 3 months ago, 39:28 long",
+            "frame": "phone",
+            "caption": "YouTube, 21 Dec. Tap to run the same search.",
+            "href": "https://www.youtube.com/results?search_query=youtube+growth+hacks"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "When people first reach out to me, they've tried literally every YouTube hack out there, and nothing stuck."
+            },
+            {
+              "type": "p",
+              "text": "What I tell them: the issue isn't your editing or your upload schedule. **The issue is the videos you pick.**"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evidence",
+      "title": "One big video *isn't evidence*",
+      "nav": "Same subject, different channels",
+      "lead": "One big video could just be one lucky week. What you want is the same subject doing well across recent videos on different channels. Here's what that looks like: three channels, one subject.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "icon": "map",
+              "title": "Redline Geography",
+              "chips": [
+                "7.81K subscribers",
+                "60 videos",
+                "319K top video"
+              ],
+              "img": {
+                "src": "/guide/rich-100k-plate/img/redline-popular.jpg",
+                "alt": "Redline Geography's Videos tab sorted by Popular: 7.81K subscribers, 60 videos; Beneath Louisiana Lies a Lost World 319K, We Drained the Mississippi River 249K 1 month ago",
+                "frame": "phone",
+                "href": "https://www.youtube.com/@RedlineTerritory/videos"
+              },
+              "rows": [
+                {
+                  "label": "On its Popular tab.",
+                  "text": "“Beneath Louisiana Lies a Lost World…” at **319K**, and “We Drained the Mississippi River” at **249K**, posted a month ago."
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Redline Geography",
+                  "href": "https://www.youtube.com/@RedlineTerritory/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "icon": "map",
+              "title": "The Hidden Provinces",
+              "chips": [
+                "16.3K subscribers",
+                "79 videos",
+                "308K top video"
+              ],
+              "img": {
+                "src": "/guide/rich-100k-plate/img/hidden-provinces-popular.jpg",
+                "alt": "The Hidden Provinces' Videos tab sorted by Popular: 16.3K subscribers, 79 videos; The Canadian Shield Is Hiding Something Nobody Talks About 308K views, 5 months ago",
+                "frame": "phone",
+                "href": "https://www.youtube.com/@hiddenprovinces/videos"
+              },
+              "rows": [
+                {
+                  "label": "On its Popular tab.",
+                  "text": "“The Canadian Shield Is Hiding Something Nobody Talks About” at **308K**. A different country, the same subject: what's hidden under the map."
+                }
+              ],
+              "links": [
+                {
+                  "label": "See The Hidden Provinces",
+                  "href": "https://www.youtube.com/@hiddenprovinces/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "icon": "map",
+              "title": "Odd Atlas Files",
+              "chips": [
+                "10.1K subscribers",
+                "34 videos",
+                "390K top video"
+              ],
+              "img": {
+                "src": "/guide/rich-100k-plate/img/odd-atlas-popular.jpg",
+                "alt": "Odd Atlas Files' Videos tab sorted by Popular: 10.1K subscribers, 34 videos; Wisconsin Is Hiding Something More Dangerous Than You, 390K views, 2 months ago",
+                "frame": "phone",
+                "href": "https://www.youtube.com/@OddAtlasFiles/videos"
+              },
+              "rows": [
+                {
+                  "label": "On its Popular tab.",
+                  "text": "“Wisconsin Is Hiding Something More Dangerous Than Yo…” at **390K**, two months ago."
+                },
+                {
+                  "label": "That's the evidence.",
+                  "text": "Three channels, all small, all with recent videos past 300K on the same subject. Not one lucky week.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Odd Atlas Files",
+                  "href": "https://www.youtube.com/@OddAtlasFiles/videos",
+                  "icon": "play"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "sand",
+          "icon": "dices",
+          "title": "Why most beginners quit",
+          "paras": [
+            "Most beginners guess alone, then quit, or drift into a niche that gets demonetized.",
+            "And even with the right subject, your first video can sit on 200 views, the second one flops, and the third one makes money. That's normal. That's why you need the evidence before you start."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "account",
+      "title": "First, *the account*",
+      "nav": "The account",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/rich-100k-plate/img/feature-access-phone.jpg",
+            "alt": "YouTube Help, Learn about feature access for YouTube Creators: standard features, intermediate features need phone verification, advanced features for channels with sufficient channel history",
+            "frame": "phone",
+            "caption": "YouTube Help, answer 9890437, 21 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/9890437"
+          },
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "title": "Use an aged Google account",
+                  "text": "One you've had for a couple of years, not one made today."
+                },
+                {
+                  "title": "Verify the phone number",
+                  "text": "YouTube's own page: **intermediate features** need a verified phone number."
+                },
+                {
+                  "title": "Turn on feature eligibility",
+                  "text": "In YouTube Studio, Settings, Channel, Feature eligibility. Channels with **sufficient channel history** usually qualify for advanced features by themselves."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "size": "small",
+              "text": "In the video I say an account like this pays from day one and YouTube trusts it more. That's my experience: YouTube doesn't publish how it weighs account age."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shorts",
+      "title": "Then *the Shorts*: 45 to 58 seconds",
+      "nav": "The Shorts",
+      "blocks": [
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/rich-100k-plate/img/historymarche-47s-short.jpg",
+            "alt": "HistoryMarche's Short Was Rome close to disintegration after the defeat at Edessa in 260 AD?, a 47-second map Short with 39K likes and 1,018 comments",
+            "frame": "phone",
+            "caption": "HistoryMarche, a 47-second Short: 1,110,548 views on 21 Dec. Tap to open it.",
+            "href": "https://www.youtube.com/shorts/wFIjDbrd5RM"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "Make every Short **45 to 58 seconds**, like all the channels doing millions of views. Don't cheap out with really short ones."
+            },
+            {
+              "type": "p",
+              "text": "Here's one: HistoryMarche's Short on Rome after Edessa is **47 seconds** long and has **1,110,548 views**."
+            },
+            {
+              "type": "p",
+              "text": "And the idea doesn't have to be completely new. If a subject is working and going viral, that's more proof you should make it, in your own video."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sweep",
+      "title": "The daily sweep: *every channel*, every day",
+      "nav": "The daily sweep",
+      "tone": "sand",
+      "lead": "Check what's working every day: not just on your own channel, but across every channel posting that same subject. Each video, each channel, each recent upload.",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/rich-100k-plate/img/shorts-same-subject.jpg",
+            "alt": "YouTube search for hannibal ambush roman army filtered to Shorts: POV: Hannibal's Cavalry Is Behind You 282K views, Hannibal's Freezing Ambush at the Trebia 1.4K views, from Medieval War and Today in History HQ, 2 months and 2 days ago",
+            "frame": "phone",
+            "caption": "One subject, many channels: Shorts search, 21 Dec. Tap to run it.",
+            "href": "https://www.youtube.com/results?search_query=hannibal+ambush+roman+army&sp=EgIQCQ%253D%253D"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Search the subject and set the filter to **Shorts**. Hannibal's ambush of the Roman army: one channel's take at **282K**, another posted two days ago."
+            },
+            {
+              "type": "p",
+              "text": "When the same subject keeps working across channels and recent uploads, that's the evidence a video is worth making."
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "id": "rich-daily-sweep",
+          "title": "Today's sweep",
+          "note": "Your ticks stay on this phone. Untick them tomorrow and go again.",
+          "items": [
+            {
+              "title": "Search your subject, filter to Shorts",
+              "text": "Also check each channel's Videos tab sorted by Popular."
+            },
+            {
+              "title": "Open every channel posting it",
+              "text": "Not just yours. Note subscribers against views."
+            },
+            {
+              "title": "Look at the recent uploads",
+              "text": "Hits from the last few weeks, not years ago."
+            },
+            {
+              "title": "Find the subject that works on 2+ channels",
+              "text": "One big video could be luck. Several is evidence."
+            },
+            {
+              "title": "Make your own 45 to 58 second Short on it",
+              "text": "Your script, your edit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rich",
+      "title": "Rich's breakthrough: *one 45-second Short*",
+      "nav": "Rich's breakthrough",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/rich-100k-plate/img/rich-short-3211.jpg",
+            "alt": "Rich's YouTube Studio channel content in Spanish, sorted by views (Vistas): top row Público, 1 jun 2026, 13,922,852 views, 3211,21 US$ estimated revenue (Ingresos est.)",
+            "frame": "browser",
+            "caption": "His content list on screen in the interview, sorted by views (10:21). Tap to watch that part.",
+            "href": "https://www.youtube.com/watch?v=nMcltSa9_vw&t=620s"
+          }
+        },
+        {
+          "type": "p",
+          "text": "One 45-second Short made him **$3.2K**: 3211,21 US$ on his own Studio. And that's the beautiful part of Shorts: what used to be hard gets easy. He edits one in about 15 minutes."
+        },
+        {
+          "type": "p",
+          "text": "His best day so far was **US$449.58** on 3 June, and his channel has done **60.9 million views** in 2026. Both are on his Studio below. Rich didn't just get lucky once: he learned to pick the right videos in the right niches."
+        },
+        {
+          "type": "callout",
+          "icon": "package",
+          "title": "“I received the yt plate of 100k today”",
+          "paras": [
+            "I woke up to that message. In his picture, the box isn't even open yet.",
+            "It wasn't discipline. It was the right niche, the right videos and the right account. Pick the right videos, and the views turn into money."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "shield-check",
+          "title": "What this does, and what it doesn't",
+          "paras": [
+            "**Rich's numbers are his, not a forecast.** Most channels take longer, and plenty never earn.",
+            "**The idea can be borrowed. The video can't.** YouTube pays for original content, so make your own take on a subject that works, never a re-upload.",
+            "**Account age is my experience, not a YouTube rule.** What YouTube publishes is on its feature-access page above.",
+            "**Redline Geography, The Hidden Provinces, Odd Atlas Files and HistoryMarche aren't ours.** We show them as public examples, checked on 21 Dec."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Rich, *from the video*",
+    "lead": "The plate and the Studio are both his:",
+    "ids": [
+      "rich_plate",
+      "rich"
+    ]
+  },
+  "vsl": {
+    "title": "Rich picked the right videos. *The training shows you how to pick yours.*",
+    "body": [
+      "You came for the interview, and the free training is the next step. It covers what this page can't: picking your niche, the one format to repeat, and how to post every day while you keep your job, or your classes."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The method and every line quoted (hacks; editing or schedule vs the videos you pick; one lucky week; same subject across recent videos on different channels; 200 views, a flop, then money; aged Google account, phone, feature eligibility; 45 to 58 second Shorts; not completely original; the daily check across channels; one 45-second Short made $3.2K; about 15 minutes to edit; $450 best day; 60.9 million views; the plate message and the unopened box): Kevis's sheet for video 426C (personal-brand/requests/20261220-105920-coach-426C/sheet.md) and its cut (editor-runs/426c-rich/deliver5).",
+    "The interview: Kevis Unfiltered, youtube.com/watch?v=nMcltSa9_vw, 1,377 seconds (22:57), checked 21 Dec 2026. Rich's Studio at about 7:30 (best day Wed 3 Jun 2026, 449,58 US$; 60,900,682 views in 2026); his content list sorted by views at 10:21 (top row: 1 jun 2026, 13,922,852 views, 3211,21 US$), with titles and thumbnails already pixelated; one 45-second Short made $3.2K, said at about 10:20; about 15 minutes to edit, said at about 9:10. The interview frame on this page is from 13:41.",
+    "Rich's figures used here are only: US$449.58 best day, 60.9M views in 2026, $3.2K from one 45-second Short, and the 100K plate box. Proof pool: big-frontier/personal-brand/proof/pool.json (rich, rich-plate).",
+    "Redline Geography (@RedlineTerritory), The Hidden Provinces (@hiddenprovinces) and Odd Atlas Files (@OddAtlasFiles): their Videos tabs sorted by Popular, captured on m.youtube.com on 21 Dec 2026. YouTube search for youtube growth hacks, and for hannibal ambush roman army filtered to Shorts, same day. Search results differ by person and day. We're not affiliated with any of these channels.",
+    "HistoryMarche's Short wFIjDbrd5RM: its page and yt-dlp metadata, 21 Dec 2026 (47 seconds, 1,110,548 views, posted 13 Jun 2024).",
+    "Feature access (standard, intermediate with phone verification, advanced with channel history, video or ID): YouTube Help answer 9890437, read 21 Dec 2026. Original content for monetization: YouTube Help answer 1311392, read 21 Dec 2026.",
+    "Proof: big-frontier/personal-brand/proof/pool.json (rich_plate, rich)."
+  ]
+}
