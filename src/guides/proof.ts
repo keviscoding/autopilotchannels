@@ -66,6 +66,44 @@ export const PROOF: Record<string, Proof> = {
     img: '/guide/_shared/proof/mike-revenue.jpg',
     alt: "Mike's YouTube Studio on his laptop: estimated revenue $16,427.30 and +27.6K subscribers, Mar 10 to Apr 6, 2026, last 28 days",
   },
+  // Added 2026-12-21 (guide backlog). His own interview on Kevis Unfiltered (yt mcns8yAYJU8) at 854 s, the Studio
+  // Revenue tab; the crop cuts the sidebar, so no channel name or avatar shows. Header Aug 11 - Sep 7, 2026 as recorded.
+  guilherme: {
+    id: 'guilherme',
+    who: 'Guilherme',
+    line: 'From flatlined uploads to US$7,317.16 in estimated revenue in 28 days, on his own Studio in his interview.',
+    img: '/guide/_shared/proof/guilherme-revenue.jpg',
+    alt: "Guilherme's YouTube Studio Revenue tab: estimated revenue US$7,317.16, last 28 days, Aug 11 to Sep 7, 2026",
+    interview: 'https://www.youtube.com/watch?v=mcns8yAYJU8',
+  },
+  // Added 2026-12-21. His Studio as shown in his interview (yt nMcltSa9_vw, ~7:30): best day Wed 3 Jun 2026 US$449.58,
+  // 60.9M views in 2026. Never the $329 or $343 figures (packaging only, never said or shown).
+  rich: {
+    id: 'rich',
+    who: 'Rich',
+    line: '60.9M views on his channel in 2026, and US$449.58 on his best day, 3 June, from Shorts.',
+    img: '/guide/_shared/proof/rich-studio.jpg',
+    alt: "Rich's YouTube Studio in Spanish: 60.9M views in 2026, best day Wed 3 Jun 2026 449.58 US$",
+    interview: 'https://www.youtube.com/watch?v=nMcltSa9_vw',
+  },
+  // Added 2026-12-21. His message to Kevis in the mentoring chat, 19 Dec 2026, and the unopened YouTube box; the FedEx
+  // label is softened, his heart reaction kept (owner 12-19: don't blur him). Say only that the plate arrived.
+  rich_plate: {
+    id: 'rich_plate',
+    who: 'Rich, HeadStart mentoring',
+    line: 'His 100K plate from YouTube arrived on 19 December. He sent us the box the same day.',
+    img: '/guide/_shared/proof/rich-plate.jpg',
+    alt: "Rich's message: Bro I just want to thank you for this mentoring... I received the yt plate of 100k today, above the unopened YouTube box",
+  },
+  // Added 2026-12-21. His WhatsApp to Kevis, Wed 20 May: the Silver Creator Award letter and play button, his name on
+  // it whited out.
+  bara: {
+    id: 'bara',
+    who: 'Bara',
+    line: 'His Silver Creator Award for 100,000 subscribers, and a call just to say thank you.',
+    img: '/guide/_shared/proof/bara-playbutton.jpg',
+    alt: "Bara's WhatsApp, Wed May 20: YouTube's Silver Creator Award letter and play button for passing 100,000 subscribers, then: Just wanted to call and say thank you",
+  },
 };
 
 export const PROOF_NOTE =
