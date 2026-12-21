@@ -1,0 +1,463 @@
+{
+  "slug": "brand-new-channel",
+  "keyword": "BRANDNEW",
+  "video": {
+    "job": "13f6",
+    "title": "If I had to start a brand-new channel before February 1st, this is exactly what I'd do"
+  },
+  "promise": "Exactly what I'd do with a brand-new channel before YouTube doubles the bar on February 1st: the rule as YouTube writes it, Claude finding the idea and drafting the script, the real research and your own voice on top, one good video every other day, and the three niches I'd start today (boxing fight stories, Ironman and cycling stories, fake-show nostalgia).",
+  "asOf": "21 December 2026",
+  "meta": {
+    "title": "Starting a brand-new channel before February 1st: exactly what I'd do | HeadStart Channels",
+    "description": "The six steps from the video as a checklist you tick off, the three niches (Nova Boxing, The Tri Files, Unscripted Garage) checked today, the Claude prompt for your niche, and YouTube's rules in its own words.",
+    "ogImage": "/guide/brand-new-channel/og.jpg"
+  },
+  "hero": {
+    "kicker": "Exactly what I'd do",
+    "title": "A *brand-new channel* before February 1st: exactly what I'd do",
+    "sub": "YouTube doubles the bar for new channels on February 1st. This is the plan from the video, step by step, as a checklist you can tick off: the rule, the three niches I'd start today with their real channels, the Claude prompt for your niche, and the pace that keeps it from being slop.",
+    "fan": [
+      {
+        "src": "/guide/brand-new-channel/img/nova-boxing.jpg",
+        "alt": "Nova Boxing's Popular tab on 21 Dec 2026: 2.41K subscribers, 15 videos; When A Club Brawler Confronted Muhammad Ali 1.3M views, 2 weeks ago",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@NovaBoxing1/videos"
+      },
+      {
+        "src": "/guide/brand-new-channel/img/tri-files.jpg",
+        "alt": "The Tri Files' Videos tab on 21 Dec 2026: 1.75K subscribers, 26 videos, a channel about endurance sport",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@TheTriFiles/videos"
+      },
+      {
+        "src": "/guide/brand-new-channel/img/unscripted-garage.jpg",
+        "alt": "Unscripted Garage's Videos tab on 21 Dec 2026: 1.42K subscribers, 7 videos; Was it real, or was it all for the cameras?",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@Unscripted-Garage/videos"
+      }
+    ],
+    "facts": [
+      "6 steps, tick them off",
+      "3 niches, checked 21 Dec",
+      "The Claude prompt, for your niche"
+    ]
+  },
+  "sections": [
+    {
+      "id": "plan",
+      "title": "The whole plan, *in order*",
+      "nav": "The plan",
+      "lead": "Everything the video said, as six steps. Tick them off as you go; each one is explained below.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "brand-new-channel-plan",
+          "title": "Your brand-new channel",
+          "note": "Ticks stay on this phone.",
+          "items": [
+            {
+              "title": "Know your bar.",
+              "text": "Apply after February 1st and it's 8,000 watch hours or 20 million Shorts views. Step 1 below."
+            },
+            {
+              "title": "Pick one of the three niches.",
+              "text": "Boxing fight stories, Ironman and cycling stories, or fake-show nostalgia. Step 2."
+            },
+            {
+              "title": "Open its channel and read the top videos.",
+              "text": "Tap the screen in Step 2: titles, views, lengths."
+            },
+            {
+              "title": "Ask Claude for the idea and a first draft.",
+              "text": "The prompt from the video, filled in for your niche. Step 3."
+            },
+            {
+              "title": "Add the real research and your own voice on top.",
+              "text": "Check every fact, rewrite it in your words, record it yourself. Step 4."
+            },
+            {
+              "title": "Post one good video every other day.",
+              "text": "Not daily AI slop. Step 5."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "title": "Step 1: the bar *doubles* on February 1st",
+      "nav": "Step 1: the rule",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/brand-new-channel/img/ypp-feb1.jpg",
+            "alt": "YouTube Help, Changes to YPP: Starting Feb. 1, 2027, YPP entry thresholds for new creators are changing to 8,000 qualified watch hours in the last 365 days, or 20M qualified Shorts views in the last 90 days, in addition to still needing 1k subscribers. If you are already in YPP, your status is not impacted",
+            "frame": "phone",
+            "caption": "YouTube Help, read 21 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/12843009"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "Today a new channel needs **4,000 watch hours, or 10 million Shorts views in 90 days**, plus 1,000 subscribers."
+            },
+            {
+              "type": "p",
+              "text": "Apply after February 1st and it's **8,000 hours instead of 4,000, or 20 million Shorts views instead of 10 million**. Subscribers stay at 1,000. Channels already monetized aren't affected. If you're starting from zero, start now."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "The rule side by side, before and after",
+              "href": "/guide/start-again?source=guide-brand-new-channel",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "niches",
+      "title": "Step 2: the three niches *I'd start today*",
+      "nav": "Step 2: the 3 niches",
+      "lead": "The three channels from the video, opened again on 21 Dec. Tap a screen to open the channel.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "icon": "swords",
+              "title": "Boxing fight stories",
+              "chips": [
+                "2.41K subscribers",
+                "15 videos",
+                "1.3M on one video, 2 weeks",
+                "10–16 minute videos"
+              ],
+              "img": {
+                "src": "/guide/brand-new-channel/img/nova-boxing.jpg",
+                "alt": "Nova Boxing's Popular tab on 21 Dec 2026: 2.41K subscribers, 15 videos; When A Club Brawler Confronted Muhammad Ali 1.3M views 2 weeks ago, When Tyson Made an UNDEFEATED Showboater Pay 229K views 4 weeks ago, When a One-Punch Monster Confronted Muhammad Ali 147K views 2 weeks ago",
+                "frame": "phone",
+                "href": "https://www.youtube.com/@NovaBoxing1/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**Nova Boxing** (@NovaBoxing1): “When A Club Brawler Confronted Muhammad Ali” (1.3M, 2 weeks), “When Tyson Made an UNDEFEATED Showboater Pay” (229K), “When a One-Punch Monster Confronted Muhammad Ali” (147K)."
+                },
+                {
+                  "label": "Why it works.",
+                  "text": "1.3 million views on a channel with 2.41K subscribers. Every title is one shape, “When [legend] faced [someone]”, and the audience is older men who already love these fighters."
+                },
+                {
+                  "label": "Video #1.",
+                  "text": "One famous fighter against one opponent nobody remembers, told as a story: who they were, the build-up, what happened in the ring. Script, photos, voice.",
+                  "accent": true
+                },
+                {
+                  "label": "The catch.",
+                  "text": "Don't use real fight footage. Fights are broadcast and owned; tell the story with photos and your own words."
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Nova Boxing",
+                  "href": "https://www.youtube.com/@NovaBoxing1/videos",
+                  "icon": "play"
+                }
+              ],
+              "more": {
+                "label": "Same niche, another channel",
+                "links": [
+                  {
+                    "label": "Boxing Empire",
+                    "href": "https://www.youtube.com/@BoxingEmpireLong/videos"
+                  }
+                ]
+              }
+            },
+            {
+              "n": 2,
+              "icon": "bike",
+              "title": "Ironman and cycling stories",
+              "chips": [
+                "1.75K subscribers",
+                "26 videos",
+                "1.3M on one video, 2 weeks",
+                "9–24 minute videos"
+              ],
+              "img": {
+                "src": "/guide/brand-new-channel/img/tri-files-list.jpg",
+                "alt": "The Tri Files' Videos tab on 21 Dec 2026, scrolled: The Norwegian Method Explained 151K views, 130 Years Of Marathon CHEATERS 300K views, Nobody Understands How Fast a 7:19 Ironman Really Is 1.3M views 2 weeks ago, Top 10 Best Cycling Moments of 2026 Part 1 148K views",
+                "frame": "phone",
+                "caption": "Scrolled down its Videos tab: the 1.3M one. Tap to open it.",
+                "href": "https://www.youtube.com/@TheTriFiles/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**The Tri Files** (@TheTriFiles), “a channel about endurance sport”: “Nobody Understands How Fast a 7:19 Ironman Really Is” (1.3M, 2 weeks), “130 Years Of Marathon CHEATERS” (300K), “The Norwegian Method Explained” (151K)."
+                },
+                {
+                  "label": "Why it works.",
+                  "text": "1.3 million views on 1.75K subscribers, and three more videos past 140K. Endurance fans are a well-off audience, and very few channels tell these stories."
+                },
+                {
+                  "label": "Video #1.",
+                  "text": "One real race or record, and what makes it hard to believe: the splits, the numbers, what it takes. Script, data graphics, voice.",
+                  "accent": true
+                },
+                {
+                  "label": "The catch.",
+                  "text": "Race footage is copyrighted. Use stills, maps and your own graphics."
+                }
+              ],
+              "links": [
+                {
+                  "label": "See The Tri Files",
+                  "href": "https://www.youtube.com/@TheTriFiles/videos",
+                  "icon": "play"
+                }
+              ],
+              "more": {
+                "label": "Same niche, another channel",
+                "links": [
+                  {
+                    "label": "Cycling Time",
+                    "href": "https://www.youtube.com/@CyclingTimeYT/videos"
+                  }
+                ]
+              }
+            },
+            {
+              "n": 3,
+              "icon": "tv",
+              "title": "Fake-show nostalgia: “was that show fake?”",
+              "chips": [
+                "1.42K subscribers",
+                "7 videos",
+                "509K on one video, 3 weeks",
+                "13–30 minute videos"
+              ],
+              "img": {
+                "src": "/guide/brand-new-channel/img/unscripted-garage-list.jpg",
+                "alt": "Unscripted Garage's Videos tab on 21 Dec 2026, all 7 videos: Ranking Every Pimp My Ride Car 1.9K, How One Prank Destroyed Diesel Brothers 4.7K, Was Overhaulin' Actually Fake? 27K, The Real Reason Edd China Left Wheeler Dealers 13K, The Dark Side Of Street Outlaws 120K, The Truth About Gas Monkey Garage 128K, Was Pimp My Ride Actually Fake? 509K views 3 weeks ago",
+                "frame": "phone",
+                "caption": "All 7 videos. Tap to open the channel.",
+                "href": "https://www.youtube.com/@Unscripted-Garage/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**Unscripted Garage** (@Unscripted-Garage): “Was it real, or was it all for the cameras?” Its first video, “Was Pimp My Ride Actually Fake?”, is at 509K; then Gas Monkey Garage (128K) and Street Outlaws (120K)."
+                },
+                {
+                  "label": "Why it works.",
+                  "text": "Seven videos, the oldest from three weeks ago, and half a million views on it. People over 30 grew up on these shows and still want to know what was staged."
+                },
+                {
+                  "label": "Video #1.",
+                  "text": "One reality show you watched growing up, and the question in the title: was it fake? What the cameras didn't show, from interviews and reports. Script, voice.",
+                  "accent": true
+                },
+                {
+                  "label": "The catch.",
+                  "text": "Keep any show clips short and talk over them: commentary, not re-uploads."
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Unscripted Garage",
+                  "href": "https://www.youtube.com/@Unscripted-Garage/videos",
+                  "icon": "play"
+                }
+              ],
+              "more": {
+                "label": "Same niche, another channel",
+                "links": [
+                  {
+                    "label": "Late Night Vault",
+                    "href": "https://www.youtube.com/@latenightvault/videos"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Two days later, still climbing.** The numbers in the video come from our check on 19 December. On 21 December:"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Said in the video (19 Dec)",
+            "On screen (21 Dec)"
+          ],
+          "rows": [
+            [
+              "Nova Boxing: 1.2 million in 2 weeks, on 2.3K subs",
+              "**1.3M**, on 2.41K subscribers"
+            ],
+            [
+              "The Tri Files: 1.2 million in 2 weeks, on 1.7K subs",
+              "**1.3M**, on 1.75K subscribers"
+            ],
+            [
+              "Unscripted Garage: 455K in 2 weeks",
+              "**509K**, now 3 weeks old"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "size": "small",
+          "text": "The Tri Files and Unscripted Garage show no Popular button on a phone, so those are their Videos tabs, scrolled to the big one."
+        }
+      ]
+    },
+    {
+      "id": "claude",
+      "title": "Steps 3 and 4: Claude drafts, *you add the rest*",
+      "nav": "Steps 3 and 4: Claude",
+      "tone": "sand",
+      "lead": "“Claude or ChatGPT gets you there faster, if you use it the right way. It finds the idea and drafts the script.”",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "The prompt from the video",
+          "note": "The video typed it for boxing fight stories. Put in your niche and copy it into Claude or ChatGPT.",
+          "fields": [
+            {
+              "key": "niche",
+              "label": "Your niche",
+              "placeholder": "boxing fight stories"
+            }
+          ],
+          "items": [
+            {
+              "title": "The idea and the first draft",
+              "where": "Claude or ChatGPT · a new chat",
+              "text": "Find me a video idea in the {niche} niche and draft the script"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "That's where Claude stops. The video is clear: **you add the real research and your own voice on top.**"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Check every fact against a real source.",
+              "text": "The fight record, the race results, the interview where the show's host admitted it. If you can't find it, cut it."
+            },
+            {
+              "title": "Rewrite the draft in your words.",
+              "text": "Read it out loud. Your take on the story is the part nobody else can copy."
+            },
+            {
+              "title": "Record it in your own voice.",
+              "text": "Then it's your video, not Claude's."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pace",
+      "title": "Step 5: one good video *every other day*",
+      "nav": "Step 5: the pace",
+      "blocks": [
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/brand-new-channel/img/inauthentic.jpg",
+            "alt": "YouTube Help, channel monetization policies: your content should be original and authentic; be your original creation, and not be mass-produced, generic, repetitive, or manipulative",
+            "frame": "phone",
+            "caption": "YouTube's monetization policies, read 21 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/1311392"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "“Not daily AI slop: YouTube demonetizes that.”"
+            },
+            {
+              "type": "p",
+              "text": "YouTube's monetization policies ask that content is not **“mass-produced, generic, repetitive, or manipulative”**. YouTube calls it “inauthentic content” and says it has always been ineligible for monetization."
+            },
+            {
+              "type": "p",
+              "text": "So: one researched video every other day. On these channels a video runs 10 to 30 minutes; long, good videos are how a brand-new channel earns watch hours."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "callout",
+          "tone": "sand",
+          "icon": "shield-check",
+          "title": "What this doesn't promise",
+          "paras": [
+            "**Starting now isn't the same as monetized by February.** Most brand-new channels won't reach 4,000 hours by 31 January. What you build now counts towards whichever bar you apply under.",
+            "**Claude doesn't research or voice it for you.** It drafts. The facts and the voice are yours, and that's what keeps it out of YouTube's “inauthentic content”.",
+            "**These channels aren't ours.** Public examples, checked on 21 Dec. Numbers move every day, and a niche can slow down."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Three more niches, if you're starting again",
+              "href": "/guide/start-again?source=guide-brand-new-channel",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "Seven long-form niches, each with video #1",
+              "href": "/guide/7-niches?source=guide-brand-new-channel",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Rich, *from the video*",
+    "lead": "The plate at the end of the video is his. It arrived the day the niches were checked.",
+    "ids": [
+      "rich_plate",
+      "rich"
+    ]
+  },
+  "vsl": {
+    "title": "The plan gets a brand-new channel moving. *The training shows you the rest.*",
+    "body": [
+      "You asked for the free training, so here it is. It goes deeper on what this page can't: picking the niche that fits you, the one format to repeat until it pays, and a system that keeps a good video going out every other day while you keep your job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The plan, the three niches, the numbers said and the prompt (“Find me a video idea in the boxing fight stories niche and draft the script”): Kevis's dn07 script (requests/20261219-103931-coach-iqTz-dn07/lines.txt and preview.md) and its cut (editor run 13f6-fix: plan.json, sandbox.json, SOURCES.md).",
+    "Nova Boxing (@NovaBoxing1, Popular tab), The Tri Files (@TheTriFiles, Videos tab) and Unscripted Garage (@Unscripted-Garage, Videos tab): subscribers, video counts, titles, views, lengths and ages read off each page on 21 Dec 2026. The 19 Dec numbers, the audiences, the catches and the backup channels: our niche check of 19 Dec 2026 (extension/research/ugc-niches-19dec.md). We're not affiliated with any of these channels.",
+    "The bar today and from 1 Feb 2027 (4,000 hours or 10M Shorts views → 8,000 hours in 365 days or 20M Shorts views in 90 days; 1,000 subscribers; channels already in YPP not affected): YouTube Help answers 72851 and 12843009, read 21 Dec 2026; YouTube's blog post of 10 Aug 2026 (blog.youtube); vidIQ's blog (vidiq.com/blog/post/youtube-partner-program-changes-2027).",
+    "Mass-produced, generic, repetitive content and “inauthentic content”: YouTube Help answer 1311392, read 21 Dec 2026.",
+    "Proof: big-frontier/personal-brand/proof/pool.json (rich_plate, rich)."
+  ]
+}
