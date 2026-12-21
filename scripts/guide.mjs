@@ -193,7 +193,8 @@ function check() {
       const clash = others.find((w) => w !== k && (k.includes(w) || w.includes(k)));
       if (clash) bad(`keyword ${spec.keyword} overlaps the live chat33 word "${clash}" (substring match)`);
       for (const [other, f] of keywords) {
-        if (other === k) bad(`keyword ${spec.keyword} is also used by ${f}`);
+        const shared = [spec.takesKeywordFrom, readSpec(f).takesKeywordFrom].some((s) => s && (s === f.replace(/\.json$/, '') || s === file.replace(/\.json$/, '')));
+        if (other === k && !shared) bad(`keyword ${spec.keyword} is also used by ${f}`);
         else if (other.includes(k) || k.includes(other)) bad(`keyword ${spec.keyword} overlaps ${f}'s keyword (substring match)`);
       }
       keywords.set(k, file);
