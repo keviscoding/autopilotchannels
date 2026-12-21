@@ -114,7 +114,7 @@ const BLOCK_TYPES = new Set(['p', 'steps', 'copy', 'details', 'figure', 'gallery
 // is in the workspace's handoffs/guide-pages.md). These are the parts a script can hold every page to.
 const HANDS_ON = new Set(['copy', 'board', 'entries', 'kit', 'checklist', 'calc', 'hours', 'barcheck']); // the reader does the thing from the video on the page
 // Paid follower ads (spec "ad": true): Meta removes ads whose page promises income. Only proof with no money in it.
-const AD_PROOF = new Set(['noah_ad', 'leandro_ypp', 'leandro']);
+const AD_PROOF = new Set(['noah_ad', 'leandro_ypp', 'leandro', 'sasha_ad']);
 const AD_MONEY = /\$|\bRPM\b|\bCPM\b|\bincome\b|\bget paid\b|\bpassive\b|\brevenue\b|\bpaycheck|\bsalary|\bprofit|\bdollars?\b|\bmoney\b|\bcash\b|\bearn(?:s|ed|ing|ings)?\b|\bEarnings?\b|\bside hustle/i;
 
 function adCheck(spec, bad) {
