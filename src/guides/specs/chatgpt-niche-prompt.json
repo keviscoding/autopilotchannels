@@ -1,0 +1,364 @@
+{
+  "slug": "chatgpt-niche-prompt",
+  "keyword": "GLOWUP",
+  "video": {
+    "job": "aff1",
+    "title": "This is regular ChatGPT picking a YouTube niche. This is ChatGPT after one prompt, weeks before the rules double"
+  },
+  "promise": "The before/after from the reel: the plain question and the one prompt, word for word, to run yourself; what changes on February 1st (8,000 watch hours instead of 4,000, or 20 million Shorts views in 90 days instead of 10 million, already-monetized channels not affected, qualify and apply in time); the honest split (it finds the idea and drafts the script, you add research and your voice, every other day); and the two niches I'd start right now, The Language Map and Small Print.",
+  "asOf": "21 December 2026",
+  "meta": {
+    "title": "Regular ChatGPT vs ChatGPT after one prompt: the niche prompt | HeadStart Channels",
+    "description": "Run the reel's before/after yourself: the plain question, the one prompt word for word, a checklist to grade the answer against YouTube's own page, and the two niches from the reel on 21 Dec.",
+    "ogImage": "/guide/chatgpt-niche-prompt/og.jpg"
+  },
+  "hero": {
+    "kicker": "The before/after from the reel, yours to run",
+    "title": "Regular ChatGPT vs ChatGPT *after one prompt*",
+    "sub": "Ask it plainly and you get a generic list. Give it one prompt and it starts from what's changing on YouTube. Here are both, word for word, a way to check its answer against YouTube's own page, and the two niches I'd start right now.",
+    "fan": [
+      {
+        "src": "/guide/chatgpt-niche-prompt/img/languagemap-list.jpg",
+        "alt": "TheLanguageMap's Popular list: Why Did Spain Rule the Philippines for 300 Years but Leave Almost No Spanish Behind? 1M views, India Gave English an Expiry Date 235K, Why Did the Dutch Rule Indonesia for 350 Years 230K",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@TheLanguageMap/videos"
+      },
+      {
+        "src": "/guide/chatgpt-niche-prompt/img/ypp-feb1-blog.jpg",
+        "alt": "YouTube's announcement: Starting Feb. 1, 2027, YPP entry thresholds for new applicants are changing to 8,000 qualified watch hours in the last 365 days, or 20M qualified Shorts views in the last 90 days",
+        "frame": "phone",
+        "href": "https://support.google.com/youtube/blog/451804019"
+      },
+      {
+        "src": "/guide/chatgpt-niche-prompt/img/smallprint-list.jpg",
+        "alt": "Small Print's Popular list: Why Does Russia Want the Donbas So Badly? 672K views, Why Does America Want Cuba So Badly? 247K, Why Does Russia Want Crimea So Badly? 156K",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@SmallPrint-g2h/videos"
+      }
+    ],
+    "facts": [
+      "Both prompts, word for word",
+      "Grade the answer against YouTube's page",
+      "The 2 niches, checked 21 Dec"
+    ]
+  },
+  "sections": [
+    {
+      "id": "glowup",
+      "title": "Before and *after*",
+      "nav": "Before and after",
+      "lead": "What the reel showed, side by side. Same AI, same goal. The only change is what you give it.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Which chat",
+            "What it showed in the reel"
+          ],
+          "rows": [
+            [
+              "Regular · what you ask",
+              "\"What YouTube niche should I start?\""
+            ],
+            [
+              "*After one prompt* · what you ask",
+              "\"Start from what's changing on YouTube this month, then find me a niche I can monetize before the new rules hit.\""
+            ],
+            [
+              "Regular · the rules",
+              "Not a word about them."
+            ],
+            [
+              "*After one prompt* · the rules",
+              "From February 1st, 2027, new channels need **8,000 watch hours** (was 4,000) or **20M Shorts views** in 90 days (was 10M). Channels already monetized aren't affected."
+            ],
+            [
+              "Regular · the niches",
+              "Gaming, personal finance, fitness, tech reviews, cooking, travel vlogs."
+            ],
+            [
+              "*After one prompt* · the niches",
+              "**Language maps** (which country speaks what) and **geopolitics on animated maps**."
+            ],
+            [
+              "Regular · the advice",
+              "\"Pick something you're passionate about and stay consistent!\""
+            ],
+            [
+              "*After one prompt* · the advice",
+              "Qualify and apply before February 1st. Post every other day, never daily."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "size": "small",
+          "text": "The answers are the ones on screen in the reel. Yours will be worded differently, and that's fine: what you check is below."
+        }
+      ]
+    },
+    {
+      "id": "run",
+      "title": "Run it *yourself*",
+      "nav": "Run it yourself",
+      "lead": "Three prompts, in this order. The first one is only there so you see the difference with your own eyes.",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "The glow-up, in three prompts",
+          "note": "Use ChatGPT (or Claude) with web search on, so it can read what's changing this month.",
+          "fields": [
+            {
+              "key": "pick",
+              "label": "Which of its niches to draft first",
+              "placeholder": "1"
+            }
+          ],
+          "items": [
+            {
+              "title": "Before: the plain question",
+              "where": "ChatGPT · a fresh chat, nothing added",
+              "text": "What YouTube niche should I start?"
+            },
+            {
+              "title": "After: the one prompt",
+              "where": "Same chat · search on",
+              "text": "Start from what's changing on YouTube this month, then find me a niche I can monetize before the new rules hit"
+            },
+            {
+              "title": "Then: the idea and the draft",
+              "where": "Same chat · once it has listed its niches",
+              "text": "Find the idea and draft the script for niche {pick}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grade",
+      "title": "Grade its answer against *YouTube's own page*",
+      "nav": "Grade the answer",
+      "tone": "sand",
+      "lead": "An AI can sound sure and still be wrong about a rule. Put its answer next to YouTube's announcement and tick what it got right.",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/chatgpt-niche-prompt/img/ypp-feb1-blog.jpg",
+            "alt": "YouTube's announcement on YouTube Help, 21 Dec: If you are already in YPP, your YPP status and ability to earn is not impacted by this update. Starting Feb. 1, 2027, YPP entry thresholds for new applicants are changing to 8,000 qualified watch hours in the last 365 days, or 20M qualified Shorts views in the last 90 days",
+            "frame": "phone",
+            "caption": "YouTube's own announcement, 21 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/blog/451804019"
+          },
+          "blocks": [
+            {
+              "type": "checklist",
+              "id": "chatgpt-niche-prompt-grade",
+              "title": "Did its answer say...",
+              "note": "Miss one? It isn't reading the news. Turn search on, or paste YouTube's link into the chat and ask again.",
+              "items": [
+                {
+                  "title": "From February 1st, 2027",
+                  "text": "Not \"next year\", not another date."
+                },
+                {
+                  "title": "8,000 watch hours, up from 4,000",
+                  "text": "Qualified watch hours in the last 365 days."
+                },
+                {
+                  "title": "Or 20M Shorts views in 90 days, up from 10M",
+                  "text": "The Shorts route doubles too."
+                },
+                {
+                  "title": "Only for new applicants",
+                  "text": "Channels already in the Partner Program aren't affected."
+                },
+                {
+                  "title": "Niches with a real channel behind them",
+                  "text": "Ask it for one channel per niche, then open the channel yourself."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-counts",
+      "title": "What counts: *qualify and apply in time*",
+      "nav": "What counts",
+      "blocks": [
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/chatgpt-niche-prompt/img/ypp-feb1-banner.jpg",
+            "alt": "YouTube Help, YouTube Partner Program overview & eligibility, 21 Dec: Starting February 1, 2027, we are introducing updates to the YouTube Partner Program (YPP). To continue fully monetizing your content, review and accept the updated terms in YouTube Studio by January 31, 2027",
+            "frame": "phone",
+            "caption": "YouTube Help's Partner Program page, 21 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/72851"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "The bar doubles for anyone who applies after February 1st."
+            },
+            {
+              "type": "p",
+              "text": "So what counts is that you qualify **and apply** before then. Subscribers stay at 1,000. Most new channels won't get to 4,000 hours by February, and I won't promise you will. That's exactly why you start now."
+            },
+            {
+              "type": "p",
+              "text": "**The honest split:** it finds the idea and drafts the script. You add the real research and your voice. One good video every other day. Never daily, templated AI slop: YouTube demonetizes it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two",
+      "title": "The *two niches* I'd start right now",
+      "nav": "The 2 niches",
+      "lead": "The two from the reel, each channel's Popular list on 21 December. Pick one. Start now.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "icon": "languages",
+              "title": "Why a country speaks what it does",
+              "chips": [
+                "TheLanguageMap",
+                "7.26K subscribers",
+                "1M on one video",
+                "6 past 150K"
+              ],
+              "img": {
+                "src": "/guide/chatgpt-niche-prompt/img/languagemap-list.jpg",
+                "alt": "TheLanguageMap's Popular list, 21 Dec: Why Did Spain Rule the Philippines for 300 Years but Leave Almost No Spanish Behind? 1M views; India Gave English an Expiry Date. Why Is It Still Here? 235K; Why Did the Dutch Rule Indonesia for 350 Years 230K; The Entire History of the English Language 165K; Why Does The UK Have So Many Accents? 160K; Why Doesn't America Speak German? 154K",
+                "frame": "phone",
+                "caption": "TheLanguageMap, Popular, 21 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@TheLanguageMap/videos"
+              },
+              "rows": [
+                {
+                  "label": "The list.",
+                  "text": "Spain and the Philippines **1M**, India and English 235K, the Dutch in Indonesia 230K, the history of English 165K, the UK's accents 160K, why America doesn't speak German 154K."
+                },
+                {
+                  "label": "Why I'd start it.",
+                  "text": "Every title is the same question, \"why does X speak Y?\", and there are hundreds of countries and languages left. It needs maps and a voice, nothing filmed."
+                },
+                {
+                  "label": "Your first prompt.",
+                  "text": "Paste prompt 2 above, then: \"Find the idea and draft the script\" for a language-map video.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See TheLanguageMap",
+                  "href": "https://www.youtube.com/@TheLanguageMap/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "icon": "globe",
+              "title": "Geopolitics on animated maps",
+              "chips": [
+                "Small Print",
+                "9.49K subscribers",
+                "672K on one video",
+                "10 videos"
+              ],
+              "img": {
+                "src": "/guide/chatgpt-niche-prompt/img/smallprint-list.jpg",
+                "alt": "Small Print's Popular list, 21 Dec: Why Does Russia Want the Donbas So Badly? (The Full Story) 672K views, 3 weeks ago; Why Does America Want Cuba So Badly? 247K; Why Does Russia Want Crimea So Badly? 156K; Saudi Arabia Has Spent Billions 87K; What Is Russia Really Fighting For in Zaporizhzhia? 35K; Why Argentina Still Wants the Falklands 32K",
+                "frame": "phone",
+                "caption": "Small Print (@SmallPrint-g2h), Popular, 21 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@SmallPrint-g2h/videos"
+              },
+              "rows": [
+                {
+                  "label": "The list.",
+                  "text": "\"Why Does Russia Want the Donbas So Badly?\" **672K**, Cuba 247K, Crimea 156K, the Houthis 87K. The channel is about a month old, with 10 videos."
+                },
+                {
+                  "label": "Why I'd start it.",
+                  "text": "The news writes the next title for you: \"why does X want Y so badly?\". It needs simple map animation and a voice."
+                },
+                {
+                  "label": "Use the exact handle.",
+                  "text": "Several channels are called Small Print. This one is @SmallPrint-g2h.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Small Print",
+                  "href": "https://www.youtube.com/@SmallPrint-g2h/videos",
+                  "icon": "play"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Want five to choose from? Five niches, one AI",
+              "href": "/guide/one-ai-five-niches?source=guide-glowup",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "callout",
+          "tone": "sand",
+          "icon": "shield-check",
+          "title": "What one prompt does, and doesn't",
+          "paras": [
+            "**It changes what the AI starts from.** It doesn't make it right. That's why you grade the answer against YouTube's page.",
+            "**Its niches aren't checked until you open the channel.** The two above were checked on 19 and 21 December; anything it suggests, check the same way.",
+            "**Their views don't promise yours.** Most new channels take longer than they hope, and plenty never earn. TheLanguageMap and Small Print aren't ours, and we're not affiliated with either."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "A better prompt is the start. *This is what the work gets.*",
+    "lead": "Two of our clients, from their own screens and messages:",
+    "ids": [
+      "rich_plate",
+      "noah"
+    ]
+  },
+  "vsl": {
+    "title": "One prompt picks the niche. *The training builds the channel.*",
+    "body": [
+      "You asked for the free training, so here it is. It covers what a prompt can't: the one format to repeat, and a system that ships a good video every other day while you keep your job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The before/after, the two prompts and the follow-up, the rule lines, the honest split and the two niches (The Language Map 1.0 million; Small Print 668K in 2 weeks): Kevis's script for reel dn10 (big-frontier/personal-brand/requests/deadline-niches-1219/cards.json and 20261219-103931-coach-iqTz-dn10/lines.txt), filmed as cut aff1.",
+    "The answers in the side-by-side: the chat on screen in cut aff1 (\"What YouTube niche should I start?\"; \"Start from what's changing on YouTube this month, then find me a niche I can monetize before the new rules hit\"; \"Find the idea and draft the script for niche 1\"). Your own answers will differ.",
+    "TheLanguageMap (@TheLanguageMap) and Small Print (@SmallPrint-g2h): their Popular tabs, captured 21 Dec 2026 with Chromium as an iPhone 13 (Small Print's top video now 672K, 3 weeks ago). Why each works: the niche research of 19 Dec 2026 (extension/research/ugc-niches-19dec.md). We're not affiliated with either.",
+    "8,000 qualified watch hours in the last 365 days or 20M qualified Shorts views in the last 90 days for new applicants from 1 Feb 2027, channels already in YPP not affected: YouTube's announcement (Team YouTube, 10 Aug 2026, support.google.com/youtube/blog/451804019), captured 21 Dec 2026. The February 1st banner and today's 4,000 hours or 10M Shorts views: YouTube Help answer 72851, captured 21 Dec 2026. Subscribers staying at 1,000: vidIQ, YouTube Monetization Requirements Are Changing in 2027 (vidiq.com/blog/post/youtube-partner-program-changes-2027).",
+    "Mass-produced, templated content isn't monetized: YouTube channel monetization policies, YouTube Help answer 1311392.",
+    "Proof: big-frontier/personal-brand/proof/pool.json (rich_plate, the proof the cut showed; noah)."
+  ]
+}
