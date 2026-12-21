@@ -1,0 +1,768 @@
+{
+  "slug": "niche-finder",
+  "keyword": "FINDER",
+  "video": {
+    "job": "20261221-124725-something-about-two-strong-6e9bfc97",
+    "title": "We're getting you monetized on YouTube"
+  },
+  "promise": "Get monetized without the demonetization fear: what YouTube actually refuses to pay for, on its own page (one idea, one script from scratch, never the same video twice); Last Stop Yard, the niche from the video, with today's numbers; more niches like it; a niche finder to find your own; and the rule, long form and the January 31st window in one minute.",
+  "asOf": "21 December 2026",
+  "meta": {
+    "ogImage": "/guide/niche-finder/og.jpg",
+    "title": "The niche finder: channels like Last Stop Yard, and what YouTube won't pay for | HeadStart Channels",
+    "description": "What YouTube actually demonetizes, on its own policy page. Last Stop Yard and six more small channels with a breakout video, captured today. A niche finder you fill in, and a checklist for your own find."
+  },
+  "hero": {
+    "kicker": "The free niche finder from the video",
+    "title": "Don't fear demonetization. *Find your Last Stop Yard.*",
+    "sub": "From February 1st, 2027, new channels need twice the watch hours to get paid on YouTube. Two things stop most people: no idea, and the fear of being demonetized. Here's what YouTube actually refuses to pay for, on its own page, then Last Stop Yard and six more small channels with a breakout video, and a niche finder to find your own.",
+    "fan": [
+      {
+        "src": "/guide/niche-finder/img/yt-policy-notallowed-fan.jpg",
+        "alt": "YouTube Help, monetization policies, content that violates this guideline: channels where content feels interchangeable from video to video are not allowed to monetize; it shouldn't look produced using a template",
+        "frame": "phone",
+        "href": "https://support.google.com/youtube/answer/1311392"
+      },
+      {
+        "src": "/guide/niche-finder/img/laststopyard.jpg",
+        "alt": "Last Stop Yard's channel page: 604 subscribers, 16 videos; The Insane Way Britain Destroyed a Perfectly Good Train, 109K views, 6 days ago",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@LastStopYard/videos"
+      },
+      {
+        "src": "/guide/niche-finder/img/motionandmass-fan.jpg",
+        "alt": "Motion & Mass's Popular tab: 441 subscribers, 11 videos; A 2-Mile Train Can't Start All at Once, 319K views",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@MotionandMass/videos"
+      }
+    ],
+    "facts": [
+      "What YouTube won't pay for, on its own page",
+      "7 small channels, captured today",
+      "A niche finder you fill in"
+    ]
+  },
+  "sections": [
+    {
+      "id": "fear",
+      "title": "Don't fear demonetization. *Here's what YouTube actually won't pay for*",
+      "nav": "What gets demonetized",
+      "lead": "\"Don't fear demonetization: one idea, one script from scratch. Never the same video twice.\" That line comes straight from YouTube's own monetization policy. Here it is, read today.",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/niche-finder/img/yt-policy-review.jpg",
+            "alt": "YouTube Help, what we check when we review your channel: your content should be your original creation and not mass-produced, generic, repetitive or manipulative; reviewers may focus on your main theme, most viewed videos, newest videos, biggest proportion of watch time, titles, thumbnails, descriptions and About section",
+            "frame": "phone",
+            "caption": "YouTube Help, read 21 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/1311392"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "**YouTube reviews the channel, not one video.** Your main theme, your most viewed videos, your newest ones and the videos with the most watch time."
+            },
+            {
+              "type": "p",
+              "text": "What it wants to see: videos that are **your original creation**, and not \"mass-produced, generic, repetitive, or manipulative\". Made for viewers, not \"for the sole purpose of getting views\"."
+            }
+          ]
+        },
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/niche-finder/img/yt-policy-notallowed.jpg",
+            "alt": "YouTube Help, content that violates this guideline: channels where content feels interchangeable from video to video are not allowed to monetize; examples: similar or repetitive content with minimal variation, the same situation over and over with the same outcome, image slideshows or scrolling text with minimal narrative, AI-generated content made with generic or unoriginal templates giving the impression of mass production",
+            "frame": "phone",
+            "caption": "**Not allowed.** YouTube Help, read 21 Dec.",
+            "href": "https://support.google.com/youtube/answer/1311392"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "**What gets refused:** channels where the videos \"feel interchangeable from video to video\"."
+            },
+            {
+              "type": "p",
+              "text": "YouTube's own examples: the same situation over and over with the same outcome, slideshows or scrolling text with no real narrative, and **AI-generated videos made from generic templates** that look mass-produced, with nothing of the creator's own added."
+            }
+          ]
+        },
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/niche-finder/img/yt-policy-allowed.jpg",
+            "alt": "YouTube Help, generic or repetitive content, what is allowed to monetize: the substance of each video should be materially varied; examples: the same intro and outro but the bulk of your content is different, a series or a product-review channel where each video has a distinct storyline, focus or concept",
+            "frame": "phone",
+            "caption": "**Allowed.** YouTube Help, read 21 Dec.",
+            "href": "https://support.google.com/youtube/answer/1311392"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "**What's fine:** one niche, one style, the same intro every time. YouTube says it knows \"many channels create content that follows a similar pattern\"."
+            },
+            {
+              "type": "p",
+              "text": "What matters is that the substance of each video is **materially varied**: a distinct storyline, focus or concept every time. That's \"one idea, one script from scratch\"."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "What you post",
+            "YouTube's answer"
+          ],
+          "rows": [
+            [
+              "The same intro and outro on every video",
+              "**Allowed**, if the bulk of each video is different"
+            ],
+            [
+              "One niche or series, every video with its own story, focus or concept",
+              "**Allowed**"
+            ],
+            [
+              "Clips you transform: a review, a replay you explain, footage you add a story and commentary to",
+              "**Allowed** (copyright rules still apply)"
+            ],
+            [
+              "Videos that feel interchangeable from one to the next",
+              "**Not allowed**"
+            ],
+            [
+              "The same situation again and again, with the same outcome",
+              "**Not allowed**"
+            ],
+            [
+              "Clips put together with little or no narrative, or videos others already uploaded",
+              "**Not allowed**"
+            ],
+            [
+              "AI-made videos from generic templates, with nothing of yours added",
+              "**Not allowed**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "shield-check",
+          "tone": "green",
+          "title": "One idea, one script from scratch",
+          "paras": [
+            "Every video starts from its own idea and gets its own script, written for that video. Never a re-upload, never someone else's video re-voiced, never the same video with a new title.",
+            "Same niche every week is fine. Same video every week is what gets refused."
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "What changed in July 2025 (the \"inauthentic content\" rename)",
+          "blocks": [
+            {
+              "type": "split",
+              "img": {
+                "src": "/guide/niche-finder/img/yt-policy-banner.jpg",
+                "alt": "YouTube Help banner, July 15, 2025: a minor update to the repetitious content policy to clarify it includes content that is repetitive or mass-produced, renamed from repetitious content to inauthentic content; this type of content has always been ineligible for monetization; no change to the reused content policy",
+                "frame": "phone",
+                "caption": "The note at the top of the same page, read 21 Dec.",
+                "href": "https://support.google.com/youtube/answer/1311392"
+              },
+              "blocks": [
+                {
+                  "type": "p",
+                  "text": "In July 2025 YouTube renamed its \"repetitious content\" rule to **\"inauthentic content\"** and made clear it covers repetitive or mass-produced videos."
+                },
+                {
+                  "type": "p",
+                  "text": "Its own words: this kind of content \"has always been ineligible for monetization\". Nothing new was banned. The rule just got a clearer name."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "last-stop-yard",
+      "title": "The one from the video: *Last Stop Yard*",
+      "nav": "Last Stop Yard",
+      "tone": "sand",
+      "lead": "\"Where old trains go when they retire.\" I said 599 subscribers and 143K views on one video. Here's the channel today.",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/niche-finder/img/laststopyard.jpg",
+            "alt": "Last Stop Yard's channel page, 21 Dec: @LastStopYard, 604 subscribers, 16 videos, Every machine has a last stop. We find out where it is; The Insane Way Japan Gets Rid of Old Commuter Trains 9.7K views, 1 day ago; The Insane Way Britain Destroyed a Perfectly Good Train 109K views, 6 days ago; The Insane Way Europe Gets Rid of Old Trams 40K views, 12 days ago",
+            "frame": "phone",
+            "caption": "Last Stop Yard, 21 Dec: **604 subscribers**. Tap to open it.",
+            "href": "https://www.youtube.com/@LastStopYard/videos"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "**604 subscribers** today, and its best video at **143K views**."
+            },
+            {
+              "type": "p",
+              "text": "Its own line: \"Every machine has a last stop. We find out where it is.\" Each video follows one kind of retired machine to the end: old bullet trains, subway cars, freight cars, trams."
+            },
+            {
+              "type": "p",
+              "text": "143,000 views on a 604-subscriber channel is about **237 times** its subscriber count. YouTube is showing it to people who never subscribed: the audience is there before the channel is."
+            }
+          ]
+        },
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/niche-finder/img/laststopyard-list.jpg",
+            "alt": "Last Stop Yard's Videos tab, 21 Dec: The Insane Way Japan Gets Rid of Old Commuter Trains 9.7K, Britain Destroyed a Perfectly Good Train 109K, Europe Gets Rid of Old Trams 40K, America Gets Rid of Old Freight Cars 51K, Japan Gets Rid of Old Bullet Trains 121K, Where Do Old Subway Cars Go When They Retire? 35K, Where Do Old Trains Go When They Retire? 143K, 3 weeks ago",
+            "frame": "phone",
+            "caption": "All 7 long videos, 21 Dec. The 143K one is at the bottom.",
+            "href": "https://www.youtube.com/@LastStopYard/videos"
+          },
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Its long videos, newest first",
+                "Views, 21 Dec"
+              ],
+              "rows": [
+                [
+                  "The Insane Way Japan Gets Rid of Old Commuter Trains (1 day old)",
+                  "9.7K"
+                ],
+                [
+                  "The Insane Way Britain Destroyed a Perfectly Good Train",
+                  "109K"
+                ],
+                [
+                  "The Insane Way Europe Gets Rid of Old Trams",
+                  "40K"
+                ],
+                [
+                  "The Insane Way America Gets Rid of Old Freight Cars",
+                  "51K"
+                ],
+                [
+                  "The Insane Way Japan Gets Rid of Old Bullet Trains",
+                  "121K"
+                ],
+                [
+                  "Where Do Old Subway Cars Go When They Retire?",
+                  "35K"
+                ],
+                [
+                  "**Where Do Old Trains Go When They Retire?**",
+                  "**143K**"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "items": [
+            {
+              "icon": "lightbulb",
+              "title": "A question everyone has",
+              "text": "Where do old trains go? Nobody knows, and everybody's a little curious. One clear question per video."
+            },
+            {
+              "icon": "trending-up",
+              "title": "Not one lucky hit",
+              "text": "Every one of its 7 long videos is between 9.7K and 143K views, all posted in the last 3 weeks."
+            },
+            {
+              "icon": "layers",
+              "title": "Same lane, new subject",
+              "text": "Trains, then subway cars, freight cars, trams. The niche repeats, the video never does."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "Before you copy it",
+          "paras": [
+            "**Its videos run 5 to 12 minutes.** Watch hours only come from long videos, so if you take this lane, make yours longer.",
+            "**It's being copied fast.** In our niche research on 21 Dec, four channels in the same lane were posting almost every day and getting about 1K to 6K a video. Copies of the same video are exactly what YouTube's page above won't pay for. Take the lane, not the videos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finder",
+      "title": "The niche finder: *6 more like Last Stop Yard*",
+      "nav": "6 more niches like it",
+      "lead": "The same shape: a small channel, one video far above its size, posted in the last weeks, nobody on camera. Every screen captured today; tap it to open the channel.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "icon": "train-front",
+              "title": "How heavy things really move",
+              "chips": [
+                "441 subscribers",
+                "319K on one video",
+                "723× its subscribers",
+                "10–13 minute explainers"
+              ],
+              "img": {
+                "src": "/guide/niche-finder/img/motionandmass.jpg",
+                "alt": "Motion & Mass's Popular tab, 21 Dec: 441 subscribers, 11 videos; A 2-Mile Train Can't Start All at Once. Here's Why 319K views, 1 month ago; Why You Can't Brake a Freight Train Down a Mountain 37K; This Middle Locomotive is Unmanned 13K",
+                "frame": "phone",
+                "href": "https://www.youtube.com/@MotionandMass/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**Motion & Mass** explains how freight trains, airports, ships and cranes move heavy things. Top: “A 2-Mile Train Can't Start All at Once. Here's Why” (319K), “Why You Can't Brake a Freight Train Down a Mountain” (37K)."
+                },
+                {
+                  "label": "Why it works.",
+                  "text": "The next track over from Last Stop Yard: the same curious adults, a different question. One fact that sounds impossible, explained for ten minutes."
+                },
+                {
+                  "label": "Your video #1, from scratch.",
+                  "text": "One heavy machine and the one thing about it people get wrong. Diagrams and narration carry it, so nothing needs filming.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Motion & Mass",
+                  "href": "https://www.youtube.com/@MotionandMass/videos",
+                  "icon": "play"
+                }
+              ],
+              "more": {
+                "label": "Same lane, more proof (388 subscribers, a 100K-view video)",
+                "links": [
+                  {
+                    "label": "Path of Things",
+                    "href": "https://www.youtube.com/@PathofThings/videos"
+                  }
+                ]
+              }
+            },
+            {
+              "n": 2,
+              "icon": "search",
+              "title": "Unsolved mysteries from the official record",
+              "chips": [
+                "5.61K subscribers",
+                "1.6M on one video",
+                "285× its subscribers",
+                "23–45 minute documentaries"
+              ],
+              "img": {
+                "src": "/guide/niche-finder/img/postalsilence.jpg",
+                "alt": "Postal Silence's Videos tab, 21 Dec: 5.61K subscribers, 19 videos; Why The World's Most Mysterious Book Can't Be Decoded 77K, 3 days ago; The Camera Facing Epstein's Cell Was On. Why No Video? 104K, 10 days ago; Why Can They Find Sunken Ships but Not MH370 1.6M views, 2 weeks ago",
+                "frame": "phone",
+                "href": "https://www.youtube.com/@PostalSilence/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**Postal Silence** makes long documentaries on cases \"the official record never closed\". Top: “Why Can They Find Sunken Ships but Not MH370” (1.6M), then 104K and 77K on its two newest."
+                },
+                {
+                  "label": "Why it works.",
+                  "text": "A 45-minute film at 1.6 million views is exactly where watch hours stack. Its aviation and sea mysteries hit; its classic true-crime cases (JonBenét, Jack the Ripper) stayed under 4K."
+                },
+                {
+                  "label": "Your video #1, from scratch.",
+                  "text": "One unsolved case with a public record (reports, transcripts, timelines), told start to finish in your own words.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Postal Silence",
+                  "href": "https://www.youtube.com/@PostalSilence/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "icon": "landmark",
+              "title": "Who really owns the money",
+              "chips": [
+                "8.34K subscribers",
+                "761K on one video",
+                "91× its subscribers",
+                "21–31 minute documentaries"
+              ],
+              "img": {
+                "src": "/guide/niche-finder/img/whose-empire.jpg",
+                "alt": "Whose Empire's Videos tab, 21 Dec: 8.34K subscribers, 5 videos; Bernie Ecclestone 11K, James Dyson 37K, Inside Ted Turner's 2 Million Acres 81K, The 4 Families That Quietly Own London 761K views, 8 days ago",
+                "frame": "phone",
+                "href": "https://www.youtube.com/@Whose-Empire/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**Whose Empire** follows the hidden owners behind famous names and where their money went. Top: “The 4 Families That Quietly Own London…” (761K), “Inside Ted Turner's 2 Million Acres…” (81K)."
+                },
+                {
+                  "label": "Why it works.",
+                  "text": "Five videos in, and one is past three-quarters of a million views. Money and curiosity, in videos of 20 minutes and more."
+                },
+                {
+                  "label": "Your video #1, from scratch.",
+                  "text": "One famous fortune, followed to where it sits today: who owns it now, and how it got there.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Whose Empire",
+                  "href": "https://www.youtube.com/@Whose-Empire/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 4,
+              "icon": "shopping-basket",
+              "title": "Whatever happened to the stuff you grew up on",
+              "chips": [
+                "3.68K subscribers",
+                "639K on one video",
+                "174× its subscribers",
+                "9–22 minute videos"
+              ],
+              "img": {
+                "src": "/guide/niche-finder/img/thediscontinuedaisle.jpg",
+                "alt": "The Discontinued Aisle's Videos tab, 21 Dec: 3.68K subscribers, 5 videos; Sparks 55K, Brass Monkey 107K, Red Dog 261K, Aftershock and Avalanche 39K, Why the 40 Ounce Disappeared From American Corner Stores 639K views, 3 weeks ago",
+                "frame": "phone",
+                "href": "https://www.youtube.com/@TheDiscontinuedAisle/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**The Discontinued Aisle**: \"Whatever happened to the stuff you grew up on?\" Top: “Why the 40 Ounce Disappeared From American Corner Stores” (639K), “Whatever Happened to Red Dog?…” (261K)."
+                },
+                {
+                  "label": "Why it works.",
+                  "text": "Viewers over 30 remember the product and never knew why it vanished. Every one of its 5 videos is past 39K."
+                },
+                {
+                  "label": "Your video #1, from scratch.",
+                  "text": "One product people over 30 grew up with that disappeared, and the real reason it went.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See The Discontinued Aisle",
+                  "href": "https://www.youtube.com/@TheDiscontinuedAisle/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 5,
+              "icon": "trophy",
+              "title": "Sports history the sport would rather forget",
+              "chips": [
+                "337 subscribers",
+                "154K on one video",
+                "457× its subscribers",
+                "13–25 minute stories"
+              ],
+              "img": {
+                "src": "/guide/niche-finder/img/pastinterference.jpg",
+                "alt": "Past Interference's Popular tab, 21 Dec: 337 subscribers, 23 videos; Heisman Winners Who Never Played in the NFL 154K views, 13 days ago; Bowl Games College Football Wants You to Forget 65K; National Champions No One Agrees On 54K; Biggest Upsets in Football History 43K",
+                "frame": "phone",
+                "href": "https://www.youtube.com/@PastInterference/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**Past Interference**: \"Football history they'd rather you forgot\": dead bowl games, failed leagues, scandals. Top: “Heisman Winners Who Never Played in the NFL” (154K), “Bowl Games College Football Wants You to Forget” (65K)."
+                },
+                {
+                  "label": "Why it works.",
+                  "text": "337 subscribers and four videos past 40K. Older American sports fans love an argument, and every forgotten story starts one."
+                },
+                {
+                  "label": "Your video #1, from scratch.",
+                  "text": "One forgotten story from your sport's history. Game footage belongs to the leagues, so tell it with stills, stats and narration.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Past Interference",
+                  "href": "https://www.youtube.com/@PastInterference/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 6,
+              "icon": "pickaxe",
+              "title": "Archaeology finds, told as a story",
+              "chips": [
+                "1.13K subscribers",
+                "242K on one video",
+                "214× its subscribers",
+                "16–19 minute videos"
+              ],
+              "img": {
+                "src": "/guide/niche-finder/img/timelessrelics.jpg",
+                "alt": "Timeless Relics' Popular tab, 21 Dec: 1.13K subscribers, 10 videos; 33,000-Year-Old Discovery in Wales Rewrites British History 242K views, 2 weeks ago; 14,700 Year Old Discovery in South West England 137K; An Unexpected Discovery in Norfolk 130K",
+                "frame": "phone",
+                "href": "https://www.youtube.com/@OfficialTimelessRelics/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**Timeless Relics** turns real digs into stories. Top: “33,000-Year-Old Discovery in Wales Rewrites British…” (242K), then 137K and 130K."
+                },
+                {
+                  "label": "Why it works.",
+                  "text": "A place viewers know plus a date that sounds impossible. Ten videos, and three of them past 130K in the last two weeks."
+                },
+                {
+                  "label": "Your video #1, from scratch.",
+                  "text": "One real find from a published dig report, near a place your viewers know: what was found, and why it changes the story.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Timeless Relics",
+                  "href": "https://www.youtube.com/@OfficialTimelessRelics/videos",
+                  "icon": "play"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "size": "small",
+          "text": "Numbers read off each channel's own page on 21 Dec 2026. Small channels move fast and titles get changed, so tap through for today's. \"× its subscribers\" is the top video's views divided by subscribers. We're not affiliated with any of these channels."
+        }
+      ]
+    },
+    {
+      "id": "your-own",
+      "title": "Find your own *Last Stop Yard*",
+      "nav": "The finder: find your own",
+      "tone": "sand",
+      "lead": "Last Stop Yard was found with one prompt in YouTube's custom feed, then its rivals checked. Type what your viewers love and the prompts fill in.",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "Your niche finder",
+          "note": "The custom feed is on your YouTube **Home** feed: the **+ Custom feed** button left of **All**. Paste, press Enter, and open every small channel it shows.",
+          "fields": [
+            {
+              "key": "interest",
+              "label": "What your viewers love (trains, classic rock, true crime, old cars...)",
+              "placeholder": "trains and railroads"
+            },
+            {
+              "key": "hit",
+              "label": "A breakout title you found in step 1",
+              "placeholder": "Where Do Old Trains Go When They Retire?"
+            }
+          ],
+          "items": [
+            {
+              "title": "1. Find small channels those viewers watch",
+              "where": "YouTube Home · **+ Custom feed** · the exact prompt that found Last Stop Yard (with trains and railroads)",
+              "text": "Videos that only a 30 year old and above American who loves {interest} would watch in their spare time. Uploaded within the last month."
+            },
+            {
+              "title": "2. Check who else makes it",
+              "where": "Same place, a new custom feed · lots of channels posting the same video daily at 1K views = a crowded lane",
+              "text": "More long videos like \"{hit}\". Uploaded in the last month."
+            },
+            {
+              "title": "3. Your first idea, from scratch",
+              "where": "Claude or ChatGPT · a new chat · then check the title isn't out yet on YouTube",
+              "text": "I want to start a faceless long-form YouTube channel for 30+ American viewers who love {interest}. A small channel just broke out with \"{hit}\". Don't copy that video. Give me 10 video ideas in the same lane that are each about a different subject, then write a 10-minute script for the strongest one, from scratch."
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "id": "finder-check",
+          "title": "Is it a Last Stop Yard?",
+          "note": "Your ticks are saved in this browser only. Checking another channel? Untick and start again.",
+          "items": [
+            {
+              "title": "Few subscribers",
+              "text": "Under about 10K. Last Stop Yard: 604."
+            },
+            {
+              "title": "One video far above the channel's size",
+              "text": "Its best video has many times more views than the channel has subscribers. Last Stop Yard: 143K ÷ 604, about 237 times."
+            },
+            {
+              "title": "Not one lucky hit",
+              "text": "At least one more video doing well. Last Stop Yard: all 7 long videos between 9.7K and 143K."
+            },
+            {
+              "title": "Recent",
+              "text": "The hits are from the last month, not years ago. You want demand now."
+            },
+            {
+              "title": "Faceless",
+              "text": "Nobody on camera and nothing filmed in person, so you can make it too."
+            },
+            {
+              "title": "Long-form",
+              "text": "Long videos, ideally 10 minutes or more. Only long videos' watch hours count toward the bar."
+            },
+            {
+              "title": "The copies aren't winning",
+              "text": "Step 2 of the finder. If lots of channels post the same video every day for 1K views, take another angle or another lane."
+            },
+            {
+              "title": "You can make a new one every time",
+              "text": "Ten ideas in the lane that aren't the same video. That's the line YouTube draws: every video materially different."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "The custom feed, step by step",
+              "href": "/guide/custom-feed-niches?source=guide-finder",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "My full checklist before I enter a niche",
+              "href": "/guide/niche-checklist?source=guide-finder",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "title": "The rule, *and why long form*",
+      "nav": "The rule in one minute",
+      "lead": "The rule from the video, in one table. The math and where to apply have their own page.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "To get paid on YouTube",
+            "Today → new applicants from Feb 1st"
+          ],
+          "rows": [
+            [
+              "Subscribers",
+              "1,000 → 1,000 (no change)"
+            ],
+            [
+              "Long-form watch hours",
+              "4,000 in 12 months → **8,000** in 365 days"
+            ],
+            [
+              "Or Shorts views",
+              "10 million in 90 days → **20 million** in 90 days"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Go long form, where the watch hours stack.** Shorts-feed watch hours don't count toward the 4,000: only public long videos do. One long video watched for several minutes earns hours that a Short never will. That's why the channels above make long videos, most of them 10 minutes or more."
+        },
+        {
+          "type": "callout",
+          "icon": "calendar-clock",
+          "title": "\"Grandfathered\": what YouTube actually says",
+          "paras": [
+            "The new bar applies to **new applicants from February 1st**, and channels already in the Partner Program keep their place. So \"grandfathered\" means being in before then.",
+            "Review typically takes **about a month**, and YouTube doesn't say what happens to an application still in review on February 1st. Hit 1,000 and 4,000 early, and apply the same day."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "The rule on YouTube's own pages",
+              "href": "/guide/before-feb-math?source=guide-finder#rule",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "The long-form math, for your channel",
+              "href": "/guide/before-feb-math?source=guide-finder#math",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "Where to apply, and how long review takes",
+              "href": "/guide/before-feb-math?source=guide-finder#apply",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The *honest part*",
+      "nav": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this page can't promise",
+          "paras": [
+            "These channels are examples of demand, not a promise of views. I don't know their earnings, or whether each one is monetized, so this page doesn't say.",
+            "A breakout lane gets copied within weeks. By the time you read this, some of these will be crowded: run step 2 of the finder before you start.",
+            "Following YouTube's rules doesn't guarantee approval. YouTube reviews the whole channel, and reaching 4,000 hours before February 1st is a shot, not a promise."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Leandro's second channel *just got monetized*",
+    "lead": "The client from the video. His welcome to the Partner Program, and the watch hours on his channel for older viewers.",
+    "ids": [
+      "leandro_ypp",
+      "leandro"
+    ]
+  },
+  "vsl": {
+    "title": "A niche is where you start. *The training shows you the rest.*",
+    "body": [
+      "You commented FINDER for the free training, so here it is. It covers what this page can't: picking the niche that fits you, the one format to repeat, and a system that keeps a new video going out every other day, each one from scratch, while you keep your job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The hook, the rule as said, Leandro, \"Go long form, where the watch hours stack\", \"Don't fear demonetization: one idea, one script from scratch. Never the same video twice\", Last Stop Yard (\"599 subscribers, and 143K views on one video\") and \"more niches like this\": Kevis's script for this reel (big-frontier/faceless-ugc/format-requests/20261221-124725-something-about-two-strong-6e9bfc97/lines.txt).",
+    "What YouTube won't monetize, what's allowed, what reviewers check, and the July 15, 2025 rename to \"inauthentic content\": YouTube Help answer 1311392, YouTube channel monetization policies (its \"Generic or Repetitive Content\" and \"Reused content\" sections), captured on a phone 21 Dec 2026.",
+    "Last Stop Yard (@LastStopYard), Videos tab captured 21 Dec 2026: 604 subscribers, 16 videos, 7 long ones (9.7K to 143K, 5 to 12 minutes). Found in our niche research batch 24 (21 Dec) with the custom-feed prompt \"Videos that only a 30 year old and above American who loves trains and railroads would watch in their spare time. Uploaded within the last month.\" and checked with the rival prompt \"More long videos like ...\"; that research also counted four daily-posting channels in its lane at about 1K to 6K a video (Decommissioned America, Decommissioned Britain, Rustless Factory, IndustrialX).",
+    "Motion & Mass (@MotionandMass, Popular tab), Postal Silence (@PostalSilence), Whose Empire (@Whose-Empire), The Discontinued Aisle (@TheDiscontinuedAisle), Past Interference (@PastInterference, Popular tab) and Timeless Relics (@OfficialTimelessRelics, Popular tab): channel pages captured 21 Dec 2026 on an iPhone 13 profile; subscribers, titles, lengths and views as on those pages. Path of Things (@PathofThings): 388 subscribers, Coal Train: Why the Ride Costs More Than the Coal 100K, read 21 Dec 2026. Postal Silence's JonBenét (3.3K) and Jack the Ripper (1.7K) views read off its Videos tab the same day. Candidates from our niche research batches 23 and 24 (20-21 Dec).",
+    "\"× its subscribers\": the top video's views divided by subscribers (143,000 ÷ 604 ≈ 237; 319,000 ÷ 441 ≈ 723; 1,600,000 ÷ 5,610 ≈ 285; 761,000 ÷ 8,340 ≈ 91; 639,000 ÷ 3,680 ≈ 174; 154,000 ÷ 337 ≈ 457; 242,000 ÷ 1,130 ≈ 214). YouTube rounds its counts, so these are approximate.",
+    "8,000 qualified watch hours in the last 365 days or 20M qualified Shorts views in the last 90 days for new applicants from 1 Feb 2027, channels already in YPP not affected: YouTube's announcement (Team YouTube, 10 Aug 2026, support.google.com/youtube/blog/451804019), read 21 Dec 2026. Today's 4,000 hours or 10M Shorts views with 1,000 subscribers, Shorts-feed hours not counting, and review \"typically in about 1 month\": YouTube Help answer 72851. Subscribers staying at 1,000: vidIQ, YouTube Monetization Requirements Are Changing in 2027 (vidiq.com/blog/post/youtube-partner-program-changes-2027). Shown in full on /guide/before-feb-math.",
+    "Left out: these channels' revenue and monetization status, which we can't see, so neither is claimed. We're not affiliated with any channel named here.",
+    "Proof: big-frontier/personal-brand/proof/pool.json (leandro_ypp, leandro)."
+  ]
+}
