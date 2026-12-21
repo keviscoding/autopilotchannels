@@ -1,7 +1,8 @@
 /** Real client results a guide may show ("skin in the game"). Every entry is a result the site already shows or
  *  one the owner cleared, with its real pixels: client channel names, avatars and thumbnails stay blurred.
  *  Source of truth on the Mac: big-frontier/personal-brand/proof/pool.json + case-studies.json.
- *  Held results (Theo, Fahad, Anton, Pluto, Sasha, Pinoxy's AI-edited image) are NOT here on purpose. */
+ *  Held results (Theo, Fahad, Anton, Pluto, Sasha's revenue picture, Pinoxy's AI-edited image) are NOT here on purpose.
+ *  sasha_ad is his interview only, his own words, no figures. */
 
 export type Proof = {
   id: string;
@@ -58,6 +59,19 @@ export const PROOF: Record<string, Proof> = {
     line: 'Three weeks after joining, YouTube accepted his second channel into the Partner Program. He sent us the welcome the same day.',
     img: '/guide/_shared/proof/leandro-ypp.jpg',
     alt: "Leandro's WhatsApp: 'that second channel rn' and YouTube Studio's notice, Welcome to YouTube Partner Program, Dec 15, 2026",
+  },
+  // Added 2026-12-21 for the CLAUDESPEED ad page. His revenue picture stays HELD (labelled "Created by Google Generative
+  // AI", pool.json): never use it or any figure from it. This is a still from his own public interview (yt YOALp81wuhU,
+  // ~2:00, face cams only, no screen share; his call background is a virtual one). The line quotes only what he says:
+  // "I am 53" (2:46), "quite acquainted with the AI" (5:16), "my channel got monetized in 17 days" (8:06). He never
+  // names Claude or any tool. No money in the line.
+  sasha_ad: {
+    id: 'sasha_ad',
+    who: 'Sasha, 53',
+    line: 'In his own words: "Just for the record, I am 53." Starting out, "I didn\'t know nothing about YouTube." He was "quite acquainted with the AI", and "my channel got monetized in 17 days."',
+    img: '/guide/_shared/proof/sasha-interview-ad.jpg',
+    alt: 'Sasha and Kevis on a video call, recorded for his interview',
+    interview: 'https://www.youtube.com/watch?v=YOALp81wuhU',
   },
   // Added 2026-12-16 (RESEARCH page). A frame of his own screen recording (proof pool: headstart/mike-stats.mp4, the pool's
   // crop, so his burned-in captions are out); his avatar is already blurred in the recording. 28 days = 10 Mar to 6 Apr 2026.

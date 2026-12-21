@@ -1,0 +1,394 @@
+{
+  "slug": "claude-speed",
+  "keyword": "CLAUDESPEED",
+  "ad": true,
+  "video": {
+    "job": "20261221-180000-coach-redo-adA-claudespeed",
+    "title": "If you work a 9-⁠5: Claude can speed it up, the honest way"
+  },
+  "promise": "How Claude speeds up a faceless channel the honest way, before the bar doubles on February 1st: what Claude does in minutes and what you still do, the prompts from the video for endurance sport stories like The Tri Files, one good video every other day (not daily AI slop), the rule now and after, and Sasha in his own words.",
+  "asOf": "21 December 2026",
+  "meta": {
+    "title": "Claude can speed it up, the honest way | HeadStart Channels",
+    "description": "What Claude does in minutes, what you still do, and the prompts to copy: one good faceless video every other day, before YouTube's bar doubles for new applicants on February 1st.",
+    "ogImage": "/guide/claude-speed/og.jpg"
+  },
+  "hero": {
+    "kicker": "Claude speeds it up, the honest way",
+    "title": "Claude does the first draft in minutes. *You do the part YouTube rewards.*",
+    "sub": "If you work a 9-⁠5 and want a faceless channel that gets monetized, this is the honest way to use Claude: what it does fast, what you still do, the prompts from the video to copy, and why starting before February 1st matters.",
+    "fan": [
+      {
+        "src": "/guide/claude-speed/img/tri-breakout.jpg",
+        "alt": "The Tri Files on YouTube, read 21 Dec 2026: Nobody Understands How Fast a 7:19 Ironman Really Is, 5.3K likes, 1.3M views, Dec 2 2026",
+        "frame": "phone",
+        "href": "https://www.youtube.com/watch?v=IfBch1EeJ5o"
+      },
+      {
+        "src": "/guide/claude-speed/img/yt-feb-1.jpg",
+        "alt": "YouTube's announcement, the February 1st paragraph: Starting Feb. 1, 2027, YPP entry thresholds for new applicants are changing to 8,000 qualified watch hours in the last 365 days, or 20M qualified Shorts views in the last 90 days",
+        "frame": "phone",
+        "href": "https://support.google.com/youtube/blog/451804019"
+      },
+      {
+        "src": "/guide/claude-speed/img/tri-sources.jpg",
+        "alt": "The 7:19 Ironman video's description, read 21 Dec 2026: chapters, then SOURCES: IRONMAN Florida 2026 results and splits, Ditlev 7:19:17 (swim 47:52, bike 3:51:16, run 2:33:31); record progression from Haller 1978 11:46:58 to Laidlow Roth 2026 7:21:04; IRONMAN, Challenge Roth, Slowtwitch",
+        "frame": "phone",
+        "href": "https://www.youtube.com/watch?v=IfBch1EeJ5o"
+      }
+    ],
+    "facts": [
+      "Claude: ideas and a draft in minutes",
+      "You: the research and your voice",
+      "4 prompts to copy"
+    ]
+  },
+  "sections": [
+    {
+      "id": "split",
+      "title": "What Claude does in minutes, *and what's still yours*",
+      "nav": "Claude vs you",
+      "lead": "Claude finds the idea and drafts the script. **You add real research and your own voice.** That split is the whole honest way.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "The job",
+            "Who does it"
+          ],
+          "rows": [
+            [
+              "Ten ideas modeled on a channel that's working",
+              "**Claude**, in a minute or two"
+            ],
+            [
+              "Picking the one idea you'd click yourself",
+              "**You**"
+            ],
+            [
+              "A first draft of a 10-minute script",
+              "**Claude**, in a few minutes, every fact marked [CHECK]"
+            ],
+            [
+              "Checking every name, date and number against a real source",
+              "**You.** This is the slow part, and it should be"
+            ],
+            [
+              "Saying it out loud, in your own words",
+              "**You.** Change every line you wouldn't say"
+            ],
+            [
+              "Posting every day",
+              "**Nobody.** One good video every other day"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "size": "small",
+          "text": "The minutes are what a chat like this usually takes, not a promise: longer chats take longer. The checking takes as long as it takes."
+        }
+      ]
+    },
+    {
+      "id": "prompts",
+      "title": "The prompts from the video, *ready to paste*",
+      "nav": "The prompts",
+      "tone": "sand",
+      "lead": "In the video I said: pick one niche, like endurance sport stories (Ironman, cycling), then just type *give me ten endurance sport story ideas, like The Tri Files*. Here it is, plus the three prompts that come after it.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Ask for ten ideas, like The Tri Files",
+              "text": "The prompt from the video, with one honest line added: only real races and athletes.",
+              "copy": {
+                "label": "Paste into Claude",
+                "text": "Give me ten endurance sport story ideas, like The Tri Files (Ironman, cycling, running).\n\nOne line each: the title, then the single fact that makes it surprising.\n\nOnly real races, records and athletes. Next to each idea, name the public page that would prove its key fact."
+              }
+            },
+            {
+              "title": "Check the idea has demand, by hand",
+              "text": "Search two or three of the titles on YouTube. Keep an idea when you find videos on it doing well from small channels. Drop it when nothing comes up. Claude can't see YouTube's numbers; you can."
+            },
+            {
+              "title": "Have Claude draft the script",
+              "text": "Same chat, so it knows the idea.",
+              "copy": {
+                "label": "Paste into Claude",
+                "text": "Draft idea #[number] as a script of about 10 minutes read aloud.\n\n- First 10 seconds: the most surprising fact.\n- Short chapters, each answering one question.\n- Put [CHECK] after every name, date, time and number.\n- Plain spoken English. I'll rewrite it in my own words."
+              }
+            },
+            {
+              "title": "Turn the [CHECK]s into your research list",
+              "text": "Then open every source yourself. Where Claude was wrong, fix it.",
+              "copy": {
+                "label": "Paste into Claude",
+                "text": "Make a table of every [CHECK] in the script: the exact claim, and the official page where I can confirm it (results, record list, the athlete's own interview).\n\nIf you aren't sure where it can be confirmed, write \"not sure\". Don't guess."
+              }
+            },
+            {
+              "title": "Make it yours, and record it",
+              "text": "Read it out loud. Cut what sounds like a robot, add what you know about the sport, and record it in your own voice.",
+              "copy": {
+                "label": "Paste into Claude",
+                "text": "Here's my rewrite of the script. Don't rewrite it for me. Just point out:\n\n- any line that's hard to say out loud,\n- any fact I changed that no longer matches my [CHECK] table,\n- any chapter that drags.\n\n[paste your version]"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "model",
+      "title": "Why that niche: *The Tri Files*",
+      "nav": "The Tri Files",
+      "lead": "In the video I said: proven demand, 1.2 million views in two weeks on 1.7K subscribers. Here it is today.",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/claude-speed/img/tri-videos.jpg",
+            "alt": "The Tri Files' Videos tab on YouTube, read 21 Dec 2026: 1.77K subscribers, 26 videos; Top 10 Best Cycling Moments of 2026 Part 2 1.7K views 1 day ago; Why Are Elite Endurance Athletes Much Faster Than Us 14K; The Norwegian Method Explained 154K; 130 Years Of Marathon CHEATERS 309K; Nobody Understands How Fast a 7:19 Ironman Really Is 1.3M views 2 weeks ago; Top 10 Best Cycling Moments of 2026 Part 1 149K",
+            "frame": "phone",
+            "caption": "@TheTriFiles, Videos tab, read 21 Dec. Tap to open the channel.",
+            "href": "https://www.youtube.com/@TheTriFiles/videos"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "**1.77K subscribers.** Its 7:19 Ironman video is at **1.3 million views**, posted December 2nd."
+            },
+            {
+              "type": "p",
+              "text": "So the demand is real for a tiny channel: more on that tab sit at **309K, 154K and 149K**, and the newest at 14K and 1.7K. Every video there runs 9:32 to 23:51, which is where watch hours come from."
+            }
+          ]
+        },
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/claude-speed/img/tri-sources.jpg",
+            "alt": "The 7:19 Ironman video's description, read 21 Dec 2026: chapters, then SOURCES: IRONMAN Florida 2026 results and splits, Ditlev 7:19:17 (swim 47:52, bike 3:51:16, run 2:33:31); record progression from Haller 1978 11:46:58 to Laidlow Roth 2026 7:21:04; IRONMAN, Challenge Roth, Slowtwitch",
+            "frame": "phone",
+            "caption": "Its description: chapters, then sources. Read 21 Dec.",
+            "href": "https://www.youtube.com/watch?v=IfBch1EeJ5o"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "**What \"the honest way\" looks like.** Under the video: its sources, the official IRONMAN results and splits, Challenge Roth, Slowtwitch."
+            },
+            {
+              "type": "p",
+              "text": "Claude can write \"7:19:17\" in a second. It can't know it's right. Opening the IRONMAN results to check is the part that's yours, and it's what makes the video worth watching."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pace",
+      "title": "One good video every other day. *Not daily AI slop.*",
+      "nav": "Every other day",
+      "tone": "sand",
+      "lead": "This is where the speed goes: not into more videos, into better ones. YouTube demonetizes mass-produced, templated videos.",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/claude-speed/img/yt-policy-notallowed.jpg",
+            "alt": "YouTube Help, monetization policies, content that violates this guideline: channels where content feels interchangeable from video to video are not allowed to monetize; examples include AI-generated content made with generic or unoriginal templates giving the impression of mass production",
+            "frame": "phone",
+            "caption": "YouTube's policy, read 21 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/1311392"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "YouTube's words: AI-generated content made with **generic or unoriginal templates** that gives \"the impression of mass production\" isn't monetized."
+            },
+            {
+              "type": "p",
+              "text": "Thirty Claude scripts posted as they came out is exactly that. One checked, rewritten, recorded video every other day isn't."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "numbered": true,
+          "items": [
+            {
+              "title": "Day one, evening: idea and draft",
+              "text": "The ideas prompt, pick one, the script prompt. Then start the [CHECK] list: open the first sources."
+            },
+            {
+              "title": "Day two, evening: check, rewrite, record",
+              "text": "Finish the checks, rewrite it in your words, record it, put it together, post it."
+            },
+            {
+              "title": "Day three: start the next one",
+              "text": "That's about three or four videos a week beside a 9-⁠5. An example rhythm, not a rule: some videos take longer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bar",
+      "title": "Why now: *the bar doubles on February 1st*",
+      "nav": "The February 1st bar",
+      "lead": "The short version: **the bar doubles for anyone who applies after February 1st.** Channels already in aren't affected.",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/claude-speed/img/yt-feb-1.jpg",
+            "alt": "YouTube's announcement, the February 1st paragraph: Starting Feb. 1, 2027, YPP entry thresholds for new applicants are changing to 8,000 qualified watch hours in the last 365 days, or 20M qualified Shorts views in the last 90 days",
+            "frame": "phone",
+            "href": "https://support.google.com/youtube/blog/451804019",
+            "caption": "**The change.** YouTube's announcement, read 21 Dec. Tap to open it."
+          },
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "New channels need",
+                "Now → after February 1st"
+              ],
+              "rows": [
+                [
+                  "Subscribers",
+                  "1,000 → 1,000"
+                ],
+                [
+                  "Public watch hours",
+                  "4,000 → **8,000**"
+                ],
+                [
+                  "Or Shorts views in 90 days",
+                  "10 million → **20 million**"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "If you're not in yet, **every week before February 1st counts under the old bar.** What counts is qualifying and applying before it."
+            }
+          ]
+        },
+        {
+          "type": "barcheck",
+          "title": "Which bar is yours?",
+          "inAlready": "Channels already in the Partner Program aren't affected. Nothing on this page changes your bar.",
+          "met": "**You meet today's bar.** Apply before February 1st: YouTube Studio, the Earn tab, Apply Now. [Where to apply, step by step](/guide/before-feb-math?source=guide-claudespeed).",
+          "wait": "Apply after February 1st instead, and your gap grows by",
+          "minutes": 4,
+          "bars": [
+            {
+              "label": "Qualify and apply before February 1st",
+              "subs": 1000,
+              "hours": 4000,
+              "shorts": 10000000
+            },
+            {
+              "label": "Apply after February 1st",
+              "subs": 1000,
+              "hours": 8000,
+              "shorts": 20000000
+            }
+          ],
+          "note": "Your numbers are in YouTube Studio, the Earn tab. Nothing you type leaves this page. Only public watch hours from long videos count; hours from the Shorts feed don't. The views line is an example at 4 minutes watched per view."
+        },
+        {
+          "type": "p",
+          "size": "small",
+          "text": "The full rule, who it hits, and what YouTube doesn't say: [February 1st, explained](/guide/february-double-bar?source=guide-claudespeed)."
+        }
+      ]
+    },
+    {
+      "id": "week",
+      "title": "*This week*, in order",
+      "nav": "This week",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "claudespeed-week",
+          "title": "Your first video, the honest way",
+          "note": "Your ticks are saved in this browser only.",
+          "items": [
+            {
+              "title": "Pick one niche you know something about",
+              "text": "Endurance sport stories if you follow Ironman, cycling or running. Other options: [7 faceless niches](/guide/7-niches?source=guide-claudespeed)."
+            },
+            {
+              "title": "Run the ideas prompt, then search the titles on YouTube"
+            },
+            {
+              "title": "Draft with Claude, then make the [CHECK] list"
+            },
+            {
+              "title": "Open every source and fix what's wrong"
+            },
+            {
+              "title": "Rewrite it in your words and record it"
+            },
+            {
+              "title": "Post it. Start the next one in two days."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The *honest part*",
+      "nav": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What Claude doesn't do",
+          "paras": [
+            "It doesn't know which facts are true. It writes a wrong time as confidently as a right one, which is why every [CHECK] goes back to a real source.",
+            "It can't see YouTube. It doesn't know what's getting views this week: you check that by searching.",
+            "It doesn't get you in. YouTube reviews the whole channel, and mass-produced, templated videos aren't monetized. Plenty of new channels won't reach 4,000 hours before February 1st: treat it as a shot worth taking, not a plan you can count on.",
+            "The Tri Files isn't one of ours. We don't know its watch time or whether it's in the Partner Program: the numbers here are what its public page shows."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Sasha is 53. *Here it is in his own words.*",
+    "lead": "In the reel I said Sasha used Claude. In his interview he says he used AI, not which tool, so below is only what he says. Noah is the other person I mentioned: he kept his 9-⁠5.",
+    "ids": [
+      "sasha_ad",
+      "noah_ad"
+    ]
+  },
+  "vsl": {
+    "title": "Claude saves you the blank page. *The training shows the rest.*",
+    "body": [
+      "You asked how, so here it is. The free training walks through picking the niche and the one format to repeat, and keeping one good video going out every other day beside a 9-⁠5.",
+      "What comes of it depends on the work you put in, so it promises nothing: it shows the steps."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The hook, the rule as said, \"every week before February 1st counts under the old bar\", the Claude lines, the ideas prompt and The Tri Files line: the reel's script (big-frontier/personal-brand/requests/20261221-180000-coach-redo-adA-claudespeed/lines.txt, 21 Dec 2026).",
+    "Today's bar (1,000 subscribers with 4,000 watch hours in 12 months, or 10 million Shorts views in 90 days; Shorts-feed hours don't count): YouTube Help answer 72851, read 21 Dec 2026.",
+    "From February 1st, 2027 (8,000 hours in 365 days, or 20 million Shorts views in 90 days, for new applicants; channels already in the program aren't removed): YouTube's announcement and its Q and A (support.google.com/youtube/blog/451804019), read 21 Dec 2026.",
+    "The Tri Files: its Videos tab (youtube.com/@TheTriFiles) and its 7:19 Ironman video (youtube.com/watch?v=IfBch1EeJ5o), captured 21 Dec 2026: 1.77K subscribers, 26 videos, the video at 1.3M views, posted Dec 2, with its SOURCES list. The reel said 1.2M on 1.7K (our research note of 19 Dec); the page shows today's screen.",
+    "Mass-produced, templated content isn't monetized: YouTube Help answer 1311392, read 21 Dec 2026.",
+    "The minutes for Claude and the every-other-day rhythm: examples from how we work, not measurements.",
+    "Sasha: only his own words in his interview (youtube.com/watch?v=YOALp81wuhU, 19 Aug 2026): \"I am 53\" (2:46), \"I didn't know nothing about YouTube\" (2:54), \"quite acquainted with the AI\" (5:16), \"my channel got monetized in 17 days\" (8:06). He never names Claude, so the page doesn't claim it. The picture of his results we hold back isn't used. Noah: proof pool noah_ad, his YouTube Studio overview, blurred."
+  ]
+}
