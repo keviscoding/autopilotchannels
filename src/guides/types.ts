@@ -66,6 +66,19 @@ export type Block =
       views: number;
       rpm: number;
       presets?: { label: string; views: number }[];
+    }
+  /** Watch hours into views: minutes watched per view in, views needed for each hours bar out. */
+  | {
+      type: 'hours';
+      title: string;
+      note?: string;
+      /** Start value: average minutes watched per view. */
+      minutes: number;
+      /** The bars to show, e.g. [{ label: 'Today', hours: 4000 }, { label: 'From February 1st', hours: 8000 }]. */
+      bars: { label: string; hours: number }[];
+      presets?: number[];
+      /** Optional comparison line under the result, e.g. "or 10,000,000 Shorts views". */
+      versus?: string;
     };
 
 export type Section = {

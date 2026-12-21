@@ -272,6 +272,38 @@ function Calc({ b }: { b: Extract<Block, { type: 'calc' }> }) {
   );
 }
 
+function Hours({ b }: { b: Extract<Block, { type: 'hours' }> }) {
+  const [mins, setMins] = useState(String(b.minutes));
+  const m = Math.max(0, Number(mins.replace(/[^0-9.]/g, '')) || 0);
+  const views = (h: number) => (m > 0 ? Math.ceil((h * 60) / m) : 0);
+  return (
+    <div className="gd-calc">
+      <b className="gd-calc__title">{b.title}</b>
+      <label className="gd-calc__one">
+        <span>Minutes watched per view, on average</span>
+        <input type="text" inputMode="decimal" value={mins} onChange={(e) => setMins(e.target.value)} />
+      </label>
+      {b.presets && (
+        <div className="gd-calc__presets">
+          {b.presets.map((p) => (
+            <button type="button" key={p} onClick={() => setMins(String(p))} className={m === p ? 'is-on' : ''}>
+              {p} min
+            </button>
+          ))}
+        </div>
+      )}
+      {b.bars.map((bar) => (
+        <div className="gd-calc__out" aria-live="polite" key={bar.label}>
+          <span>{bar.label}: {bar.hours.toLocaleString('en-US')} hours × 60 ÷ {m || 0} min =</span>
+          <strong>{m > 0 ? views(bar.hours).toLocaleString('en-US') + ' views' : 'type your minutes'}</strong>
+        </div>
+      ))}
+      {b.versus && <p className="gd-calc__vs"><Rich text={b.versus} /></p>}
+      {b.note && <p className="gd-calc__note"><Rich text={b.note} /></p>}
+    </div>
+  );
+}
+
 function ProofCards({ ids }: { ids: string[] }) {
   const items = ids.map((id) => PROOF[id]).filter(Boolean);
   return (
@@ -407,6 +439,8 @@ function BlockView({ b }: { b: Block }) {
       return <Checklist b={b} />;
     case 'calc':
       return <Calc b={b} />;
+    case 'hours':
+      return <Hours b={b} />;
     case 'callout':
       return (
         <div className={'gd-callout' + (b.tone === 'sand' ? ' gd-callout--sand' : '')}>

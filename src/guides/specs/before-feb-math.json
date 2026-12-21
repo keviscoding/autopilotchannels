@@ -1,0 +1,344 @@
+{
+  "slug": "before-feb-math",
+  "keyword": "BEFOREFEB",
+  "video": {
+    "job": "clone-6d472a75",
+    "title": "We're getting you monetized on YouTube"
+  },
+  "promise": "Getting monetized before February 1st, 2027: the rule today and after, on YouTube's own pages; the long-form math (about 40,000 views at 6 minutes a view, not 10 million Shorts views); who keeps today's bar and how to apply in time; and a first long video if you don't have one yet.",
+  "asOf": "21 December 2026",
+  "meta": {
+    "title": "Monetized before February: the long-form math | HeadStart Channels",
+    "description": "YouTube's own pages on the February 1st change, a calculator for the views your watch hours take, where to apply and how long review takes, and your first long video, read today.",
+    "ogImage": "/guide/before-feb-math/og.jpg"
+  },
+  "hero": {
+    "kicker": "The math from the video",
+    "title": "Monetized before February: *40,000 views, not 10 million*",
+    "sub": "From February 1st, 2027, getting paid on YouTube takes twice the work. Before then, the long-form route is far shorter than chasing Shorts views. Here's the rule on YouTube's own pages, the math for your own channel, and how to apply in time.",
+    "fan": [
+      {
+        "src": "/guide/before-feb-math/img/help-apply-fan.jpg",
+        "alt": "YouTube Help, where to apply on iPhone: open the YouTube Studio app, tap Earn, select Apply Now, click Start to accept the Base terms, click Start to set up or link AdSense for YouTube",
+        "frame": "phone",
+        "href": "https://support.google.com/youtube/answer/72851"
+      },
+      {
+        "src": "/guide/before-feb-math/img/yt-blog-2027.jpg",
+        "alt": "YouTube's announcement: Starting Feb. 1, 2027, YPP entry thresholds for new applicants are changing to 8,000 qualified watch hours in the last 365 days, or 20M qualified Shorts views in the last 90 days",
+        "frame": "phone",
+        "href": "https://support.google.com/youtube/blog/451804019"
+      },
+      {
+        "src": "/guide/before-feb-math/img/help-review-fan.jpg",
+        "alt": "YouTube Help, how we review your application: we'll get back to you with a decision once your channel is reviewed, typically in about 1 month",
+        "frame": "phone",
+        "href": "https://support.google.com/youtube/answer/72851"
+      }
+    ],
+    "facts": [
+      "The rule, on YouTube's own pages",
+      "Your views for 4,000 hours, worked out",
+      "Where to apply, and how long it takes"
+    ]
+  },
+  "sections": [
+    {
+      "id": "rule",
+      "title": "The rule, *today and from February 1st*",
+      "nav": "The rule",
+      "lead": "Straight from YouTube's own pages, read today.",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/before-feb-math/img/yt-ypp-today.jpg",
+            "alt": "YouTube Help, YouTube Partner Program eligibility: 1. Get 1,000 subscribers with 4,000 qualified watch hours in the last 12 months, or 2. Get 1,000 subscribers with 10 million qualified Shorts views in the last 90 days; Shorts-feed watch hours don't count toward the 4,000",
+            "frame": "phone",
+            "caption": "**Today.** YouTube Help, read 21 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/72851"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "**Today:** 1,000 subscribers and **4,000 public watch hours in the last 12 months**, or **10 million Shorts views in the last 90 days**."
+            },
+            {
+              "type": "p",
+              "text": "Watch hours from the Shorts feed don't count toward the 4,000. They have to come from long videos."
+            }
+          ]
+        },
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/before-feb-math/img/yt-blog-2027.jpg",
+            "alt": "YouTube's announcement: Starting Feb. 1, 2027, YPP entry thresholds for new applicants are changing to 8,000 qualified watch hours in the last 365 days, or 20M qualified Shorts views in the last 90 days",
+            "frame": "phone",
+            "caption": "**From February 1st.** YouTube's announcement, read 21 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/blog/451804019"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "**From February 1st, 2027:** new applicants need **8,000 watch hours** in the last 365 days, or **20 million Shorts views** in 90 days."
+            },
+            {
+              "type": "p",
+              "text": "Same 1,000 subscribers. That's why I say it's going to be twice the work."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "What you need",
+            "Today → from February 1st"
+          ],
+          "rows": [
+            [
+              "Subscribers",
+              "1,000 → 1,000 (no change)"
+            ],
+            [
+              "Long-form watch hours",
+              "4,000 in 12 months → **8,000** in 365 days"
+            ],
+            [
+              "Or Shorts views",
+              "10 million in 90 days → **20 million** in 90 days"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math",
+      "title": "Do the *long-form math*",
+      "nav": "The long-form math",
+      "tone": "sand",
+      "lead": "\"Forget chasing 10 million Shorts views and do the long-form math.\" Watch hours are views times the minutes each view is watched. Put in your own minutes.",
+      "blocks": [
+        {
+          "type": "hours",
+          "title": "Views you need for the bar",
+          "minutes": 6,
+          "presets": [
+            3,
+            4,
+            6,
+            8,
+            10
+          ],
+          "bars": [
+            {
+              "label": "Today",
+              "hours": 4000
+            },
+            {
+              "label": "From February 1st",
+              "hours": 8000
+            }
+          ],
+          "versus": "The Shorts route instead: **10,000,000 views** today, **20,000,000** from February 1st.",
+          "note": "Your real minutes are your average view duration: YouTube Studio → Analytics. 6 minutes is an example, not a promise: most people stop before the end of a video."
+        },
+        {
+          "type": "p",
+          "text": "At 6 minutes a view, 4,000 hours is **40,000 views**. That's the \"about 40,000 total views\" from the video, and it's 250 times fewer views than the 10 million Shorts route. From February 1st, the same channel needs 80,000."
+        },
+        {
+          "type": "p",
+          "size": "small",
+          "text": "The views add up across all your public long videos in the last 12 months: 40,000 can be one video or forty videos of 1,000."
+        }
+      ]
+    },
+    {
+      "id": "apply",
+      "title": "Apply *the moment you qualify*",
+      "nav": "Where to apply",
+      "lead": "In the video I say: every channel that gets approved before January 31st gets grandfathered in. Here's what YouTube's own pages say about it.",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/before-feb-math/img/help-review.jpg",
+            "alt": "YouTube Help, how we review your application: we'll get back to you with a decision once your channel is reviewed, typically in about 1 month; delays are possible due to higher-than-usual application volumes",
+            "frame": "phone",
+            "caption": "YouTube Help, read 21 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/72851"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "**Review takes about a month.** YouTube's words: a decision \"typically in about 1 month\", longer when a lot of channels apply."
+            },
+            {
+              "type": "p",
+              "text": "So don't wait for late January. The day your Earn tab shows 1,000 subscribers and 4,000 hours, apply."
+            }
+          ]
+        },
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/before-feb-math/img/yt-blog-faq.jpg",
+            "alt": "YouTube's Q and A: No, beginning Feb. 1st, 2027, the new YPP entry eligibility requirements will only apply to new applicants; if you're already in the program you won't be removed",
+            "frame": "phone",
+            "caption": "YouTube's Q and A, read 21 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/blog/451804019"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "**Already in? You keep your place.** The new bar \"will only apply to new applicants\", and channels already in the program won't be removed."
+            },
+            {
+              "type": "p",
+              "text": "YouTube doesn't say what happens to an application that's still in review on February 1st. That's why I say get approved before then, and why the earlier you apply, the better."
+            }
+          ]
+        },
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/before-feb-math/img/help-apply.jpg",
+            "alt": "YouTube Help, where to apply on iPhone: open the YouTube Studio app, tap Earn, select Apply Now, click Start to accept the Base terms, click Start to set up or link AdSense for YouTube; once done you'll see In Progress in the Get Reviewed step",
+            "frame": "phone",
+            "caption": "Where to apply, YouTube Help, read 21 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/72851"
+          },
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "title": "Open the YouTube Studio app, tap Earn",
+                  "text": "On a computer it's YouTube Studio → Earn in the left menu."
+                },
+                {
+                  "title": "Apply Now, then accept the Base terms"
+                },
+                {
+                  "title": "Set up AdSense for YouTube",
+                  "text": "Or link the active one you already have."
+                },
+                {
+                  "title": "Look for In Progress",
+                  "text": "In the Get Reviewed step. That means YouTube has your application."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "size": "small",
+              "text": "If your numbers dip while you wait, it doesn't matter: once you met the bar and applied, YouTube still reviews your channel."
+            }
+          ]
+        },
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/before-feb-math/img/help-terms.jpg",
+            "alt": "YouTube Help banner: Starting February 1, 2027, we are introducing updates to the YouTube Partner Program. To continue fully monetizing your content, review and accept the updated terms in YouTube Studio by January 31, 2027",
+            "frame": "phone",
+            "caption": "The banner on the same page, read 21 Dec.",
+            "href": "https://support.google.com/youtube/answer/72851"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "**Already monetized?** One thing for you too: to keep fully monetizing, YouTube asks you to **accept the updated terms in YouTube Studio by January 31st, 2027**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "first-video",
+      "title": "No long video yet? *Make one*",
+      "nav": "Your first long video",
+      "tone": "sand",
+      "lead": "\"If you don't have a long-form video on your channel yet, get off that and make one.\" Only long videos count toward the 4,000 hours.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "before-feb-plan",
+          "title": "Before February, in order",
+          "note": "Your ticks are saved in this browser only.",
+          "items": [
+            {
+              "title": "Check where you stand",
+              "text": "YouTube Studio → Earn shows your subscribers and watch hours against the bar. Tap Get notified and YouTube emails you the moment you qualify."
+            },
+            {
+              "title": "Pick one niche",
+              "text": "One niche, with real channels already winning in it: [7 faceless niches, with their channels](/guide/7-niches?source=guide-beforefeb)."
+            },
+            {
+              "title": "Make your first long video",
+              "text": "Claude or ChatGPT finds the idea and drafts the script; you add the real research and your own voice: [the prompt, step by step](/guide/claude-youtube-video?source=guide-beforefeb)."
+            },
+            {
+              "title": "Keep one good video going out every other day",
+              "text": "[Why every other day, not every day](/guide/post-every-other-day?source=guide-beforefeb)."
+            },
+            {
+              "title": "Apply the day you hit 1,000 and 4,000",
+              "text": "Earn → Apply Now. Review takes about a month."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The *honest part*",
+      "nav": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this page can't promise",
+          "paras": [
+            "40,000 views is the math at 6 minutes a view. Your real number is the bar divided by your own average view duration, which you see in YouTube Studio → Analytics.",
+            "Reaching 4,000 hours before February 1st is a shot, not a promise. Most brand-new channels won't get there in six weeks.",
+            "Hours alone don't get you in. YouTube reviews the whole channel, and mass-produced, repetitive content isn't monetized: [YouTube's policy](https://support.google.com/youtube/answer/1311392).",
+            "YouTube doesn't say what happens to an application still in review on February 1st. Apply as early as you can."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Monetized, *for real*",
+    "lead": "Two clients of ours: one accepted into the Partner Program, one with the watch hours to show for it.",
+    "ids": [
+      "leandro_ypp",
+      "mike"
+    ]
+  },
+  "vsl": {
+    "title": "The math gets you started. *The training shows you the rest.*",
+    "body": [
+      "You asked for the free training, so here it is. It covers what this page can't: picking the niche that fits you, the one format to repeat, and a system that keeps a good video going out every other day while you keep your job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The hook, the rule as said, the long-form math (\"about 40,000 total views\"), the line on getting approved before January 31st and \"make one\": Kevis's script for clone 6d472a75 (big-frontier/faceless-ugc/format-requests/20261221-124545-clone-6d472a75/lines.txt).",
+    "Today's bar, where to apply (iPhone: YouTube Studio app → Earn → Apply Now → Base terms → AdSense), review \"typically in about 1 month\", counts dropping after applying, and the January 31, 2027 terms banner: YouTube Help answer 72851, read 21 Dec 2026.",
+    "From February 1st and who isn't affected: YouTube's announcement of 10 Aug 2026 and its Q and A (support.google.com/youtube/blog/451804019), read 21 Dec 2026. It doesn't say what happens to applications still in review on February 1st.",
+    "The math: hours × 60 ÷ minutes per view. At 6 minutes: 4,000 × 60 ÷ 6 = 40,000 views; 8,000 hours = 80,000; 10,000,000 ÷ 40,000 = 250. An illustration, not any channel's real watch time.",
+    "Mass-produced, repetitive content isn't monetized: YouTube Help answer 1311392, read 21 Dec 2026.",
+    "Proof: big-frontier/personal-brand/proof/pool.json (leandro_ypp, mike)."
+  ]
+}
