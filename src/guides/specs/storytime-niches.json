@@ -1,0 +1,671 @@
+{
+  "slug": "storytime-niches",
+  "keyword": "STORYTIME",
+  "ad": true,
+  "video": {
+    "job": "20261221-160000-coach-kkS-ad2-storytime",
+    "title": "7 real low competition long form niches pulling massive watch time right now"
+  },
+  "promise": "All 7 long-form story niches from the video, in its countdown order: each one's real channel screenshotted today, its views now against the reel, why it pulls watch time, a video #1 from scratch, and how to tell it with your own words and pictures you're allowed to use. Then the February 1st bar.",
+  "asOf": "21 December 2026",
+  "meta": {
+    "ogImage": "/guide/storytime-niches/og.jpg",
+    "title": "7 long-form story niches pulling watch time right now, with a 9-5 | HeadStart Channels",
+    "description": "Movie timelines, rock and country untold stories, TV and movie recaps, scrapped endings and hip hop history: the real channel for each, screenshotted today, and a video #1 you'd tell in your own words."
+  },
+  "hero": {
+    "kicker": "The 7 story niches from the video",
+    "title": "Working a 9-⁠5? *7 long-form story niches* pulling watch time right now",
+    "sub": "All seven, in the reel's order, counting down to number 1. For each: the real channel screenshotted today, its views now against what I said, why people watch for 20 to 30 minutes, a video #1 you'd make from scratch, and how to tell it without using footage or songs you don't own.",
+    "fan": [
+      {
+        "src": "/guide/storytime-niches/img/no-rewatch-fan.jpg",
+        "alt": "No Rewatch's Popular tab on 21 Dec 2026: 2.33K subscribers, 15 videos; Blacklist 660K views, Blindspot 346K views, How To Get Away With Murder 191K views",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/storytime-niches/img/16-bars-deep.jpg",
+        "alt": "16BarsDeep's video on 21 Dec 2026: The Game Had Dr. Dre, 50 Cent and Millions. How Did It End Like This? 798K views, 3 weeks ago",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/storytime-niches/img/strange-facts-fan.jpg",
+        "alt": "StrangeFacts' Popular tab on 21 Dec 2026: 5.11K subscribers, 11 videos; Alien (1979) deleted scene 756K views, The Time Machine 377K, Contact (1997) scrapped ending 315K",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "7 niches, 7 real channels",
+      "Screenshotted 21 Dec",
+      "Your video #1 in each"
+    ]
+  },
+  "sections": [
+    {
+      "id": "glance",
+      "title": "The seven, *counting down*",
+      "nav": "The seven at a glance",
+      "lead": "In the reel's order, from 7 to 1. The channels kept moving after I filmed, so here's what I said and what each page shows today.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "The niche and its channel",
+            "In the reel → today, 21 Dec"
+          ],
+          "rows": [
+            [
+              "**7. Animated movie universe timelines** · a channel with a handful of videos",
+              "1.01M → **1M** on a 32-minute video (YouTube rounds it), 2.48K subscribers"
+            ],
+            [
+              "**6. Rock band untold stories** · Requiem FM",
+              "173.1K → **186K** on a 32-minute video, 558 → **597** subscribers"
+            ],
+            [
+              "**5. TV series full story recaps** · No Rewatch",
+              "343.3K → **346K** on a 22-minute video, 2.33K subscribers"
+            ],
+            [
+              "**4. Scrapped movie endings** · StrangeFacts",
+              "315.7K → **315K** on a 21-minute video (rounded), 5.11K subscribers, 11 videos"
+            ],
+            [
+              "**3. Country music untold stories** · Country Corner",
+              "166.8K → **167K** on a 23-minute video, 2.79K subscribers"
+            ],
+            [
+              "**2. Movie recaps** · Axis Films",
+              "376.4K → **378K** on a 22-minute video, 7.12K subscribers, 10 videos"
+            ],
+            [
+              "**1. Hip hop history** · 16BarsDeep",
+              "791.8K → **798K** on a 24-minute video, 41.1K subscribers"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "What the seven share: **long videos (20 to 30 minutes) that tell one story**, made from a script, a voice and pictures. Nobody is on camera, so it fits into evenings around a 9-⁠5. And long videos are where watch hours come from."
+        }
+      ]
+    },
+    {
+      "id": "niches",
+      "title": "The seven niches, *in full*",
+      "nav": "The seven niches",
+      "lead": "Tap any screen to open the channel and check it yourself. Each ends with a video #1 that asks the same kind of question as the channel about a story it hasn't told, and how to tell it with your own words and pictures you're allowed to use.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 7,
+              "icon": "layers",
+              "title": "Animated movie universe timelines",
+              "chips": [
+                "2.48K subscribers",
+                "3 long videos",
+                "1M on one video",
+                "32-minute video"
+              ],
+              "img": {
+                "src": "/guide/storytime-niches/img/mcu-timeline.jpg",
+                "alt": "A movie-universe timeline channel's Videos tab on 21 Dec 2026: What Happens After Avengers: Doomsday? Secret Wars Explained 825 views 3 hours ago (22:20); The Entire MCU Timeline Explained Before Avengers: Doomsday 1M views 11 days ago (32:26); Your Life as Doctor Doom: From a Frozen Boy to God 298K views 2 weeks ago (10:55)",
+                "frame": "phone",
+                "caption": "Its Videos tab, 21 Dec. Tap to open the channel.",
+                "href": "https://www.youtube.com/@The_Quiet_Millionaire_YT/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "A channel of \"deep-dive animated breakdowns\" of movie, comic and game stories. Its big one: **\"The Entire MCU Timeline Explained Before Avengers: Doomsday (Fully Animated)\"**, 32 minutes long, at **1M views**."
+                },
+                {
+                  "label": "Today vs the reel.",
+                  "text": "I said a channel with 2 videos, 1.01 million views and 2.5K subscribers. Today the screen shows **1M** (YouTube rounds it), 11 days after it went up, on **2.48K** subscribers. A third long video went up 3 hours before this screenshot."
+                },
+                {
+                  "label": "Why it pulls watch time.",
+                  "text": "A timeline answers one question fans keep asking: in what order did all of it happen? Nobody can answer that in a minute, so people settle in for 32. Every new movie in a universe sends a new wave of people looking for the catch-up."
+                },
+                {
+                  "label": "Your video #1, from scratch.",
+                  "text": "**\"The Entire Middle-earth Timeline Explained, From the First Age to the Fall of Sauron (Fully Animated)\"**. Same question, a universe this channel hasn't touched: the Ages of Middle-earth in order, from Tolkien's books, with each Age as its own chapter.",
+                  "accent": true
+                },
+                {
+                  "label": "The catch: tell it yourself.",
+                  "text": "The characters belong to the studios and the estates. Draw or animate them in your own style, never film frames or official art, and build the timeline from the books and the films' public facts in your own words. A timeline graphic you made yourself is the strongest picture you have."
+                }
+              ],
+              "links": [
+                {
+                  "label": "See the channel",
+                  "href": "https://www.youtube.com/@The_Quiet_Millionaire_YT/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 6,
+              "icon": "guitar",
+              "title": "Rock band untold stories",
+              "chips": [
+                "597 subscribers",
+                "2 videos",
+                "186K on one video",
+                "32-minute videos"
+              ],
+              "img": {
+                "src": "/guide/storytime-niches/img/requiem-fm.jpg",
+                "alt": "Requiem FM's Videos tab on 21 Dec 2026: 597 subscribers, 2 videos; It All Goes Back To Elvis Presley 15K views 3 days ago (32:53); No Wonder John Deacon Walked Away From Queen 186K views 6 days ago (31:46)",
+                "frame": "phone",
+                "caption": "Requiem FM, both videos, 21 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@RequiemFM/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**Requiem FM** (@RequiemFM): long stories behind rock bands. \"No Wonder John Deacon Walked Away From Queen\" is at **186K**."
+                },
+                {
+                  "label": "Today vs the reel.",
+                  "text": "I said 558 subscribers and 173.1K views on a 32-minute video. Today it's **186K**, six days after it went up, on **597** subscribers. The second video, \"It All Goes Back To Elvis Presley\", went up 3 days ago and is at 15K."
+                },
+                {
+                  "label": "Why it pulls watch time.",
+                  "text": "Rock fans already know the songs; what they don't know is why someone walked away. A 30-minute story with a mystery at its center keeps them watching to the end, and there are decades of bands to tell."
+                },
+                {
+                  "label": "Your video #1, from scratch.",
+                  "text": "**\"Why Pete Best Was Fired From The Beatles Right Before They Made It\"**. Best was their drummer through the Hamburg years; in August 1962 he was replaced by Ringo Starr, weeks before their first single, \"Love Me Do\". Who decided, and why, is the whole video.",
+                  "accent": true
+                },
+                {
+                  "label": "The catch: tell it yourself.",
+                  "text": "The recordings are copyrighted, and even a few seconds can get your video claimed. Don't play the songs: describe them. Use photos you're allowed to use (archives and Wikimedia Commons, with the license checked) and quote only what was said in public interviews, with the source."
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Requiem FM",
+                  "href": "https://www.youtube.com/@RequiemFM/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 5,
+              "icon": "tv",
+              "title": "TV series full story recaps",
+              "chips": [
+                "2.33K subscribers",
+                "15 videos",
+                "346K on one video",
+                "22-minute video"
+              ],
+              "img": {
+                "src": "/guide/storytime-niches/img/no-rewatch.jpg",
+                "alt": "No Rewatch's Popular tab on 21 Dec 2026: 2.33K subscribers, 15 videos; The Entire Story Of BLACKLIST Explained In 20 Minutes 660K views 1 month ago; The Entire Story Of BLINDSPOT Explained In 22 Minutes 346K views 2 weeks ago (21:50); The Entire Story Of HOW TO GET AWAY WITH MURDER 191K views 12 days ago",
+                "frame": "phone",
+                "caption": "No Rewatch, Popular, 21 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@NoRewatch/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**No Rewatch** (@NoRewatch): \"the entire story of the TV shows you love... in one video.\" \"The Entire Story Of BLINDSPOT Explained In 22 Minutes\" is at **346K**."
+                },
+                {
+                  "label": "Today vs the reel.",
+                  "text": "I said 343.3K on one 22-minute video, with 2.3K subscribers. Today it's **346K** on **2.33K** subscribers. And on the Popular tab it isn't even the top one: \"The Entire Story Of BLACKLIST Explained In 20 Minutes\" is at **660K**."
+                },
+                {
+                  "label": "Why it pulls watch time.",
+                  "text": "Someone wants to start the final season, or join a friend who's watching, and doesn't have 100 hours. One video that replaces the rewatch is worth 20 minutes of their evening. Fifteen videos, three of them past 190K: the format repeats."
+                },
+                {
+                  "label": "Your video #1, from scratch.",
+                  "text": "**\"The Entire Story Of LOST Explained In 30 Minutes\"**. Six seasons, 2004 to 2010, and one of the most argued-about endings on TV: a show people still say they want explained. No Rewatch hasn't done it.",
+                  "accent": true
+                },
+                {
+                  "label": "The catch: tell it yourself.",
+                  "text": "Running the show's own footage is how recap channels get claimed, and YouTube's review turns down videos that mostly reuse someone else's content. Your narration is the video. Show your own pictures: a map of who's who, a season-by-season timeline, scenes you illustrate. Any clip stays short and you talk over it."
+                }
+              ],
+              "links": [
+                {
+                  "label": "See No Rewatch",
+                  "href": "https://www.youtube.com/@NoRewatch/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 4,
+              "icon": "scissors",
+              "title": "Scrapped movie endings",
+              "chips": [
+                "5.11K subscribers",
+                "11 videos",
+                "315K on one video",
+                "21-minute video"
+              ],
+              "img": {
+                "src": "/guide/storytime-niches/img/strange-facts.jpg",
+                "alt": "StrangeFacts' Popular tab on 21 Dec 2026: 5.11K subscribers, 11 videos; Alien (1979): The Deleted Scene That Reveals Why Ripley... 756K views 4 weeks ago; The Time Machine (1960): The Deleted Scene 377K views 1 month ago; Contact (1997): The Scrapped Ending That Revealed the Aliens' True Purpose 315K views 3 weeks ago (21:18)",
+                "frame": "phone",
+                "caption": "StrangeFacts, Popular, 21 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@StrangeFactsY/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**StrangeFacts** (@StrangeFactsY): deleted scenes and lost endings from classic films. \"Contact (1997): The Scrapped Ending That Revealed the Aliens' True Purpose\" is at **315K**."
+                },
+                {
+                  "label": "Today vs the reel.",
+                  "text": "I said 5.1K subscribers, 11 videos and 315.7K on a 21-minute video. Today: **5.11K** subscribers, **11** videos, **315K** (YouTube rounds it). Above it on the Popular tab: an Alien (1979) deleted-scene video at **756K** and The Time Machine (1960) at 377K."
+                },
+                {
+                  "label": "Why it pulls watch time.",
+                  "text": "Everyone has seen the movie; almost nobody knows the version that was almost made. \"The ending you never saw\" is a question people need answered, and it's built for 20 minutes: the film, the cut, the reason, what it would have changed."
+                },
+                {
+                  "label": "Your video #1, from scratch.",
+                  "text": "**\"Blade Runner (1982): The Happy Ending the Studio Bolted On\"**. The 1982 cinema version added Deckard's voice-over and a drive into the countryside; the 1992 Director's Cut took both out, and the 2007 Final Cut is the one Ridley Scott fully controlled. Three endings, one film.",
+                  "accent": true
+                },
+                {
+                  "label": "The catch: tell it yourself.",
+                  "text": "The footage and stills belong to the studio. Tell it from the production history (interviews, the released cuts, the scripts) in your own words, with your own illustrations or pictures you're licensed to use. If you show a clip, keep it short and talk over it."
+                }
+              ],
+              "links": [
+                {
+                  "label": "See StrangeFacts",
+                  "href": "https://www.youtube.com/@StrangeFactsY/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "icon": "music",
+              "title": "Country music untold stories",
+              "chips": [
+                "2.79K subscribers",
+                "114 videos",
+                "167K on one video",
+                "23-minute video"
+              ],
+              "img": {
+                "src": "/guide/storytime-niches/img/country-corner.jpg",
+                "alt": "Country Corner's Popular tab on 21 Dec 2026: 2.79K subscribers, 114 videos; 10 Country Singers Whose Funerals Were Abandoned (Untold Stories) 167K views 11 days ago (23:25)",
+                "frame": "phone",
+                "caption": "Country Corner, Popular, 21 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@CountryCorner12/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**Country Corner** (@CountryCorner12): stories behind country singers. \"10 Country Singers Whose Funerals Were Abandoned (Untold Stories)\" is at **167K**."
+                },
+                {
+                  "label": "Today vs the reel.",
+                  "text": "I said a channel with 60-plus videos and 2.8K subscribers, at 166.8K on a 23-minute video. Today it's **167K** (rounded), 11 days after it went up. The header counts **114** videos (that count includes Shorts) and **2.79K** subscribers."
+                },
+                {
+                  "label": "Why it pulls watch time.",
+                  "text": "Country fans are loyal and they love the stories behind the singers as much as the songs. One untold story, told slowly, is an easy 20 minutes for someone who grew up on these records."
+                },
+                {
+                  "label": "Your video #1, from scratch.",
+                  "text": "**\"Why Waylon Jennings Never Forgave Himself for February 3rd, 1959\"**. Waylon gave his seat on Buddy Holly's plane to the Big Bopper, and the joke they traded that night stayed with him for the rest of his life. One man, one night, a story country fans half-know.",
+                  "accent": true
+                },
+                {
+                  "label": "The catch: tell it yourself.",
+                  "text": "Don't play the recordings: a few seconds can get the video claimed. Use photos you're allowed to use and the singers' own words from published interviews and autobiographies, with the source. Stories about deaths stick to what's documented. No guesses."
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Country Corner",
+                  "href": "https://www.youtube.com/@CountryCorner12/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "icon": "clapperboard",
+              "title": "Movie recaps",
+              "chips": [
+                "7.12K subscribers",
+                "10 videos",
+                "378K on one video",
+                "22-minute video"
+              ],
+              "img": {
+                "src": "/guide/storytime-niches/img/axis-films.jpg",
+                "alt": "Axis Films' Popular tab on 21 Dec 2026: 7.12K subscribers, 10 videos; They Found an Unkillable Monster From Another World in This Jungle 503K views 3 months ago; Once They Get Out of This Room, Everything Ends 378K views 3 weeks ago (22:00); When Zombies Took Over the World and 90% of Humanity Was Gone 338K views",
+                "frame": "phone",
+                "caption": "Axis Films, Popular, 21 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@ItsAxisFilms/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**Axis Films** (@ItsAxisFilms): whole films retold as one story, with titles that sound like the story, not the movie. \"Once They Get Out of This Room, Everything Ends\" is at **378K**."
+                },
+                {
+                  "label": "Today vs the reel.",
+                  "text": "I said 7.1K subscribers, 10 videos and 376.4K on a 22-minute video. Today: **7.12K** subscribers, **10** videos, **378K**. On the Popular tab two more are past 330K, the top one at **503K**."
+                },
+                {
+                  "label": "Why it pulls watch time.",
+                  "text": "A movie recap is a whole film in 20 minutes, told like a campfire story. The title sells the situation (\"once they get out of this room...\"), so people click without knowing the film, and stay to find out how it ends."
+                },
+                {
+                  "label": "Your video #1, from scratch.",
+                  "text": "**\"Seven Strangers Barricade a Farmhouse, and the Dead Won't Stop Coming\"**: Night of the Living Dead (1968). It fits the zombie stories this channel's audience already watches, and it's famous for a reason that matters here: in the US it's in the public domain, because its original prints went out without a copyright notice.",
+                  "accent": true
+                },
+                {
+                  "label": "The catch: tell it yourself.",
+                  "text": "This is the lane where copyright bites hardest: most recap channels run the film's footage, get claimed, and get turned down in review. Pick films in the public domain (check each one's status yourself), or tell the story in your own narration over pictures you made or are licensed to use."
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Axis Films",
+                  "href": "https://www.youtube.com/@ItsAxisFilms/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 1,
+              "icon": "mic",
+              "title": "Hip hop history",
+              "chips": [
+                "41.1K subscribers",
+                "89 videos",
+                "798K on one video",
+                "24-minute video"
+              ],
+              "img": {
+                "src": "/guide/storytime-niches/img/16-bars-deep.jpg",
+                "alt": "16BarsDeep's video on YouTube, 21 Dec 2026: The Game Had Dr. Dre, 50 Cent and Millions. How Did It End Like This? 3.3K likes, 798K views, 3 weeks ago",
+                "frame": "phone",
+                "caption": "The video itself, 21 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/watch?v=9SBYjmwS-50"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**16BarsDeep** (@16BarsDeep): the stories behind rap, \"the beef, the crews, and the moments where it all went left.\" \"The Game Had Dr. Dre, 50 Cent and Millions. How Did It End Like This?\" is at **798K**."
+                },
+                {
+                  "label": "Today vs the reel.",
+                  "text": "I said 58 videos, 791.8K on a 24-minute video and 41K subscribers. Today it's **798K**, three weeks after it went up (23:56 long), and the channel shows **41.1K** subscribers and **89** videos (the header count includes Shorts). Its 50 Cent and Rick Ross story is past **1.2M**."
+                },
+                {
+                  "label": "Why it pulls watch time.",
+                  "text": "Hip hop fans follow the feuds, the crews and the falling-outs like a long-running show. \"How did it end like this?\" is a question with a 20-minute answer, and new chapters keep happening every week."
+                },
+                {
+                  "label": "Your video #1, from scratch.",
+                  "text": "**\"The Back-to-School Party That Started Hip Hop\"**. August 1973, a rec room at 1520 Sedgwick Avenue in the Bronx: DJ Kool Herc plays his sister's party and stretches the breaks of the records, and the dancers go wild. Where it all began, told like a story.",
+                  "accent": true
+                },
+                {
+                  "label": "The catch: tell it yourself.",
+                  "text": "Don't put the songs or beats under your voice: they get claimed. These are real, living people, so every claim needs a source (an interview, a court record, a published article) and rumors are labeled as rumors. Photos only where you're allowed to use them."
+                }
+              ],
+              "links": [
+                {
+                  "label": "Open the video",
+                  "href": "https://www.youtube.com/watch?v=9SBYjmwS-50",
+                  "icon": "play"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tell-it",
+      "title": "Film and music you don't own: *tell it yourself*",
+      "nav": "Tell it yourself",
+      "lead": "Every niche on this page is about films, shows or songs that belong to someone else. That's the catch in this lane, and the reason most copycat channels never get in.",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/storytime-niches/img/yt-mass-produced.jpg",
+            "alt": "YouTube Help, what we check when we review your channel: be your original creation, if you borrow content you need to change it significantly to make it your own; not be mass-produced, generic, repetitive, or manipulative",
+            "frame": "plain",
+            "caption": "YouTube Help 1311392, read 21 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/1311392"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "YouTube reviews your channel before it lets you into the Partner Program. **Borrowed content has to be changed significantly to make it your own**, and mass-produced videos don't get in."
+            },
+            {
+              "type": "p",
+              "text": "A story channel passes that test with the one thing nobody can copy: the way you tell it."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "numbered": true,
+          "items": [
+            {
+              "title": "Your words are the video",
+              "icon": "pen-line",
+              "text": "Research the story and write it yourself. The script is what people watch for, not the footage."
+            },
+            {
+              "title": "Pictures you're allowed to use",
+              "icon": "image",
+              "text": "Your own drawings or animation, maps and timelines you make, public-domain archives, and photos whose license you've checked."
+            },
+            {
+              "title": "No songs under your voice",
+              "icon": "music",
+              "text": "Recordings get claimed even in short bits. Describe the music, don't play it."
+            },
+            {
+              "title": "Clips short, and you talk over them",
+              "icon": "film",
+              "text": "If you show a moment, keep it brief and comment on it. Never run whole scenes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "february",
+      "title": "Why start *before February 1st*",
+      "nav": "February 1st",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/storytime-niches/img/yt-feb-1.jpg",
+            "alt": "YouTube's announcement: Starting Feb. 1, 2027, YPP entry thresholds for new applicants are changing to 8,000 qualified watch hours in the last 365 days, or 20M qualified Shorts views in the last 90 days",
+            "frame": "plain",
+            "caption": "YouTube's announcement, read 21 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/blog/451804019"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "**The bar doubles for anyone who applies after February 1st.**"
+            },
+            {
+              "type": "table",
+              "head": [
+                "To join the Partner Program",
+                "Today → from February 1st, 2027"
+              ],
+              "rows": [
+                [
+                  "Subscribers",
+                  "1,000 → 1,000 (stays)"
+                ],
+                [
+                  "Public watch hours, last 12 months",
+                  "4,000 → **8,000**"
+                ],
+                [
+                  "Or Shorts views, last 90 days",
+                  "10 million → **20 million**"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "It's for new applicants: channels already in the Partner Program aren't affected. What counts is qualifying and applying before February 1st. Every niche above is 20-to-30-minute videos, which is where watch hours come from."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "The bar in full: which one is yours, and what's left",
+              "href": "/guide/february-double-bar?source=guide-storytime",
+              "icon": "calendar-clock"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claude",
+      "title": "How Claude helps, *honestly*",
+      "nav": "Claude, honestly",
+      "lead": "Claude finds the idea and drafts the script. You add the real research and your own voice. One good video every other day, never daily AI slop: YouTube turns down mass-produced videos (the policy above).",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "Your story video #1, with Claude",
+          "note": "Type your niche and your idea once; every prompt fills in. Paste them into Claude (or ChatGPT) one after another, in the same chat.",
+          "fields": [
+            {
+              "key": "niche",
+              "label": "Your niche (one of the seven)",
+              "placeholder": "TV series full story recaps"
+            },
+            {
+              "key": "idea",
+              "label": "The story you picked",
+              "placeholder": "The Entire Story Of LOST Explained In 30 Minutes"
+            }
+          ],
+          "items": [
+            {
+              "title": "1. Twenty stories to choose from",
+              "where": "Claude or ChatGPT · a new chat",
+              "text": "Give me 20 video ideas for a long-form {niche} channel on YouTube. Each one is one story people already half-know and want the full version of. Write each as a title that asks a question or teases the ending."
+            },
+            {
+              "title": "2. Make sure it isn't a copy",
+              "where": "Same chat · first copy the titles from the channel's page above",
+              "text": "Here are the video titles of a small channel that's already working in this niche: [paste them]. Cross out any of your 20 ideas that tells the same story as one of these. Keep the ones that ask the same kind of question about a story they haven't told, and rank what's left."
+            },
+            {
+              "title": "3. A script you tell, not a clip show",
+              "where": "Same chat · once you've picked your story",
+              "text": "Write a script of about 20 minutes for \"{idea}\". Open with the question in the first 10 seconds. Tell it in my own narration: no film footage, no song recordings. Put [CHECK] after every date, name and number so I can verify each one against a real source, [PICTURE] where I should show a picture I make or am allowed to use (say what it shows), and [MY TAKE] wherever I should add my own opinion. Don't invent quotes."
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "id": "storytime-niches-before-you-post",
+          "title": "Before video #1 goes up",
+          "note": "Tick as you go. It stays on this phone.",
+          "items": [
+            {
+              "title": "Every [CHECK] checked against a real source.",
+              "text": "A book, an interview, a published article, the film's credits. Not the AI."
+            },
+            {
+              "title": "Every [MY TAKE] filled in, in your words.",
+              "text": "Read it out loud. If it doesn't sound like you, rewrite it."
+            },
+            {
+              "title": "Every [PICTURE] is yours or allowed.",
+              "text": "Made by you, public domain, or a license you've checked."
+            },
+            {
+              "title": "No song recordings under your voice.",
+              "text": "Describe the music instead."
+            },
+            {
+              "title": "Any clip is short, and you talk over it.",
+              "text": "Your telling is the video."
+            },
+            {
+              "title": "The next one goes up in two days, not tomorrow.",
+              "text": "One good video every other day."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "Seven channels, not a promise",
+          "paras": [
+            "Most of these channels are small and new. A channel can stall after one big video, views are not the Partner Program, and copyright claims can stop a video from counting. Nothing on this page promises you views or monetization.",
+            "What I can show you is where the attention is right now, dated 21 Dec. Tap any screen and check it yourself. We're not affiliated with any of these channels."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Same system, *two real people*",
+    "lead": "Noah kept his 9-⁠5 the whole time. Leandro's second channel got into the Partner Program, the line from the end of the video. Their own screens.",
+    "ids": [
+      "noah_ad",
+      "leandro_ypp"
+    ]
+  },
+  "vsl": {
+    "title": "Seven niches is the start. *The training is the system.*",
+    "body": [
+      "You've got seven story niches and a video #1 for each. The free training covers what this page can't: picking the one that fits you, and running it around a full-time job, one good video every other day.",
+      "What comes of it depends on the work you put in, so there are no promises in it: just the steps."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The hook, the seven niches in the reel's countdown order with its numbers, the February line and the Leandro line: Kevis's script for request 20261221-160000-coach-kkS-ad2-storytime (lines.txt).",
+    "The brief behind the reel (handles, video titles, views, lengths, subscribers and video counts as of the research): the same request's request.json.",
+    "Subscribers, video counts, titles, views, lengths and ages: each channel's own page, captured 21 Dec 2026 (about 23:10 UTC) with Chromium as an iPhone 13. No Rewatch, StrangeFacts, Country Corner and Axis Films are Videos, Popular; Requiem FM and the timeline channel have no sort buttons, so those are their Videos tabs (the timeline channel's screen starts at its tabs). 16BarsDeep is the video's own page; its subscriber and video counts are from its channel header, same session. Channel header video counts include Shorts. We're not affiliated with any of these channels.",
+    "February 1st, 2027 (8,000 hours or 20M Shorts views for new applicants; members not affected): YouTube's announcement, support.google.com/youtube/blog/451804019, read 21 Dec 2026. Today's bar (1,000 subscribers; 4,000 hours or 10M Shorts views): YouTube Help 72851.",
+    "Borrowed content must be changed significantly; mass-produced, repetitive content isn't let into the Partner Program: YouTube Help 1311392, read 21 Dec 2026.",
+    "The seven video #1 ideas are ours, written for this page; none of them is on these channels as of 21 Dec (checked against each channel's video list). Their facts are public record: Pete Best replaced by Ringo Starr, August 1962, before \"Love Me Do\" (October 1962); LOST, six seasons, 2004 to 2010; Blade Runner's 1982 cinema version, 1992 Director's Cut and 2007 Final Cut; Waylon Jennings and the 3 Feb 1959 crash; Night of the Living Dead (1968) in the US public domain for lack of a copyright notice; DJ Kool Herc's party at 1520 Sedgwick Avenue, August 1973. Check every date before you use them.",
+    "Proof: big-frontier/personal-brand/proof/pool.json (noah_ad, leandro_ypp)."
+  ]
+}
