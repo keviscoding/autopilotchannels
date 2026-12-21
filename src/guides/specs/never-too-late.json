@@ -1,0 +1,567 @@
+{
+  "slug": "never-too-late",
+  "keyword": "NEVERTOOLATE",
+  "ad": true,
+  "video": {
+    "job": "20261221-180000-coach-redo-adB-nevertoolate",
+    "title": "Never too late: use Claude to get in, in five steps"
+  },
+  "promise": "For a 9-5er who has never used Claude and wants a faceless YouTube channel: how to open Claude and send a first message, then the five steps from the video in plain words (read a channel's top videos, this week's ideas with titles, the AI thumbnail, a first draft shaped like the winners, then the follow-ups), each message ready to copy, all done on the channel from the video, ApexMorph (ocean predators), with the honest part and the rule from February 1st.",
+  "asOf": "21 December 2026",
+  "meta": {
+    "title": "Never used Claude? Five steps, in plain words | HeadStart Channels",
+    "description": "Your first Claude chat, then the five steps from the video with every message ready to copy. No tech words. Done on a real channel: ApexMorph, one video at 4.8M views.",
+    "ogImage": "/guide/never-too-late/og.jpg"
+  },
+  "hero": {
+    "kicker": "Never used Claude? Start here",
+    "title": "It's never too late. *Five steps from your first Claude chat.*",
+    "sub": "For anyone with a 9-5 who wants a faceless YouTube channel and has never typed a word into Claude. How to open it, then the five steps from the video in plain words, every message written for you. All done on the channel from the video: ApexMorph, ocean predators.",
+    "fan": [
+      {
+        "src": "/guide/never-too-late/img/apexmorph-popular.jpg",
+        "alt": "ApexMorph's Videos tab sorted by Popular, 21 Dec: 14K subscribers, 15 videos; The Only Animals That Make Orcas Run Away 4.8M views, Why Orcas Are Terrified Of Humpback whales 4.3M, Scientists Dropped A Cow 1629 Meters Down 1M",
+        "frame": "phone",
+        "caption": "The channel from the video, most viewed first, 21 Dec. Tap to open it.",
+        "href": "https://www.youtube.com/@ApexmorphOfficial/videos"
+      },
+      {
+        "src": "/guide/never-too-late/img/transcript-panel.jpg",
+        "alt": "YouTube's transcript panel for The Only Animals That Make Orcas Run Away: 0:00 Picture this. You're the most dangerous animal in the ocean. You hunt in families...",
+        "frame": "plain",
+        "caption": "A transcript: every word of the video, as text. Tap to open the video.",
+        "href": "https://www.youtube.com/watch?v=Tm8PtCTt2j8"
+      },
+      {
+        "src": "/guide/never-too-late/img/apexmorph-bottom.jpg",
+        "alt": "The bottom of ApexMorph's Popular list, 21 Dec: Why Orcas Are Terrified Of Walruses 44K views; The Deadliest Man-Eaters In History 22K; Why Japan Fears The Oarfish 20K; Nightmare Squids 13K; Why The Ocean's Weirdest Animal Doesn't Kill Us 11K; The Only Animals That Make Great Whites Run Away 10K, with the same THEIR ONLY FEAR thumbnail words",
+        "frame": "phone",
+        "caption": "Its least viewed videos, same list, 21 Dec. Tap to open it.",
+        "href": "https://www.youtube.com/@ApexmorphOfficial/videos"
+      }
+    ],
+    "facts": [
+      "No tech words",
+      "5 messages, ready to copy",
+      "Numbers read 21 Dec"
+    ]
+  },
+  "sections": [
+    {
+      "id": "first",
+      "title": "Your first time in Claude, *in four moves*",
+      "nav": "Your first Claude chat",
+      "lead": "Claude is a chat. You type (or paste) a message, it writes back. That's all you need to know to start.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Go to claude.ai",
+              "text": "On a computer is easiest, because you'll copy and paste a lot. Sign up with your email; there's a free plan to try this. On a phone, the Claude app works the same way."
+            },
+            {
+              "title": "Start a new chat",
+              "text": "Click **New chat**. Do all five steps in this one chat, so Claude keeps what it read in step 1."
+            },
+            {
+              "title": "Paste your message",
+              "text": "Copy a message from this page (the **Copy** button), click the box at the bottom of Claude, and paste: **Ctrl+V** on Windows, **Cmd+V** on a Mac, or press and hold on a phone."
+            },
+            {
+              "title": "Send it",
+              "text": "Press **Enter** or the arrow. Claude answers in a few seconds. Don't like the answer? Tell it what to change, in your own words: \"shorter\", \"simpler\", \"give me 5 more\"."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "green",
+          "icon": "message-circle",
+          "title": "Already use ChatGPT?",
+          "paras": [
+            "The same messages work there too. Same rule: one chat for all five steps."
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "The word",
+            "What it means"
+          ],
+          "rows": [
+            [
+              "Niche",
+              "The topic of a channel. Here: ocean predators."
+            ],
+            [
+              "Transcript",
+              "Every word said in a video, written out. YouTube gives it free."
+            ],
+            [
+              "Popular",
+              "A button on a channel's Videos tab: most viewed videos first."
+            ],
+            [
+              "Thumbnail",
+              "The picture people see before they decide to click."
+            ],
+            [
+              "Prompt",
+              "The message you send to Claude. The five below are written for you."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prompts",
+      "title": "Your five messages, *already written*",
+      "nav": "The five messages",
+      "lead": "Type your topic and a channel in it that's doing well. All five messages fill in as you type. Copy, paste into Claude, send. Then the next one, in the same chat.",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "The five steps",
+          "note": "Left empty, the boxes show the version for ApexMorph. Step 1 below shows how to get the transcripts, with pictures.",
+          "fields": [
+            {
+              "key": "niche",
+              "label": "The topic of your channel",
+              "placeholder": "ocean predators"
+            },
+            {
+              "key": "channel",
+              "label": "A channel in that topic that's doing well",
+              "placeholder": "ApexMorph"
+            },
+            {
+              "key": "title",
+              "label": "The title you liked (after step 2)",
+              "placeholder": "your title from step 2"
+            }
+          ],
+          "items": [
+            {
+              "title": "Have Claude read the channel",
+              "where": "New chat. Paste the 5 transcripts first (how: step 1 below), then this message.",
+              "text": "I'm new to YouTube and I haven't made a video yet. Above are the transcripts of 5 videos from {channel}, a channel about {niche}: its 3 most viewed and 2 of its least viewed. Each one starts with its title and its views.\n\nReverse engineer this channel for me, in simple words: which ideas go more viral, and why? What do the big videos do that the small ones don't?\n\nEnd with the pattern in 5 short lines I can follow."
+            },
+            {
+              "title": "Ask for this week's ideas, with titles",
+              "where": "Same chat. If you see a web search option, turn it on.",
+              "text": "Using that pattern, give me 10 ideas for a {niche} video that could go viral this week. Give each one a title written the way {channel}'s biggest videos are titled.\n\nUnder each, one plain line on why it fits. Skip anything {channel} has already made."
+            },
+            {
+              "title": "Get the thumbnail made with AI",
+              "where": "Same chat. Then paste its answer into an AI image maker.",
+              "text": "I like this title: {title}\n\nDescribe a thumbnail for it, in the style of {channel}'s most viewed thumbnails: one big thing in the picture, easy to see on a small phone screen, 3 words at most.\n\nWrite it as one message I can paste into an AI image maker."
+            },
+            {
+              "title": "Get a first draft of the script",
+              "where": "Same chat. It's a draft: you check the facts and make it sound like you.",
+              "text": "Write a first draft of the script for: {title}\n\nMake it like the big videos above: the same kind of start, the same build-up, the same kind of ending, about the same length.\n\nI'll check every fact myself, so put [CHECK] after each fact, name, date and number."
+            },
+            {
+              "title": "Ask what to make next",
+              "where": "Same chat, once you've posted a few videos. Attach a screenshot first.",
+              "text": "This is a screenshot of my videos and their views.\n\nWhich one did best, and why, compared with the pattern you found? Give me 10 new ideas that build on it, each with a title. Never the same video twice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "niche",
+      "title": "The channel from the video: *ApexMorph*",
+      "nav": "The channel",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/never-too-late/img/apexmorph-popular.jpg",
+            "alt": "ApexMorph's Videos tab sorted by Popular, 21 Dec: 14K subscribers, 15 videos; The Only Animals That Make Orcas Run Away 4.8M views, Why Orcas Are Terrified Of Humpback whales 4.3M, Scientists Dropped A Cow 1629 Meters Down 1M",
+            "frame": "phone",
+            "caption": "The channel from the video, most viewed first, 21 Dec. Tap to open it.",
+            "href": "https://www.youtube.com/@ApexmorphOfficial/videos"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "**ApexMorph** (@ApexmorphOfficial) tells stories about ocean predators. No face, long videos of 9 to 17 minutes."
+            },
+            {
+              "type": "p",
+              "text": "Its biggest, \"The Only Animals That Make Orcas Run Away\", has **4,861,177 views**. It went up on October 26, so about a month before I filmed."
+            },
+            {
+              "type": "p",
+              "text": "I said 14 videos in the reel. Today it shows **15**: a new one went up two days ago."
+            },
+            {
+              "type": "p",
+              "size": "small",
+              "text": "ApexMorph isn't ours. It's the example we learn from below, not a channel to copy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "step1",
+      "title": "Step 1: *let Claude read the channel*",
+      "nav": "Step 1: read the channel",
+      "lead": "Claude can't watch a video, but it can read one. The transcript is the video as text, and it takes a minute to copy.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Open the channel's most viewed video",
+              "text": "On the channel, tap **Videos**, then **Popular**. Open the first video in your browser."
+            },
+            {
+              "title": "Find Show transcript",
+              "text": "Under the video, click **...more** to open the description. Scroll down to **Transcript** and click **Show transcript**.",
+              "img": {
+                "src": "/guide/never-too-late/img/transcript-button.jpg",
+                "alt": "Under the video's description on YouTube: Transcript, Follow along using the transcript, Show transcript; Video details: Oct 26, 2026, 4,861,177 views, 10,218 likes",
+                "frame": "browser",
+                "caption": "It's under the description: **Show transcript**.",
+                "href": "https://www.youtube.com/watch?v=Tm8PtCTt2j8"
+              }
+            },
+            {
+              "title": "Copy all of it",
+              "text": "The words open next to the video. Select them all and copy. The little times (0:00, 0:12...) come along; Claude doesn't mind.",
+              "img": {
+                "src": "/guide/never-too-late/img/transcript-panel.jpg",
+                "alt": "YouTube's transcript panel for The Only Animals That Make Orcas Run Away: 0:00 Picture this. You're the most dangerous animal in the ocean. You hunt in families...",
+                "frame": "plain",
+                "caption": "A transcript: every word of the video, as text. Tap to open the video.",
+                "href": "https://www.youtube.com/watch?v=Tm8PtCTt2j8"
+              }
+            },
+            {
+              "title": "Do it 5 times, then send message 1",
+              "text": "The 3 most viewed, plus 2 from the bottom of the Popular list. The small ones show Claude *why* the big ones won. Paste each under its title and its views, then message 1."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "green",
+          "icon": "sparkles",
+          "title": "What Claude told us about ApexMorph (21 Dec)",
+          "paras": [
+            "We pasted its 3 biggest (4.8M, 4.3M, 1M) and 2 of its smallest (44K, 10K). Here's the answer, shortened and in plain words. One read of one channel.",
+            "**The way the videos are told is the same in all five.** So that's not why one hit 4.8M: the 10K one is told the same way.",
+            "**The big ones turn the story upside down.** The ocean's top hunter runs away, from a whale with no teeth. A shark running from orcas surprises nobody: 10K.",
+            "**The 1M one is a mystery:** scientists drop a cow 1,629 m down. What comes to eat it?"
+          ]
+        },
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/never-too-late/img/apexmorph-bottom.jpg",
+            "alt": "The bottom of ApexMorph's Popular list, 21 Dec: Why Orcas Are Terrified Of Walruses 44K views; The Deadliest Man-Eaters In History 22K; Why Japan Fears The Oarfish 20K; Nightmare Squids 13K; Why The Ocean's Weirdest Animal Doesn't Kill Us 11K; The Only Animals That Make Great Whites Run Away 10K, with the same THEIR ONLY FEAR thumbnail words",
+            "frame": "phone",
+            "caption": "Its least viewed videos, same list, 21 Dec. Tap to open it.",
+            "href": "https://www.youtube.com/@ApexmorphOfficial/videos"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Check it yourself: the shark video sits at the very bottom of the list, with the same thumbnail words as the top one. The topic made the difference."
+            },
+            {
+              "type": "p",
+              "text": "That's what you take into step 2: not \"make orca videos\", but *why* a video wins."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "step2",
+      "title": "Step 2: *ideas for this week, with titles*",
+      "nav": "Step 2: this week's ideas",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Same chat, message 2. There's no list printed here on purpose: \"this week\" changes, so ask on the day you start."
+        },
+        {
+          "type": "cards",
+          "numbered": true,
+          "items": [
+            {
+              "title": "Keep the ones that match the pattern",
+              "text": "For ApexMorph: a top hunter that backs off, or a real experiment with a mystery."
+            },
+            {
+              "title": "Type each title into YouTube's search",
+              "text": "If the whole first page is that same video, skip it or ask Claude for a new angle."
+            },
+            {
+              "title": "Pick one you'd watch yourself",
+              "text": "You'll spend time looking into it. Choose the one you're curious about."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "step3",
+      "title": "Step 3: *the thumbnail, made with AI*",
+      "nav": "Step 3: the thumbnail",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Without a good thumbnail, nobody clicks. See what ApexMorph's top six have in common: a black-and-white drawing, one animal, big, and 2 or 3 words with one in red."
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/never-too-late/img/apexmorph-thumbnails.jpg",
+            "alt": "ApexMorph's Popular grid on YouTube, 21 Dec: black-and-white drawn thumbnails with 2 or 3 words, one in red: THEIR ONLY FEAR 4.8M, ORCA KILLER 4.3M, THE BAIT 1M, NOT A GIFT 740K, ORCA KILLERS 697K, THEY NEVER LEAVE 319K",
+            "frame": "browser",
+            "caption": "ApexMorph's six most viewed thumbnails, 21 Dec. Tap to open the channel.",
+            "href": "https://www.youtube.com/@ApexmorphOfficial/videos"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Message 3 has Claude describe yours in that style. Paste its answer into any AI image maker. Then hold your phone at arm's length: can you still read the words?"
+        }
+      ]
+    },
+    {
+      "id": "step4",
+      "title": "Step 4: *a first draft, in your voice*",
+      "nav": "Step 4: the script",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Same chat, so Claude still has the transcripts. Message 4 asks for the same shape as the big videos. Here's ApexMorph's, in its own words:"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Part",
+            "What ApexMorph says"
+          ],
+          "rows": [
+            [
+              "The start",
+              "\"Picture this. You're the most dangerous animal in the ocean...\""
+            ],
+            [
+              "The surprise",
+              "\"And yet, every now and then, orcas turn around and run.\""
+            ],
+            [
+              "The real stories",
+              "Real events, each with a year and a place"
+            ],
+            [
+              "The question",
+              "\"I know the question we're all thinking... let's break it down.\""
+            ],
+            [
+              "The ending",
+              "\"Let me know in the comments... I do actually read them.\""
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "sand",
+          "icon": "search",
+          "title": "Then add research, in your voice. Every other day.",
+          "paras": [
+            "Every fact gets a [CHECK]. Look each one up before you record. Even ApexMorph's own videos give the same whale study two different years (2017 and 2016).",
+            "Read it out loud and change every line that doesn't sound like you. One good video every other day beats a rushed one every day."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "No idea where to start the script? Five messy thoughts into one",
+              "href": "/guide/claude-build-system?source=guide-nevertoolate",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "step5",
+      "title": "Step 5: *when a video pops off, ask for more*",
+      "nav": "Step 5: the follow-ups",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "When one of your videos beats the rest, take a screenshot of your videos with their views. Paste it back into the **same chat** and send message 5. Claude still knows the pattern, so the new ideas start from what worked."
+        },
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/never-too-late/img/apexmorph-orca-followups.jpg",
+            "alt": "Two of ApexMorph's orca follow-ups, 21 Dec: Why Do Orcas Keep Trying to Feed Humans 740K views, 3 weeks ago; Why Even Orcas Fear These 3 Animals 697K views, 3 weeks ago",
+            "frame": "plain",
+            "caption": "Two orca follow-ups, Nov 24 and Nov 28. Tap to open the channel.",
+            "href": "https://www.youtube.com/@ApexmorphOfficial/videos"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "ApexMorph did just that. After the 4.8M orca video came two more orca videos: **697K** (Nov 24) and **740K** (Nov 28)."
+            },
+            {
+              "type": "p",
+              "text": "Not every one lands: the walrus one (Nov 17) has 44K. A follow-up is a better bet, not a sure one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sasha",
+      "title": "Never too late: *Sasha, 53*",
+      "nav": "Sasha, 53",
+      "blocks": [
+        {
+          "type": "p",
+          "size": "lead",
+          "text": "Sasha didn't know what Dropbox was until last year. He's 53. He used Claude."
+        },
+        {
+          "type": "p",
+          "text": "He tells it himself, in his own words, in his interview."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Watch Sasha's interview on YouTube",
+              "href": "https://www.youtube.com/watch?v=YOALp81wuhU",
+              "icon": "play"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bar",
+      "title": "Why *start now*",
+      "nav": "The rule",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The bar to join the YouTube Partner Program doubles for anyone who applies after **February 1st, 2027**. YouTube's own numbers:"
+        },
+        {
+          "type": "table",
+          "head": [
+            "A new channel needs",
+            "Before Feb 1st → after"
+          ],
+          "rows": [
+            [
+              "Public watch hours, last 12 months",
+              "4,000 → **8,000**"
+            ],
+            [
+              "Or Shorts views, last 90 days",
+              "10 million → **20 million**"
+            ],
+            [
+              "Subscribers",
+              "1,000 → 1,000 (no change)"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "size": "small",
+          "text": "Channels already in the Partner Program aren't affected. What counts is qualifying and applying before February 1st."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Which bar is yours, and what's left",
+              "href": "/guide/february-double-bar?source=guide-nevertoolate",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "More niches to pick from",
+              "href": "/guide/niche-picks?source=guide-nevertoolate",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The *honest part*",
+      "nav": "The honest part",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/never-too-late/img/yt-policy-notallowed.jpg",
+            "alt": "YouTube Help, content that violates this guideline: channels where content feels interchangeable from video to video are not allowed to monetize; examples include AI-generated content made with generic or unoriginal templates giving the impression of mass production without adding the creator's original, authentic insights or perspective",
+            "frame": "phone",
+            "caption": "**Not allowed.** YouTube Help 1311392, read 21 Dec.",
+            "href": "https://support.google.com/youtube/answer/1311392"
+          },
+          "blocks": [
+            {
+              "type": "callout",
+              "tone": "sand",
+              "icon": "shield-check",
+              "title": "What Claude does, and what you do",
+              "paras": [
+                "**Claude finds the idea and writes a first draft. You do the rest:** check the facts, make it sound like you, one good video every other day. Never daily AI slop: YouTube won't monetize mass-produced, look-alike videos (its own page, shown here).",
+                "**Learn why a channel works. Never copy it.** Not its footage, not its voice, not its script.",
+                "**ApexMorph isn't ours.** We don't know how it makes its videos. Its numbers were read off YouTube on 21 December and will change.",
+                "**Nothing is promised.** These steps get your first videos made. Most channels take longer than people hope, and the results on this page are not typical."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Two who started beside a job. *Their own screens.*",
+    "lead": "Noah kept his 9-5 while he built his channel. Leandro's second channel got into the Partner Program.",
+    "ids": [
+      "noah_ad",
+      "leandro_ypp"
+    ]
+  },
+  "vsl": {
+    "title": "Your first chat is step one. *The training walks you through the rest.*",
+    "body": [
+      "You commented NEVERTOOLATE, so here it is. You don't need to be good with computers. The free training covers what this page can't: picking the topic that fits you, the one kind of video to repeat, and keeping a good one going out every other day while you keep your job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The five steps, the hook, ApexMorph (\"4.8 million views in about a month\", \"only 14 videos\") and Sasha (53, didn't know Dropbox until last year): the reel's script, request 20261221-180000-coach-redo-adB-nevertoolate (lines.txt), a redo of 20261221-140000-coach-adB-fivesteps.",
+    "ApexMorph (@ApexmorphOfficial): its Videos tab sorted by Popular on an iPhone 13 screen, read 21 Dec 2026 (14K subscribers, 15 videos; 4.8M, 4.3M, 1M, 740K, 697K ... walruses 44K, great whites 10K). The top video's page: 4,861,177 views, posted Oct 26, 2026. Follow-up dates (Nov 17, Nov 24, Nov 28) from each video's page. The same captures as /guide/claude-five-steps. We're not affiliated with ApexMorph.",
+    "Step 1's example: five ApexMorph transcripts copied from YouTube's Show transcript on 21 Dec 2026 and given to Claude; its answer shortened and put in plain words by us.",
+    "Sasha: his interview with Kevis on YouTube (watch?v=YOALp81wuhU, \"Kevis and sasha\").",
+    "The rule from February 1st, 2027: YouTube Help (answer 72851) and YouTube's blog (451804019). Repetitive and mass-produced content: YouTube Help (answer 1311392), read 21 Dec 2026.",
+    "Proof: big-frontier/personal-brand/proof/pool.json (noah_ad: Noah's YouTube Studio, one box blurred; leandro_ypp: his Partner Program welcome, 15 Dec 2026)."
+  ]
+}
