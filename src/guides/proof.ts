@@ -19,7 +19,7 @@ export const PROOF: Record<string, Proof> = {
   noah: {
     id: 'noah',
     who: 'Noah, United States',
-    line: 'Works in IT and kept his job the whole time. $6,727.73 and 698.6K views in his last 28 days, on about 15 to 20 minutes a day.',
+    line: 'Works in IT and kept his job the whole time. $6,727.73 in his last 28 days, on about 15 to 20 minutes a day.',
     img: '/guide/_shared/proof/noah-analytics.jpg',
     alt: "Noah's YouTube Studio: 698.6K views and US$6,727.73 estimated revenue in 28 days",
     interview: 'https://www.youtube.com/watch?v=0lMNtHqY3fU',
