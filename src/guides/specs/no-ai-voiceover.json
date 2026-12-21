@@ -1,0 +1,365 @@
+{
+  "slug": "no-ai-voiceover",
+  "keyword": "NOSLOP",
+  "video": {
+    "job": "course-v10",
+    "title": "YouTube tells you viewers are tired of AI"
+  },
+  "promise": "Where YouTube's custom feed shows its suggestions, the real ones on my screen (\"...Without overly dramatic narration\"), how to check your own niche, what it does and doesn't prove, and the method: make AI videos that don't look like AI videos.",
+  "asOf": "21 December 2026",
+  "meta": {
+    "title": "YouTube is telling you what viewers are sick of | HeadStart Channels",
+    "description": "The custom feed suggestions on my screen, how to read them for your own niche, a pre-publish check against the AI sound, and the honest part: what a suggestion proves and what it doesn't.",
+    "ogImage": "/guide/no-ai-voiceover/og.jpg"
+  },
+  "hero": {
+    "kicker": "The feature from the video",
+    "title": "YouTube is telling you *what viewers are sick of*",
+    "sub": "Straight from my full course. Type a format into YouTube's custom feed and look at the suggestions under the box. Next to topics and lengths, you'll see things like \"...Without overly dramatic narration\". Here's the real screen, how to check your own niche, and what to do about it.",
+    "img": {
+      "src": "/guide/no-ai-voiceover/img/feed-ready.jpg",
+      "alt": "YouTube Home on my computer with my custom feed Deep Documentaries: documentary typed in the box, suggestions under it ...With investigative journalism style, ...Exploring the gaming industry, ...Without overly dramatic narration with my cursor on it; under them videos like In This Town Videos Are Hiding Something by Phenix, 1.2M views, 3 days ago, 5.91K subscribers",
+      "frame": "browser",
+      "caption": "My screen in the course, 13 Dec. Tap to watch from 5:41.",
+      "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=341s"
+    },
+    "facts": [
+      "The real suggestions, dated",
+      "A kit for your niche",
+      "What it proves, and what it doesn't"
+    ]
+  },
+  "sections": [
+    {
+      "id": "where",
+      "title": "Where YouTube *shows you*",
+      "nav": "Where to look",
+      "lead": "\"So if you go to this new feature, custom feed that YouTube added...\" (4:53)",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Sign in, open **Home**, click **+ Custom feed**",
+              "text": "It's the first button above your videos. I'm on a computer in the course."
+            },
+            {
+              "title": "Type a format and press Enter",
+              "text": "I typed just **documentary**: \"essentially telling YouTube that you want to watch some documentary videos\"."
+            },
+            {
+              "title": "Read the suggestions under the box",
+              "text": "I call them pills. Click the arrows at both ends: there's more than one row."
+            },
+            {
+              "title": "Look for the ones that take something *out*",
+              "text": "Topics and lengths tell you what people want. A \"without...\" tells you what they don't."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/no-ai-voiceover/img/feed-box.jpg",
+            "alt": "Add a custom feed for any topic or mood: docu typed in the box, and YouTube's own suggested prompts under it, I want a dreamy synth feed: slowed reverb, rain, and neon; Help me lock in this morning with stoic speeches; Ambient instrumental playlists for deep focus; I want to explore something unexpected outside my hustle",
+            "frame": "browser",
+            "caption": "Typing it in the course (5:27). These first suggestions are YouTube's examples, not the pills.",
+            "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=324s"
+          }
+        },
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/no-ai-voiceover/img/yt-help.jpg",
+            "alt": "YouTube Help on a phone, 21 Dec 2026: Enter a prompt that describes the type of feed you want to create... Custom feeds are currently not available on tablets. Edit your custom feeds: without YouTube Premium you can maintain up to 3 custom feeds, Premium members up to 8. Custom feed prompts expire after 30 days of inactivity",
+            "frame": "phone",
+            "caption": "YouTube's own help page, today. Tap to read it.",
+            "href": "https://support.google.com/youtube/answer/17081258"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "**Before you try it**, from YouTube Help (read 21 Dec):"
+            },
+            {
+              "type": "p",
+              "text": "You must be **signed in**, with watch and search history on, and YouTube set to **English**. Not on tablets."
+            },
+            {
+              "type": "p",
+              "text": "Up to **3 feeds** without Premium, **8** with it. Mine was full in the course, so I deleted one first (5:12). A prompt you don't use for **30 days** expires."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pills",
+      "title": "The suggestions *on my screen*",
+      "nav": "The real pills",
+      "tone": "sand",
+      "lead": "\"Remember, this is pure data.\" Every pill YouTube showed under *documentary* that day. Tap one to see how I read it.",
+      "blocks": [
+        {
+          "type": "board",
+          "title": "YouTube · custom feed · documentary · 13 Dec 2026",
+          "note": "★ = the one I pointed at. Read left to right, two rows, as they appeared.",
+          "items": [
+            {
+              "cmd": "...Covering the rise of AI",
+              "text": "A topic: documentaries about AI itself are being watched."
+            },
+            {
+              "cmd": "...With investigative journalism style",
+              "text": "A style: real reporting, not a recap."
+            },
+            {
+              "cmd": "...Exploring the gaming industry",
+              "text": "A topic."
+            },
+            {
+              "cmd": "...Without overly dramatic narration",
+              "star": true,
+              "text": "The one that takes something out. My read: viewers are tired of the over-the-top narrator voice and are asking YouTube for less of it."
+            },
+            {
+              "cmd": "...About internet culture and creators",
+              "text": "A topic."
+            },
+            {
+              "cmd": "...Over 30 minutes long",
+              "text": "A length: people sit through long documentaries."
+            },
+            {
+              "cmd": "...Uploaded in the last year",
+              "text": "A date filter: fresh videos only."
+            },
+            {
+              "cmd": "...Investigating shady online businesses",
+              "text": "A topic, and a style that fits it."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/no-ai-voiceover/img/pills-1.jpg",
+            "alt": "The first row of suggestions under documentary: ...Covering the rise of AI, ...With investigative journalism style, ...Exploring the gaming industry, ...Without overly dramatic narration, my cursor on the last one",
+            "frame": "browser",
+            "caption": "Row one, 6:06 in the course."
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/no-ai-voiceover/img/pills-2.jpg",
+            "alt": "The next row of suggestions under documentary: ...About internet culture and creators, ...Over 30 minutes long, ...Uploaded in the last year, ...Investigating shady online businesses",
+            "frame": "browser",
+            "caption": "Row two, after the arrow (6:28)."
+          }
+        },
+        {
+          "type": "callout",
+          "title": "What I've seen it suggest",
+          "icon": "quote",
+          "tone": "green",
+          "paras": [
+            "\"I've seen so many times on here where it would actually suggest something like *without overly dramatic narration*, or *without AI voiceovers*, or without like *AI animations*. So the reason that it's suggesting these things is literally from audience behaviour. They are tired of it.\" (5:55)",
+            "On this day, the one on screen was *without overly dramatic narration*. The other two are ones I've seen on other days; there's no screenshot of them here."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yours",
+      "title": "Check *your own* niche",
+      "nav": "Check your niche",
+      "lead": "Put your format in. Every line updates as you type, ready to paste into + Custom feed.",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "Your custom feed check",
+          "note": "Run them one at a time. Write down every \"without...\" pill you see: that's your list of what not to sound like.",
+          "fields": [
+            {
+              "key": "format",
+              "label": "Your format, in a word or two",
+              "placeholder": "documentary"
+            }
+          ],
+          "items": [
+            {
+              "title": "Your format, the way I typed it",
+              "where": "YouTube Home · **+ Custom feed** · type it, press Enter, then read every pill with the arrows at both ends",
+              "text": "{format}",
+              "at": "5:24",
+              "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=324s"
+            },
+            {
+              "title": "Say it as a viewer",
+              "where": "Same box · if one word gives you a mixed feed",
+              "text": "I want to watch some {format} videos",
+              "at": "5:29",
+              "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=329s"
+            },
+            {
+              "title": "Open a \"without\" pill",
+              "where": "Clicking a pill adds it to your description. Swap in the one **you** see; this is the one on my screen",
+              "text": "{format} without overly dramatic narration",
+              "at": "6:06",
+              "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=366s"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "id": "noslop",
+          "title": "Before you post: does it sound like everyone else?",
+          "note": "From the course: \"You start to notice the AI voiceovers. It sounds the same. It sounds bad. You start to notice the same way of scripting, the same kind of editing style.\" (4:28) Ticks stay in this browser.",
+          "items": [
+            {
+              "title": "The voiceover doesn't sound like every other AI voice",
+              "text": "Play it next to two videos from your feed. If you can't tell them apart, change it."
+            },
+            {
+              "title": "The narration isn't overly dramatic",
+              "text": "The pill on my screen. Conversational beats trailer voice."
+            },
+            {
+              "title": "The script isn't the same script everyone gets",
+              "text": "Everyone asks the same models, so the first draft sounds like everyone's first draft."
+            },
+            {
+              "title": "The edit isn't the same editing style",
+              "text": "Same stock animations, same transitions: viewers have seen them."
+            },
+            {
+              "title": "There's something real in it",
+              "text": "Real footage, real photos with their source, your own taste. That's the extra mile."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "The custom feed as a niche finder: my 3 prompts",
+              "href": "/guide/custom-feed-niches?source=guide-noslop",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moat",
+      "title": "The method: *AI videos that don't look like AI*",
+      "nav": "The method",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "cards",
+          "numbered": true,
+          "items": [
+            {
+              "icon": "infinity",
+              "title": "There's endless supply now",
+              "text": "A few years ago a high-quality 3D documentary cost a team $700 to $1.5K a video, so the few who could make them got the views. Now anyone with a subscription can. \"Once something becomes not scarce anymore, it's not the moat anymore.\" (2:26)"
+            },
+            {
+              "icon": "copy",
+              "title": "So everything starts to sound the same",
+              "text": "\"Everyone's generating their scripts with these models and everyone's making their videos with these models. They're all kind of acclimated to be similar to each other.\" (4:10)"
+            },
+            {
+              "icon": "sparkles",
+              "title": "The moat is the extra mile",
+              "text": "\"The moat is one thing: going the extra mile to actually infuse human creativity in these videos, because people are tired of slop.\" (3:51)"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "\"Make AI videos, but it doesn't look like AI videos.\"",
+          "icon": "quote",
+          "tone": "green",
+          "paras": [
+            "That's the method, in my words at 1:22. I know big channels you probably watch that use these models for everything, and they do it so well it doesn't look AI.",
+            "In the same course my first AI edit came out as 18 minutes of cartoons. The fix was real archival footage. [See the fix and both renders](/guide/fix-ai-edit?source=guide-noslop)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "What a pill proves, *and what it doesn't*",
+      "nav": "The honest part",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "What we can show",
+            "What we can't"
+          ],
+          "rows": [
+            [
+              "On 13 Dec, under *documentary*, YouTube offered **...Without overly dramatic narration** on my screen.",
+              "*Not shown:* How YouTube picks these suggestions. Its help page doesn't explain it, so \"it's audience behaviour\" is my read, not YouTube's words."
+            ],
+            [
+              "I've seen *without AI voiceovers* and *without AI animations* there many times.",
+              "*Not shown:* A screenshot of those two. They weren't on screen the day I recorded."
+            ],
+            [
+              "Custom feeds need a signed-in account (YouTube Help).",
+              "*Not shown:* Today's pills. Signed out, YouTube shows no custom feed at all, so we couldn't capture a fresh set, and yours will come from your own account."
+            ],
+            [
+              "Viewers can ask YouTube for less of something.",
+              "*Not shown:* That YouTube itself ranks AI voices lower. The pill is about what viewers ask for, nothing more."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "size": "small",
+          "text": "In the course I also guessed that one in five videos is faceless automation, and said myself there's no study on it. It's left off this page."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Watch this part of the course (4:53)",
+              "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=293s",
+              "icon": "play"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Channels people *chose to watch*",
+    "lead": "My student Leandro, about three weeks after joining. The first card is from his WhatsApp the day it happened.",
+    "ids": [
+      "leandro_ypp",
+      "leandro"
+    ]
+  },
+  "vsl": {
+    "title": "Not sounding like AI is *one part of three*.",
+    "body": [
+      "This page is about how your videos sound. The free training covers the two parts that come first: picking a niche that's working right now, and the one format to repeat until it pays."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The custom feed, the suggestions and every quote: my full course, The NEW Way to Do YouTube Automation With GPT-6.3 Astra (Full Course), youtube.com/watch?v=S1XsTgwZzos, recorded 13 Dec and uploaded 14 Dec 2026. The custom feed part is at 4:53-6:40, the moat at 2:26-4:40, the method at 1:22. The screens are frames of that recording at 5:12, 5:27, 6:06 and 6:28; the numbers on the video cards (Phenix, 1.2M views, 5.91K subscribers) are as they were on my screen that day.",
+    "YouTube Help, Create & manage your custom feeds on YouTube Home, support.google.com/youtube/answer/17081258, read on a phone 21 Dec 2026: signed in, watch and search history on, English only, not on tablets; up to 3 feeds (8 with Premium); prompts expire after 30 days of inactivity. The page doesn't say how the suggestions under the box are chosen.",
+    "Checked 21 Dec 2026 in a signed-out browser (phone and desktop): YouTube shows no custom feed, so no fresh suggestions could be captured.",
+    "Left out on purpose: \"one out of five videos is probably faceless automation\" (my guess in the course, no study behind it).",
+    "Proof: big-frontier/personal-brand/proof/pool.json (leandro_ypp: his WhatsApp with YouTube's Partner Program welcome, 15 Dec 2026; leandro: his channel insights, blurred)."
+  ]
+}
