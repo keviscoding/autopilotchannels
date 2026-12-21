@@ -1,0 +1,452 @@
+{
+  "slug": "consistency-lie",
+  "keyword": "PROPAGANDA",
+  "video": {
+    "job": "course-v5",
+    "title": "The biggest lie in YouTube automation"
+  },
+  "promise": "Why \"just be consistent\" keeps channels stuck at 0 to 300 views, the signs it's the niche and not you, why you only ever see the winners, the custom-feed prompt that restarts a dead channel, how long to test a niche before you pivot, and Guilherme's flatline to $7K a month.",
+  "asOf": "21 December 2026",
+  "meta": {
+    "title": "The biggest lie in YouTube automation: \"just be consistent\" | HeadStart Channels",
+    "description": "Stuck at 0 to 300 views after weeks of posting? A dead-channel check you can tick, the custom-feed prompt that restarts a dead channel with your own audience, the two-week rule, and Guilherme's real Studio: $0 to $7,324 in a month once the niche was right.",
+    "ogImage": "/guide/consistency-lie/og.jpg"
+  },
+  "hero": {
+    "kicker": "The full breakdown from the video",
+    "title": "\"Just be consistent\" is *the biggest lie* in YouTube automation",
+    "sub": "If YouTube isn't rewarding the niche, posting more of it just keeps you at 0 to 300 views for weeks. Here's how to tell if your channel is dead because of the niche, the exact prompt I use to restart one, and what it looks like when the niche is right.",
+    "img": {
+      "src": "/guide/consistency-lie/img/guilherme-months.jpg",
+      "alt": "Guilherme's YouTube Studio in his interview, Revenue tab, How much you're earning, estimated, last 6 months: April US$0.00, May US$0.00, June US$0.00, July US$1,374.00, August US$7,324.03, September (ongoing) US$2,060.20",
+      "frame": "browser",
+      "caption": "My student Guilherme's Studio, in his interview: $0 for three months, then **US$7,324.03** in August. Tap to watch.",
+      "href": "https://www.youtube.com/watch?v=mcns8yAYJU8&t=838s"
+    },
+    "facts": [
+      "A dead-channel check you can tick",
+      "The restart prompt, filled in for you",
+      "Guilherme's real Studio"
+    ]
+  },
+  "sections": [
+    {
+      "id": "lie",
+      "title": "The lie, *in my words*",
+      "nav": "The lie",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "From my course (11:29)",
+          "icon": "quote",
+          "tone": "green",
+          "paras": [
+            "\"If you bought into the propaganda of, oh, it's just consistency, you keep posting something that YouTube is clearly not rewarding. And because you don't have access to data, you keep doing it for as long as possible, and it will never reward it.\"",
+            "\"You get discouraged. You're like, actually, I was consistent. I stuck to it. I did what I said I should do. And I didn't get results. Well, that doesn't matter, because you didn't do it the right way.\""
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The symptom looks the same on almost every channel I see. On long videos you're **stuck at zero to 300 views, for weeks and weeks**. On Shorts the views stay dead for a long time. And the advice you get is \"keep going\"."
+        },
+        {
+          "type": "p",
+          "text": "YouTube isn't punishing you by holding back monetization. It's worse than that: **you don't get the views in the first place.** More uploads in a niche it isn't rewarding just means more videos at 300 views. That's why the niche comes first, and why you also need to know how long to test a niche and when to pivot."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Watch this part (course, 11:14)",
+              "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=674s",
+              "icon": "play"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "check",
+      "title": "Is it the niche, *not you?* Tick what's true",
+      "nav": "Dead-channel check",
+      "tone": "sand",
+      "lead": "Every line is something I said in the course. Each tick is a reason your channel is stuck that posting more will not fix.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "dead-channel",
+          "title": "Dead channel diagnosis",
+          "note": "Your ticks are saved in this browser only. Ticked any? Don't post harder: go to *Restart it with the custom feed* below.",
+          "items": [
+            {
+              "title": "My long videos have sat at 0 to 300 views for weeks",
+              "text": "On Shorts: low views for a long time. That's what a niche YouTube isn't rewarding looks like (11:14)."
+            },
+            {
+              "title": "I've kept posting without looking at any data",
+              "text": "No research on what's winning this week, just uploads. \"You keep doing it for as long as possible and it will never reward it\" (11:36)."
+            },
+            {
+              "title": "Everyone in my niche is copying each other",
+              "text": "Same ideas, same look, no human creativity. \"It just becomes slop and YouTube doesn't reward any of them\" (12:19)."
+            },
+            {
+              "title": "I picked it because I saw one channel winning",
+              "text": "And never looked for the channels that tried the same thing and failed. That's survivorship bias, below (8:27)."
+            },
+            {
+              "title": "I've been on this niche for more than two weeks with nothing moving",
+              "text": "My rule is two weeks maximum on a niche, posting every other day (1:01:01)."
+            },
+            {
+              "title": "I'm running two niches or more at once",
+              "text": "\"Do not enter five niches at once. Do not even enter two niches at once, especially if you're a beginner\" (1:00:50)."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Check a new niche before you enter it",
+              "href": "/guide/niche-checklist?source=guide-propaganda",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "graveyard",
+      "title": "Why you only ever see *the winners*",
+      "nav": "The graveyard",
+      "blocks": [
+        {
+          "type": "p",
+          "size": "lead",
+          "text": "\"It's like 5% of channels that are getting all of the views and 95% of channels are all failing. It's like a graveyard.\""
+        },
+        {
+          "type": "p",
+          "text": "When you look for a niche you're never going to see the ones that failed. YouTube wants you to keep watching, so it shows you the ones that won. That's **survivorship bias**: you copy the winner and never see the channels that did the same thing and got nothing."
+        },
+        {
+          "type": "p",
+          "text": "You can see the graveyard yourself. Take a winner's title and search it. Here is one I searched on 21 December: the plane channel I use as the good example in my course, and other uploads with the exact same title."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Search: \"Why the Boeing 377 Failed\"",
+            "Views, 21 Dec"
+          ],
+          "rows": [
+            [
+              "**Airspeed**, the original (4 months old)",
+              "**904K**"
+            ],
+            [
+              "Same title, another channel (3 weeks old)",
+              "1.2K"
+            ],
+            [
+              "Same title plus a subtitle (2 months old)",
+              "355"
+            ],
+            [
+              "Same title plus a subtitle (3 months old)",
+              "105"
+            ],
+            [
+              "Same title plus a subtitle (4 weeks old)",
+              "102"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "size": "small",
+          "text": "Search results change from person to person and day to day, and a title isn't the whole video: the copies may be made very differently. The point is only that the failures exist and you'd never be shown them. We don't name the small channels, and we're not affiliated with any of them."
+        },
+        {
+          "type": "details",
+          "summary": "My rough numbers on how rare a hit is",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "In the course I said the last time we checked it was something like **one in a thousand videos** that gets over 100,000 views, and that it's probably even more dramatic than that. That's my rough estimate from what we've looked at, not a published study, so take it as a sense of scale: most uploads in most niches go nowhere, however consistent the person behind them is."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "label": "Watch this part (course, 7:38)",
+                  "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=458s",
+                  "icon": "play"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "restart",
+      "title": "Restart it with *the custom feed*",
+      "nav": "The restart prompt",
+      "tone": "sand",
+      "lead": "\"If you have a channel that's dead and you want to restart it\": describe your own audience to YouTube's custom feed and it shows you what those same people are watching right now.",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "Your restart prompt",
+          "note": "Type your audience's age and what your channel makes. The prompt updates as you type; copy it into **+ Custom feed** on your YouTube Home and press Enter.",
+          "fields": [
+            {
+              "key": "age",
+              "label": "Your viewers' age (YouTube Studio · Analytics · Audience · Age and gender)",
+              "placeholder": "30 year old"
+            },
+            {
+              "key": "content",
+              "label": "What your channel makes, in a few words",
+              "placeholder": "streamer content"
+            }
+          ],
+          "items": [
+            {
+              "title": "Restart a dead channel",
+              "where": "YouTube Home · **+ Custom feed** (left of **All**) · describe what your audience already watches",
+              "text": "So I'm looking for entertainment videos that a {age} in America that likes {content} would watch on their spare time.",
+              "at": "43:24",
+              "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=2604s",
+              "img": {
+                "src": "/guide/consistency-lie/img/feed-dead-channel.jpg",
+                "alt": "My 30+ American Niches custom feed in the course: the prompt So I'm looking for entertainment videos that only a thirty year old and above americans would watch on their spare time, Your feed is ready, and the results: The Year the 2000s Ended (NationSquid, 174K views, 12 days ago), I Tried Living As A 1990's Man For A Week (Buff Dudes, 2.9M views, 1 year ago), romanticizing millennial optimism (252K views, 1 year ago), Stores That Disappeared",
+                "frame": "browser",
+                "caption": "The feed on my screen while I explained it (course, 43:46). Say \"videos\", not \"niches\"."
+              }
+            }
+          ]
+        },
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/consistency-lie/img/yt-audience.jpg",
+            "alt": "YouTube Help, Understand your YouTube audience: Age and gender shows which age ranges are adding most to your watch time; Channels that your audience watches shows what other channels your viewers consistently watched over the past 28 days; What your audience watches shows what other videos, Shorts, live streams and podcasts your viewers watched over the past seven days, to find topics for new videos and titles",
+            "frame": "phone",
+            "caption": "YouTube Help, 21 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/9314416?hl=en&co=GENIE.Platform%3DDesktop"
+          },
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "title": "Get the age from YouTube Studio.",
+                  "text": "**Analytics**, then **Audience**, then the **Age and gender** report: the age range adding most to your watch time goes in the first box."
+                },
+                {
+                  "title": "Describe your content in a few words.",
+                  "text": "Mine in the example was *streamer content*. Use what your channel actually makes now."
+                },
+                {
+                  "title": "Paste the prompt into the custom feed.",
+                  "text": "It finds other content those same people also watch. If you run out of ideas, or the niche stops getting views, do it again."
+                },
+                {
+                  "title": "Run every lead through a check.",
+                  "text": "A feed gives you leads, not a niche. Score the channel's newest six videos before you switch (link below)."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "size": "small",
+              "text": "The same Audience tab also has **What your audience watches**: YouTube's own list of what your viewers watched outside your channel in the last seven days."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "The other two custom-feed prompts",
+              "href": "/guide/custom-feed-niches?source=guide-propaganda",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pivot",
+      "title": "How long to test a niche *before you pivot*",
+      "nav": "When to pivot",
+      "blocks": [
+        {
+          "type": "cards",
+          "numbered": true,
+          "items": [
+            {
+              "title": "Two weeks, maximum",
+              "text": "\"How long you spend on the niche is 12 days maximum... let's just say two weeks, two weeks maximum.\""
+            },
+            {
+              "title": "Every other day, not every day",
+              "text": "That's about seven videos in the two weeks: enough for YouTube to show you whether it rewards the niche."
+            },
+            {
+              "title": "One niche at a time",
+              "text": "\"You want to build one, scale it, and start another one.\""
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Then judge it on the data, not on how hard you worked. If nothing moves after two weeks, go back to the drawing board and find the next niche. Posting the same thing for months is the lie."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "The two-week planner",
+              "href": "/guide/post-every-other-day?source=guide-propaganda",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "Score a niche's last 6 videos",
+              "href": "/guide/banger-flop-ratio?source=guide-propaganda",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "guilherme",
+      "title": "What a flatline looks like *in the right niche*",
+      "nav": "Guilherme's flatline",
+      "tone": "sand",
+      "lead": "My student Guilherme flatlined too. The difference is how long it lasted.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "The niche came first.",
+              "text": "We locked him into police body cam, a kind of video he already watched himself, before a single upload."
+            },
+            {
+              "title": "The first three uploads flatlined.",
+              "text": "In his words: first video, zero views and a few impressions. Second, maybe 10 views. Third, nothing. He messaged us asking if we'd picked the wrong niche."
+            },
+            {
+              "title": "We told him to keep posting.",
+              "text": "A brand new channel has zero data, so YouTube doesn't know who to push it to yet."
+            },
+            {
+              "title": "Upload four or five got the push.",
+              "text": "Around day five or six a video got a massive impression push, \"from completely dead to just moving\", and it dragged the older videos up with it."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "Stuck because of the niche",
+            "Guilherme's flatline"
+          ],
+          "rows": [
+            [
+              "0 to 300 views for weeks or months",
+              "Three uploads, about five days"
+            ],
+            [
+              "Niche picked from one winner you saw",
+              "Niche picked with us, on the data"
+            ],
+            [
+              "More of what YouTube isn't rewarding",
+              "More of what it was about to reward"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "His Studio is the picture at the top of this page: **US$1,374.00 in July, US$7,324.03 in August**, estimated revenue, as he showed it in his interview."
+        },
+        {
+          "type": "p",
+          "size": "small",
+          "text": "One student's result, not a typical one. Some of our students take weeks, sometimes months. The $0 months before July are just what Studio showed; we don't know what he was doing in them, so we don't read anything into them."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Watch his flatline story (10:11)",
+              "href": "https://www.youtube.com/watch?v=mcns8yAYJU8&t=611s",
+              "icon": "play"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "Consistency isn't the lie. Consistency in the wrong niche is.",
+          "icon": "info",
+          "tone": "sand",
+          "paras": [
+            "**Once the niche is right, you still have to keep posting.** I end my course on exactly that: the process works if you stick to it and you're consistent with it. Guilherme's channel moved because he didn't quit in the flatline.",
+            "**No prompt or checklist guarantees views.** The custom feed gives you leads and the check tells you where to look. The market decides.",
+            "**Views are won, not shared.** In the right niche you're still competing with the best channel in it, so the video has to be good."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Watch the full course",
+              "href": "https://www.youtube.com/watch?v=S1XsTgwZzos",
+              "icon": "play"
+            },
+            {
+              "label": "Guilherme's full interview",
+              "href": "https://www.youtube.com/watch?v=mcns8yAYJU8",
+              "icon": "play"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Once the niche was right, *the uploads counted*",
+    "lead": "Guilherme from the video, and Leandro, whose channel for older viewers took off about three weeks after he joined.",
+    "ids": [
+      "guilherme",
+      "leandro"
+    ]
+  },
+  "vsl": {
+    "title": "Being consistent is *one part of three*.",
+    "body": [
+      "This page shows you when the problem is the niche and how to restart. The free training covers the rest: picking a niche that's working right now, the one format to repeat until it pays, and a way to keep posting around your job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The lie, the 0 to 300 views, 5% vs 95%, one in a thousand (my rough estimate), survivorship bias, slop and saturation, the dead-channel restart and the custom-feed prompt, two weeks maximum, every other day, one niche at a time, and \"stick to it and be consistent\": my full course, The NEW Way to Do YouTube Automation With GPT-6.3 Astra (Full Course), youtube.com/watch?v=S1XsTgwZzos, uploaded 14 Dec 2026, at 7:38-8:40, 10:54-12:39, 43:24-44:20, 1:00:50-1:01:40 and 1:48:33. Quotes are tidied from what I said, same meaning. The feed screenshot is a frame of that recording at 43:46; the prompt on screen reads \"...only a thirty year old and above americans would watch on their spare time\", and I said the dead-channel version out loud (\"a 30 year old in America that likes streamer content\"), which is the version in the kit.",
+    "Guilherme: his interview on my channel, Forget Selling PDFs, This AI Hustle Paid Him $7k/Month In 28 Days.. (youtube.com/watch?v=mcns8yAYJU8, uploaded 9 Sep 2026). The body-cam niche and the first uploads, the push and the older videos are his words at 3:25-4:00 and 10:11-11:45. The screen is a frame at 14:03: How much you're earning, estimated, last 6 months (April-June US$0.00, July US$1,374.00, August US$7,324.03, September ongoing US$2,060.20). No channel name is shown.",
+    "The graveyard table: YouTube search \"Why the Boeing 377 Failed\", read 21 Dec 2026: Airspeed (@AirspeedChannel) 904K views, 4 months; four uploads by other channels with the same title, 1.2K (3 weeks), 355 (2 months), 105 (3 months) and 102 (4 weeks). Results differ by person and day. Small channels left unnamed on purpose; we're not affiliated with any channel named here.",
+    "YouTube Help, Understand your YouTube audience (answer 9314416, Computer): the Audience tab's Age and gender, Channels that your audience watches and What your audience watches reports, read 21 Dec 2026.",
+    "Proof: big-frontier/personal-brand/proof/pool.json (guilherme: his Studio in his interview, \"from flatlined uploads to $7K a month\"; leandro: his channel insights, blurred)."
+  ]
+}
