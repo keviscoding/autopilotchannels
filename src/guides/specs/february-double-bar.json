@@ -1,0 +1,460 @@
+{
+  "slug": "february-double-bar",
+  "keyword": "DOUBLEBAR",
+  "ad": true,
+  "video": {
+    "job": "20261221-140000-coach-adA-doublebar",
+    "title": "If you work a 9-⁠5: what changes on February 1st"
+  },
+  "promise": "What changes on February 1st for a faceless channel: the rule now and from February 1st, who it hits (only channels not in the Partner Program yet), why starting now beats waiting, the Claude steps, and the niche to start with (endurance sport stories, The Tri Files).",
+  "asOf": "21 December 2026",
+  "meta": {
+    "title": "February 1st: does YouTube's double bar hit you? | HeadStart Channels",
+    "description": "YouTube's bar doubles for new applicants on February 1st. A 30-second check of which bar is yours and what's left, the channel to model, and the Claude steps to start this week.",
+    "ogImage": "/guide/february-double-bar/og.jpg"
+  },
+  "hero": {
+    "kicker": "What changes on February 1st",
+    "title": "YouTube's bar doubles on February 1st. *Does it hit you?*",
+    "sub": "If you work a 9-⁠5 and want a faceless channel that gets monetized, start here: the rule now and after, a 30-second check of which bar is yours and what's left, the channel I'd model, and the Claude steps to start this week.",
+    "fan": [
+      {
+        "src": "/guide/february-double-bar/img/yt-blog-2027.jpg",
+        "alt": "YouTube's announcement: Starting Feb. 1, 2027, YPP entry thresholds for new applicants are changing to 8,000 qualified watch hours in the last 365 days, or 20M qualified Shorts views in the last 90 days",
+        "frame": "phone",
+        "href": "https://support.google.com/youtube/blog/451804019"
+      },
+      {
+        "src": "/guide/february-double-bar/img/tri-breakout.jpg",
+        "alt": "The Tri Files on YouTube, read 21 Dec 2026: Nobody Understands How Fast a 7:19 Ironman Really Is, 5.3K likes, 1.3M views, Dec 2 2026",
+        "frame": "phone",
+        "href": "https://www.youtube.com/watch?v=IfBch1EeJ5o"
+      },
+      {
+        "src": "/guide/february-double-bar/img/yt-blog-faq.jpg",
+        "alt": "YouTube's Q and A: No, beginning Feb. 1st, 2027, the new YPP entry eligibility requirements will only apply to new applicants; if you're already in the program you won't be removed",
+        "frame": "phone",
+        "href": "https://support.google.com/youtube/blog/451804019"
+      }
+    ],
+    "facts": [
+      "4,000 → 8,000 watch hours, new applicants only",
+      "A 30-second check for your channel",
+      "3 Claude prompts to copy"
+    ]
+  },
+  "sections": [
+    {
+      "id": "rule",
+      "title": "What changes on *February 1st*",
+      "nav": "What changes",
+      "lead": "Straight from YouTube's own pages, read today. The short version: **the bar doubles for anyone who applies after February 1st.**",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "What a new channel needs",
+            "Now → from February 1st"
+          ],
+          "rows": [
+            [
+              "Subscribers",
+              "1,000 → 1,000 (no change)"
+            ],
+            [
+              "Public watch hours",
+              "4,000 in 12 months → **8,000** in 365 days"
+            ],
+            [
+              "Or Shorts views",
+              "10 million in 90 days → **20 million** in 90 days"
+            ]
+          ]
+        },
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/february-double-bar/img/yt-blog-2027.jpg",
+            "alt": "YouTube's announcement: Starting Feb. 1, 2027, YPP entry thresholds for new applicants are changing to 8,000 qualified watch hours in the last 365 days, or 20M qualified Shorts views in the last 90 days",
+            "frame": "phone",
+            "caption": "**The change.** YouTube's announcement, read 21 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/blog/451804019"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "From February 1st, 2027, **new applicants** need **8,000 watch hours** or **20 million Shorts views** in 90 days. The 1,000 subscribers stays."
+            },
+            {
+              "type": "p",
+              "text": "Note the words *new applicants*. Whether this hits you depends on one thing: are you in the Partner Program yet?"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "Where your channel is",
+            "The bar you face"
+          ],
+          "rows": [
+            [
+              "Already in the Partner Program",
+              "**Not affected.** You keep your place."
+            ],
+            [
+              "Not in yet: you qualify and apply before February 1st",
+              "**Today's bar:** 1,000 subscribers + 4,000 hours, or 10 million Shorts views"
+            ],
+            [
+              "Not in yet: you apply after February 1st",
+              "**Double:** 1,000 subscribers + 8,000 hours, or 20 million Shorts views"
+            ],
+            [
+              "Applied, still in review on February 1st",
+              "YouTube doesn't say. Apply as early as you can."
+            ]
+          ]
+        },
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/february-double-bar/img/yt-blog-faq.jpg",
+            "alt": "YouTube's Q and A: No, beginning Feb. 1st, 2027, the new YPP entry eligibility requirements will only apply to new applicants; if you're already in the program you won't be removed",
+            "frame": "phone",
+            "caption": "**Already in?** YouTube's Q and A, read 21 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/blog/451804019"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "**It only hits channels that aren't in yet.** YouTube's words: the new requirements \"will only apply to new applicants\"."
+            },
+            {
+              "type": "p",
+              "text": "So if you work a 9-⁠5 and you're starting a faceless channel now, this is about you. What counts is qualifying and applying before February 1st."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "check",
+      "title": "Which bar is yours? *Check in 30 seconds*",
+      "nav": "Check your channel",
+      "tone": "sand",
+      "lead": "Open YouTube Studio and the Earn tab: it shows your subscribers and watch hours. Then answer below. Nothing you type leaves this page.",
+      "blocks": [
+        {
+          "type": "barcheck",
+          "title": "Does February 1st hit you?",
+          "inAlready": "The new bar is for new applicants only, and channels already in the Partner Program aren't affected. Nothing on this page changes your bar.",
+          "met": "**You meet today's bar.** Apply before February 1st: YouTube Studio, the Earn tab, Apply Now. [Where to apply, step by step](/guide/before-feb-math?source=guide-doublebar).",
+          "wait": "Apply after February 1st instead, and your gap grows by",
+          "minutes": 4,
+          "bars": [
+            {
+              "label": "Qualify and apply before February 1st",
+              "subs": 1000,
+              "hours": 4000,
+              "shorts": 10000000
+            },
+            {
+              "label": "Apply after February 1st",
+              "subs": 1000,
+              "hours": 8000,
+              "shorts": 20000000
+            }
+          ],
+          "note": "Only public watch hours from long videos count: hours from the Shorts feed don't. The views line is an example at 4 minutes watched per view; your real minutes are in YouTube Studio → Analytics."
+        },
+        {
+          "type": "p",
+          "size": "small",
+          "text": "Want the views your hours take at your own minutes per view, and where to apply? [The full math and how to apply](/guide/before-feb-math?source=guide-doublebar)."
+        }
+      ]
+    },
+    {
+      "id": "why-now",
+      "title": "Why starting now *beats waiting*",
+      "nav": "Why start now",
+      "lead": "Every week before February 1st counts under the old bar.",
+      "blocks": [
+        {
+          "type": "cards",
+          "numbered": true,
+          "items": [
+            {
+              "title": "The hours you get now count either way",
+              "text": "Watch hours are counted over the last 12 months. A video watched this week still counts after February 1st."
+            },
+            {
+              "title": "But the bar they count toward doubles",
+              "text": "Qualify and apply before February 1st and the target is 4,000 hours. Apply after, and the same channel needs 8,000."
+            },
+            {
+              "title": "So every week you wait is a week lost",
+              "text": "Each week you start sooner is another week of videos getting watched while the bar is still 4,000. Start after February 1st and you start from zero against 8,000."
+            }
+          ]
+        },
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/february-double-bar/img/yt-ypp-today.jpg",
+            "alt": "YouTube Help, YouTube Partner Program eligibility: 1. Get 1,000 subscribers with 4,000 qualified watch hours in the last 12 months, or 2. Get 1,000 subscribers with 10 million qualified Shorts views in the last 90 days; Shorts-feed watch hours don't count toward the 4,000",
+            "frame": "phone",
+            "caption": "**Today's bar.** YouTube Help, read 21 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/72851"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "**Long videos, not Shorts.** Watch hours from the Shorts feed don't count toward the 4,000."
+            },
+            {
+              "type": "p",
+              "text": "10 million Shorts views is a lot for a brand-new channel. Long videos are where the hours come from, and that's how the channel below is built: every video 9 to 24 minutes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "model",
+      "title": "The channel I'd model: *The Tri Files*",
+      "nav": "The Tri Files, taken apart",
+      "tone": "sand",
+      "lead": "Endurance sport stories: Ironman, cycling, running. In the video I said 1.2 million views in two weeks on 1.7K subscribers. Here it is today.",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/february-double-bar/img/tri-videos.jpg",
+            "alt": "The Tri Files' Videos tab on YouTube, read 21 Dec 2026: 1.77K subscribers, 26 videos; Top 10 Best Cycling Moments of 2026 Part 2 1.7K views 1 day ago; Why Are Elite Endurance Athletes Much Faster Than Us 14K; The Norwegian Method Explained 154K; 130 Years Of Marathon CHEATERS 309K; Nobody Understands How Fast a 7:19 Ironman Really Is 1.3M views 2 weeks ago; Top 10 Best Cycling Moments of 2026 Part 1 149K",
+            "frame": "phone",
+            "caption": "@TheTriFiles, Videos tab, read 21 Dec. Tap to open the channel.",
+            "href": "https://www.youtube.com/@TheTriFiles/videos"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "**1.77K subscribers, 26 videos.** Its Ironman video is at **1.3 million views**, posted December 2nd."
+            },
+            {
+              "type": "p",
+              "text": "It isn't one lucky video, either: **309K, 154K and 149K** on three more from the last few weeks."
+            },
+            {
+              "type": "p",
+              "text": "And not everything hits. The newest ones sit at 14K, 6.2K and 1.7K. That's normal: one breakout carries a small channel."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "numbered": true,
+          "items": [
+            {
+              "title": "One number the whole sport knows",
+              "text": "7:19, the fastest Ironman ever. Then it makes the number feel real: its chapters include \"How fast is it, really?\" and \"Where the average man would be\"."
+            },
+            {
+              "title": "Titles that promise an answer",
+              "text": "\"Nobody Understands How Fast a 7:19 Ironman Really Is\", \"130 Years Of Marathon CHEATERS\", \"Why Is Tadej Pogačar So Good?\". Copy the shape for your own idea, never their topic."
+            },
+            {
+              "title": "Long videos only",
+              "text": "Every video on the tab runs 9:32 to 23:51. That's where watch hours come from."
+            },
+            {
+              "title": "Real research, shown",
+              "text": "The description lists its sources: the official IRONMAN results and splits, Challenge Roth, Slowtwitch. That's the part you add; Claude can't do it for you."
+            },
+            {
+              "title": "A steady pace, not a daily grind",
+              "text": "Eight uploads in about a month on the tab: roughly one every four days."
+            }
+          ]
+        },
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/february-double-bar/img/tri-breakout.jpg",
+            "alt": "The Tri Files on YouTube, read 21 Dec 2026: Nobody Understands How Fast a 7:19 Ironman Really Is, 5.3K likes, 1.3M views, Dec 2 2026; description: Magnus Ditlev went 7:19:17 at IRONMAN Florida on 7 November 2026",
+            "frame": "phone",
+            "caption": "The breakout, read 21 Dec. Tap to watch it.",
+            "href": "https://www.youtube.com/watch?v=IfBch1EeJ5o"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "**Why one long video matters for the bar.** If the average viewer watched just 3 of its 9:50 minutes, 1.3 million views would be about **65,000 watch hours**."
+            },
+            {
+              "type": "p",
+              "size": "small",
+              "text": "That's an illustration (1,300,000 × 3 ÷ 60), not the channel's real watch time: only the channel can see that. It shows why one good long video can do more than fifty rushed ones."
+            }
+          ]
+        },
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/february-double-bar/img/tri-sources.jpg",
+            "alt": "The same video's description, read 21 Dec 2026: chapters from 2:37 Sub7 and the Cozumel asterisk to 9:11 The challenge, then SOURCES: IRONMAN Florida 2026 results and splits, Ditlev 7:19:17 (swim 47:52, bike 3:51:16, run 2:33:31); record progression from Haller 1978 11:46:58 to Laidlow Roth 2026 7:21:04; IRONMAN, Challenge Roth, Slowtwitch",
+            "frame": "phone",
+            "caption": "Its description: chapters, then sources. Read 21 Dec.",
+            "href": "https://www.youtube.com/watch?v=IfBch1EeJ5o"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "**This is the honest way.** Every time and every record in that video goes back to an official result."
+            },
+            {
+              "type": "p",
+              "text": "That's the line between a real channel and AI slop. Claude can find the idea and draft the script. Checking 7:19:17 against the IRONMAN results is your job."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "this-week",
+      "title": "What to do *this week*, with Claude",
+      "nav": "This week's steps",
+      "lead": "The good news: Claude can speed this up, if you use it the honest way. Claude finds the idea and drafts the script. You add the real research and your own voice.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Pick one niche and one channel to model",
+              "text": "Here: endurance sport stories, with The Tri Files as the model. It helps if you know the sport. Want other options? [7 faceless niches, each with its channel](/guide/7-niches?source=guide-doublebar)."
+            },
+            {
+              "title": "Ask Claude for ideas",
+              "text": "The prompt from the video. Paste it into Claude (or ChatGPT).",
+              "copy": {
+                "label": "Paste into Claude",
+                "text": "Give me 10 video ideas for an endurance sport stories channel like The Tri Files (Ironman, cycling), each with a one-line hook.\n\nOnly real races, records and athletes. For each idea, tell me which public source would prove the key fact (official results, the athlete's own interview, the race's record list)."
+              }
+            },
+            {
+              "title": "Pick one, and have Claude draft the script",
+              "text": "In the same chat, so it knows the idea.",
+              "copy": {
+                "label": "Paste into Claude",
+                "text": "Draft a script for idea #[number], about 10 minutes when read aloud.\n\n- Open on the most surprising fact in the first 10 seconds.\n- Split it into chapters, like The Tri Files does.\n- Mark every name, date, time and number with [CHECK] so I can verify it before I record.\n- Plain words, short sentences: I'll say it in my own voice."
+              }
+            },
+            {
+              "title": "Check every fact, then make it yours",
+              "text": "Ask Claude where each fact can be confirmed, then open every source yourself and fix what's wrong. Read the script out loud, change every line you wouldn't say, and record it in your own voice.",
+              "copy": {
+                "label": "Paste into Claude",
+                "text": "List every [CHECK] in this script as a table: the claim, and where exactly I can confirm it (official results page, interview, record list).\n\nIf you're not sure of something, write \"not sure\". Don't guess."
+              }
+            },
+            {
+              "title": "One good video every other day",
+              "text": "Not daily AI slop. YouTube doesn't monetize mass-produced, templated videos.",
+              "img": {
+                "src": "/guide/february-double-bar/img/yt-policy-notallowed.jpg",
+                "alt": "YouTube Help, monetization policies, content that violates this guideline: channels where content feels interchangeable from video to video are not allowed to monetize; examples include AI-generated content made with generic or unoriginal templates giving the impression of mass production",
+                "frame": "phone",
+                "caption": "YouTube's policy, read 21 Dec. Tap to open it.",
+                "href": "https://support.google.com/youtube/answer/1311392"
+              }
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "id": "doublebar-week",
+          "title": "Your week, in order",
+          "note": "Your ticks are saved in this browser only.",
+          "items": [
+            {
+              "title": "Check where you stand",
+              "text": "YouTube Studio, the Earn tab. Then run the check above."
+            },
+            {
+              "title": "Pick your niche and the channel to model",
+              "text": "Open its Videos tab and read its top three titles."
+            },
+            {
+              "title": "Run the ideas prompt and pick one idea",
+              "text": "The one you'd click on yourself."
+            },
+            {
+              "title": "Draft, check every [CHECK], record in your own voice"
+            },
+            {
+              "title": "Post it, then the next one two days later"
+            },
+            {
+              "title": "The day you meet today's bar, apply",
+              "text": "Before February 1st. [How to apply](/guide/before-feb-math?source=guide-doublebar)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The *honest part*",
+      "nav": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this page can't promise",
+          "paras": [
+            "It can tell you which bar is yours. It can't get you past it. Plenty of new channels won't reach 4,000 hours before February 1st: treat it as a shot worth taking, not a plan you can count on.",
+            "Hours alone don't get you in. YouTube reviews the whole channel, and mass-produced, templated videos aren't monetized.",
+            "YouTube doesn't say what happens to an application still in review on February 1st. Apply as early as you can.",
+            "The Tri Files isn't one of ours. We don't know its watch time or whether it's in the Partner Program: the numbers here are what its public page shows.",
+            "Claude drafts. It doesn't know which facts are true, which is why every [CHECK] goes back to a real source."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Kept the 9-⁠5. *Got into the Partner Program.*",
+    "lead": "The two people from the video. Noah used this system while keeping his 9-⁠5. Leandro's second channel got into the Partner Program.",
+    "ids": [
+      "noah_ad",
+      "leandro_ypp"
+    ]
+  },
+  "vsl": {
+    "title": "Now you know your bar. *The training shows the work.*",
+    "body": [
+      "You asked how, so here it is. The free training walks through picking the niche, the one format to repeat, and keeping one good video going out every other day beside a 9-⁠5.",
+      "What comes of it depends on the work you put in, so there are no promises in it: just the steps."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The hook, the rule as said, \"every week before February 1st counts under the old bar\", the Claude steps, the ideas prompt, The Tri Files line and the proof line: the reel's script (big-frontier/personal-brand/requests/20261221-140000-coach-adA-doublebar, writer answer 2, 21 Dec 2026).",
+    "Today's bar (1,000 subscribers with 4,000 watch hours in 12 months, or 10 million Shorts views in 90 days; Shorts-feed hours don't count): YouTube Help answer 72851, read 21 Dec 2026.",
+    "From February 1st, 2027 (8,000 hours in 365 days, or 20 million Shorts views in 90 days, for new applicants) and \"if you're already in the program you won't be removed\": YouTube's announcement and its Q and A (support.google.com/youtube/blog/451804019), read 21 Dec 2026. It doesn't say what happens to applications still in review on February 1st.",
+    "The Tri Files: its Videos tab (youtube.com/@TheTriFiles), captured 21 Dec 2026 on an iPhone 13 screen: 1.77K subscribers, 26 videos, the eight newest at 1.7K, 14K, 154K, 309K, 1.3M, 149K, 6.2K and 28K views, 9:32 to 23:51 long. The reel said 1.2M on 1.7K (our research note of 19 Dec); the page shows today's screen.",
+    "The breakout (youtube.com/watch?v=IfBch1EeJ5o), read 21 Dec 2026: 1.3M views, 5.3K likes, posted Dec 2, 2026; its chapters and its SOURCES list (IRONMAN results and splits, Challenge Roth, Slowtwitch) are in the description.",
+    "The 65,000 hours: an illustration, 1,300,000 views × 3 minutes ÷ 60. Not the channel's real watch time, which only the channel can see. The check's views line: hours left × 60 ÷ 4 minutes, an example.",
+    "Mass-produced, templated content isn't monetized: YouTube Help answer 1311392, read 21 Dec 2026.",
+    "Proof: big-frontier/personal-brand/proof/pool.json (noah_ad: his YouTube Studio overview, blurred; leandro_ypp: YouTube's Partner Program welcome, 15 Dec 2026)."
+  ]
+}

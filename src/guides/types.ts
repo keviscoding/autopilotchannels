@@ -79,6 +79,23 @@ export type Block =
       presets?: number[];
       /** Optional comparison line under the result, e.g. "or 10,000,000 Shorts views". */
       versus?: string;
+    }
+  /** "Does this hit me?": the reader says whether they are in the Partner Program yet and types their numbers; the
+   *  block shows, for each bar, what is left (or that it is met) and how much waiting for the next bar adds. */
+  | {
+      type: 'barcheck';
+      title: string;
+      note?: string;
+      /** Shown when the reader taps "Yes, I'm in". */
+      inAlready: string;
+      /** Shown under the results when the first bar is already met. */
+      met: string;
+      /** Starts the line on what waiting adds, e.g. "Apply after February 1st instead, and your gap grows by". */
+      wait: string;
+      /** In order: the bar you get by qualifying and applying first, then the later one. */
+      bars: { label: string; subs: number; hours: number; shorts: number }[];
+      /** Optional: minutes watched per view, to turn the hours left into views (an example, labelled as one). */
+      minutes?: number;
     };
 
 export type Section = {
