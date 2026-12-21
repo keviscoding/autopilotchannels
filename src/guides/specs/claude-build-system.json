@@ -1,0 +1,435 @@
+{
+  "slug": "claude-build-system",
+  "keyword": "BUILDER",
+  "video": {
+    "job": "20261221-125306-write-a-new-variation-ce69b22f",
+    "title": "We're getting you monetized on YouTube with Claude"
+  },
+  "promise": "The Claude system from the video: never let a blank chat invent your topic, type five messy thoughts, then 'Write my script from these, in my voice', so it's one idea, one script from scratch and never mass-produced; Pamela's and Noah's results; The Discontinued Aisle as an idea; and the 4,000 hours before January 31st.",
+  "asOf": "21 December 2026",
+  "meta": {
+    "title": "The Claude system: one idea, one script, never mass-produced | HeadStart Channels",
+    "ogImage": "/guide/claude-build-system/og.jpg",
+    "description": "Type your five messy thoughts and get the exact prompt for Claude. Why it isn't mass-produced, on YouTube's own policy page. A real channel at 639K views on one video, and the 4,000 hours before January 31st."
+  },
+  "hero": {
+    "kicker": "The Claude system from the video",
+    "title": "Get monetized with Claude: *one idea, one script*",
+    "sub": "Never let a blank chat invent your topic. Type your five messy thoughts on this page, copy the one prompt from the video, and see why a script built this way isn't mass-produced, in YouTube's own words.",
+    "fan": [
+      {
+        "src": "/guide/claude-build-system/img/help-check-fan.jpg",
+        "alt": "YouTube Help, channel monetization policies, What we check when we review your channel: your content should be original and authentic, your original creation, and not mass-produced, generic, repetitive or manipulative; reviewers may focus on your main theme, most viewed videos, newest videos and biggest proportion of watch time",
+        "frame": "phone",
+        "href": "https://support.google.com/youtube/answer/1311392"
+      },
+      {
+        "src": "/guide/claude-build-system/img/desc-40-ounce-fan.jpg",
+        "alt": "The Discontinued Aisle's video Why the 40 Ounce Disappeared From American Corner Stores: 6.5K likes, 639K views, Nov 27 2026; its description opens: The first 40 I ever bought was a Crazy Horse, three bucks at a corner store in San Lorenzo that never carded me. It was disgusting and we drank it anyway",
+        "frame": "phone",
+        "href": "https://www.youtube.com/watch?v=9Dv3X58Swd0"
+      },
+      {
+        "src": "/guide/claude-build-system/img/tda-videos-fan.jpg",
+        "alt": "The Discontinued Aisle's Videos tab: 3.68K subscribers, 5 videos; Sparks at 55K views and Brass Monkey at 107K",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@TheDiscontinuedAisle/videos"
+      }
+    ],
+    "facts": [
+      "Five messy thoughts, one prompt",
+      "Not mass-produced, in YouTube's words",
+      "A real channel: 639K views on one video"
+    ]
+  },
+  "sections": [
+    {
+      "id": "system",
+      "title": "The Claude system: *never a blank chat*",
+      "nav": "The system",
+      "lead": "\"Never let a blank chat invent your topic.\" The idea comes from you. Claude only turns it into a script.",
+      "blocks": [
+        {
+          "type": "cards",
+          "numbered": true,
+          "items": [
+            {
+              "title": "No blank chat",
+              "text": "Don't open Claude and ask it for a video idea. It has nothing of yours to go on, so whatever it invents isn't yours."
+            },
+            {
+              "title": "Five messy thoughts",
+              "text": "Type them in first: half sentences, a memory, a question, your take. Messy is fine. They're the part only you have."
+            },
+            {
+              "title": "One line",
+              "text": "Then send this one line under them. One idea, one script, from scratch.",
+              "code": "Write my script from these, in my voice."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Next video, new thoughts, new script. Nothing is copied from the last one, so nothing is mass-produced."
+        }
+      ]
+    },
+    {
+      "id": "thoughts",
+      "title": "Type your *five messy thoughts*",
+      "nav": "Your prompt",
+      "tone": "sand",
+      "lead": "This is the sandbox: type into the five boxes and the prompt below fills itself in, word for word from the video, ready to paste into Claude.",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "Your five messy thoughts",
+          "note": "The labels are only nudges: any five thoughts work. What you type stays on this page until you copy it.",
+          "fields": [
+            {
+              "key": "t1",
+              "label": "Thought 1: the idea",
+              "placeholder": "the idea, half a sentence is fine"
+            },
+            {
+              "key": "t2",
+              "label": "Thought 2: a memory of yours",
+              "placeholder": "a moment you remember about it"
+            },
+            {
+              "key": "t3",
+              "label": "Thought 3: the question",
+              "placeholder": "what you'd ask a friend about it"
+            },
+            {
+              "key": "t4",
+              "label": "Thought 4: your take",
+              "placeholder": "what you think most people get wrong"
+            },
+            {
+              "key": "t5",
+              "label": "Thought 5: the ending",
+              "placeholder": "how it ends, or what you want them to feel"
+            }
+          ],
+          "items": [
+            {
+              "title": "Paste it into Claude as one message",
+              "where": "**claude.ai** or the Claude app · start a **new chat** · paste, send",
+              "text": "{t1}\n{t2}\n{t3}\n{t4}\n{t5}\n\nWrite my script from these, in my voice."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "size": "small",
+          "text": "Then read the script out loud. Any line you'd never say, change it. Any fact in it, check it before you record."
+        }
+      ]
+    },
+    {
+      "id": "example",
+      "title": "A worked example from *a real niche*",
+      "nav": "A worked example",
+      "lead": "What do five messy thoughts look like? Here's a real video in the \"whatever happened to\" niche, at 639K views.",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/claude-build-system/img/desc-40-ounce.jpg",
+            "alt": "The Discontinued Aisle's video Why the 40 Ounce Disappeared From American Corner Stores: 6.5K likes, 639K views, Nov 27 2026; its description opens: The first 40 I ever bought was a Crazy Horse, three bucks at a corner store in San Lorenzo that never carded me. It was disgusting and we drank it anyway",
+            "frame": "phone",
+            "caption": "Its description, read 21 Dec. Tap to open the video.",
+            "href": "https://www.youtube.com/watch?v=9Dv3X58Swd0"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "**Why the 40 Ounce Disappeared From American Corner Stores**: 639,468 views, posted 27 November."
+            },
+            {
+              "type": "p",
+              "text": "Look at how it opens: *\"The first 40 I ever bought was a Crazy Horse, three bucks at a corner store in San Lorenzo that never carded me.\"* That's a memory nobody else has. A blank chat could never invent it."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Here's that video's own description and chapter titles, split into five messy thoughts and put into the prompt. Copy it into Claude to see how the system works before you type your own."
+        },
+        {
+          "type": "copy",
+          "label": "The worked example",
+          "text": "why did the 40 ounce basically vanish from corner stores?\nmy first 40 was a Crazy Horse, three bucks at a corner store in San Lorenzo that never carded me\nit was disgusting and we drank it anyway\nthe hip-hop connection, and the Bay Area as the epicenter\nCongress, city bans and my generation growing up are why it mostly disappeared\n\nWrite my script from these, in my voice."
+        },
+        {
+          "type": "p",
+          "size": "small",
+          "text": "We don't know how this channel writes its scripts, and it isn't ours. The five thoughts come only from what it shows on screen."
+        },
+        {
+          "type": "gallery",
+          "items": [
+            {
+              "src": "/guide/claude-build-system/img/desc-red-dog.jpg",
+              "alt": "The Discontinued Aisle, Whatever Happened to Red Dog? The '90s Beer That Faked Being Craft: 2.2K likes, 261K views, Dec 4 2026. Description: My friends and I drank Red Dog in Santa Cruz because it was on sale and the box looked cool",
+              "frame": "phone",
+              "caption": "Red Dog, 261K. A memory from Santa Cruz.",
+              "href": "https://www.youtube.com/watch?v=Tz6AWMlNEX8"
+            },
+            {
+              "src": "/guide/claude-build-system/img/desc-brass-monkey.jpg",
+              "alt": "The Discontinued Aisle, Whatever Happened to Brass Monkey? The Drink the Beastie Boys Made Immortal: 1K likes, 107K views, Dec 15 2026. Description: We bought Brass Monkey in a pint because the Beastie Boys song told us to",
+              "frame": "phone",
+              "caption": "Brass Monkey, 107K. A song that told them to.",
+              "href": "https://www.youtube.com/watch?v=WJ8pQLZOuEk"
+            },
+            {
+              "src": "/guide/claude-build-system/img/desc-sparks.jpg",
+              "alt": "The Discontinued Aisle, Before Four Loko, There Was Sparks: The Rise and Fall of the First Energy Beer: 315 likes, 55K views, Dec 18 2026. Description: Sparks looked like a battery and never ran a single TV commercial",
+              "frame": "phone",
+              "caption": "Sparks, 55K. Its own angle again.",
+              "href": "https://www.youtube.com/watch?v=XTTHsKmib_c"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Same niche, same channel, and every video starts from a different thought. That's one idea, one script, in practice."
+        }
+      ]
+    },
+    {
+      "id": "not-mass-produced",
+      "title": "Why it's *never mass-produced*",
+      "nav": "Never mass-produced",
+      "tone": "sand",
+      "lead": "\"This way, it's one idea, one script from scratch. Never mass-produced.\" Here's why that matters, on YouTube's own policy page.",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/claude-build-system/img/help-check.jpg",
+            "alt": "YouTube Help, channel monetization policies, What we check when we review your channel: your content should be original and authentic, your original creation, and not mass-produced, generic, repetitive or manipulative; reviewers may focus on your main theme, most viewed videos, newest videos and biggest proportion of watch time",
+            "frame": "phone",
+            "caption": "YouTube Help, read 21 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/1311392"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "To earn on YouTube, your content has to be **your original creation** and **not mass-produced, generic, repetitive or manipulative**."
+            },
+            {
+              "type": "p",
+              "text": "Reviewers look at your channel as a whole: its main theme, your most viewed and newest videos, and the ones with the most watch time."
+            }
+          ]
+        },
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/claude-build-system/img/help-ai.jpg",
+            "alt": "YouTube Help, examples of what's not allowed to monetize: similar or repetitive content with minimal variation across videos; the same storyline template; image slideshows or scrolling text; AI-generated content made with generic or unoriginal templates giving the impression of mass production without adding the creator's original, authentic insights or perspective",
+            "frame": "phone",
+            "caption": "Same page, under Generic or Repetitive Content, read 21 Dec.",
+            "href": "https://support.google.com/youtube/answer/1311392"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "Not allowed to monetize: **AI-generated content made with generic or unoriginal templates** that looks mass-produced *without the creator's original, authentic insights or perspective*."
+            },
+            {
+              "type": "p",
+              "text": "YouTube renamed this policy \"inauthentic content\" on 15 July 2025. AI isn't the problem. Missing *you* is."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "What YouTube won't monetize",
+            "What the system does instead"
+          ],
+          "rows": [
+            [
+              "A generic or unoriginal template",
+              "No template: every script starts from your own five thoughts"
+            ],
+            [
+              "No original insight or perspective",
+              "Your memory, your question, your take are the insight"
+            ],
+            [
+              "Minimal variation across videos",
+              "New thoughts each time, so each script is different"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "idea",
+      "title": "Need an idea? *The Discontinued Aisle*",
+      "nav": "An idea",
+      "lead": "\"Whatever happened to the stuff you grew up on?\" That's the channel's whole line, and it's working on a handful of videos.",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/claude-build-system/img/tda-videos.jpg",
+            "alt": "The Discontinued Aisle's Videos tab: 3.68K subscribers, 5 videos. Sparks 55K views, Brass Monkey 107K, Red Dog 261K, Aftershock and Avalanche 39K, and Why the 40 Ounce Disappeared From American Corner Stores 639K views, 21:46, 3 weeks ago",
+            "frame": "phone",
+            "caption": "@TheDiscontinuedAisle, Videos tab, 21 Dec. Tap to open it.",
+            "href": "https://www.youtube.com/@TheDiscontinuedAisle/videos"
+          },
+          "blocks": [
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "Subscribers",
+                  "3.68K"
+                ],
+                [
+                  "Videos",
+                  "5, the oldest 3 weeks old"
+                ],
+                [
+                  "Best video",
+                  "**639K** views (21:46)"
+                ],
+                [
+                  "The rest",
+                  "261K · 107K · 55K · 39K"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "size": "small",
+              "text": "The video says 6 videos and 634K. On 21 December the tab shows 5, with the top one at 639K: the screen wins."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Every video is one thing people remember from the shelf, and several open on the narrator's own memories. They run about 9 to 22 minutes, and long videos are what stack watch hours."
+        },
+        {
+          "type": "callout",
+          "tone": "green",
+          "icon": "lightbulb",
+          "title": "Video #1 with the system",
+          "paras": [
+            "Pick one thing you grew up on that's gone from the shelves. Your five messy thoughts: what it was, your first memory of it, \"whatever happened to it?\", what you think killed it, and how you feel about it now.",
+            "Paste them into the prompt above, read the script out loud, and check every fact before you record. Your memories, so it's your video, not theirs."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "More niches like this: 7 faceless niches, each with its real channel",
+              "href": "/guide/7-niches?source=guide-builder",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "long-form",
+      "title": "No long video yet? *Get on that*",
+      "nav": "Before January 31st",
+      "tone": "sand",
+      "lead": "\"4,000 hours before January 31st and you're grandfathered.\" Only long videos count toward the hours, so your first one comes first.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "To join the Partner Program",
+            "Today → from February 1st, 2027"
+          ],
+          "rows": [
+            [
+              "Subscribers",
+              "1,000 → 1,000"
+            ],
+            [
+              "Long-form watch hours",
+              "4,000 in 12 months → **8,000**"
+            ],
+            [
+              "Or Shorts views",
+              "10 million in 90 days → **20 million**"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**What YouTube actually says:** the new bar applies to **new applicants** from February 1st, and channels already in the program keep their place. So hitting 4,000 hours isn't enough on its own: you have to **apply**, and review takes **about a month**."
+        },
+        {
+          "type": "p",
+          "text": "So don't aim for the 31st. Apply the day your Earn tab shows 1,000 subscribers and 4,000 hours. YouTube doesn't say what happens to an application still in review on February 1st."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Where to apply, and the long-form math",
+              "href": "/guide/before-feb-math?source=guide-builder#apply",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The *honest part*",
+      "nav": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "shield-check",
+          "title": "What the system does, and what it doesn't",
+          "paras": [
+            "**Claude writes, you check.** Your thoughts are yours; the facts in the script still have to be true. Check every one before you record.",
+            "**Original isn't a guarantee.** YouTube reviews the whole channel against all its policies. Five messy thoughts keep the script yours; they don't promise monetization.",
+            "**4,000 hours by January 31st is a shot, not a promise.** Most new channels won't get there in six weeks.",
+            "**The Discontinued Aisle isn't ours.** We show it as a public example, checked on 21 December, and we don't know how it's made."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Pamela and Noah, *from the video*",
+    "lead": "The two students I named: $10,212 and $6,727, each in 28 days.",
+    "ids": [
+      "pamela",
+      "noah"
+    ]
+  },
+  "vsl": {
+    "title": "You asked how to get started. *Start here.*",
+    "body": [
+      "You commented BUILDER for the details to get started, so here they are. Start with the free training: it covers what this page can't, picking your niche, the one format to repeat, and how to keep a good video going out while you keep your job."
+    ],
+    "button": "Get started: watch the free training"
+  },
+  "sources": [
+    "The hook, the Claude system (\"Never let a blank chat invent your topic. Type five messy thoughts into Claude, then: 'Write my script from these, in my voice.' This way, it's one idea, one script from scratch. Never mass-produced.\"), Pamela and Noah, The Discontinued Aisle and the 4,000 hours before January 31st: Kevis's script for job 20261221-125306-write-a-new-variation-ce69b22f (big-frontier/faceless-ugc/format-requests/.../lines.txt). One line of the video, a student result we have no screen for, is left out.",
+    "Original and authentic, not mass-produced, what reviewers focus on; AI-generated content with generic templates and no original insight isn't monetized; the 15 July 2025 rename to inauthentic content: YouTube Help answer 1311392 (YouTube channel monetization policies), read 21 Dec 2026 on a phone.",
+    "The Discontinued Aisle (@TheDiscontinuedAisle): its Videos tab (3.68K subscribers, 5 videos; no Popular chip at that size) and each video's details panel: Why the 40 Ounce Disappeared From American Corner Stores 639,468 views, 27 Nov 2026, 21:46; Red Dog 261,050 views, 4 Dec; Brass Monkey 107,081, 15 Dec; Sparks 55,996, 18 Dec; Aftershock and Avalanche 39,460, 1 Dec; descriptions and chapter titles as shown. Read 21 Dec 2026. The video's \"6 videos, 634K\" came from our earlier research; the screen today shows 5 and 639K. We're not affiliated, and we don't know how its scripts are written.",
+    "8,000 qualified watch hours in the last 365 days or 20M qualified Shorts views in the last 90 days for new applicants from 1 Feb 2027, channels already in YPP not affected: YouTube's announcement (Team YouTube, 10 Aug 2026, support.google.com/youtube/blog/451804019), read 21 Dec 2026. Today's 4,000 hours or 10M with 1,000 subscribers, and review \"typically in about 1 month\": YouTube Help answer 72851, read 21 Dec 2026. Subscribers staying at 1,000: vidIQ, YouTube Monetization Requirements Are Changing in 2027 (vidiq.com/blog/post/youtube-partner-program-changes-2027). Shown on /guide/before-feb-math.",
+    "Proof: big-frontier/personal-brand/proof/pool.json (pamela, noah)."
+  ]
+}
