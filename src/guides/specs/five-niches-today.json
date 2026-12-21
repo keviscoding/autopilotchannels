@@ -1,0 +1,478 @@
+{
+  "slug": "five-niches-today",
+  "keyword": "SCREWIT",
+  "video": {
+    "job": "c8e4",
+    "title": "Screw it, these are the five niches I'd start today, before YouTube doubles the bar on February 1st"
+  },
+  "promise": "The five niches from the reel, each with its real channel and number (company collapse stories, World War 2 maps, old families and castles, ocean predators, boxing fight stories), the February 1st change, and the honest way Claude or ChatGPT gets you started today: it finds the idea and drafts the script, you add real research and your voice, one good video every other day.",
+  "asOf": "21 December 2026",
+  "meta": {
+    "title": "Screw it: the 5 YouTube niches I'd start today | HeadStart Channels",
+    "description": "The five faceless niches from the reel, each one's real channel re-read on 21 Dec, how much each grew in two days, and the two prompts the reel ran to get video one drafted today.",
+    "ogImage": "/guide/five-niches-today/og.jpg"
+  },
+  "hero": {
+    "kicker": "The five from the reel, checked again today",
+    "title": "Screw it. *Start one of these today.*",
+    "sub": "The five faceless niches I'd start today, before YouTube doubles the bar on February 1st. Each one is a real channel, re-read on 21 December, two days after I filmed it. Then the two prompts I ran on camera, so video one is drafted tonight.",
+    "fan": [
+      {
+        "src": "/guide/five-niches-today/img/apexmorph.jpg",
+        "alt": "ApexMorph's Popular tab: 13.8K subscribers, 15 videos; The Only Animals That Make Orcas Run Away 4.8M views, Why Orcas Are Terrified Of Humpback whales 4.3M, Scientists Dropped A Cow 1629 Meters Down 1M",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@ApexmorphOfficial/videos"
+      },
+      {
+        "src": "/guide/five-niches-today/img/novaboxing.jpg",
+        "alt": "Nova Boxing's Popular tab: 2.41K subscribers, 15 videos; When A Club Brawler Confronted Muhammad Ali 1.3M views, 2 weeks ago",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@NovaBoxing1/videos"
+      },
+      {
+        "src": "/guide/five-niches-today/img/famouslastnames.jpg",
+        "alt": "Famous Last Names' Popular tab: 1.63K subscribers, 12 videos; Which Scottish Clans Still Live in Their Castle? 258K views, 2 weeks ago",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@FamousLastNames/videos"
+      }
+    ],
+    "facts": [
+      "5 niches, 5 real channels",
+      "Every number re-read 21 Dec",
+      "The reel's two prompts, ready to copy"
+    ]
+  },
+  "sections": [
+    {
+      "id": "five",
+      "title": "The *five niches*",
+      "nav": "The 5 niches",
+      "lead": "In the order I said them. Every screenshot is the channel's own page on 21 December: tap it and check it yourself.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "icon": "trending-down",
+              "title": "Company collapse stories",
+              "chips": [
+                "2.75K subscribers",
+                "8 videos",
+                "630K on one video"
+              ],
+              "img": {
+                "src": "/guide/five-niches-today/img/businessstack.jpg",
+                "alt": "Business Stack's Videos tab, 21 Dec: The Complete and Utter Collapse of Tesla's Cybertruck 97K, The Real Reason Sam Altman Wants All Your RAM 30K, Nvidia Achieved Nothing in 2026 12K, The Complete and Utter Collapse of Ubisoft 60K, I Invested $100k Into Every Trump Business 180K, Truth Social is Collapsing and Trump is Panicking 630K views, 2 weeks ago",
+                "frame": "phone",
+                "caption": "Business Stack, Videos tab, 21 Dec. Too new for a Popular button. Tap to open it.",
+                "href": "https://www.youtube.com/@BusinessStackOfficial/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**Business Stack** (@BusinessStackOfficial), \"Business, layer by layer\". Its top video: \"Truth Social is Collapsing and Trump is Panicking\", **630K** in two weeks, on a channel with 8 videos."
+                },
+                {
+                  "label": "Why it's on the list.",
+                  "text": "A brand-new channel hit hundreds of thousands of views within weeks, and it isn't alone: Mr. Company runs the same \"X is collapsing\" shape. Business viewers are older and have money, so advertisers pay more for them."
+                },
+                {
+                  "label": "Start it today.",
+                  "text": "One company in trouble, told start to finish. A script, stock or AI images of the company, your voice. No face.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Business Stack",
+                  "href": "https://www.youtube.com/@BusinessStackOfficial/videos",
+                  "icon": "play"
+                }
+              ],
+              "more": {
+                "label": "Same shape, another channel",
+                "links": [
+                  {
+                    "label": "Mr. Company",
+                    "href": "https://www.youtube.com/@MrCompanyofficial/videos"
+                  }
+                ]
+              }
+            },
+            {
+              "n": 2,
+              "icon": "map",
+              "title": "World War 2 on maps",
+              "chips": [
+                "3.08K subscribers",
+                "8 videos",
+                "774K in 10 days",
+                "30-40 minute videos"
+              ],
+              "img": {
+                "src": "/guide/five-niches-today/img/mapofempire.jpg",
+                "alt": "Mapofempire's Videos tab, 21 Dec: Why Did Hitler Declare War on America? 21K, How Did Hitler Defeat France in Just 6 Weeks? 26K, Why Was a German Army Still Fighting After Berlin Fell? 225K, How Stalin Caught Hitler Off Guard 134K, Why Couldn't HITLER Conquer the USSR? His Main Mistakes on the Map 774K views, 10 days ago",
+                "frame": "phone",
+                "caption": "Mapofempire, Videos tab, 21 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@Mapofempire/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**Map of Empire** (@Mapofempire). \"Why Couldn't HITLER Conquer the USSR? His Main Mistakes, on the Map\": **774K** in 10 days. Its next best, \"How Close Did Germany Come to Ruling the World?\", is at 457K."
+                },
+                {
+                  "label": "Why it's on the list.",
+                  "text": "Every one of its eight videos came out in the last two weeks, and two are already past 450K. Each one runs 30 to 40 minutes, which is exactly the watch time the new bar asks for."
+                },
+                {
+                  "label": "Start it today.",
+                  "text": "One campaign or one decision, explained on the map as it moves. Maps and a voice carry the whole video. This is the niche I ran the prompts below on.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Map of Empire",
+                  "href": "https://www.youtube.com/@Mapofempire/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "icon": "castle",
+              "title": "Old families and castles",
+              "chips": [
+                "1.63K subscribers",
+                "12 videos",
+                "258K on one video"
+              ],
+              "img": {
+                "src": "/guide/five-niches-today/img/famouslastnames.jpg",
+                "alt": "Famous Last Names' Popular tab, 21 Dec: 1.63K subscribers, 12 videos; Which Scottish Clans Still Live in Their Castle? 258K views, 2 weeks ago; The Line on a Map That Decided Which German Royals Kept Their Castles 126K, 3 weeks ago",
+                "frame": "phone",
+                "caption": "Famous Last Names, Popular, 21 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@FamousLastNames/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**Famous Last Names** tells \"one true story at a time: one house, one family\". \"Which Scottish Clans Still Live in Their Castle?\": **258K** in two weeks, on 1.63K subscribers."
+                },
+                {
+                  "label": "Why it's on the list.",
+                  "text": "The views are more than 150 times the subscriber count. Old money, royals and the houses they kept are a steady draw for an older audience."
+                },
+                {
+                  "label": "Start it today.",
+                  "text": "One family, one house, and what happened to them. A script, photos and images of the castle, your voice.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Famous Last Names",
+                  "href": "https://www.youtube.com/@FamousLastNames/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 4,
+              "icon": "fish",
+              "title": "Ocean predators",
+              "chips": [
+                "13.8K subscribers",
+                "15 videos",
+                "4.8M on one video"
+              ],
+              "img": {
+                "src": "/guide/five-niches-today/img/apexmorph.jpg",
+                "alt": "ApexMorph's Popular tab, 21 Dec: 13.8K subscribers, 15 videos; The Only Animals That Make Orcas Run Away 4.8M views, 1 month ago; Why Orcas Are Terrified Of Humpback whales 4.3M; Scientists Dropped A Cow 1629 Meters Down 1M, 12 days ago",
+                "frame": "phone",
+                "caption": "ApexMorph, Popular, 21 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@ApexmorphOfficial/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**ApexMorph** (@ApexmorphOfficial): \"I tell stories about apex predators.\" \"The Only Animals That Make Orcas Run Away\": **4.8M** in about a month. Then 4.3M and 1M."
+                },
+                {
+                  "label": "Why it's on the list.",
+                  "text": "Three videos at a million or more, on only 15 uploads. One animal question, asked the way a curious kid would, keeps working."
+                },
+                {
+                  "label": "Start it today.",
+                  "text": "One \"why does this animal fear that one\" question, answered. A script, stock or AI ocean images, your voice.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See ApexMorph",
+                  "href": "https://www.youtube.com/@ApexmorphOfficial/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 5,
+              "icon": "swords",
+              "title": "Boxing fight stories",
+              "chips": [
+                "2.41K subscribers",
+                "15 videos",
+                "1.3M on one video"
+              ],
+              "img": {
+                "src": "/guide/five-niches-today/img/novaboxing.jpg",
+                "alt": "Nova Boxing's Popular tab, 21 Dec: 2.41K subscribers, 15 videos; When A Club Brawler Confronted Muhammad Ali 1.3M views, 2 weeks ago; When Tyson Made an UNDEFEATED Showboater Pay 229K, 4 weeks ago",
+                "frame": "phone",
+                "caption": "Nova Boxing, Popular, 21 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@NovaBoxing1/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**Nova Boxing** (@NovaBoxing1; there are other Nova Boxings, this is the one). \"When A Club Brawler Confronted Muhammad Ali\": **1.3M** in two weeks, on 2.41K subscribers."
+                },
+                {
+                  "label": "Why it's on the list.",
+                  "text": "Every title is the same shape, \"When X faced...\", and the audience is older men who watch long. The copies that started this month are still tiny."
+                },
+                {
+                  "label": "Start it today.",
+                  "text": "One famous fight told as a story: who, the build-up, what happened. A script, photos or images, your voice. Don't use real fight footage.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Nova Boxing",
+                  "href": "https://www.youtube.com/@NovaBoxing1/videos",
+                  "icon": "play"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "climbing",
+      "title": "Two days later, *still climbing*",
+      "nav": "Still climbing",
+      "tone": "sand",
+      "lead": "I said these numbers on 19 December. On 21 December I opened the same videos again.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "The video",
+            "19 Dec (the reel) → 21 Dec"
+          ],
+          "rows": [
+            [
+              "**Business Stack**, Truth Social is Collapsing",
+              "628K → **630K**"
+            ],
+            [
+              "**Map of Empire**, Why Couldn't Hitler Conquer the USSR?",
+              "738K → **774K**"
+            ],
+            [
+              "**Famous Last Names**, Which Scottish Clans Still Live in Their Castle?",
+              "239K → **258K**"
+            ],
+            [
+              "**ApexMorph**, The Only Animals That Make Orcas Run Away",
+              "4.8M → **4.8M**"
+            ],
+            [
+              "**Nova Boxing**, When A Club Brawler Confronted Muhammad Ali",
+              "1.2M → **1.3M**"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "That's why it's \"today\". Map of Empire added 36,000 views in two days to a video that is ten days old. These aren't old hits you're copying. They are being watched right now."
+        }
+      ]
+    },
+    {
+      "id": "february",
+      "title": "Why *before February 1st*",
+      "nav": "February 1st",
+      "blocks": [
+        {
+          "type": "p",
+          "size": "lead",
+          "text": "The bar doubles for anyone who applies after February 1st, 2027."
+        },
+        {
+          "type": "cards",
+          "items": [
+            {
+              "icon": "clock",
+              "title": "8,000 watch hours",
+              "text": "In the last 365 days, instead of 4,000. This is the route long videos like the five above are built for."
+            },
+            {
+              "icon": "smartphone",
+              "title": "Or 20M Shorts views",
+              "text": "In the last 90 days, instead of 10 million."
+            },
+            {
+              "icon": "shield-check",
+              "title": "Already in? Not affected",
+              "text": "Channels already in the Partner Program keep their status. Subscribers stay at 1,000."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Most new channels won't reach 4,000 hours by then, and I won't pretend otherwise. What counts is that you qualify and apply in time, so the sooner you start, the better."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "YouTube's own screens and the full Claude walkthrough",
+              "href": "/guide/any-niche-before-february?source=guide-screwit",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prompts",
+      "title": "The two prompts I ran *on camera*",
+      "nav": "The two prompts",
+      "lead": "In the reel I ran these on World War 2 maps, Map of Empire's niche. Type any of the five and they fill in.",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "Video one, drafted today",
+          "note": "Paste them into Claude or ChatGPT, one after the other, in the same chat.",
+          "fields": [
+            {
+              "key": "niche",
+              "label": "Your niche (one of the five)",
+              "placeholder": "World War II maps"
+            }
+          ],
+          "items": [
+            {
+              "title": "Five ideas and the first draft",
+              "where": "Claude or ChatGPT · a new chat",
+              "text": "Find me 5 video ideas for a {niche} channel and draft the first script"
+            },
+            {
+              "title": "The research and the voiceover",
+              "where": "Same chat · after the draft comes back",
+              "text": "Now add the real research for script 1 and write the voiceover"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "sand",
+          "icon": "pen-line",
+          "title": "The AI drafts. You make it yours.",
+          "paras": [
+            "**It finds the idea and drafts the script.** That's the fast part.",
+            "**You add the real research and your own voice.** Check every date and number it gives you against a real source, then rewrite the lines the way you'd say them. That's what makes it yours.",
+            "**One good video every other day, never daily AI slop.** YouTube demonetizes mass-produced, templated videos under its inauthentic content rule."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "today",
+      "title": "Your *today* list",
+      "nav": "Your today list",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "five-niches-today",
+          "title": "Start before tonight",
+          "note": "Tick as you go. It stays on this phone.",
+          "items": [
+            {
+              "title": "Pick one of the five.",
+              "text": "The one you'd happily watch ten videos of. You'll be making them."
+            },
+            {
+              "title": "Open its channel and write down its top three titles.",
+              "text": "Popular tab, or Videos for the newest channels. That's what this audience already clicked."
+            },
+            {
+              "title": "Run prompt 1 with your niche.",
+              "text": "Pick the idea closest to those top titles."
+            },
+            {
+              "title": "Run prompt 2, then check every fact.",
+              "text": "Every date, name and number, against a real source."
+            },
+            {
+              "title": "Rewrite it in your words and record your voice.",
+              "text": "Out loud, the way you'd tell a friend."
+            },
+            {
+              "title": "Post it. The next one goes up two days later.",
+              "text": "Every other day, not every day."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "callout",
+          "tone": "sand",
+          "icon": "shield-check",
+          "title": "What this list is, and what it isn't",
+          "paras": [
+            "**It's \"working now\", checked on 19 and 21 December.** Niches move. Before you commit, open the channel yourself: the screenshot is the proof, and so is what you see today.",
+            "**Big views on one channel don't promise yours anything.** Most new channels take longer than they hope, and plenty never earn.",
+            "**These channels aren't ours.** We show them as public examples, and we're not affiliated with any of them. Don't copy their videos: make your own in the same shape."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Start today. *This is where today can lead.*",
+    "lead": "Two of our clients, once the niche and the system were both right:",
+    "ids": [
+      "bara",
+      "mike"
+    ]
+  },
+  "vsl": {
+    "title": "\"Screw it\" gets you started. *The training keeps you going.*",
+    "body": [
+      "A niche and a first draft get you started tonight. The free training covers what keeps a channel going: the one format to repeat, and a production system that ships it every other day while you keep your job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The five niches, the channels, the numbers said on camera (628K, 738K in 8 days, 239K, 4.8M, 1.2M), the February 1st lines and the AI split: Kevis's script for reel dn04 (big-frontier/personal-brand/requests/deadline-niches-1219/cards.json and 20261219-103931-coach-iKJ_-dn04/lines.txt), filmed as cut c8e4.",
+    "Why each niche is on the list, how each is made and the catches (business viewers, the copies of boxing stories, no fight footage, Mr. Company): the niche research of 19 Dec 2026 (extension/research/ugc-niches-19dec.md), read live from each channel's page that day.",
+    "Subscribers, video counts, titles, views and ages: each channel's own page, captured 21 Dec 2026 with Chromium as an iPhone 13 (Popular tab; Business Stack and Mapofempire are too new to have one, so their Videos tab). We're not affiliated with any of these channels.",
+    "The two prompts: the ones run on screen in cut c8e4 (Find me 5 video ideas for a World War II maps channel and draft the first script; Now add the real research for script 1 and write the voiceover).",
+    "8,000 qualified watch hours in the last 365 days or 20M qualified Shorts views in the last 90 days for new applicants from 1 Feb 2027, and channels already in YPP not affected: YouTube's announcement (Team YouTube, 10 Aug 2026, support.google.com/youtube/blog/451804019), read 21 Dec 2026. Today's 4,000 hours or 10M Shorts views with 1,000 subscribers: YouTube Help answer 72851, read 21 Dec 2026. Subscribers staying at 1,000: vidIQ, YouTube Monetization Requirements Are Changing in 2027 (vidiq.com/blog/post/youtube-partner-program-changes-2027).",
+    "Mass-produced, templated content isn't monetized: YouTube channel monetization policies, YouTube Help answer 1311392.",
+    "RPMs are left out on purpose: the reel didn't say any, and none can be read off these channels' pages.",
+    "Proof: big-frontier/personal-brand/proof/pool.json (bara, the proof the cut showed; mike)."
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "slug": "views-vs-payout",
+  "keyword": "HEADSTART",
+  "video": {
+    "job": "ae43",
+    "title": "This viral video got 20 million views and made $0"
+  },
+  "promise": "Why 20 million Instagram views can pay $0 while a YouTube video with a quarter of the views gets paid, with Noah's $6,727 in 28 days, and the free training.",
+  "asOf": "21 December 2026",
+  "meta": {
+    "title": "20 million views, $0: Instagram views vs YouTube pay | HeadStart Channels",
+    "description": "Why Instagram views don't pay and YouTube views can: Instagram's own bonus page, YouTube's ad revenue share, the R/C car video from the reel checked today, a views-to-dollars calculator, and Noah's real 28 days.",
+    "ogImage": "/guide/views-vs-payout/og.jpg"
+  },
+  "hero": {
+    "kicker": "The maths behind the video",
+    "title": "20 million views, *$0*. A quarter of that on YouTube *gets paid*.",
+    "sub": "Instagram doesn't pay you for views. YouTube shares its ad money with channels in its Partner Program. Here is each platform's own page, the YouTube video from the reel checked today, and a calculator to run your own numbers.",
+    "img": {
+      "src": "/guide/views-vs-payout/img/rc-car-5m.jpg",
+      "alt": "rctestflight's Can an R/C Car Hit 100,000 Scale Miles? Self Driving Edition on YouTube: 5.3M views, 3 months ago, 55K likes, 2K comments",
+      "frame": "phone",
+      "caption": "The YouTube video from the reel: 5,349,355 views on 21 Dec. Tap to open it.",
+      "href": "https://www.youtube.com/watch?v=LjQ59b9OKyg"
+    },
+    "facts": [
+      "Instagram and YouTube, their own pages",
+      "The reel's YouTube video, checked today",
+      "A calculator with Noah's real 28 days"
+    ]
+  },
+  "sections": [
+    {
+      "id": "instagram",
+      "title": "Instagram: the views, *not the pay*",
+      "nav": "Instagram: views, no pay",
+      "lead": "A reel can go to 20 million views and the app still pays you nothing for them.",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/views-vs-payout/img/ig-bonuses-invite.jpg",
+            "alt": "Instagram for Creators, Bonuses page, Bonuses eligibility: Bonuses are limited time and invitation-only as we build towards a sustainable programme",
+            "frame": "plain",
+            "caption": "Instagram's own Creators page, 21 Dec. Tap to open it.",
+            "href": "https://creators.instagram.com/earn-money/bonuses"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "The only money Instagram pays for how your reels perform is **Bonuses**. Its own page says they are **limited time and invitation-only**. There is no form to apply."
+            },
+            {
+              "type": "p",
+              "text": "The other ways to earn on that page (gifts, subscriptions, badges, branded content) are paid by fans or brands, not for your views."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "youtube",
+      "title": "YouTube: views *share the ad money*",
+      "nav": "YouTube: the ad share",
+      "blocks": [
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/views-vs-payout/img/ypp-revenue-share.jpg",
+            "alt": "YouTube Help, YouTube Partner Program overview and eligibility: starting February 1, 2027, updates to YPP; YPP allows revenue sharing from ads being served on your content",
+            "frame": "phone",
+            "caption": "YouTube Help, answer 72851, 21 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/72851"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "YouTube's own help page says it straight: the Partner Program **allows revenue sharing from ads being served on your content**. The ads on your videos pay your channel a share."
+            },
+            {
+              "type": "p",
+              "text": "And any channel can apply once it passes the bar. For new channels, the bar changes on 1 February 2027:"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "To join the Partner Program",
+            "Today / from 1 Feb 2027"
+          ],
+          "rows": [
+            [
+              "Subscribers, always",
+              "1,000 / 1,000"
+            ],
+            [
+              "Plus long-video watch hours, last 12 months",
+              "4,000 / **8,000**"
+            ],
+            [
+              "Or Shorts views, last 90 days",
+              "10 million / **20 million**"
+            ],
+            [
+              "Channels already in the program",
+              "Not affected"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "size": "small",
+          "text": "You need the subscribers plus one of the two: the watch hours or the Shorts views. Hours from Shorts watched in the Shorts feed don't count towards the watch hours."
+        }
+      ]
+    },
+    {
+      "id": "the-video",
+      "title": "The YouTube video from the reel, *checked today*",
+      "nav": "The video, checked",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/views-vs-payout/img/rctestflight-popular.jpg",
+            "alt": "rctestflight's channel on YouTube: Daniel Riley, 911K subscribers, 712 videos, Videos tab sorted by Popular, top video 1000W LED Flashlight at 7.5M views",
+            "frame": "phone",
+            "caption": "The channel behind it, Popular, 21 Dec. Tap to open it.",
+            "href": "https://www.youtube.com/@rctestflight/videos"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "**Can an R/C Car Hit 100,000 Scale Miles? Self Driving Edition**, from rctestflight."
+            },
+            {
+              "type": "p",
+              "text": "On 21 December: **5,349,355 views**. Posted 10 September 2026, 20 minutes 50 seconds long. A quarter of 20 million is 5 million, so the reel's maths holds on the views."
+            },
+            {
+              "type": "p",
+              "text": "It's a self-driving RC car going round a track for 20 minutes: the car is the whole show, and a long video like this piles up watch hours. The channel is Daniel Riley's: 911K subscribers and 712 videos of things he builds."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "label": "Open the R/C car video",
+                  "href": "https://www.youtube.com/watch?v=LjQ59b9OKyg",
+                  "icon": "play"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "sand",
+          "icon": "eye-off",
+          "title": "The $42,000: what we can't show",
+          "paras": [
+            "In the reel, the card for this video counts up to **Est. earnings $42K** as I say $42,000. That card is a graphic from the reel I remade, not a YouTube Studio screen. Only the channel can see what a video earned.",
+            "So this page doesn't print an earnings figure for this video. The real Studio we can show is Noah's, below."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calc",
+      "title": "Run *your own* numbers",
+      "nav": "The calculator",
+      "tone": "sand",
+      "lead": "Views times what a channel earns per 1,000 views. Tap a preset or type your own.",
+      "blocks": [
+        {
+          "type": "calc",
+          "title": "YouTube: views into dollars (an estimate)",
+          "views": 698600,
+          "rpm": 9.63,
+          "presets": [
+            {
+              "label": "Noah's 28 days",
+              "views": 698600
+            },
+            {
+              "label": "The R/C car video",
+              "views": 5349355
+            },
+            {
+              "label": "The reel's 20M",
+              "views": 20000000
+            }
+          ],
+          "note": "**$9.63 is Noah's own rate:** US$6,727.73 over 698.6K views in his last 28 days (his Studio, below). It's an example, not a forecast. Your rate depends on the niche, where your viewers live, and long videos vs Shorts, and nothing pays until you're in the Partner Program. It is not what the R/C car video earned: nobody outside that channel can see that."
+        },
+        {
+          "type": "table",
+          "head": [
+            "The same views",
+            "What the platform pays you for them"
+          ],
+          "rows": [
+            [
+              "Instagram reel",
+              "**$0**, unless Instagram invites you to a bonus"
+            ],
+            [
+              "YouTube, channel in the Partner Program",
+              "A share of the ads, at your channel's own rate"
+            ],
+            [
+              "YouTube, channel not in yet",
+              "$0 until you pass the bar above"
+            ]
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Moving from reels to YouTube: what carries over",
+              "href": "/guide/instagram-vs-youtube-pay?source=guide-headstart",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "shield-check",
+          "title": "What views pay, and what they don't",
+          "paras": [
+            "**Views alone pay nothing on either app.** On YouTube they pay once the channel is in the Partner Program, and from 1 February 2027 the bar for new channels doubles.",
+            "**Every channel's rate is different.** Noah's $9.63 per 1,000 views is one real channel's 28 days. Many channels earn less, and plenty never get in.",
+            "**The 20 million is the reel's own figure.** We couldn't open that reel's view count without signing in to Instagram, so we don't show it.",
+            "**rctestflight isn't ours.** It's Daniel Riley's channel (911K subscribers), shown as a public example, checked on 21 Dec. We're not affiliated."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Noah, *from the video*",
+    "lead": "The $6,727 in the reel is his. Here is his Studio, and one more client:",
+    "ids": [
+      "noah",
+      "pamela"
+    ]
+  },
+  "vsl": {
+    "title": "Views are the easy part. *Getting paid is the training.*",
+    "body": [
+      "You asked for the free training, so here it is. It covers what this page can't: the niche to start in, the one format to repeat, and how to keep a good video going out while you keep your job, so your views land on the platform that pays for them."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The claims (20 million views and $0 because Instagram doesn't pay for views; a faceless YouTube video with a quarter of the views made $42,000; Noah's $6,727 in his last 28 days): Kevis's script for video ae43 (format-requests/20261219-091136-clone-e3b126c9/lines.txt) and its cut (jobs/1219-101845-ae43/cut-directed.mp4).",
+    "The $42,000: in the cut, the card for the video counts up to Est. earnings $42K (the SWITCH variation's cut is mid-count, $38K, as he says it). It is the remade reel's own graphic, not a YouTube Studio screen, so no earnings figure for that video is printed here.",
+    "The YouTube video: rctestflight, Can an R/C Car Hit 100,000 Scale Miles? Self Driving Edition (youtube.com/watch?v=LjQ59b9OKyg), its watch page and yt-dlp metadata, read 21 Dec 2026: 5,349,355 views, uploaded 10 Sep 2026, 1,250 seconds, 911K subscribers; the channel's Videos tab sorted by Popular (Daniel Riley, 911K subscribers, 712 videos), same day. We're not affiliated.",
+    "Instagram: creators.instagram.com/earn-money/bonuses, read 21 Dec 2026 (Bonuses are limited time and invitation-only; badges, branded content, gifts and subscriptions as the other ways to earn).",
+    "YouTube: Help answer 72851, read 21 Dec 2026 (revenue sharing from ads; 1,000 subscribers with 4,000 watch hours in 12 months or 10 million Shorts views in 90 days; Shorts-feed hours don't count; updates from 1 Feb 2027). 8,000 watch hours or 20 million Shorts views for new applicants from 1 Feb 2027, channels already in not affected: YouTube's blog post of 10 Aug 2026 (blog.youtube) and vidIQ's write-up (vidiq.com/blog/post/youtube-partner-program-changes-2027), read 21 Dec 2026.",
+    "$9.63 per 1,000 views: Noah's US$6,727.73 divided by his 698.6K views, both on his own Studio screen (last 28 days). An estimate for the calculator, not a forecast.",
+    "Proof: big-frontier/personal-brand/proof/pool.json (noah, pamela)."
+  ]
+}

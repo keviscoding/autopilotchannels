@@ -1,0 +1,313 @@
+{
+  "slug": "thumbnail-from-competitor",
+  "keyword": "BANANA",
+  "video": {
+    "job": "course-v8",
+    "title": "A thumbnail from a competitor's thumbnail"
+  },
+  "promise": "The exact prompt I gave Nano Banana 3 with a competitor's thumbnail as the reference, the settings (thinking level High), the real thumbnail I learned from, what came back (\"One cup. Everywhere.\"), and how to test a few against each other.",
+  "asOf": "21 December 2026",
+  "meta": {
+    "title": "My thumbnail, made from a competitor's thumbnail | HeadStart Channels",
+    "description": "The Nano Banana 3 prompt from the video, ready for your title: the competitor thumbnail as the reference, thinking level High, a photo of the real object, two titles for two batches, and how to A/B test them in YouTube Studio.",
+    "ogImage": "/guide/thumbnail-from-competitor/og.jpg"
+  },
+  "hero": {
+    "kicker": "The prompt from the video",
+    "title": "My thumbnail, made from *a competitor's thumbnail*",
+    "sub": "Straight from my full course. I showed Nano Banana 3 a thumbnail that popped off, told it to learn the style, then gave it my title. It even wrote its own thumbnail text, and it was better than mine. Here's the real thumbnail I learned from, my exact prompt ready for your title, and what came back.",
+    "img": {
+      "src": "/guide/thumbnail-from-competitor/img/result.jpg",
+      "alt": "The thumbnail Nano Banana 3 made: a giant wax paper cup with the teal and purple squiggle, cut open into a miniature school cafeteria and a snack bar full of tiny people, with the text One cup. Everywhere.",
+      "frame": "browser",
+      "caption": "What came back, in the course at 1:31:47. Tap to watch my reaction.",
+      "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=5483s"
+    },
+    "facts": [
+      "1 prompt, 2 titles",
+      "Nano Banana 3 · thinking High",
+      "The real thumbnail I learned from"
+    ]
+  },
+  "sections": [
+    {
+      "id": "reference",
+      "title": "The thumbnail *I learned from*",
+      "nav": "The reference",
+      "lead": "\"I really love this thumbnail. I really do. This thumbnail style is so remarkable.\" (1:26:34)",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/thumbnail-from-competitor/img/folkwell-today.jpg",
+            "alt": "Folkwell (@Folkwell) on a phone, 21 Dec 2026: 2.76K subscribers, 1 video; Why Your Grandparents Kept Their Living Room Off-Limits, 242K views, 2 weeks ago, thumbnail Two rooms. Two rules.",
+            "frame": "phone",
+            "caption": "Folkwell today. Tap to open the channel.",
+            "href": "https://www.youtube.com/@Folkwell/videos"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "**Folkwell**, a documentary channel about \"the hidden rules of everyday life\". **One video, 242K views**, on a channel with 2.76K subscribers."
+            },
+            {
+              "type": "p",
+              "text": "When I found it in the course it was 221K views, 10 days old. A channel with one video doesn't get that from its subscribers. The click came from the **packaging**: a doll's-house cutaway of two rooms, and four words."
+            },
+            {
+              "type": "p",
+              "text": "I went looking for it on purpose: \"I want to find the competition channel.\" Same lane as my video, everyday things from the past. Pick yours the same way: **a thumbnail that popped off in your lane**, not just one you like."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "label": "Open Folkwell on YouTube",
+                  "href": "https://www.youtube.com/@Folkwell/videos",
+                  "icon": "play"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/thumbnail-from-competitor/img/folkwell-thumb.jpg",
+            "alt": "In the course: Folkwell's Why Your Grandparents Kept Their Living Room Off-Limits, 13:54 long, 221K views, 10 days ago, vidIQ 92 VPH and 19.5x, with the thumbnail Two rooms. Two rules. selected for a screenshot",
+            "frame": "browser",
+            "caption": "Grabbing it with a screenshot tool in the course (1:26:50). That screenshot is the reference.",
+            "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=5194s"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prompt",
+      "title": "The prompt, *ready for your title*",
+      "nav": "The prompt",
+      "tone": "sand",
+      "lead": "Set it up like this, drag in the two pictures, then paste the prompt with your title under it.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Open Higgsfield, click **Image**, pick **Nano Banana 3**",
+              "text": "\"This is the latest one that just came out.\" (1:25:46)"
+            },
+            {
+              "title": "16:9, 4 outputs, thinking level **High**",
+              "text": "\"Make sure that you set the thinking level to high, because it will allow Nano Banana 3 to actually think through your request.\" I left quality on 1K and wished I hadn't: \"I would want it to be 4K though.\""
+            },
+            {
+              "title": "Drag in a screenshot of the competitor's thumbnail",
+              "text": "Screenshot just the thumbnail, then drop it into the prompt box as a reference."
+            },
+            {
+              "title": "Drag in a photo of the real object, if your title has one",
+              "text": "My title was about a cup nobody knows the name of, so I searched Google Images for the cup the script described and dragged the photo in too. Then it draws the right cup."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/thumbnail-from-competitor/img/prompt-bar.jpg",
+            "alt": "Higgsfield's prompt box: the Folkwell thumbnail as a reference, my prompt Yo, look at this YouTube video. I really love that thumbnail, it absolutely popped off... So the title is below. Why Every '90s Kid Drank From This Exact Cup; settings Nano Banana 3, 1K, High, PNG, 4/4, and the Generate button",
+            "frame": "browser",
+            "caption": "My prompt box, just before Generate (1:29:05). The cup photo is going in at the bottom right.",
+            "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=5345s"
+          }
+        },
+        {
+          "type": "kit",
+          "title": "Your thumbnail prompt",
+          "note": "Your title goes on its own line under the prompt, like mine. Run the first batch, then the second with your other title.",
+          "fields": [
+            {
+              "key": "title",
+              "label": "Your video's title",
+              "placeholder": "Why Every '90s Kid Drank From This Exact Cup"
+            },
+            {
+              "key": "title2",
+              "label": "A second title to test",
+              "placeholder": "Why This Exact Paper Cup Was Everywhere"
+            }
+          ],
+          "items": [
+            {
+              "title": "Batch 1: learn the style, use my title",
+              "where": "Higgsfield · Image · **Nano Banana 3** · 16:9 · 4 outputs · thinking **High** · the competitor's thumbnail (and the object photo) dragged in",
+              "text": "Yo, look at this YouTube video. I really love that thumbnail, it absolutely popped off. I want you to learn from that thumbnail style, and after you learn from it, I'm gonna give you a new title that you're gonna use to use what you learned to make me the thumbnail for that title. So the title is below.\n\n{title}",
+              "at": "1:27:29",
+              "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=5249s"
+            },
+            {
+              "title": "Batch 2: the same, with your other title",
+              "where": "Same settings and references · \"I'm going to choose and use the other title now... use this to generate one more batch.\"",
+              "text": "Yo, look at this YouTube video. I really love that thumbnail, it absolutely popped off. I want you to learn from that thumbnail style, and after you learn from it, I'm gonna give you a new title that you're gonna use to use what you learned to make me the thumbnail for that title. So the title is below.\n\n{title2}",
+              "at": "1:32:20",
+              "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=5540s",
+              "img": {
+                "src": "/guide/thumbnail-from-competitor/img/two-titles.jpg",
+                "alt": "Google AI Studio in the course: Why Every '90s Kid Drank From This Exact Cup, with the second title Why This Exact Paper Cup Was Everywhere highlighted",
+                "frame": "browser",
+                "caption": "My two titles, both from the script chat."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "result",
+      "title": "What came back: *\"One cup. Everywhere.\"*",
+      "nav": "What came back",
+      "lead": "\"Beautiful. Oh my God. It is so good. I don't even know what to say.\" (1:31:23)",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/thumbnail-from-competitor/img/batch.jpg",
+            "alt": "The Nano Banana 3 batch in Higgsfield: four thumbnails of the teal and purple paper cup with miniature scenes, a school water fountain, a snack bar and a cafeteria, each with the text One cup. Everywhere., and a new batch still Generating",
+            "frame": "browser",
+            "caption": "The batch, with the next one generating. Every one wrote the same three words on its own.",
+            "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=5531s"
+          }
+        },
+        {
+          "type": "cards",
+          "items": [
+            {
+              "icon": "type",
+              "title": "It wrote its own text",
+              "text": "My title was a question. It put **\"One cup. Everywhere.\"** on the thumbnail instead. \"I also like the thumbnail text that it came up with on its own, by the way.\" (1:32:12)"
+            },
+            {
+              "icon": "layers",
+              "title": "It learned the style, not the picture",
+              "text": "Folkwell's thumbnail is a cutaway of two rooms. Mine came back as a cutaway too, inside **my** cup, with **my** scenes from the script: a school fountain, a snack bar, a cafeteria."
+            },
+            {
+              "icon": "image",
+              "title": "The details",
+              "text": "Nano Banana 3, quality 1K, 1344×756, created 13 Dec 2026 at 12:18 PM, as Higgsfield showed it. Set 4K before you run yours."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "test",
+      "title": "Make a few, *then test them*",
+      "nav": "Test them",
+      "tone": "sand",
+      "lead": "\"One cup everywhere. This is nice. I like this. We can do a lot of A/B tests.\" (1:32:00) YouTube Studio does the testing for you.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "YouTube Studio A/B test",
+            "What YouTube Help says"
+          ],
+          "rows": [
+            [
+              "How many",
+              "Up to **3** titles and/or thumbnails in one test."
+            ],
+            [
+              "Where",
+              "YouTube Studio on a **computer** only, with advanced features turned on."
+            ],
+            [
+              "How it picks",
+              "The one with the **highest watch time** is shown to everyone. If there's no clear winner, your first one stays."
+            ],
+            [
+              "How long",
+              "Usually within **two weeks**, sometimes a few days."
+            ],
+            [
+              "Not for",
+              "Shorts, Premieres (until they become long-form), Scheduled Lives, made-for-kids, mature-audience and private videos."
+            ]
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "YouTube Help: A/B test titles & thumbnails",
+              "href": "https://support.google.com/youtube/answer/13861714",
+              "icon": "external-link"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "nav": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "What this prompt doesn't do for you",
+          "icon": "info",
+          "tone": "sand",
+          "paras": [
+            "**Learn the style, never copy the picture.** The prompt asks it to learn from the thumbnail and make a new one for your title. Don't upload their thumbnail as yours or reuse their words.",
+            "**Look at every result.** Check the text is spelled right and the object is the real one. That's why I gave it a photo of the cup.",
+            "**It costs credits.** Every batch of four is a paid generation on Higgsfield.",
+            "**A great thumbnail on a weak idea still flops.** The thumbnail gets the click; the niche and the video decide the rest."
+          ]
+        },
+        {
+          "type": "p",
+          "size": "small",
+          "text": "Folkwell is a real channel we're not affiliated with. Its thumbnail is shown here only as the reference I used in the course."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "All six prompts from the course",
+              "href": "/guide/course-prompts?source=guide-banana",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "Watch the thumbnail part (1:25:46)",
+              "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=5146s",
+              "icon": "play"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "The click is where *views start*",
+    "lead": "Mike's channel pulls tens of millions of views a month. Bara passed 100,000 subscribers.",
+    "ids": [
+      "mike",
+      "bara"
+    ]
+  },
+  "vsl": {
+    "title": "The thumbnail gets the click. *It's one part of three.*",
+    "body": [
+      "A thumbnail only works on a video people already want. The free training covers the parts that decide that: picking a niche that's working right now, and the one format to repeat until it pays."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The prompt, the settings, both titles, the results and my reactions: my full course, The NEW Way to Do YouTube Automation With GPT-6.3 Astra (Full Course), youtube.com/watch?v=S1XsTgwZzos, recorded 13 Dec and uploaded 14 Dec 2026. Nano Banana 3 at 1:25:46, the reference at 1:26:34-1:27:00, the prompt at 1:27:29-1:28:08, the cup photo at 1:28:15-1:29:10, the results at 1:31:23-1:32:12, the second title at 1:32:20. The screens are frames of that recording at 1:26:50, 1:29:05, 1:31:49, 1:32:11 and 1:32:32. The prompt is the one typed in Higgsfield's box, word for word.",
+    "Folkwell (@Folkwell), Videos tab read on a phone 21 Dec 2026: 2.76K subscribers, 1 video; Why Your Grandparents Kept Their Living Room Off-Limits, 242K views, 2 weeks old. In the course (13 Dec): 2.7K subscribers, 221K views, 10 days old, vidIQ 92 VPH and 19.5x. youtube.com/@Folkwell",
+    "A/B testing: YouTube Help, A/B test titles & thumbnails, support.google.com/youtube/answer/13861714, read 21 Dec 2026.",
+    "Left out on purpose: what a batch costs, because the credit count on my Generate button isn't readable in the recording.",
+    "Proof: big-frontier/personal-brand/proof/pool.json (mike: his YouTube Studio, last 28 days; bara: his Silver Creator Award)."
+  ]
+}

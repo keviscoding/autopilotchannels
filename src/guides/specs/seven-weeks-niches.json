@@ -1,0 +1,338 @@
+{
+  "slug": "seven-weeks-niches",
+  "keyword": "SEVENWEEKS",
+  "video": {
+    "job": "h0on-dn01",
+    "title": "You have less than seven weeks to start your YouTube channel before getting paid gets twice as hard"
+  },
+  "promise": "Why getting paid on YouTube gets twice as hard for anyone who applies after February 1st, the honest way to use Claude or ChatGPT (the company-collapse prompt), and three niches to start right now: Business Stack, Hedge Fund Explained and Small Print.",
+  "asOf": "21 December 2026",
+  "meta": {
+    "title": "3 niches to start before getting paid on YouTube gets twice as hard | HeadStart Channels",
+    "description": "The company-collapse prompt from the video, the honest way to use Claude or ChatGPT, and three niches to start now (Business Stack, Hedge Fund Explained, Small Print), each with its real channel page captured today.",
+    "ogImage": "/guide/seven-weeks-niches/og.jpg"
+  },
+  "hero": {
+    "kicker": "Everything from the video",
+    "title": "Start before getting paid gets *twice as hard*",
+    "sub": "For anyone who applies after February 1st, YouTube doubles the bar. Here's the honest way to use Claude or ChatGPT, the exact prompt from the video, and the three niches I'd start right now, each with its real channel, captured today.",
+    "fan": [
+      {
+        "src": "/guide/seven-weeks-niches/img/hedge-fund-explained.jpg",
+        "alt": "Hedge Fund Explained's Popular tab: 15.4K subscribers, 10 videos; Wall Street Is Selling Tech Stocks. Here's Why. at 1.3M views, Berkshire Bought Google at $350 at 494K, NVIDIA Is Priced for an AI Disaster at 124K",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/seven-weeks-niches/img/business-stack-fan.jpg",
+        "alt": "Business Stack's Videos tab, newest first: The Complete and Utter Collapse of Tesla's Cybertruck 97K, I Invested $100k Into Every Trump Business 180K, Truth Social is Collapsing and Trump is Panicking 630K views, 2 weeks ago",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/seven-weeks-niches/img/small-print.jpg",
+        "alt": "Small Print's Popular tab: 9.49K subscribers, 10 videos; Why Does Russia Want the Donbas So Badly? at 672K views, Why Does America Want Cuba So Badly? at 247K",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "The prompt from the video",
+      "3 niches, 5 real channels",
+      "RPMs labelled as estimates"
+    ]
+  },
+  "sections": [
+    {
+      "id": "bar",
+      "title": "What *doubles*, and for who",
+      "nav": "What doubles",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "calendar-clock",
+          "title": "The bar doubles for anyone who applies after February 1st",
+          "paras": [
+            "**Right now:** 4,000 watch hours, or 10 million Shorts views in 90 days.",
+            "**Apply after February 1st:** 8,000 watch hours, or 20 million Shorts views in 90 days.",
+            "**Already monetized?** You're not affected. So if you want to qualify and apply before February 1st, the honest move is to start now."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "YouTube's own screens for the rule",
+              "href": "/guide/monetize-before-february?source=guide-sevenweeks",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prompt",
+      "title": "The honest way to use *Claude or ChatGPT*",
+      "nav": "The prompt",
+      "lead": "Open Claude or ChatGPT, start a new chat and type the line from the video. It finds the idea and drafts the script. You add real research and your voice.",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "The prompt from the video",
+          "note": "Leave the box empty for the video's niche (company collapse), or type one of the other two below. The prompt fills in as you type.",
+          "fields": [
+            {
+              "key": "niche",
+              "label": "Your niche",
+              "placeholder": "company collapse"
+            }
+          ],
+          "items": [
+            {
+              "title": "Ideas, then the script",
+              "where": "Claude or ChatGPT · a **new chat** · one message",
+              "text": "Give me {niche} video ideas, then draft a script for the best one."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "The AI does",
+            "You do"
+          ],
+          "rows": [
+            [
+              "Finds the idea",
+              "Pick the one you'd actually click"
+            ],
+            [
+              "Drafts the script",
+              "Add **real research**: check every name, date and number against a real source"
+            ],
+            [
+              "Writes words",
+              "Say them in **your own voice**"
+            ]
+          ]
+        },
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/seven-weeks-niches/img/yt-inauthentic.jpg",
+            "alt": "YouTube Help, channel monetization policies: content should be original and authentic, and not be mass-produced, generic, repetitive, or manipulative",
+            "frame": "phone",
+            "caption": "YouTube Help, read 21 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/1311392"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "Post **one good video every other day**, not daily AI slop."
+            },
+            {
+              "type": "p",
+              "text": "YouTube demonetizes mass-produced, templated AI videos. Its own policy says monetized content must not be “mass-produced, generic, repetitive, or manipulative”. Since July 2025 that rule is called **inauthentic content**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "niches",
+      "title": "Three niches I'd *start right now*",
+      "nav": "The 3 niches",
+      "lead": "The screenshot is the proof: tap it to open the channel and look for yourself. Numbers as on screen, 21 Dec.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "icon": "trending-down",
+              "title": "Company collapse stories",
+              "chips": [
+                "630K on one video in 2 weeks",
+                "8 videos",
+                "around $8–20 RPM (estimate)"
+              ],
+              "img": {
+                "src": "/guide/seven-weeks-niches/img/business-stack.jpg",
+                "alt": "Business Stack's Videos tab: 2.75K subscribers, 8 videos; Truth Social is Collapsing and Trump is Panicking at 630K views, 2 weeks ago; I Invested $100k Into Every Trump Business at 180K; The Complete and Utter Collapse of Tesla's Cybertruck at 97K",
+                "frame": "phone",
+                "href": "https://www.youtube.com/@BusinessStackOfficial/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**Business Stack**, “business, layer by layer”. Top: “Truth Social is Collapsing and Trump is Panicking” (630K, 2 weeks ago). Its oldest upload is 3 weeks old, so the whole channel is about three weeks old."
+                },
+                {
+                  "label": "Why it works.",
+                  "text": "Business viewers are older and have money, so the ads tend to pay well: around $8 to $20 per 1,000 views is the rough range for this audience, an estimate, not a promise."
+                },
+                {
+                  "label": "Video #1.",
+                  "text": "Run the prompt above as it is. Script, images of the company, your voice. No face needed.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Business Stack",
+                  "href": "https://www.youtube.com/@BusinessStackOfficial/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "icon": "landmark",
+              "title": "Wall Street news, explained simply",
+              "chips": [
+                "1.3M on one video",
+                "10 videos",
+                "around $10–25 RPM (estimate)"
+              ],
+              "img": {
+                "src": "/guide/seven-weeks-niches/img/hedge-fund-explained.jpg",
+                "alt": "Hedge Fund Explained's Popular tab: 15.4K subscribers, 10 videos; Wall Street Is Selling Tech Stocks. Here's Why. at 1.3M views, 4 weeks ago; Berkshire Bought Google at $350 at 494K; NVIDIA Is Priced for an AI Disaster at 124K",
+                "frame": "phone",
+                "href": "https://www.youtube.com/@HedgeFundExplained/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**Hedge Fund Explained**. Top: “Wall Street Is Selling Tech Stocks. Here's Why.” (1.3M, 4 weeks ago), then “Berkshire Bought Google at $350…” (494K)."
+                },
+                {
+                  "label": "Why it works.",
+                  "text": "Every market move is a new video, and finance ads are among the best paid: around $10 to $25 per 1,000 views, an estimate for the audience."
+                },
+                {
+                  "label": "It must be accurate.",
+                  "text": "Money is the one niche where a wrong number costs you. Check every figure the AI writes against the real source, post while the news is fresh, and never make it sound like financial advice.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Hedge Fund Explained",
+                  "href": "https://www.youtube.com/@HedgeFundExplained/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "icon": "map",
+              "title": "Geopolitics on animated maps",
+              "chips": [
+                "672K on one video",
+                "9.49K subscribers",
+                "10 videos"
+              ],
+              "img": {
+                "src": "/guide/seven-weeks-niches/img/small-print.jpg",
+                "alt": "Small Print's Popular tab: 9.49K subscribers, 10 videos; Why Does Russia Want the Donbas So Badly? (The Full Story) at 672K views, 3 weeks ago; Why Does America Want Cuba So Badly? at 247K; Why Does Russia Want Crimea So Badly? at 156K",
+                "frame": "phone",
+                "href": "https://www.youtube.com/@SmallPrint-g2h/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**Small Print**: “Every big moment in history has a line nobody read.” Top: “Why Does Russia Want the Donbas So Badly? (The Full Story)” (672K, 3 weeks ago). The video said 668K two days earlier."
+                },
+                {
+                  "label": "Why it works.",
+                  "text": "The news keeps feeding it, and one question per video (“Why does X want Y so badly?”) repeats on every map."
+                },
+                {
+                  "label": "Video #1.",
+                  "text": "Type “geopolitics on animated maps” in the prompt box. Script, a simple map animation, your voice.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Small Print",
+                  "href": "https://www.youtube.com/@SmallPrint-g2h/videos",
+                  "icon": "play"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "One lucky channel? The second channel in niches 1 and 3",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "A niche is only worth starting if more than one small channel wins in it. Here's a second one for the company-collapse niche and the map niche, captured the same day."
+            },
+            {
+              "type": "gallery",
+              "items": [
+                {
+                  "src": "/guide/seven-weeks-niches/img/mr-company.jpg",
+                  "alt": "Mr. Company's Popular tab: 2.82K subscribers, 11 videos; Five Guys Is (Finally) Getting What They Deserve at 818K views, The Shocking Collapse of Wingstop at 649K, Wendy's Is (Finally) Getting What They Deserve at 634K",
+                  "frame": "phone",
+                  "caption": "Company collapse: **Mr. Company**, 2.82K subs, 818K top.",
+                  "href": "https://www.youtube.com/@MrCompanyofficial/videos"
+                },
+                {
+                  "src": "/guide/seven-weeks-niches/img/glk.jpg",
+                  "alt": "GLK's Popular tab: 3.28K subscribers, 68 videos; We Found the World's Most Dangerous Islands at 510K views, These Places Shouldn't Be On The Map at 493K, The Truth About The World's Most Forbidden Locations at 469K",
+                  "frame": "phone",
+                  "caption": "Maps: **GLK**, 3.28K subs, 510K top.",
+                  "href": "https://www.youtube.com/@GLK-Geography/videos"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "callout",
+          "tone": "sand",
+          "icon": "shield-check",
+          "title": "What this does, and what it doesn't",
+          "paras": [
+            "**Most brand-new channels won't reach 4,000 hours before February 1st.** That's why the line is “start now”, not “get paid by then”.",
+            "**The RPMs are rough ranges for each audience**, not measured on these channels and not a promise of what yours will pay.",
+            "**Small channels move fast.** Every number here was read off the channel's own page on 21 Dec. Tap a screen to see today's.",
+            "**These channels aren't ours.** We show them as public examples. We're not affiliated with any of them."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "What it looks like *once the rest is in place*",
+    "lead": "A niche and a prompt are the start. These are two clients of ours.",
+    "ids": [
+      "leandro",
+      "noah"
+    ]
+  },
+  "vsl": {
+    "title": "Three niches and one prompt are *one part of three*.",
+    "body": [
+      "You asked for the free training, so here it is. It covers what this page can't: picking your niche, the one format to repeat, and how to keep shipping good videos every week while you keep your job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The hook, the rule as said, the prompt (“Give me company collapse video ideas, then draft a script for the best one.”), the honest split (it finds the idea and drafts the script; you add real research and your voice), one good video every other day, and the three niches with their RPM ranges and the accuracy warning: Kevis's script for video h0on-dn01 (requests/deadline-niches-1219/cards.json and 20261219-103931-coach-h0on-dn01/lines.txt).",
+    "Niches, example channels, RPM bands (rough industry ranges for each audience, not measured on these channels) and the second channels (Mr. Company, GLK): our niche research of 19 Dec 2026 (extension/research/ugc-niches-19dec.md).",
+    "Subscribers, video counts, titles, views and ages: read off each channel's own page on 21 Dec 2026 (Popular tab; Business Stack's Videos tab, which has no Popular button yet), captured on an iPhone-sized screen.",
+    "Today's bar (1,000 subscribers with 4,000 qualified watch hours in 12 months, or 10 million qualified Shorts views in 90 days): YouTube Help answer 72851, read 21 Dec 2026. From 1 Feb 2027 new applicants need 8,000 qualified watch hours in 365 days or 20M qualified Shorts views in 90 days, and channels already in the program aren't affected: YouTube's announcement of 10 Aug 2026 (support.google.com/youtube/blog/451804019), read 21 Dec 2026.",
+    "Mass-produced content and the July 2025 rename to inauthentic content: YouTube Help answer 1311392, read 21 Dec 2026.",
+    "Proof: big-frontier/personal-brand/proof/pool.json (leandro, noah)."
+  ]
+}

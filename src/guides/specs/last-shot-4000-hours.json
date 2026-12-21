@@ -1,0 +1,349 @@
+{
+  "slug": "last-shot-4000-hours",
+  "keyword": "LASTSHOT",
+  "video": {
+    "job": "iqTz-dn08",
+    "title": "If YouTube gave me one last shot at 4,000 watch hours before February, this is the only plan I'd use"
+  },
+  "promise": "The plan for one last shot at the old bar: YouTube's eligibility page before and after February 1st, who isn't affected, Claude or ChatGPT for the idea and the draft with your research and voice on top, one good video every other day, and three niches for a brand-new channel: Legit Legends Wrestling, Drawn Up and Steve Talks Food.",
+  "asOf": "21 December 2026",
+  "meta": {
+    "title": "One last shot at 4,000 watch hours before February: the plan | HeadStart Channels",
+    "description": "YouTube's own pages before and after February 1st, how many views 4,000 vs 8,000 hours takes, the prompt from the video, and three niches for a brand-new channel (Legit Legends Wrestling, Drawn Up, Steve Talks Food), captured today.",
+    "ogImage": "/guide/last-shot-4000-hours/og.jpg"
+  },
+  "hero": {
+    "kicker": "The plan from the video",
+    "title": "One last shot at *4,000 watch hours*",
+    "sub": "Qualify and apply before February 1st and you get today's bar. After that it doubles. This is the plan from the video: YouTube's own page before and after, what the hours mean in views, the prompt, and the three niches I'd start a brand-new channel in.",
+    "fan": [
+      {
+        "src": "/guide/last-shot-4000-hours/img/drawn-up-fan.jpg",
+        "alt": "Drawn Up's Popular tab: 6.64K subscribers, 12 videos; The Day the Pac 12 Died at 456K views, How on Earth Did We Get a 24-Team Playoff? at 424K, How Will the 24-Team Playoff Actually Work? at 269K",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/last-shot-4000-hours/img/legit-legends.jpg",
+        "alt": "Legit Legends Wrestling's Popular tab: 1.48K subscribers, 13 videos; 15 Old School Wrestlers Nobody DARED Mess With in Real Life at 178K views, 4 weeks ago",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/last-shot-4000-hours/img/steve-talks-food.jpg",
+        "alt": "Steve Talks Food's Popular tab: 28.5K subscribers, 13 videos; The Deadliest Candy Ever Sold at 6.5M views",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Before and after, on YouTube's own pages",
+      "4,000 vs 8,000 hours in views",
+      "3 niches for a new channel"
+    ]
+  },
+  "sections": [
+    {
+      "id": "before-after",
+      "title": "YouTube's own page: *before and after*",
+      "nav": "Before and after",
+      "lead": "This is YouTube's eligibility page, the rules right now. Then the change.",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/last-shot-4000-hours/img/yt-ypp-today.jpg",
+            "alt": "YouTube Help, YouTube Partner Program eligibility: 1. Get 1,000 subscribers with 4,000 qualified watch hours in the last 12 months, or 2. Get 1,000 subscribers with 10 million qualified Shorts views in the last 90 days; Shorts-feed watch hours don't count toward the 4,000",
+            "frame": "phone",
+            "caption": "**Before.** YouTube Help, read 21 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/72851"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "**Before:** a new channel needs **4,000 watch hours**, or **10 million Shorts views** in 90 days."
+            },
+            {
+              "type": "p",
+              "text": "Qualify and apply before February 1st, and that's the bar you get. Watch hours from the Shorts feed don't count toward the 4,000: they have to come from long videos."
+            }
+          ]
+        },
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/last-shot-4000-hours/img/yt-blog-2027.jpg",
+            "alt": "YouTube's announcement: Starting Feb. 1, 2027, YPP entry thresholds for new applicants are changing to 8,000 qualified watch hours in the last 365 days, or 20M qualified Shorts views in the last 90 days",
+            "frame": "phone",
+            "caption": "**After.** YouTube's announcement, read 21 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/blog/451804019"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "**After:** for anyone who applies after February 1st, **8,000 watch hours** instead of 4,000, or **20 million Shorts views** instead of 10 million."
+            },
+            {
+              "type": "p",
+              "text": "Same 1,000 subscribers. Only the hours and the Shorts views double."
+            }
+          ]
+        },
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/last-shot-4000-hours/img/yt-blog-faq.jpg",
+            "alt": "YouTube's Q and A: No, beginning Feb. 1st, 2027, the new YPP entry eligibility requirements will only apply to new applicants; if you're already in the program you won't be removed",
+            "frame": "phone",
+            "caption": "Who isn't affected, from the same announcement.",
+            "href": "https://support.google.com/youtube/blog/451804019"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "**Channels already monetized aren't affected.** If you're new, the honest move is: **start now.** Most brand-new channels won't reach 4,000 hours by February, so this is a shot, not a promise."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hours",
+      "title": "What 4,000 hours means *in views*",
+      "nav": "Hours into views",
+      "tone": "sand",
+      "lead": "Watch hours are views times the minutes each view watches. That's why the plan uses long videos.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "If each view watches",
+            "Views for 4,000 hours → for 8,000"
+          ],
+          "rows": [
+            [
+              "4 minutes",
+              "**60,000** → 120,000"
+            ],
+            [
+              "8 minutes",
+              "**30,000** → 60,000"
+            ],
+            [
+              "12 minutes",
+              "**20,000** → 40,000"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "4,000 hours is 240,000 minutes. At 8 minutes a view that's 30,000 views, and after February 1st it's 60,000 for the same channel. Every niche below makes videos between 10 and 23 minutes long, and each has single videos past 150,000 views."
+        },
+        {
+          "type": "p",
+          "size": "small",
+          "text": "An illustration, not any channel's real watch time: YouTube only shows that in the channel's own Studio. The full maths for 8,000 hours is on [this page](/guide/long-form?source=guide-lastshot)."
+        }
+      ]
+    },
+    {
+      "id": "prompt",
+      "title": "The fastest way I know: *Claude or ChatGPT*",
+      "nav": "The prompt",
+      "lead": "It finds the idea and drafts the script. You add the real research and your own voice on top.",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "The prompt",
+          "note": "Type one of the three niches below (or leave it empty for the first one). The prompt fills in as you type.",
+          "fields": [
+            {
+              "key": "niche",
+              "label": "Your niche",
+              "placeholder": "old-school wrestling countdowns"
+            }
+          ],
+          "items": [
+            {
+              "title": "Ideas, then a script draft",
+              "where": "Claude or ChatGPT · a **new chat** · one message",
+              "text": "Give me YouTube video ideas for a channel about {niche}, then draft a script for the best one."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "numbered": true,
+          "items": [
+            {
+              "title": "Add your research on top",
+              "text": "Open the draft in your own doc. Check every name, date and number against a real source, and add what the AI missed.",
+              "icon": "search"
+            },
+            {
+              "title": "Make it yours",
+              "text": "Rewrite it the way you talk, then record it in your own voice.",
+              "icon": "mic"
+            },
+            {
+              "title": "One good video every other day",
+              "text": "Never daily AI slop. YouTube demonetizes mass-produced, templated videos.",
+              "icon": "calendar-days"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "niches",
+      "title": "Three niches for a *brand-new channel*",
+      "nav": "The 3 niches",
+      "lead": "If you're starting from zero, these are the three I'd start right now. Tap a screen to open the channel. Numbers as on screen, 21 Dec.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "icon": "trophy",
+              "title": "Old-school wrestling countdowns",
+              "chips": [
+                "178K on one video",
+                "13 videos",
+                "1.48K subscribers"
+              ],
+              "img": {
+                "src": "/guide/last-shot-4000-hours/img/legit-legends.jpg",
+                "alt": "Legit Legends Wrestling's Popular tab: 1.48K subscribers, 13 videos; 15 Old School Wrestlers Nobody DARED Mess With in Real Life at 178K views, 4 weeks ago; 15 More Old School Wrestlers Nobody DARED Mess With at 45K; 12 Old School Wrestlers Even Legends Were Afraid Of at 39K",
+                "frame": "phone",
+                "href": "https://www.youtube.com/@LegitLegendsWrestling/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**Legit Legends Wrestling**: the true stories of old-school wrestling. Top: “15 Old School Wrestlers Nobody DARED Mess With in Real Life” (178K, 4 weeks ago; the video said 176K), then a part two at 45K."
+                },
+                {
+                  "label": "Why it works.",
+                  "text": "Nostalgic men over 35, a countdown that repeats (“15 wrestlers who…”), and 16 to 23-minute videos."
+                },
+                {
+                  "label": "Video #1.",
+                  "text": "Your own countdown: a number, a kind of wrestler, a reason. Photos, your voice.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Legit Legends Wrestling",
+                  "href": "https://www.youtube.com/@LegitLegendsWrestling/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "icon": "medal",
+              "title": "College football history",
+              "chips": [
+                "456K on one video",
+                "every recent one 92K–162K",
+                "12 videos"
+              ],
+              "img": {
+                "src": "/guide/last-shot-4000-hours/img/drawn-up.jpg",
+                "alt": "Drawn Up's Popular tab: 6.64K subscribers, 12 videos; The Day the Pac 12 Died at 456K views, 1 month ago; How on Earth Did We Get a 24-Team Playoff? at 424K; How Will the 24-Team Playoff Actually Work? at 269K; Why Are the Dallas Cowboys in the NFC East? at 162K",
+                "frame": "phone",
+                "href": "https://www.youtube.com/@SportsDrawnUp/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**Drawn Up** (@SportsDrawnUp): “sports, illustrated”. Top: “The Day the Pac 12 Died” (456K, 1 month ago). Every video from the last two weeks sits between 92K and 162K."
+                },
+                {
+                  "label": "Why it works.",
+                  "text": "Not one lucky hit: the whole recent run performs. Older US sports fans, and illustrated stills instead of game footage."
+                },
+                {
+                  "label": "Video #1.",
+                  "text": "One moment that changed the sport (“The Day X Died”), told with illustrated stills and your voice.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Drawn Up",
+                  "href": "https://www.youtube.com/@SportsDrawnUp/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "icon": "candy",
+              "title": "The deadliest X ever sold",
+              "chips": [
+                "6.5M on the candy video",
+                "13 videos",
+                "pick a new object"
+              ],
+              "img": {
+                "src": "/guide/last-shot-4000-hours/img/steve-talks-food.jpg",
+                "alt": "Steve Talks Food's Popular tab: 28.5K subscribers, 13 videos; The Deadliest Candy Ever Sold at 6.5M views, 1 month ago; The Deadliest Snacks Ever Sold at 3.3M; The Deadliest Fast Food Items Ever Sold at 1.6M",
+                "frame": "phone",
+                "href": "https://www.youtube.com/@stevetalksfood/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**Steve Talks Food**. Top: “The Deadliest Candy Ever Sold” (6.5M, 1 month ago), then the deadliest snacks (3.3M) and fast food (1.6M)."
+                },
+                {
+                  "label": "Pick a new object.",
+                  "text": "The title shape is spreading, and food copies are already everywhere. Keep the shape and change the thing: toys, gadgets, cars.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Steve Talks Food",
+                  "href": "https://www.youtube.com/@stevetalksfood/videos",
+                  "icon": "play"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "size": "small",
+          "text": "These channels aren't ours. Public examples, read off their own pages on 21 Dec 2026. We're not affiliated with any of them."
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Watch hours, *for real*",
+    "lead": "Two clients of ours: one accepted into the Partner Program, one with the hours to show for it.",
+    "ids": [
+      "leandro_ypp",
+      "mike"
+    ]
+  },
+  "vsl": {
+    "title": "One last shot is *one part of three*.",
+    "body": [
+      "You asked for the free training, so here it is. It covers what this page can't: picking your niche, the one format to repeat, and how to keep posting good videos every other day while you keep your job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The hook, the before and after on YouTube's eligibility page, who isn't affected, the steps (it finds the idea and drafts the script; you add the real research and your own voice; one good video every other day) and the three niches with their figures: Kevis's script for video iqTz-dn08 (requests/deadline-niches-1219/cards.json and 20261219-103931-coach-iqTz-dn08/lines.txt). The video shows the prompt being typed without reading it out: the prompt here is its step written as one line.",
+    "Before: YouTube Help answer 72851 (1,000 subscribers with 4,000 qualified watch hours in the last 12 months, or 10 million qualified Shorts views in the last 90 days; Shorts-feed hours don't count), read 21 Dec 2026. After and who isn't affected: YouTube's announcement of 10 Aug 2026 and its Q and A (support.google.com/youtube/blog/451804019), read 21 Dec 2026.",
+    "Hours into views: 4,000 hours × 60 = 240,000 minutes, divided by 4, 8 and 12 minutes a view; doubled for 8,000. An illustration, not any channel's real watch time.",
+    "Niches, example channels and the warning on food copies: our niche research of 19 Dec 2026 (extension/research/ugc-niches-19dec.md). Subscribers, counts, titles, views, ages and video lengths: read off each channel's own Popular tab on 21 Dec 2026. Where the video's figures (176K) differ, the screen wins.",
+    "Mass-produced, templated content isn't monetized: YouTube Help answer 1311392, read 21 Dec 2026.",
+    "Proof: big-frontier/personal-brand/proof/pool.json (leandro_ypp, mike)."
+  ]
+}

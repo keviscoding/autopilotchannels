@@ -1,0 +1,347 @@
+{
+  "slug": "twice-as-hard",
+  "keyword": "DEADLINE",
+  "source": "ig-deadline2",
+  "takesKeywordFrom": "claude-youtube-video",
+  "video": {
+    "job": "h0on-dn03",
+    "title": "YouTube is about to make getting paid twice as hard"
+  },
+  "promise": "Stop researching and start: the new bar for anyone who applies after February 1st, the honest way to use Claude or ChatGPT (ideas in a winning niche, then the script, with your research and voice), one good video every other day, and three niches to start right now: Map of Empire, The Coldest Case and The Language Map.",
+  "asOf": "21 December 2026",
+  "meta": {
+    "title": "YouTube is making getting paid twice as hard. Stop researching, start here | HeadStart Channels",
+    "description": "The research is done: three niches winning right now (Map of Empire, The Coldest Case, The Language Map), re-checked two days after the video, the two Claude prompts from it and a plan you can tick.",
+    "ogImage": "/guide/twice-as-hard/og.jpg"
+  },
+  "hero": {
+    "kicker": "For everyone still researching",
+    "title": "The research is done. *Start here.*",
+    "sub": "YouTube is about to make getting paid twice as hard, and the people it'll hurt most are the ones still researching. So here's the research: three niches winning right now, checked again two days after the video, the two prompts, and a plan you can tick off.",
+    "fan": [
+      {
+        "src": "/guide/twice-as-hard/img/the-coldest-case.jpg",
+        "alt": "The Coldest Case's Popular tab: 2.43K subscribers, 19 videos; Someone Was in Mexico 250,000 Years Ago at 360K views, 2 weeks ago",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/twice-as-hard/img/map-of-empire-fan.jpg",
+        "alt": "Map of Empire's Videos tab, newest first, down to Why Couldn't HITLER Conquer the USSR? His Main Mistakes at 774K views, 10 days ago",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/twice-as-hard/img/the-language-map.jpg",
+        "alt": "The Language Map's Popular tab: 7.26K subscribers, 15 videos; Why Did Spain Rule the Philippines for 300 Years at 1M views",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "3 niches, re-checked 21 Dec",
+      "The two prompts from the video",
+      "A plan you can tick"
+    ]
+  },
+  "sections": [
+    {
+      "id": "bar",
+      "title": "Twice as hard, *for who*",
+      "nav": "What changes",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/twice-as-hard/img/yt-blog-2027.jpg",
+            "alt": "YouTube's announcement: Starting Feb. 1, 2027, YPP entry thresholds for new applicants are changing to 8,000 qualified watch hours in the last 365 days, or 20M qualified Shorts views in the last 90 days; if you are already in YPP, your status is not impacted",
+            "frame": "phone",
+            "caption": "YouTube's announcement, read 21 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/blog/451804019"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "**Right now:** 4,000 watch hours, or 10 million Shorts views in 90 days."
+            },
+            {
+              "type": "p",
+              "text": "**For anyone who applies after February 1st:** 8,000 watch hours, or 20 million Shorts views in 90 days. Already-monetized channels aren't affected."
+            },
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "Every week spent picking the perfect niche is a week of watch hours you don't have."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "niches",
+      "title": "The research: *three niches winning right now*",
+      "nav": "The 3 niches",
+      "lead": "The video named them on 19 Dec. We opened every channel again on 21 Dec: all three are still climbing.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "The video said, 19 Dec",
+            "The channel's page, 21 Dec"
+          ],
+          "rows": [
+            [
+              "**Map of Empire**: 11 days old, 738K in 8 days",
+              "**774K** on “Why Couldn't HITLER Conquer the USSR?”, 8 videos, the oldest 13 days ago"
+            ],
+            [
+              "**The Coldest Case**: 359K in two weeks",
+              "**360K** on “Someone Was in Mexico 250,000 Years Ago”, and two more past 230K"
+            ],
+            [
+              "**The Language Map**: 1 million views",
+              "**1M** on “Why Did Spain Rule the Philippines for 300 Years”, 15 videos"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "size": "small",
+          "text": "Tap a screen to open the channel and look for yourself."
+        },
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "icon": "swords",
+              "title": "World War 2 on animated maps",
+              "chips": [
+                "774K on one video",
+                "8 videos",
+                "about 2 weeks old"
+              ],
+              "img": {
+                "src": "/guide/twice-as-hard/img/map-of-empire.jpg",
+                "alt": "Map of Empire's Videos tab, newest first: 3.08K subscribers, 8 videos; Why Did Hitler Declare War on America? 21K, 2 days ago; How Did Hitler Defeat France in Just 6 Weeks? 26K; Why Was a German Army Still Fighting After Berlin Fell? 225K; How Stalin Caught Hitler Off Guard 134K; Why Couldn't HITLER Conquer the USSR? His Main Mistakes at 774K views, 10 days ago",
+                "frame": "phone",
+                "href": "https://www.youtube.com/@Mapofempire/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**Map of Empire** (@Mapofempire): “How does one city become an empire, and how does an empire lose everything?” Top: “Why Couldn't HITLER Conquer the USSR? His Main Mistakes — on the Map” (774K, 10 days ago), then “How Close Did Germany Come to Ruling the World?” (457K)."
+                },
+                {
+                  "label": "Why it works.",
+                  "text": "Eight videos, the oldest 13 days old, and one already past 700K. Long videos too (30 to 40 minutes), which is what watch hours are made of."
+                },
+                {
+                  "label": "Video #1.",
+                  "text": "One “why did…” question from the war, told on a map. Maps or cartoon images, your voice.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Map of Empire",
+                  "href": "https://www.youtube.com/@Mapofempire/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "icon": "shovel",
+              "title": "Archaeology: who was here first",
+              "chips": [
+                "360K on one video in 2 weeks",
+                "19 videos",
+                "2.43K subscribers"
+              ],
+              "img": {
+                "src": "/guide/twice-as-hard/img/the-coldest-case.jpg",
+                "alt": "The Coldest Case's Popular tab: 2.43K subscribers, 19 videos; Someone Was in Mexico 250,000 Years Ago, Before Our Species at 360K views, 2 weeks ago; Someone Was in California 200,000 Years Ago at 242K; Someone Was in Brazil 300,000 Years Ago at 231K",
+                "frame": "phone",
+                "href": "https://www.youtube.com/@thecoldestcasedocs/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**The Coldest Case**: “Every ruin is a scene. Every artifact is evidence.” Top: “Someone Was in Mexico 250,000 Years Ago — Before Our Species…” (360K, 2 weeks ago), then California (242K) and Brazil (231K)."
+                },
+                {
+                  "label": "Why it works.",
+                  "text": "One title shape, a new place each time, and new finds make the news every week. Three videos past 230K on 2.43K subscribers."
+                },
+                {
+                  "label": "Video #1.",
+                  "text": "One real dig that changes who was there first. Script from the published find, photos, your voice.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See The Coldest Case",
+                  "href": "https://www.youtube.com/@thecoldestcasedocs/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "icon": "languages",
+              "title": "Language history: why does X speak Y",
+              "chips": [
+                "1M on one video",
+                "15 videos",
+                "7.26K subscribers"
+              ],
+              "img": {
+                "src": "/guide/twice-as-hard/img/the-language-map.jpg",
+                "alt": "The Language Map's Popular tab: 7.26K subscribers, 15 videos; Why Did Spain Rule the Philippines for 300 Years but Leave at 1M views, 2 months ago; India Gave English an Expiry Date at 235K; Why Did the Dutch Rule Indonesia for 350 Years at 230K",
+                "frame": "phone",
+                "href": "https://www.youtube.com/@TheLanguageMap/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**The Language Map**. Top: “Why Did Spain Rule the Philippines for 300 Years but Leave…” (1M, 2 months ago), the one the video named, then India (235K) and the Dutch in Indonesia (230K)."
+                },
+                {
+                  "label": "Why it works.",
+                  "text": "Every country is a question people already wonder about, and the answer is a map."
+                },
+                {
+                  "label": "Video #1.",
+                  "text": "Pick a country where the language surprises people and ask why. Maps, your voice.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See The Language Map",
+                  "href": "https://www.youtube.com/@TheLanguageMap/videos",
+                  "icon": "play"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "title": "Stop researching. *Start.*",
+      "nav": "The plan",
+      "tone": "sand",
+      "lead": "The two prompts from the video, then the plan to tick off.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Ask Claude or ChatGPT for video ideas in a niche that's winning.",
+              "text": "Swap in any of the three niches above.",
+              "copy": {
+                "label": "Prompt 1",
+                "text": "Give me YouTube video ideas for a channel about World War 2 on animated maps."
+              }
+            },
+            {
+              "title": "Then let it draft the script.",
+              "text": "Same chat, after you've picked the idea.",
+              "copy": {
+                "label": "Prompt 2",
+                "text": "Draft the script for the best one."
+              }
+            },
+            {
+              "title": "You add real research and your own voice.",
+              "text": "Check every date, name and place against a real source, then rewrite it the way you talk."
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "id": "twice-as-hard",
+          "title": "From researching to posting",
+          "note": "Your ticks are saved in this browser only.",
+          "items": [
+            {
+              "title": "Pick one of the three niches",
+              "text": "Not a fourth. The research above is enough."
+            },
+            {
+              "title": "Run prompt 1 and keep one idea"
+            },
+            {
+              "title": "Run prompt 2 for the draft"
+            },
+            {
+              "title": "Add the real research",
+              "text": "Every fact checked against a source you could link."
+            },
+            {
+              "title": "Rewrite it in your own words and record it in your own voice"
+            },
+            {
+              "title": "Post it",
+              "text": "Then the next one two days later: one good video every other day."
+            },
+            {
+              "title": "Never post daily AI slop",
+              "text": "YouTube demonetizes mass-produced, templated videos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "tone": "sand",
+          "icon": "shield-check",
+          "title": "What this does, and what it doesn't",
+          "paras": [
+            "**Starting now isn't a promise of getting paid by February 1st.** Most new channels won't reach 4,000 hours by then. It's just the best shot you have at qualifying and applying before the bar doubles.",
+            "**Copy the shape, not the videos.** Your own idea, your own research, your own words.",
+            "**These channels aren't ours.** Public examples, read off their own pages on 21 Dec. We're not affiliated with any of them."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "More on entering a niche with Claude",
+              "href": "/guide/any-niche-before-february?source=guide-deadline-twice",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Leandro, *three weeks in*",
+    "lead": "Two of his channels, about three weeks after joining us.",
+    "ids": [
+      "leandro_ypp",
+      "leandro"
+    ]
+  },
+  "vsl": {
+    "title": "The research is done. *The training shows you the rest.*",
+    "body": [
+      "You asked for the free training, so here it is. It covers what this page can't: picking your niche, the one format to repeat, and how to keep posting good videos every other day while you keep your job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The hook, the rule as said, the steps (ask Claude or ChatGPT for video ideas in a niche that's winning, then let it draft the script; you add real research and your own voice; one good video every other day, not daily AI slop) and the three niches with their figures: Kevis's script for video h0on-dn03 (requests/deadline-niches-1219/cards.json and 20261219-103931-coach-h0on-dn03/lines.txt). The video says the steps in words, not as a typed prompt: prompts 1 and 2 are those steps written as a prompt.",
+    "Niches and example channels: our niche research of 19 Dec 2026 (extension/research/ugc-niches-19dec.md). Subscribers, counts, titles, views and ages: read off each channel's own page on 21 Dec 2026 (Popular tab; Map of Empire's Videos tab, which has no Popular button yet), on an iPhone-sized screen.",
+    "The bar: YouTube Help answer 72851 (today: 1,000 subscribers with 4,000 qualified watch hours in 12 months or 10M qualified Shorts views in 90 days) and YouTube's announcement of 10 Aug 2026 (support.google.com/youtube/blog/451804019: 8,000 hours in 365 days or 20M Shorts views in 90 days for new applicants from 1 Feb 2027; channels already in YPP not impacted), both read 21 Dec 2026.",
+    "Mass-produced, templated content isn't monetized: YouTube Help answer 1311392, read 21 Dec 2026.",
+    "Proof: big-frontier/personal-brand/proof/pool.json (leandro_ypp, leandro), the two Leandro screens the video's edit asked for."
+  ]
+}

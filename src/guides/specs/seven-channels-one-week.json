@@ -1,0 +1,394 @@
+{
+  "slug": "seven-channels-one-week",
+  "keyword": "FENCE",
+  "video": {
+    "job": "ce70",
+    "title": "The window to start YouTube automation is closing"
+  },
+  "promise": "Why the window to start is closing now that Claude edits like a human, how people run five to ten channels at once with Claude making every video, and the free training.",
+  "asOf": "21 December 2026",
+  "meta": {
+    "title": "Seven channels in seven niches in one week, with Claude | HeadStart Channels",
+    "description": "Off the fence: why one channel in six months is the slow way now, how several channels run at once with Claude making the videos and you posting them, the niches from the video checked today, and Leandro's 101,553 views in 48 hours.",
+    "ogImage": "/guide/seven-channels-one-week/og.jpg"
+  },
+  "hero": {
+    "kicker": "Off the fence, this week",
+    "title": "Seven channels, *seven niches*, one week",
+    "sub": "My student Leandro did 101,553 views in 48 hours. Claude edits like a human now, so people are starting five or ten channels while others are still thinking about one. Here's how several channels run at once: Claude makes the videos, you post them.",
+    "fan": [
+      {
+        "src": "/guide/seven-channels-one-week/img/history-documentary.jpg",
+        "alt": "YouTube search for history documentary: Timeline - World History Documentaries, 5.92M subscribers, then The Sterling Archive's The ENTIRE History of the CIA, 206K views, 3 weeks ago",
+        "frame": "phone",
+        "href": "https://www.youtube.com/results?search_query=history+documentary"
+      },
+      {
+        "src": "/guide/seven-channels-one-week/img/scary-story.jpg",
+        "alt": "YouTube search for scary story: Mr. Nightmare's 4 Disturbing TRUE Scary Stories, 845K views, 12 days ago, 25:13 long",
+        "frame": "phone",
+        "href": "https://www.youtube.com/results?search_query=scary+story"
+      },
+      {
+        "src": "/guide/seven-channels-one-week/img/true-crime-documentary.jpg",
+        "alt": "YouTube search for true crime documentary: The UK Crime Archive TV's His Parents Saw Him on the News, 278K views, 1 day ago, 26:29 long",
+        "frame": "phone",
+        "href": "https://www.youtube.com/results?search_query=true+crime+documentary"
+      }
+    ],
+    "facts": [
+      "The fence vs this week, side by side",
+      "The niches from the video, checked today",
+      "A week you can tick off"
+    ]
+  },
+  "sections": [
+    {
+      "id": "window",
+      "title": "Why the window is *closing*",
+      "nav": "Why now",
+      "blocks": [
+        {
+          "type": "p",
+          "size": "lead",
+          "text": "We're at a point where **Claude edits like a human**. It's not slop. That changes who wins."
+        },
+        {
+          "type": "p",
+          "text": "When the videos make themselves, the people who start now aren't starting one channel. They're starting five or ten, and posting on all of them. This week alone I started seven channels in seven different niches, four of them in one day."
+        },
+        {
+          "type": "table",
+          "head": [
+            "On the fence",
+            "Off it, this week"
+          ],
+          "rows": [
+            [
+              "“I'll start one channel in six months and hope it pays me.”",
+              "Five to ten channels started today, every video made with Claude"
+            ],
+            [
+              "One niche, one bet",
+              "Seven niches, each on its own channel"
+            ],
+            [
+              "Every video edited by you",
+              "Claude makes all of them, for every channel, in a few hours"
+            ],
+            [
+              "Motivation decides if you post",
+              "You can't be inconsistent: you're not making the videos, just posting them"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "trending-up",
+          "title": "Where the video starts: 101,553 views in 48 hours",
+          "paras": [
+            "That's my student Leandro, about three weeks after joining. His Studio screen is at the bottom of this page, with the Partner Program welcome for his second channel."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "niches",
+      "title": "One niche *per channel*",
+      "nav": "The niches from the video",
+      "lead": "These four searches are the ones on screen in the video, checked again today. Tap one to run it yourself.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "icon": "landmark",
+              "title": "History documentaries",
+              "chips": [
+                "5.92M-subscriber channel on top",
+                "1h 52m CIA film, 206K in 3 weeks"
+              ],
+              "img": {
+                "src": "/guide/seven-channels-one-week/img/history-documentary.jpg",
+                "alt": "YouTube search for history documentary: Timeline - World History Documentaries, 5.92M subscribers, then The Sterling Archive's The ENTIRE History of the CIA, 206K views, 3 weeks ago",
+                "frame": "phone",
+                "href": "https://www.youtube.com/results?search_query=history+documentary"
+              },
+              "rows": [
+                {
+                  "label": "On screen today.",
+                  "text": "**Timeline - World History Documentaries** (5.92M subscribers) heads the results. Under it, The Sterling Archive's **The ENTIRE History of the CIA**: 1 hour 52 minutes of archive film, 206K views in 3 weeks."
+                },
+                {
+                  "label": "For your channel.",
+                  "text": "Archive footage and a narrator carry the whole video: no camera, and long runtimes that stack watch hours.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "Run this search",
+                  "href": "https://www.youtube.com/results?search_query=history+documentary",
+                  "icon": "search"
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "icon": "moon",
+              "title": "Scary stories",
+              "chips": [
+                "845K in 12 days",
+                "25-minute story sets"
+              ],
+              "img": {
+                "src": "/guide/seven-channels-one-week/img/scary-story.jpg",
+                "alt": "YouTube search for scary story: Mr. Nightmare's 4 Disturbing TRUE Scary Stories, 845K views, 12 days ago, 25:13 long",
+                "frame": "phone",
+                "href": "https://www.youtube.com/results?search_query=scary+story"
+              },
+              "rows": [
+                {
+                  "label": "On screen today.",
+                  "text": "**Mr. Nightmare, 4 Disturbing TRUE Scary Stories**: 845K views in 12 days, 25 minutes long. Under it, another 29-minute set, Stranded Horror Stories."
+                },
+                {
+                  "label": "For your channel.",
+                  "text": "A voice, dark stills and a story told well. Several stories make one long video.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "Run this search",
+                  "href": "https://www.youtube.com/results?search_query=scary+story",
+                  "icon": "search"
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "icon": "orbit",
+              "title": "Space documentaries",
+              "chips": [
+                "116K in 2 weeks",
+                "43-minute film"
+              ],
+              "img": {
+                "src": "/guide/seven-channels-one-week/img/space-documentary.jpg",
+                "alt": "YouTube search for space documentary: Free Documentary - Space's Extreme Stars: The Most Violent Stars in the Universe, 116K views, 2 weeks ago, 43:44 long, then a BBC Earth result",
+                "frame": "phone",
+                "href": "https://www.youtube.com/results?search_query=space+documentary"
+              },
+              "rows": [
+                {
+                  "label": "On screen today.",
+                  "text": "**Free Documentary - Space, Extreme Stars: The Most Violent Stars in the Universe**: 116K views in 2 weeks, 43 minutes long. BBC Earth is next."
+                },
+                {
+                  "label": "For your channel.",
+                  "text": "Space footage and a narrator: no camera needed, and 40-minute runtimes.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "Run this search",
+                  "href": "https://www.youtube.com/results?search_query=space+documentary",
+                  "icon": "search"
+                }
+              ]
+            },
+            {
+              "n": 4,
+              "icon": "scale",
+              "title": "True crime documentaries",
+              "chips": [
+                "278K in 1 day",
+                "26-minute case film"
+              ],
+              "img": {
+                "src": "/guide/seven-channels-one-week/img/true-crime-documentary.jpg",
+                "alt": "YouTube search for true crime documentary: The UK Crime Archive TV's His Parents Saw Him on the News. They Took Him to the Police Themselves, 278K views, 1 day ago, 26:29 long",
+                "frame": "phone",
+                "href": "https://www.youtube.com/results?search_query=true+crime+documentary"
+              },
+              "rows": [
+                {
+                  "label": "On screen today.",
+                  "text": "**The UK Crime Archive TV, His Parents Saw Him on the News. They Took Him to the Police Themselves**: 278K views in 1 day, 26 minutes long."
+                },
+                {
+                  "label": "For your channel.",
+                  "text": "One real case, told in order with the footage and records that exist. The case is the hook.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "Run this search",
+                  "href": "https://www.youtube.com/results?search_query=true+crime+documentary",
+                  "icon": "search"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "size": "small",
+          "text": "In the video I don't name my seven niches, so this page doesn't either. These four are the searches the video showed. Seven worked-out niches with their real channels are on the other guide:"
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "7 faceless niches, with their channels",
+              "href": "/guide/7-niches?source=guide-fence",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "run",
+      "title": "How several channels *run at once*",
+      "nav": "How it runs",
+      "tone": "sand",
+      "lead": "The whole system in the video is two jobs: Claude makes the videos, you post them.",
+      "blocks": [
+        {
+          "type": "cards",
+          "numbered": true,
+          "items": [
+            {
+              "title": "Start them the same day",
+              "text": "Don't wait to see if channel one works. Pick the niches and open the channels now: I started four in one day.",
+              "icon": "rocket"
+            },
+            {
+              "title": "Keep them separate",
+              "text": "Each channel properly separated from the others, so one problem stays on one channel.",
+              "icon": "split"
+            },
+            {
+              "title": "Claude makes every video",
+              "text": "Because Claude works so fast, the videos for five or ten channels get made within a few hours.",
+              "icon": "sparkles"
+            },
+            {
+              "title": "You take them and post",
+              "text": "That's your whole job. You can't lack the motivation to edit, because you're not editing.",
+              "icon": "upload"
+            }
+          ]
+        },
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/seven-channels-one-week/img/linked-termination.jpg",
+            "alt": "YouTube Help, channel or account terminations: if your channel was terminated due to being linked to another terminated channel, you may submit an appeal in YouTube Studio",
+            "frame": "plain",
+            "caption": "YouTube Help, answer 2802168, 21 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/2802168"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "**Why separate matters.** YouTube's own help page talks about channels **terminated for being linked to another terminated channel**. Run seven channels tangled together, and one termination can take the others with it."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "label": "The separate setup, channel by channel",
+                  "href": "/guide/monetize-before-february?source=guide-fence",
+                  "icon": "arrow-right"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "week",
+      "title": "Your week, *off the fence*",
+      "nav": "Your week",
+      "lead": "Tick them off as you go. Your ticks stay on this phone.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "fence-week",
+          "title": "Several channels this week",
+          "items": [
+            {
+              "title": "Pick your niches, one per channel",
+              "text": "Run the searches above, or your own. Long videos with big recent views mean people want the topic now."
+            },
+            {
+              "title": "Open the channels today",
+              "text": "Not one in six months. As many as you can keep posting on."
+            },
+            {
+              "title": "Set each one up on its own",
+              "text": "Properly separated, so the channels aren't linked to each other."
+            },
+            {
+              "title": "Have Claude make the first videos for all of them",
+              "text": "One sitting, a few hours, every channel."
+            },
+            {
+              "title": "Post them",
+              "text": "Take the videos and post them. That's the job."
+            },
+            {
+              "title": "Do it again tomorrow",
+              "text": "Same system, every day. Consistency is easy when you're not the one editing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "shield-check",
+          "title": "What this does, and what it doesn't",
+          "paras": [
+            "**More channels isn't more money by itself.** Each one still has to find viewers and pass YouTube's bar for the Partner Program. Most channels take longer than people hope, and plenty never earn.",
+            "**Every video still needs a check.** Claude edits like a human, but you post it, so watch it first.",
+            "**I didn't name my seven niches in the video**, so they aren't here. The four searches are the ones the video showed, and those channels aren't ours: they're public examples, checked on 21 Dec."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Leandro, *from the video*",
+    "lead": "The 101,553 views in 48 hours is his. And he didn't stop at one channel:",
+    "ids": [
+      "leandro",
+      "leandro_ypp"
+    ]
+  },
+  "vsl": {
+    "title": "Get off the fence. *The training shows you the system.*",
+    "body": [
+      "You asked for the free training, so here it is. It covers what this page can't: picking the niche for each channel, the one format to repeat, and how to post every day while you keep your job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Everything Kevis says (Leandro's 101,553 views in 48 hours; the window is closing; Claude edits like a human, not slop; people starting five or ten channels; start five to ten today and make every video with Claude; seven channels in seven niches this week; one channel in six months; take the videos and post them): his script for video ce70 (format-requests/20261218-121752-this-video-will-be-e6d30226/lines.txt) and its cut (jobs/1218-124218-ce70/cut-directed.mp4).",
+    "Four channels yesterday, everything properly separated, all the videos within a few hours, no way to be inconsistent because you're not making the videos: his own voice note for the same video (request.json, dump_said, 18 Dec 2026). The posting tool he names there is left out: we couldn't verify it.",
+    "The four searches (history documentary, scary story, space documentary, true crime documentary) are the ones the cut showed (jobs/1218-124218-ce70/screens.json, captured 9-16 Dec 2026), run again on m.youtube.com on 21 Dec 2026: Timeline - World History Documentaries 5.92M subscribers and The Sterling Archive's CIA film 206K views; Mr. Nightmare 845K; Free Documentary - Space 116K; The UK Crime Archive TV 278K. Search results differ by person and day. We're not affiliated with any of these channels.",
+    "Linked terminations: YouTube Help answer 2802168, read 21 Dec 2026.",
+    "Leandro: his own YouTube Studio insights, 13 Dec 2026 (236.9K views, 7.2K watch hours, 101,553 views in 48 hours), channel details blurred; his second channel's Partner Program welcome, 15 Dec 2026. Proof pool: big-frontier/personal-brand/proof/pool.json (leandro, leandro_ypp)."
+  ]
+}

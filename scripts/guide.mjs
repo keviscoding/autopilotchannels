@@ -190,11 +190,14 @@ function check() {
     else {
       const k = spec.keyword.toLowerCase();
       const others = [...LIVE_WORDS, ...Object.entries(OWN_TYPOS).filter(([own]) => own !== k).flatMap(([own, t]) => [own, ...t])];
-      const clash = others.find((w) => w !== k && (k.includes(w) || w.includes(k)));
+      // HEADSTART (the catch-all free training) is said out loud on filmed reels (ae43): their page rides on it by a
+      // post-scoped flow, so its own typo triggers are not a clash.
+      const clash = k === 'headstart' ? null : others.find((w) => w !== k && (k.includes(w) || w.includes(k)));
       if (clash) bad(`keyword ${spec.keyword} overlaps the live chat33 word "${clash}" (substring match)`);
       for (const [other, f] of keywords) {
-        if (other === k) bad(`keyword ${spec.keyword} is also used by ${f}`);
-        else if (other.includes(k) || k.includes(other)) bad(`keyword ${spec.keyword} overlaps ${f}'s keyword (substring match)`);
+        const shared = [spec.takesKeywordFrom, readSpec(f).takesKeywordFrom].some((s) => s && (s === f.replace(/\.json$/, '') || s === file.replace(/\.json$/, '')));
+        if (other === k && !shared) bad(`keyword ${spec.keyword} is also used by ${f}`);
+        else if (other !== k && (other.includes(k) || k.includes(other))) bad(`keyword ${spec.keyword} overlaps ${f}'s keyword (substring match)`);
       }
       keywords.set(k, file);
     }
