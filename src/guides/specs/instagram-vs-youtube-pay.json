@@ -1,0 +1,286 @@
+{
+  "slug": "instagram-vs-youtube-pay",
+  "keyword": "SWITCH",
+  "video": {
+    "job": "ec48",
+    "title": "This viral video got 20 million views and made $0"
+  },
+  "promise": "Why Instagram views pay $0 while a faceless YouTube video gets paid, Mike's $16,427 in 28 days, how to switch from reels to a YouTube channel, and the free training.",
+  "asOf": "21 December 2026",
+  "meta": {
+    "title": "Switch from Instagram reels to a YouTube channel that pays | HeadStart Channels",
+    "description": "Going from reels to a faceless YouTube channel: what carries over, what doesn't, the Partner Program bar from 1 February 2027 worked out, a step-by-step switch you can tick off, and Mike's real 28 days.",
+    "ogImage": "/guide/instagram-vs-youtube-pay/og.jpg"
+  },
+  "hero": {
+    "kicker": "From reels to a channel that pays",
+    "title": "Make the *switch*: your reels skills on YouTube",
+    "sub": "Instagram paid that 20-million-view reel nothing. If you can already make people stop scrolling, here is what carries over to a YouTube channel, what doesn't, and the bar you have to clear before YouTube pays you.",
+    "fan": [
+      {
+        "src": "/guide/instagram-vs-youtube-pay/img/rc-car-5m.jpg",
+        "alt": "rctestflight's Can an R/C Car Hit 100,000 Scale Miles? Self Driving Edition on YouTube: 5.3M views, 3 months ago",
+        "frame": "phone",
+        "caption": "The YouTube video from the reel, 21 Dec.",
+        "href": "https://www.youtube.com/watch?v=LjQ59b9OKyg"
+      },
+      {
+        "src": "/guide/instagram-vs-youtube-pay/img/yt-ypp-eligible.jpg",
+        "alt": "YouTube Help, How you can become eligible: 1,000 subscribers with 4,000 qualified watch hours in the last 12 months, or 1,000 subscribers with 10 million qualified Shorts views in the last 90 days; Shorts-feed hours don't count towards the 4,000 hours",
+        "frame": "phone",
+        "caption": "YouTube Help, 21 Dec.",
+        "href": "https://support.google.com/youtube/answer/72851"
+      },
+      {
+        "src": "/guide/instagram-vs-youtube-pay/img/yt-original-content.jpg",
+        "alt": "YouTube Help, What we check when we review your channel: be your original creation, and if you borrow content from someone else change it significantly; not mass-produced, generic, repetitive or manipulative",
+        "frame": "phone",
+        "caption": "YouTube Help, 21 Dec.",
+        "href": "https://support.google.com/youtube/answer/1311392"
+      }
+    ],
+    "facts": [
+      "What carries over, and what doesn't",
+      "The 1 February 2027 bar, worked out",
+      "A switch you can tick off"
+    ]
+  },
+  "sections": [
+    {
+      "id": "why",
+      "title": "Same skill, *different payday*",
+      "nav": "Why switch",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The reel's point in one line: Instagram doesn't pay you for views, and YouTube shares its ad money with channels in its Partner Program. My client **Mike in the UK** is the proof on screen: his YouTube Studio, last 28 days."
+        },
+        {
+          "type": "table",
+          "head": ["Mike, last 28 days (10 Mar to 6 Apr 2026)", "On his Studio"],
+          "rows": [
+            ["Views", "85.5M"],
+            ["Watch hours", "320.8K"],
+            ["New subscribers", "+27.6K"],
+            ["Estimated revenue", "**$16,427.30**"]
+          ]
+        },
+        {
+          "type": "p",
+          "size": "small",
+          "text": "Both Studio screens are at the bottom of this page. Instagram's own page, the YouTube video from the reel and a views-into-dollars calculator are on the other guide:"
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "The maths: views vs payout",
+              "href": "/guide/views-vs-payout?source=guide-switch",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "carries",
+      "title": "What *carries over*",
+      "nav": "What carries over",
+      "lead": "If you make reels, you already have the hardest skill YouTube asks for.",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/instagram-vs-youtube-pay/img/ig-early-hook.jpg",
+            "alt": "Instagram for Creators tip: Make sure that there's an early hook. Get them hooked within the first few seconds of your videos",
+            "frame": "plain",
+            "caption": "Instagram's own tip, on its Creators page, 21 Dec.",
+            "href": "https://creators.instagram.com/earn-money/bonuses"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "**The hook.** Instagram's own tip is to hook people in the first few seconds. That's the same job on YouTube: the first seconds decide whether anyone stays."
+            }
+          ]
+        },
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/instagram-vs-youtube-pay/img/yt-shorts-3-minutes.jpg",
+            "alt": "YouTube Help, Get started creating YouTube Shorts: short-form videos that are up to 3 minutes long",
+            "frame": "plain",
+            "caption": "YouTube Help, answer 10059070, 21 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/10059070"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "**The short edit.** YouTube Shorts are short videos **up to 3 minutes long**, made right on your phone. Everything you know about pacing a reel works there."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**The eye for what's working.** On Instagram you notice what blows up. On YouTube the same eye reads a channel's Popular tab: a small channel with a huge video is a niche people want."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Check a niche on YouTube in two minutes",
+              "href": "/guide/7-niches?source=guide-switch",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "doesnt",
+      "title": "What *doesn't* carry over",
+      "nav": "What doesn't",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/instagram-vs-youtube-pay/img/yt-original-content.jpg",
+            "alt": "YouTube Help, What we check when we review your channel: be your original creation, and if you borrow content from someone else change it significantly; not mass-produced, generic, repetitive or manipulative",
+            "frame": "phone",
+            "caption": "YouTube's monetization policies, answer 1311392, 21 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/1311392"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "**Reposting other people's viral clips.** The bed-to-cliff clip in the reel is someone else's video. YouTube checks your channel before it pays, and its policy says your content should **be your original creation**: if you borrow, change it significantly."
+            },
+            {
+              "type": "p",
+              "text": "**Mass-produced videos.** The same page rules out content that is mass-produced, generic or repetitive. Reviewers look at your main theme, your most viewed and your newest videos."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": ["From Instagram", "On YouTube"],
+          "rows": [
+            ["Your followers and views", "Don't count. The bar is your YouTube channel's own subscribers, hours and views"],
+            ["Reposted clips", "Don't qualify unless you change them significantly"],
+            ["Short phone edits", "Carry over as Shorts, but hours watched in the Shorts feed don't count towards watch hours"],
+            ["Brand deals and gifts", "Separate from views on both apps"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bar",
+      "title": "The bar from *1 February 2027*",
+      "nav": "The bar, worked out",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/instagram-vs-youtube-pay/img/yt-ypp-eligible.jpg",
+            "alt": "YouTube Help, How you can become eligible: 1,000 subscribers with 4,000 qualified watch hours in the last 12 months, or 1,000 subscribers with 10 million qualified Shorts views in the last 90 days; Shorts-feed hours don't count towards the 4,000 hours",
+            "frame": "phone",
+            "caption": "Today's bar, YouTube Help answer 72851, 21 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/72851"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Today a channel joins with **1,000 subscribers** plus either **4,000 watch hours** in 12 months or **10 million Shorts views** in 90 days."
+            },
+            {
+              "type": "p",
+              "text": "From 1 February 2027, new applicants need **8,000 hours** or **20 million Shorts views**. Subscribers stay at 1,000. Channels already in the program aren't affected."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": ["The new bar, in plain numbers", "Worked out"],
+          "rows": [
+            ["8,000 watch hours", "480,000 minutes. At 8 minutes watched per view, about **60,000 views** of long videos in 12 months"],
+            ["20 million Shorts views", "In 90 days: about **222,000 views a day**, every day"]
+          ],
+          "mono": false
+        },
+        {
+          "type": "callout",
+          "icon": "lightbulb",
+          "title": "Why most reel makers should look at long videos",
+          "paras": [
+            "Your reels instinct points at Shorts. But 222,000 Shorts views a day for three months is a viral-every-day pace, and Shorts-feed hours don't help the hours route. A long video that people watch for minutes builds the hours far faster per view.",
+            "Use Shorts the way you used reels, to get found. Let long videos carry the bar."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "switch",
+      "title": "The switch, *step by step*",
+      "nav": "Your switch",
+      "lead": "Tick them off as you go. Your ticks stay on this phone.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "switch-steps",
+          "title": "From reels to a YouTube channel",
+          "items": [
+            { "title": "Pick a niche on YouTube, not on Instagram", "text": "Open a channel's Videos tab, tap Popular, and look for a small channel with a huge video. What goes viral on reels isn't always what people watch for 20 minutes." },
+            { "title": "Start the channel fresh", "text": "Your Instagram followers don't carry over, so the channel counts from zero. Give it its own name for the niche." },
+            { "title": "Make it original", "text": "Your script, your edit, your voice or a narrator. No reposted viral clips: change anything you borrow significantly." },
+            { "title": "Pick your route to the bar", "text": "Long videos for the 8,000 hours, or Shorts for the 20 million views. Shorts-feed hours don't count towards the hours." },
+            { "title": "Keep your hook", "text": "Open every video like you open a reel: the first few seconds decide if anyone stays." },
+            { "title": "Turn on Get notified", "text": "In the Earn area of YouTube Studio, so YouTube emails you the day you pass the bar. Then apply." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "shield-check",
+          "title": "What the switch does, and what it doesn't",
+          "paras": [
+            "**Views don't pay on YouTube until you're in the Partner Program.** Most new channels take months to get there, and plenty never do.",
+            "**Mike's 28 days are his, not a forecast.** Every channel earns a different amount per view, depending on the niche, the viewers and long videos vs Shorts.",
+            "**The $42,000 in the reel isn't on this page.** The card in the reel is a graphic from the reel I remade, not a YouTube Studio screen, so we don't print it.",
+            "**The 60,000 views is our maths, not YouTube's.** It assumes 8 minutes watched per view; your average will be different."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Mike, *from the video*",
+    "lead": "The $16,427 in the reel is his. Here is the money, and the views that made it, in the same 28 days:",
+    "ids": [
+      "mike_revenue",
+      "mike"
+    ]
+  },
+  "vsl": {
+    "title": "You can already make videos. *The training shows you where they pay.*",
+    "body": [
+      "You asked for the free training, so here it is. It covers what this page can't: the niche to point your channel at, the one format to repeat, and how to post every day while you keep your job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The claims (20 million views and $0 because Instagram doesn't pay for views; a faceless YouTube video with a quarter of the views made $42,000; Mike in the UK made $16,427 in 28 days): Kevis's script for video ec48 (format-requests/20261219-102034-write-a-new-variation-72f20b4f/lines.txt) and its cut (editor-runs/ec48-fix/cut-directed.mp4, Mike's card: my client Mike · $16,427 in 28 days).",
+    "The $42,000: the card in the cut is the remade reel's own graphic (Est. earnings, mid-count at $38K as he says it), not a YouTube Studio screen, so it isn't printed. The video itself: rctestflight, youtube.com/watch?v=LjQ59b9OKyg, 5,349,355 views on 21 Dec 2026.",
+    "Mike: his own Studio screens, 10 Mar to 6 Apr 2026 (85.5M views, 320.8K watch hours, +27.6K subscribers, $16,427.30 estimated revenue). Proof pool: big-frontier/personal-brand/proof/pool.json (mike_revenue, mike).",
+    "Instagram: creators.instagram.com/earn-money/bonuses, read 21 Dec 2026 (bonuses limited time and invitation-only; the tip Make sure that there's an early hook).",
+    "YouTube: Help answer 72851 (1,000 subscribers with 4,000 watch hours in 12 months or 10 million Shorts views in 90 days; Shorts-feed hours don't count; Get notified in the Earn area of YouTube Studio), answer 1311392 (original and authentic content; borrowed content changed significantly; not mass-produced, generic or repetitive; reviewers check main theme, most viewed and newest videos) and answer 10059070 (Shorts up to 3 minutes), all read 21 Dec 2026.",
+    "8,000 watch hours or 20 million Shorts views for new applicants from 1 Feb 2027, subscribers still 1,000, channels already in not affected: YouTube's blog post of 10 Aug 2026 (blog.youtube) and vidIQ's write-up (vidiq.com/blog/post/youtube-partner-program-changes-2027), read 21 Dec 2026.",
+    "Worked out by us: 8,000 hours × 60 = 480,000 minutes; ÷ 8 minutes per view = 60,000 views. 20,000,000 ÷ 90 days = 222,222 views a day."
+  ]
+}
