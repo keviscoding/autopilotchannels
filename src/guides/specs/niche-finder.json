@@ -472,6 +472,11 @@
                   "label": "See The Discontinued Aisle",
                   "href": "https://www.youtube.com/@TheDiscontinuedAisle/videos",
                   "icon": "play"
+                },
+                {
+                  "label": "Its 40 Ounce video, taken apart",
+                  "href": "/guide/claude-build-system?source=guide-finder#example",
+                  "icon": "arrow-right"
                 }
               ]
             },
