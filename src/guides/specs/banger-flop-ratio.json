@@ -1,0 +1,457 @@
+{
+  "slug": "banger-flop-ratio",
+  "keyword": "SIXFORSIX",
+  "video": {
+    "job": "course-v9",
+    "title": "3 checks before you pick a niche"
+  },
+  "promise": "The 3 checks before you pick a niche, deep on the first: the banger-to-flop ratio (two hits and three flops is just a good week, six for six is a winning format), a scorer for any channel's last six videos, the two channels from the video checked again today, and the competitor checks: failing competitors, and none at all two weeks in, are red flags.",
+  "asOf": "21 December 2026",
+  "meta": {
+    "title": "Six for six: the banger-to-flop ratio, and 2 more checks before you pick a niche | HeadStart Channels",
+    "description": "Score any channel's last six videos in a minute. The 6:0 plane channel and the 2:3 workout channel from my course, checked again on 21 Dec (13 for 13, and one hit in six), plus failing competitors and the no-competitors red flag.",
+    "ogImage": "/guide/banger-flop-ratio/og.jpg"
+  },
+  "hero": {
+    "kicker": "The checks from the video",
+    "title": "Six for six: the *banger-to-flop ratio*",
+    "sub": "Two hits and three flops is just a good week. Six for six is a winning format. Score any channel's last six videos below, then see the two channels from my course four months on, and the two competitor checks that come after.",
+    "fan": [
+      {
+        "src": "/guide/banger-flop-ratio/img/ryoga-videos.jpg",
+        "alt": "Ryoga's Videos tab on 21 Dec 2026: 73.9K subscribers, 15 videos; newest six: Why Tendon Training Makes You STRONGER 11K views 11 days ago, How I FORCED My Calves To Blow Up 13K 2 weeks ago, The WORST Push-up Mistakes 200K 3 weeks ago, 5 Pull-up Mistakes 19K 3 weeks ago, If You Want To Look Strong 24K 1 month ago, The 4 Exercises That Fixed My Skinny Legs 55K 1 month ago",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/banger-flop-ratio/img/airspeed-videos.jpg",
+        "alt": "Airspeed's Videos tab on 21 Dec 2026: 33.6K subscribers, 13 videos; newest six: The Supersonic Bomber America Cancelled 212K views 4 days ago, How Three Wings Made the Red Baron Almost Untouchable 450K 2 weeks ago, Why the Huey Changed Warfare Forever 602K 1 month ago, What Made the Douglas DC-3 So Successful? 498K 1 month ago, Why the V-22 Osprey Is So Complicated 1M 2 months ago, Why the B-58 Hustler Became Obsolete So Quickly 844K 2 months ago",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/banger-flop-ratio/img/airspeed-popular.jpg",
+        "alt": "Airspeed's Popular tab on 21 Dec 2026: Why Did the Spirit of St. Louis Have No Front Window? 2.3M views, Why Did the F-82 Need Two Cockpits? 1M, Why the V-22 Osprey Is So Complicated 1M, Why America Never Built a Bigger Military Helicopter 947K, Why the Boeing 377 Failed 904K, Why the B-58 Hustler Became Obsolete So Quickly 844K",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Score any channel's last 6",
+      "Both channels from the video, re-checked",
+      "Checks 2 and 3, worked on a real search"
+    ]
+  },
+  "sections": [
+    {
+      "id": "ratio",
+      "title": "Check 1: *banger to flop*",
+      "nav": "What the ratio is",
+      "blocks": [
+        {
+          "type": "p",
+          "size": "lead",
+          "text": "Count a channel's newest videos: how many performed (bangers) and how many didn't (flops). That one ratio tells you if you've found a winning format or just watched someone have a really good week."
+        },
+        {
+          "type": "cards",
+          "items": [
+            {
+              "title": "2:3, *just a good week*",
+              "text": "\"They're not getting views, they're not getting views. And then boom, they hit this outlier, boom, another outlier, and boom, this one flopped. You might think, oh, I should jump in right now. But no, you shouldn't, because there's no consistency here.\"",
+              "icon": "trending-up"
+            },
+            {
+              "title": "6:0, *a winning format*",
+              "text": "\"The banger to flop ratio is literally six to zero. They're all performing.\" There's such a pool of viewers waiting for this content that even a weaker idea still performs: the format carries it.",
+              "icon": "flame"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "A banger is big **next to the channel's own other videos**. In my plane example they were 178K, 274K and 200K on a channel that had only made six videos: \"That's why the baseline is so high. This is how it looks when there's an emergence phase happening.\""
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Watch this part (course, 33:08)",
+              "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=1988s",
+              "icon": "play"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "score",
+      "title": "Score a channel's *last six*",
+      "nav": "Score a channel",
+      "tone": "sand",
+      "lead": "Open the channel you're thinking of copying, tap **Videos**, keep it on **Latest**, and go down the newest six. Tick every one that performed.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "six-for-six",
+          "title": "Bangers in the last six",
+          "note": "Your ticks are saved in this browser only. Scoring another channel? Untick and start again. **6 of 6 is six for six.** Two or three ticked, with flops in between, is the 2:3 pattern: a good week, not a format.",
+          "items": [
+            {
+              "title": "The newest video performed",
+              "text": "Brand new uploads are still climbing: if it's a few days old and already near the others, tick it."
+            },
+            {
+              "title": "The 2nd newest performed"
+            },
+            {
+              "title": "The 3rd newest performed"
+            },
+            {
+              "title": "The 4th newest performed"
+            },
+            {
+              "title": "The 5th newest performed"
+            },
+            {
+              "title": "The 6th newest performed",
+              "text": "Only count recent videos. Hits from three months ago don't tell you the audience still wants it this week."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "Your score",
+            "What it means"
+          ],
+          "rows": [
+            [
+              "**6 of 6**",
+              "Six for six: a winning format with an audience waiting for it. Go on to checks 2 and 3."
+            ],
+            [
+              "**5 of 6**",
+              "Close. One flop in six can happen; my checklist line is about 7:1 on recent videos."
+            ],
+            [
+              "**2 or 3 of 6**, flops between",
+              "Bangers next to flops: no consistency, probably not an emergence-phase niche."
+            ],
+            [
+              "**0 or 1 of 6**",
+              "Whatever worked here isn't working now. Move on."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "size": "small",
+          "text": "The course doesn't set a view number for a banger, and neither do I here: a 50K video is a banger on a channel whose others get 5K and a flop on one whose others get 500K. Judge each video against the rest of that channel."
+        }
+      ]
+    },
+    {
+      "id": "channels",
+      "title": "The two channels from the video, *four months on*",
+      "nav": "6:0 vs 2:3, today",
+      "lead": "Both were screenshots in my course doc, with no names. I found them again and read them on 21 December. Tap a screen to open the channel.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": "6:0",
+              "icon": "plane",
+              "title": "Airspeed: now *13 for 13*",
+              "chips": [
+                "33.6K subscribers",
+                "13 videos",
+                "Lowest: 212K"
+              ],
+              "img": {
+                "src": "/guide/banger-flop-ratio/img/airspeed-videos.jpg",
+                "alt": "Airspeed's Videos tab on 21 Dec 2026: 33.6K subscribers, 13 videos; The Supersonic Bomber America Cancelled 212K views 4 days ago, How Three Wings Made the Red Baron Almost Untouchable 450K 2 weeks ago, Why the Huey Changed Warfare Forever 602K 1 month ago, What Made the Douglas DC-3 So Successful? 498K 1 month ago, Why the V-22 Osprey Is So Complicated 1M 2 months ago, Why the B-58 Hustler Became Obsolete So Quickly 844K 2 months ago",
+                "frame": "phone",
+                "href": "https://www.youtube.com/@AirspeedChannel/videos"
+              },
+              "rows": [
+                {
+                  "label": "In the course.",
+                  "text": "Its only six videos: 125K, 877K, 182K, 178K, 274K and 218K. Six for six."
+                },
+                {
+                  "label": "Today's last six.",
+                  "text": "212K (4 days), 450K, 602K, 498K, 1M and 844K. **Still six for six**, and all 13 videos are past 200K."
+                },
+                {
+                  "label": "What it means.",
+                  "text": "This is what a winning format looks like when it holds: detailed 3D breakdowns of planes people care about, and the baseline only went up.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Airspeed",
+                  "href": "https://www.youtube.com/@AirspeedChannel/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": "2:3",
+              "icon": "dumbbell",
+              "title": "Ryoga: now *one hit in six*",
+              "chips": [
+                "73.9K subscribers",
+                "15 videos",
+                "Last six: 11K to 200K"
+              ],
+              "img": {
+                "src": "/guide/banger-flop-ratio/img/ryoga-videos.jpg",
+                "alt": "Ryoga's Videos tab on 21 Dec 2026: 73.9K subscribers, 15 videos; Why Tendon Training Makes You STRONGER 11K views 11 days ago, How I FORCED My Calves To Blow Up 13K 2 weeks ago, The WORST Push-up Mistakes 200K 3 weeks ago, 5 Pull-up Mistakes Keeping You Small Forever 19K 3 weeks ago, If You Want To Look Strong 24K 1 month ago, The 4 Exercises That Fixed My Skinny Legs 55K 1 month ago",
+                "frame": "phone",
+                "href": "https://www.youtube.com/@ryoga.training/videos"
+              },
+              "rows": [
+                {
+                  "label": "In the course.",
+                  "text": "Grip strength 10K, shoulders 265K, skinny arms 1.7M, forearms 64K, V-taper 10K. Two hits, three flops: 2:3."
+                },
+                {
+                  "label": "Today's last six.",
+                  "text": "11K, 13K, **200K**, 19K, 24K and 55K. By my count one banger in six, from a channel with 73.9K subscribers."
+                },
+                {
+                  "label": "What it means.",
+                  "text": "The skinny-arms video went on to 8.1M, and that's the one that makes you want to jump in. The newest six show what I said: \"He's just having a really good week.\"",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Ryoga",
+                  "href": "https://www.youtube.com/@ryoga.training/videos",
+                  "icon": "play"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "items": [
+            {
+              "src": "/guide/banger-flop-ratio/img/airspeed-popular.jpg",
+              "alt": "Airspeed's Popular tab on 21 Dec 2026: Why Did the Spirit of St. Louis Have No Front Window? 2.3M views, Why Did the F-82 Need Two Cockpits? 1M, Why the V-22 Osprey Is So Complicated 1M, Why America Never Built a Bigger Military Helicopter 947K, Why the Boeing 377 Failed 904K, Why the B-58 Hustler Became Obsolete So Quickly 844K",
+              "frame": "phone",
+              "caption": "Airspeed, Popular: the top six run 844K to 2.3M.",
+              "href": "https://www.youtube.com/@AirspeedChannel/videos"
+            },
+            {
+              "src": "/guide/banger-flop-ratio/img/ryoga-popular.jpg",
+              "alt": "Ryoga's Popular tab on 21 Dec 2026: How To Force Your Skinny Arms To Grow 8.1M views, How I Forced My Shoulders To Grow 991K, How To Force Your Forearms To Grow 539K, How To Force Your Back To Grow 390K, How To Force Your Chest To Grow 334K, How To Force Your Six Pack To Appear 263K",
+              "frame": "phone",
+              "caption": "Ryoga, Popular: one 8.1M video, then 991K and down.",
+              "href": "https://www.youtube.com/@ryoga.training/videos"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "size": "small",
+          "text": "Why the Popular tab isn't enough on its own: it shows the best videos of all time, so both channels look great there. The ratio comes from **Latest**. Three titles have changed since my course (the F-82, U-2 and grip videos); the videos, lengths and dates match."
+        },
+        {
+          "type": "details",
+          "summary": "The screens I showed in the course",
+          "blocks": [
+            {
+              "type": "figure",
+              "img": {
+                "src": "/guide/niche-checklist/img/ratio-good.jpg",
+                "alt": "My course doc: a channel of 3D plane breakdowns, all six videos performing: F-82 125K views (7 days ago), Spirit of St. Louis 877K (2 weeks), Bigger Military Helicopter 182K (3 weeks), 70-Year-Old Spy Plane 178K (4 weeks), Boeing 377 274K (1 month), First Plane to Break the Sound Barrier 218K (1 month). Caption: Good banger to flop ratio. Pretty much 6:0",
+                "frame": "browser",
+                "caption": "**6:0** in my course doc (34:34). Tap to watch.",
+                "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=2074s"
+              }
+            },
+            {
+              "type": "figure",
+              "img": {
+                "src": "/guide/niche-checklist/img/ratio-bad.jpg",
+                "alt": "My course doc: a workout channel's five newest videos: Grip Strength 10K views (2 days ago), Shoulders 265K (8 days), Skinny Arms 1.7M (12 days), Forearms 64K (2 weeks), V-Taper 10K (3 weeks). Caption: Bad banger to flop ratio. 2:3",
+                "frame": "browser",
+                "caption": "**2:3** in my course doc (33:30). Tap to watch.",
+                "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=2010s"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "competitors",
+      "title": "Checks 2 and 3: *the competitors*",
+      "nav": "Checks 2 and 3",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 2,
+              "icon": "users",
+              "title": "Failing competitors = *red flag*",
+              "rows": [
+                {
+                  "label": "In my words.",
+                  "text": "\"If people want to watch something so much, but there's not enough supply, you won't find competitors that are failing. That's how you know you're in that phase of emergence.\""
+                },
+                {
+                  "label": "The test.",
+                  "text": "Search the format's own titles. Find channels making the same kind of video at the **same quality**. Are they getting views?",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "icon": "flag",
+              "title": "No competitors at all, two weeks in = *red flag*",
+              "rows": [
+                {
+                  "label": "In my words.",
+                  "text": "\"If you can't find competitors when a format has been like two weeks old, that means they all failed. They tried what you're about to do and they flopped like crazy, so you can't even find it when you search for it.\""
+                },
+                {
+                  "label": "The exception.",
+                  "text": "A format from the last few days may simply have no competitors yet. Two weeks or more and still nobody? Forget that niche.",
+                  "accent": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Here are both checks run on the 6:0 channel. I searched the course title of one of its videos, **Why This 70-Year-Old Spy Plane Is Still Irreplaceable**, on 21 December:"
+        },
+        {
+          "type": "table",
+          "head": [
+            "What the search found",
+            "Views, 21 Dec"
+          ],
+          "rows": [
+            [
+              "**Airspeed's** U-2 video (4 months old)",
+              "**502K**"
+            ],
+            [
+              "Same title, longer, another channel (2 months old)",
+              "403"
+            ],
+            [
+              "Same idea, another channel (1 month old)",
+              "292"
+            ],
+            [
+              "Same idea, another channel (2 weeks old)",
+              "112"
+            ],
+            [
+              "Same title, another channel (3 months old)",
+              "19"
+            ],
+            [
+              "Same idea, another channel (3 weeks old)",
+              "3"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "So is the plane format a red flag?",
+          "icon": "flag",
+          "tone": "green",
+          "paras": [
+            "**Check 3 passes:** competitors exist, so nobody's hiding a graveyard.",
+            "**Check 2 is the real question.** Five channels on the same idea are sitting at 3 to 403 views. If they're the same quality and the same recipe as Airspeed's detailed 3D breakdowns, that's the view count you'd get, and you forget the niche. If they're cheap copies, they don't count. **Watch one video from each before you decide.**"
+          ]
+        },
+        {
+          "type": "p",
+          "size": "small",
+          "text": "Search results change from person to person and day to day. We don't name the small channels; run the search yourself and you'll find them. We're not affiliated with any channel on this page."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Watch the competitor checks (course, 23:04)",
+              "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=1384s",
+              "icon": "play"
+            },
+            {
+              "label": "My full niche checklist",
+              "href": "/guide/niche-checklist?source=guide-sixforsix",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "What a ratio can't tell you",
+          "icon": "info",
+          "tone": "sand",
+          "paras": [
+            "**Six for six raises your odds. It guarantees nothing.** A winning format still needs your video to beat theirs: views are won, not shared.",
+            "**Ratios move.** Airspeed held for four months; plenty of formats don't. Score the channel the week you decide, not from a screenshot.",
+            "**These two channels are examples, not picks.** By the time you read this, more people will have seen them. Use the scorer on the channel you found yourself."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Watch the full course",
+              "href": "https://www.youtube.com/watch?v=S1XsTgwZzos",
+              "icon": "play"
+            },
+            {
+              "label": "Then: post every other day for two weeks",
+              "href": "/guide/post-every-other-day?source=guide-sixforsix",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Pick the six-for-six niche, *then this is where it goes*",
+    "lead": "Pamela from the video, and Mike, with their real YouTube Studio screens.",
+    "ids": [
+      "pamela",
+      "mike"
+    ]
+  },
+  "vsl": {
+    "title": "Scoring a niche is *one part of three*.",
+    "body": [
+      "This page tells you if a format is working. The free training covers the rest: where to find these channels every week, and how the videos get made and posted while you keep your job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Banger to flop, 2:3, 6:0, \"just a really good week\", the baseline, 200K, 274K and 178K, the emergence phase, failing competitors and no competitors two weeks in: my full course, The NEW Way to Do YouTube Automation With GPT-6.3 Astra (Full Course), youtube.com/watch?v=S1XsTgwZzos, uploaded 14 Dec 2026, at 23:04-26:50 and 33:08-35:55. Quotes are tidied from what I said, same meaning. The 7:1 line is from my checklist doc on screen at 23:15. The two course screenshots are /guide/niche-checklist's frames of that recording.",
+    "Airspeed (@AirspeedChannel), Videos tab (Latest and Popular) read 21 Dec 2026: 33.6K subscribers, 13 videos; Latest 212K (4 days), 450K (2 weeks), 602K, 498K (1 month), 1M, 844K (2 months), then 236K, 1M, 2.3M, 947K (2-3 months), 502K, 904K, 578K (4 months). Its first six are the six in my course doc (two retitled: Why Did the F-82 Need Two Cockpits?, Why America Still Can't Replace the U-2 Spy Plane).",
+    "Ryoga (@ryoga.training), Videos tab (Latest and Popular) read 21 Dec 2026: 73.9K subscribers, 15 videos; Latest 11K (11 days), 13K (2 weeks), 200K, 19K (3 weeks), 24K, 55K (1 month); the five from my course doc are now 48K (grip, retitled How To Unlock Superhuman Grip Strength), 991K, 8.1M, 539K and 57K (3 months).",
+    "Competitor search: YouTube search \"Why This 70-Year-Old Spy Plane Is Still Irreplaceable\", read 21 Dec 2026: Airspeed 502K (4 months); five other channels at 403 (2 months), 292 (1 month), 112 (2 weeks), 19 (3 months) and 3 (3 weeks). Results differ by person and day. Small channels left unnamed on purpose; we're not affiliated with any channel named here.",
+    "Proof: big-frontier/personal-brand/proof/pool.json (pamela: her YouTube Studio on a call; mike: his YouTube Studio, last 28 days)."
+  ]
+}
