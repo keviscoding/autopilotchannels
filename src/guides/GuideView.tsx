@@ -155,7 +155,7 @@ export default function GuideView({ spec }: { spec: GuideSpec }) {
             </span>
             <span className="gd-vsl__bar" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor" /></svg>
-              <span className="gd-vsl__label">How to build YouTube income beside your job</span>
+              <span className="gd-vsl__label">{spec.ad ? 'How to build a faceless channel beside your job' : 'How to build YouTube income beside your job'}</span>
               <span className="gd-vsl__dur">22:01</span>
             </span>
           </a>

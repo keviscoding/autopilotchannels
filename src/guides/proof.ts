@@ -24,6 +24,15 @@ export const PROOF: Record<string, Proof> = {
     alt: "Noah's YouTube Studio: 698.6K views and US$6,727.73 estimated revenue in 28 days",
     interview: 'https://www.youtube.com/watch?v=0lMNtHqY3fU',
   },
+  // Added 2026-12-21 for the follower-ad pages (spec "ad": true). Meta's ad rules: no money anywhere, so his revenue box
+  // is blurred and the line says no figure (his views stay out of text too, carousels.md). No interview link: it talks money.
+  noah_ad: {
+    id: 'noah_ad',
+    who: 'Noah, United States',
+    line: 'Works in IT and kept his 9-5 the whole time, on about 15 to 20 minutes a day.',
+    img: '/guide/_shared/proof/noah-analytics-ad.jpg',
+    alt: "Noah's YouTube Studio overview for his last 28 days, the revenue box blurred",
+  },
   pamela: {
     id: 'pamela',
     who: 'Pamela, Australia',

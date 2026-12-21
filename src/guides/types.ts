@@ -100,6 +100,8 @@ export type GuideSpec = {
   /** A posted reel that SAYS an older guide's word gets its own page: that word's DM points here now (owner 12-21,
    *  MONETIZE on dn9). Names the slug whose keyword this page takes over, so guide:check allows the shared word. */
   takesKeywordFrom?: string;
+  /** A paid follower ad's page (Meta ads): guide:check refuses money words, dollar signs and any proof but AD_PROOF. */
+  ad?: boolean;
   source?: string;
   /** The video this page belongs to: our job id and its title/hook, so a reader knows they are in the right place. */
   video: { job: string; title: string; url?: string };
