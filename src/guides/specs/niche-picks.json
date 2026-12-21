@@ -1,0 +1,361 @@
+{
+  "slug": "niche-picks",
+  "keyword": "NICHEPICKS",
+  "ad": true,
+  "video": {
+    "job": "20261221-140000-coach-adC-nichepicks",
+    "title": "3 faceless YouTube niches I'd start today"
+  },
+  "promise": "The three niches from the video in full: each one's real channel and its views, why it works, and how you'd make video #1 yourself, plus the February 1st rule and how Claude helps, honestly.",
+  "asOf": "21 December 2026",
+  "meta": {
+    "ogImage": "/guide/niche-picks/og.jpg",
+    "title": "The 3 faceless YouTube niches I'd start today, with a 9-5 | HeadStart Channels",
+    "description": "World War 2 on maps, \"was that TV show fake?\" nostalgia and boxing fight stories: the real channel for each, screenshotted today, why it works, and a video #1 you'd make from scratch."
+  },
+  "hero": {
+    "kicker": "The niche picks from the video",
+    "title": "Working a 9-5? The three niches *I'd start today*",
+    "sub": "All three, in full. For each one: the real channel, screenshotted today, its views now against what I said in the reel, why it works, and a video #1 you'd make from scratch, not a copy. Then the February 1st rule, and how Claude helps without turning your channel into AI slop.",
+    "fan": [
+      {
+        "src": "/guide/niche-picks/img/map-of-empire-fan.jpg",
+        "alt": "Map of Empire's Videos tab on 21 Dec 2026: Why Was a German Army Still Fighting After Berlin Fell? 239K views, How Stalin Caught Hitler Off Guard 137K, Why Couldn't HITLER Conquer the USSR? 791K views 10 days ago, The First Crusade 41K, How Close Did Germany Come to Ruling the World? 466K",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/niche-picks/img/nova-boxing.jpg",
+        "alt": "Nova Boxing's Popular tab on 21 Dec 2026: 2.46K subscribers, 15 videos; When A Club Brawler Confronted Muhammad Ali 1.3M views 2 weeks ago, When Tyson Made an UNDEFEATED Showboater Pay 229K, When a One-Punch Monster Confronted Muhammad Ali 147K, When Mike Tyson Faced the Man Who Broke Muhammad Ali 109K",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/niche-picks/img/unscripted-garage-fan.jpg",
+        "alt": "Unscripted Garage's Videos tab on 21 Dec 2026, all 7 videos: Ranking Every Pimp My Ride Car 2.8K, How One Prank Destroyed Diesel Brothers 4.7K, Was Overhaulin' Actually Fake? 28K, The Real Reason Edd China Left Wheeler Dealers 13K, The Dark Side Of Street Outlaws 121K, The Truth About Gas Monkey Garage 129K, Was Pimp My Ride Actually Fake? 529K views 3 weeks ago",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "3 niches, 3 real channels",
+      "Screenshotted 21 Dec",
+      "Your video #1 in each"
+    ]
+  },
+  "sections": [
+    {
+      "id": "glance",
+      "title": "The three picks, *at a glance*",
+      "nav": "The three at a glance",
+      "lead": "In the order I said them. The channels moved since I filmed, so here is what I said and what the page shows today.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": ["The niche and its channel", "In the reel → today, 21 Dec"],
+          "rows": [
+            ["**1. World War 2 on maps and cartoons** · Map of Empire", "738K → **791K** on one video, 10 days after it went up. The channel's first video is 13 days old."],
+            ["**2. \"Was that TV show fake?\" nostalgia** · Unscripted Garage", "455K → **529K** on one video, 3 weeks after it went up. Seven videos in total."],
+            ["**3. Boxing fight stories** · Nova Boxing", "1.2M on 2.3K subscribers → **1.3M** on one video, still \"2 weeks ago\", on 2.46K subscribers."]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Why these three for someone with a job: all three are **long videos (10 to 40 minutes) made from a script, a voice and pictures**. Nobody is on camera and nothing gets filmed, so the work fits into evenings."
+        }
+      ]
+    },
+    {
+      "id": "niches",
+      "title": "The three niches, *in full*",
+      "nav": "The three niches",
+      "lead": "Tap any screen to open the channel and check it yourself. Each one ends with a video #1 you could make: same kind of question as the channel, a story it hasn't told.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "icon": "map",
+              "title": "World War 2 on maps and cartoons",
+              "chips": ["3.13K subscribers", "8 videos", "791K on one video", "30–40 minute videos"],
+              "img": {
+                "src": "/guide/niche-picks/img/map-of-empire.jpg",
+                "alt": "Map of Empire's Videos tab on 21 Dec 2026: 3.13K subscribers, 8 videos; Why Did Hitler Declare War on America? 23K views 3 days ago, How Did Hitler Defeat France in Just 6 Weeks? 26K, Why Was a German Army Still Fighting After Berlin Fell? 239K, How Stalin Caught Hitler Off Guard 137K, Why Couldn't HITLER Conquer the USSR? His Main Mistakes on the Map 791K views 10 days ago",
+                "frame": "phone",
+                "caption": "Map of Empire, Videos tab, 21 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@Mapofempire/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**Map of Empire** (@Mapofempire): a moving map, cartoon generals and a narrator. Its big one, \"Why Couldn't HITLER Conquer the USSR? His Main Mistakes on the Map\", is at **791K**."
+                },
+                {
+                  "label": "Today vs the reel.",
+                  "text": "I said 738K in the reel. Today it's 791K, ten days after it went up. Two more are past 230K: \"How Close Did Germany Come to Ruling the World?\" (466K) and \"Why Was a German Army Still Fighting After Berlin Fell?\" (239K)."
+                },
+                {
+                  "label": "Why it works.",
+                  "text": "Eight videos in under two weeks and three of them past 230K: that's an audience, not one lucky upload. Every video runs 30 to 40 minutes, and the map does the explaining, so there's nothing to film."
+                },
+                {
+                  "label": "Your video #1, from scratch.",
+                  "text": "**\"Why Did the Allies Land at Normandy, Not Calais?\"** Theirs ask why Hitler failed; yours asks why the Allies won the guessing game. Calais was the short crossing everyone expected, a fake army kept German eyes on it, then the landings came in Normandy. One map of 1944 France carries the whole video.",
+                  "accent": true
+                },
+                {
+                  "label": "The catch.",
+                  "text": "Real history: every date, unit and number has to be right. Check them against a book or an encyclopedia, never the AI's word. And the channel also covers other empires (the Crusades, Russia), so WW2 alone is your lane, not theirs."
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Map of Empire",
+                  "href": "https://www.youtube.com/@Mapofempire/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "icon": "tv",
+              "title": "\"Was that TV show fake?\" nostalgia",
+              "chips": ["1.43K subscribers", "7 videos", "529K on one video", "13–30 minute videos"],
+              "img": {
+                "src": "/guide/niche-picks/img/unscripted-garage.jpg",
+                "alt": "Unscripted Garage's Videos tab on 21 Dec 2026: 1.43K subscribers, 7 videos, Was it real, or was it all for the cameras?; Ranking Every Pimp My Ride Car 2.8K, How One Prank Destroyed Diesel Brothers 4.7K, Was Overhaulin' Actually Fake? 28K, The Real Reason Edd China Left Wheeler Dealers 13K, The Dark Side Of Street Outlaws 121K, The Truth About Gas Monkey Garage 129K, Was Pimp My Ride Actually Fake? 529K views 3 weeks ago",
+                "frame": "phone",
+                "caption": "Unscripted Garage, all seven videos, 21 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@Unscripted-Garage/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**Unscripted Garage** (@Unscripted-Garage): \"Was it real, or was it all for the cameras?\" Its first video, \"Was Pimp My Ride Actually Fake?\", is at **529K**."
+                },
+                {
+                  "label": "Today vs the reel.",
+                  "text": "I said 455K in the reel. Today it's 529K, three weeks after it went up, on a channel with seven videos. Two more are past 120K: Gas Monkey Garage (129K) and Street Outlaws (121K)."
+                },
+                {
+                  "label": "Why it works.",
+                  "text": "The people who grew up on these shows are adults now, and they still want to know what was staged. The question in the title does the work: was it real?"
+                },
+                {
+                  "label": "Your video #1, from scratch.",
+                  "text": "**\"Was Storage Wars Actually Fake?\"** Unscripted Garage owns car shows; the question works for any show your viewers grew up on. In 2012 one of the show's own buyers, Dave Hester, sued and claimed producers planted items in lockers. Lay out what the show promised, what the lawsuit claimed, what's proven and what isn't, then give your verdict.",
+                  "accent": true
+                },
+                {
+                  "label": "The catch.",
+                  "text": "The clips belong to the networks. Keep any you use short and talk over them: your research and your verdict are the video. Say clearly what's proven and what's only a rumor."
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Unscripted Garage",
+                  "href": "https://www.youtube.com/@Unscripted-Garage/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "icon": "swords",
+              "title": "Boxing fight stories",
+              "chips": ["2.46K subscribers", "15 videos", "1.3M on one video", "10–16 minute videos"],
+              "img": {
+                "src": "/guide/niche-picks/img/nova-boxing.jpg",
+                "alt": "Nova Boxing's Popular tab on 21 Dec 2026: 2.46K subscribers, 15 videos; When A Club Brawler Confronted Muhammad Ali 1.3M views 2 weeks ago, When Tyson Made an UNDEFEATED Showboater Pay 229K views 4 weeks ago, When a One-Punch Monster Confronted Muhammad Ali 147K, When Mike Tyson Faced the Man Who Broke Muhammad Ali 109K views 5 days ago",
+                "frame": "phone",
+                "caption": "Nova Boxing, Popular, 21 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@NovaBoxing1/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**Nova Boxing** (@NovaBoxing1; other channels use the name, this is the one). \"When A Club Brawler Confronted Muhammad Ali\" is at **1.3M**."
+                },
+                {
+                  "label": "Today vs the reel.",
+                  "text": "I said 1.2 million on 2.3K subscribers in the reel. Today it's 1.3M, still \"2 weeks ago\", on 2.46K subscribers."
+                },
+                {
+                  "label": "Why it works.",
+                  "text": "1.3 million views on a channel with about 2,500 subscribers: YouTube is showing it to people who have never heard of the channel. Every title is one shape, \"When [legend] faced [someone]\", so the next idea is never hard to find."
+                },
+                {
+                  "label": "Your video #1, from scratch.",
+                  "text": "**\"When a 45-Year-Old George Foreman Faced the Undefeated Champion\"** (Michael Moorer, 1994). Nova Boxing lives on Ali and Tyson; Foreman is a legend it hasn't touched. The arc tells itself: he lost his title to Ali in 1974, quit, became a preacher, came back ten years later, and was behind on the cards until round 10.",
+                  "accent": true
+                },
+                {
+                  "label": "The catch.",
+                  "text": "Fight footage is owned by the broadcasters. Tell it with photos you're allowed to use and your own words, not someone else's broadcast."
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Nova Boxing",
+                  "href": "https://www.youtube.com/@NovaBoxing1/videos",
+                  "icon": "play"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "february",
+      "title": "Why start *before February 1st*",
+      "nav": "February 1st",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/niche-picks/img/yt-feb-1.jpg",
+            "alt": "YouTube's announcement: Starting Feb. 1, 2027, YPP entry thresholds for new applicants are changing to 8,000 qualified watch hours in the last 365 days, or 20M qualified Shorts views in the last 90 days",
+            "frame": "plain",
+            "caption": "YouTube's announcement, read 21 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/blog/451804019"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "**The bar doubles for anyone who applies after February 1st.**"
+            },
+            {
+              "type": "table",
+              "head": ["To join the Partner Program", "Today → from February 1st, 2027"],
+              "rows": [
+                ["Subscribers", "1,000 → 1,000 (stays)"],
+                ["Public watch hours, last 12 months", "4,000 → **8,000**"],
+                ["Or Shorts views, last 90 days", "10 million → **20 million**"]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "It's for new applicants: channels already in the Partner Program aren't affected. What counts is qualifying and applying before February 1st. All three niches above are long videos, which is where watch hours come from."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "The full math: how many views is 4,000 hours?",
+              "href": "/guide/before-feb-math?source=guide-nichepicks",
+              "icon": "calculator"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claude",
+      "title": "How Claude helps, *honestly*",
+      "nav": "Claude, honestly",
+      "lead": "Claude finds the idea and drafts the script. You add the real research and your own voice. One good video every other day, never daily AI slop.",
+      "blocks": [
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/niche-picks/img/yt-mass-produced.jpg",
+            "alt": "YouTube Help, what we check when we review your channel: be your original creation, if you borrow content you need to change it significantly to make it your own; not be mass-produced, generic, repetitive, or manipulative",
+            "frame": "plain",
+            "caption": "YouTube Help 1311392, read 21 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/1311392"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "This is why. YouTube reviews your channel before it lets you into the Partner Program, and mass-produced, templated videos don't get in. A pasted AI script read out every day is exactly that."
+            },
+            {
+              "type": "p",
+              "text": "So Claude does the first draft of the thinking, fast. The part that makes it yours, the facts you checked and the way you tell it, is still you."
+            }
+          ]
+        },
+        {
+          "type": "kit",
+          "title": "Your video #1, with Claude",
+          "note": "Type your niche and your idea once; every prompt fills in. Paste them into Claude (or ChatGPT) one after another, in the same chat.",
+          "fields": [
+            { "key": "niche", "label": "Your niche (one of the three)", "placeholder": "World War 2 maps" },
+            { "key": "idea", "label": "The idea you picked", "placeholder": "Why Did the Allies Land at Normandy, Not Calais?" }
+          ],
+          "items": [
+            {
+              "title": "1. The prompt from the video",
+              "where": "Claude or ChatGPT · a new chat · the one I typed on camera",
+              "text": "Give me 20 video ideas for a {niche} channel, then draft a script for the best one."
+            },
+            {
+              "title": "2. Make sure it isn't a copy",
+              "where": "Same chat · first copy the titles from the channel's page above",
+              "text": "Here are the video titles of a small channel that is already working in this niche: [paste them]. Cross out any of your 20 ideas that tells the same story as one of these. Keep the ones that ask the same kind of question about a story they haven't told, and rank what's left."
+            },
+            {
+              "title": "3. A draft you can check",
+              "where": "Same chat · once you've picked your idea",
+              "text": "Write a script of about 15 minutes for \"{idea}\". Open with the question in the first 10 seconds. Put [CHECK] after every date, name and number so I can verify each one against a real source, and leave [MY TAKE] wherever I should add my own opinion. Don't invent quotes."
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "id": "niche-picks-before-you-post",
+          "title": "Before video #1 goes up",
+          "note": "Tick as you go. It stays on this phone.",
+          "items": [
+            { "title": "Every [CHECK] checked against a real source.", "text": "A book, an encyclopedia, a court record, an interview. Not the AI." },
+            { "title": "Every [MY TAKE] filled in, in your words.", "text": "Read it out loud. If it doesn't sound like you, rewrite it." },
+            { "title": "Recorded in your own voice.", "text": "The way you'd tell a friend the story." },
+            { "title": "Any clip is short, and you talk over it.", "text": "Your research and your telling are the video." },
+            { "title": "The title asks the question.", "text": "Like the three channels above: was it fake, why did they, when he faced." },
+            { "title": "The next one goes up in two days, not tomorrow.", "text": "One good video every other day." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "Three channels, not a promise",
+          "paras": [
+            "Each of these channels is only weeks old. A new channel can stall after one big video, and views are not the Partner Program. Nothing on this page promises you views or monetization.",
+            "What I can show you is where the attention is right now, dated 21 Dec. Tap any screen and check it for yourself. We're not affiliated with any of these channels."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Same system, *two real people*",
+    "lead": "Noah kept his 9-5 the whole time. Leandro's second channel got into the Partner Program. Their own screens.",
+    "ids": ["noah_ad", "leandro_ypp"]
+  },
+  "vsl": {
+    "title": "A niche is the start. *The training is the system.*",
+    "body": [
+      "You've got three niches and a video #1. The free training covers what this page can't: picking the one that fits you, and running it around a full-time job, from the first idea to a good video every other day."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The hook, the three niches in the reel's order with its numbers (Map of Empire 738K, Unscripted Garage 455K, Nova Boxing 1.2M), the February line, the Claude lines and the prompt typed on screen: Kevis's script for request 20261221-140000-coach-adC-nichepicks (lines.txt, preview.md).",
+    "The brief behind the reel (Map of Empire 11 days old, 738K in 8 days; Nova Boxing 1.2M in 2 weeks on 2.3K subscribers; Unscripted Garage 2 weeks old, 455K in 2 weeks): the same request's request.json.",
+    "Subscribers, video counts, titles, views, lengths and ages: each channel's own page, captured 21 Dec 2026 (about 15:35 UTC) with Chromium as an iPhone 13. Map of Empire and Unscripted Garage have no Popular button on a phone, so those are their Videos tabs; Nova Boxing is Videos, Popular. We're not affiliated with any of these channels.",
+    "February 1st, 2027 (8,000 hours or 20M Shorts views for new applicants; members not affected): YouTube's announcement and its Q and A, support.google.com/youtube/blog/451804019, read 21 Dec 2026. Today's bar (1,000 subscribers; 4,000 hours or 10M Shorts views): YouTube Help 72851.",
+    "Mass-produced, repetitive content isn't let into the Partner Program: YouTube Help 1311392, read 21 Dec 2026.",
+    "The three video #1 ideas are ours, written for this page; none of them is on these channels as of 21 Dec. The facts in them are public record (Operation Fortitude and D-Day, 1944; Foreman vs Moorer, 5 Nov 1994; Dave Hester's 2012 lawsuit over Storage Wars). Check every date before you use them.",
+    "Proof: big-frontier/personal-brand/proof/pool.json (noah_ad, leandro_ypp)."
+  ]
+}
