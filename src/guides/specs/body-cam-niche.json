@@ -1,0 +1,481 @@
+{
+  "slug": "body-cam-niche",
+  "keyword": "BODYCAM",
+  "video": {
+    "job": "course-v7",
+    "title": "Why the body cam niche never dies"
+  },
+  "promise": "Why the body cam niche has worked for years and years: there's always a new case, and there's an entry barrier (requesting and buying footage from police departments, with email sequences and clips bought in advance) that keeps slop channels out. Plus the rule to look for a barrier in any niche, and why it's the kind of niche that keeps paying.",
+  "asOf": "21 December 2026",
+  "meta": {
+    "title": "Why the body cam niche has worked for years | HeadStart Channels",
+    "description": "Real body cam channels with hits from years ago, the entry barrier on real police department pages, the barrier test for your own niche, and what YouTube's ad rules say about police footage, in YouTube's words.",
+    "ogImage": "/guide/body-cam-niche/og.jpg"
+  },
+  "hero": {
+    "kicker": "Why it never dies",
+    "title": "Why the *body cam niche* has worked for years",
+    "sub": "Everyone says YouTube automation is saturated. This niche has worked for years for two reasons: there's always a new case, and there's an entry barrier most people won't cross. Here are the real channels with their upload dates, the barrier on real police department pages, and YouTube's own rules for this footage.",
+    "fan": [
+      {
+        "src": "/guide/body-cam-niche/img/policeactivity.jpg",
+        "alt": "PoliceActivity's Popular tab on 21 Dec 2026: 6.94M subscribers, 2.8K videos; top videos 46M views 4 years ago, 38M views 8 years ago, 36M views 7 years ago",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@PoliceActivity/videos"
+      },
+      {
+        "src": "/guide/body-cam-niche/img/codebluecam-latest.jpg",
+        "alt": "Code Blue Cam's Videos tab, latest first, on 21 Dec 2026: 3.5M subscribers, 561 videos; 1.2M views 2 days ago, 3.1M views 5 days ago, 1.8M views 9 days ago",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@CodeBlueCam/videos"
+      },
+      {
+        "src": "/guide/body-cam-niche/img/bodycamwatch.jpg",
+        "alt": "Body Cam Watch's Popular tab on 21 Dec 2026: 1.02M subscribers, 29 videos; 10M views 3 years ago, 8.7M views 3 years ago, 7.9M views 2 years ago",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@bodycamwatch/videos"
+      }
+    ],
+    "facts": [
+      "4 real channels, checked 21 Dec",
+      "The barrier, on 2 police department pages",
+      "YouTube's ad rules for police footage"
+    ]
+  },
+  "sections": [
+    {
+      "id": "years",
+      "title": "Working for *years and years*",
+      "nav": "Years of hits",
+      "lead": "“This niche has been working for years and years and years.” Open the Popular tabs and look at the dates under the views.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "icon": "shield",
+              "title": "PoliceActivity",
+              "chips": [
+                "6.94M subscribers",
+                "2.8K videos",
+                "46M, 4 years ago",
+                "38M, 8 years ago"
+              ],
+              "img": {
+                "src": "/guide/body-cam-niche/img/policeactivity.jpg",
+                "alt": "PoliceActivity's Popular tab on 21 Dec 2026: 6.94M subscribers, 2.8K videos; Woman With Child in Car Rams Multiple People & Police Cars 46M views 4 years ago, Texas Police Helicopter Video Captures Shootout on Highway 38M views 8 years ago, Dashcam Captures Moment SUV Crashes Into Tulsa Police Car 36M views 7 years ago",
+                "frame": "phone",
+                "href": "https://www.youtube.com/@PoliceActivity/videos"
+              },
+              "rows": [
+                {
+                  "label": "On its Popular tab.",
+                  "text": "46M views from 4 years ago, 38M from 8 years ago, 36M from 7 years ago."
+                },
+                {
+                  "label": "What the dates say.",
+                  "text": "Its biggest videos span most of a decade. The audience never left; it just keeps getting new cases.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See PoliceActivity",
+                  "href": "https://www.youtube.com/@PoliceActivity/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "icon": "radio",
+              "title": "Real World Police",
+              "chips": [
+                "1.55M subscribers",
+                "886 videos",
+                "20M, 5 years ago",
+                "9.7M, 7 years ago"
+              ],
+              "img": {
+                "src": "/guide/body-cam-niche/img/realworldpolice.jpg",
+                "alt": "Real World Police's Popular tab on 21 Dec 2026: 1.55M subscribers, 886 videos; Arkansas State Police 109 MPH PIT Maneuver 20M views 5 years ago, Detroit Woman Steals Police Car 9.7M views 7 years ago, Arkansas State Police traffic stop turns up 37 pounds of cocaine 9.2M views 5 years ago",
+                "frame": "phone",
+                "href": "https://www.youtube.com/@RealWorldPolice/videos"
+              },
+              "rows": [
+                {
+                  "label": "On its Popular tab.",
+                  "text": "20M from 5 years ago, 9.7M from 7 years ago, 9.2M from 5 years ago. Several of its top videos run 38 to 46 minutes."
+                },
+                {
+                  "label": "What the dates say.",
+                  "text": "Long cases, watched for years. Exactly the watch time a channel needs.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Real World Police",
+                  "href": "https://www.youtube.com/@RealWorldPolice/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "icon": "video",
+              "title": "Body Cam Watch",
+              "chips": [
+                "1.02M subscribers",
+                "29 videos",
+                "10M, 3 years ago",
+                "newest: 2 weeks ago"
+              ],
+              "img": {
+                "src": "/guide/body-cam-niche/img/bodycamwatch.jpg",
+                "alt": "Body Cam Watch's Popular tab on 21 Dec 2026: 1.02M subscribers, 29 videos; How a Driveway Confrontation Turns a Citation into an Arrest 10M views 3 years ago, Running a Red Light Turns into Serious Charges 8.7M views 3 years ago, When the Suspects Try to Take Over the Investigation 7.9M views 2 years ago",
+                "frame": "phone",
+                "href": "https://www.youtube.com/@bodycamwatch/videos"
+              },
+              "rows": [
+                {
+                  "label": "On its Popular tab.",
+                  "text": "Only 29 videos and a million subscribers. Its top three: 10M and 8.7M from 3 years ago, 7.9M from 2 years ago."
+                },
+                {
+                  "label": "And it's still going.",
+                  "text": "Its newest upload is from 2 weeks ago, and one from 3 months ago is at 1.1M. Same niche, years apart, still pulling views.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Body Cam Watch",
+                  "href": "https://www.youtube.com/@bodycamwatch/videos",
+                  "icon": "play"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-cases",
+      "title": "Reason 1: there's *always a new case*",
+      "nav": "Reason 1: new cases",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/body-cam-niche/img/codebluecam-latest.jpg",
+            "alt": "Code Blue Cam's Videos tab, latest first, on 21 Dec 2026: 3.5M subscribers, 561 videos; Mom & Boyfriend Pass Out With Baby in Back 1.2M views 2 days ago, How a Simple Traffic Stop Led to an Entire Police Force Quitting 3.1M views 5 days ago, Man's Disgusting Past Catches Up With Him 13 Years Later 1.8M views 9 days ago",
+            "frame": "phone",
+            "caption": "Code Blue Cam, Latest, 21 Dec. Tap to open it.",
+            "href": "https://www.youtube.com/@CodeBlueCam/videos"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "“Not only because there's always new cases, new stuff happening in America.”"
+            },
+            {
+              "type": "p",
+              "text": "That's the **Latest** tab, not Popular: Code Blue Cam's newest uploads are at 1.2M (2 days), 3.1M (5 days) and 1.8M (9 days). Further down the same tab: 13M from 2 weeks ago."
+            },
+            {
+              "type": "p",
+              "text": "A niche built on one topic runs out of topics. This one gets new material every day, so a channel never runs dry."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "barrier",
+      "title": "Reason 2: the *entry barrier*",
+      "nav": "Reason 2: the barrier",
+      "tone": "sand",
+      "lead": "“There's an entry barrier for making those videos, which means that you have to be constantly buying and requesting footage from these police authorities.”",
+      "blocks": [
+        {
+          "type": "cards",
+          "numbered": true,
+          "items": [
+            {
+              "title": "Request it, case by case",
+              "text": "The footage isn't lying around. You request it from the police department, one case at a time.",
+              "icon": "file-text"
+            },
+            {
+              "title": "Have email sequences in place",
+              "text": "His words: “you have to have email sequences in place.” Requests and follow-ups, again and again.",
+              "icon": "mail"
+            },
+            {
+              "title": "Buy clips in advance",
+              "text": "“And you have to buy clips in advance.” You pay before you know which case becomes a video.",
+              "icon": "credit-card"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Here's what that looks like on two real police department pages."
+        },
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/body-cam-niche/img/vancouver-bwc-faq.jpg",
+            "alt": "Vancouver, WA police FAQ: Why might it take many months for me to receive body worn camera footage after I make a public records request? Other requestors may be ahead of you; staff must view the footage and apply redactions; one hour of footage with 10 angles may take up to 10 hours to review",
+            "frame": "phone",
+            "caption": "Vancouver Police Department (WA), read 21 Dec. Tap to open it.",
+            "href": "https://www.cityofvancouver.us/?p=44999"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "**It takes time.** Vancouver's police department answers “Why might it take many months…?” on its own page."
+            },
+            {
+              "type": "p",
+              "text": "Every request waits its turn, and staff watch the footage to redact it before release. Its example: one hour of footage from 10 angles may take **up to 10 hours** to review."
+            }
+          ]
+        },
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/body-cam-niche/img/seattle-fees.jpg",
+            "alt": "Seattle Police Department fee schedule: Digital Redaction, the PRA allows an agency to charge a requestor the reasonable costs of redacting body worn camera recordings; SPD requires a flat fee deposit for redactions of $1.25 non-targeted and $5.00 targeted, provides copies in installments and requires advance payment before further installments",
+            "frame": "phone",
+            "caption": "Seattle Police Department fee schedule, read 21 Dec. Tap to open it.",
+            "href": "https://www.seattle.gov/police/information-and-data/fee-schedule"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "**It costs money.** Seattle's police fee schedule has a line for redacting body worn camera recordings."
+            },
+            {
+              "type": "p",
+              "text": "A flat deposit for redactions ($1.25 non-targeted, $5.00 targeted), copies in installments, and **payment in advance** before the next installment. Small sums, but every case, every time."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "lock",
+          "title": "Why the barrier is good for you",
+          "paras": [
+            "“That entry barrier is deterring freaking slop producers from entering that niche, because it's not a one click thing, is it?”",
+            "Anyone can type a prompt. Few people will email a police department, wait weeks and pay before they know which case is the video. That's why the niche hasn't filled up with copies."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "title": "The rule: look for *a barrier*",
+      "nav": "The rule, for any niche",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/body-cam-niche/img/course-entry-barrier.jpg",
+            "alt": "Kevis's niche checklist in his course, More Checks Is Better, with the line Somewhat of an entry barrier? [not required] highlighted, between Can't find any failing competitors and Is this niche in its emergence stage",
+            "frame": "browser",
+            "caption": "My checklist in the course, at 28:05. Tap to watch that part.",
+            "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=1685s"
+          }
+        },
+        {
+          "type": "p",
+          "text": "It's on my checklist: **“Somewhat of an entry barrier? [not required]”**. Not required, but “if you can find an entry barrier, that's good, because this one will just help make the niche more long term.” And: “That niche is not gonna be saturated in a long time, because not a lot of people are willing to do that.”"
+        },
+        {
+          "type": "checklist",
+          "id": "barrier-test",
+          "title": "The barrier test, for your niche",
+          "note": "Tick what's true for the niche you're looking at. The more ticks, the harder it is to copy.",
+          "items": [
+            {
+              "title": "Video #1 can't be made in one click.",
+              "text": "If a prompt alone makes the whole video, so can everyone else."
+            },
+            {
+              "title": "You have to request or buy what goes in it.",
+              "text": "Footage, access, records: something you can't just download."
+            },
+            {
+              "title": "You need things in place before you start.",
+              "text": "Like the email sequences and clips bought in advance."
+            },
+            {
+              "title": "There's always a new case.",
+              "text": "New material every week, so you never run out."
+            },
+            {
+              "title": "The big channels' Popular tabs show hits from years ago.",
+              "text": "Proof the audience stays."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "The whole niche checklist, tick by tick",
+              "href": "/guide/niche-checklist?source=guide-body-cam-niche",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ads",
+      "title": "What YouTube's ad rules *say about police footage*",
+      "nav": "YouTube's ad rules",
+      "tone": "sand",
+      "lead": "YouTube's advertiser-friendly guidelines have a “Law enforcement” line under Violence. In YouTube's own words:",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "YouTube's ads guidance",
+            "What it lists for law enforcement"
+          ],
+          "rows": [
+            [
+              "This content can earn ad revenue",
+              "“Law enforcement including regular duty in action (such as forcible arrest, crowd control, dispute with officer, forcible entry)”"
+            ],
+            [
+              "Limited ad earnings",
+              "“Highly combative altercations with law enforcement, usually including acts of brutality committed by or against law enforcement”"
+            ],
+            [
+              "No ad earnings",
+              "“Ultra graphic violent acts (including those involving law enforcement) and injuries”"
+            ]
+          ]
+        },
+        {
+          "type": "gallery",
+          "items": [
+            {
+              "src": "/guide/body-cam-niche/img/yt-ads-law-enforcement.jpg",
+              "alt": "YouTube Help, Advertiser-friendly content guidelines, Violence: This content can earn ad revenue: law enforcement including regular duty in action (such as forcible arrest, crowd control, dispute with officer, forcible entry); unedited gameplay violence after the first 7 seconds; mild violence with minimal blood",
+              "frame": "phone",
+              "caption": "“Can earn ad revenue”. Tap to open the page.",
+              "href": "https://support.google.com/youtube/answer/6162278"
+            },
+            {
+              "src": "/guide/body-cam-niche/img/yt-ads-no-earnings.jpg",
+              "alt": "YouTube Help, Advertiser-friendly content guidelines, Violence: This content will receive no ad earnings: graphic dead bodies in a non-educational video; ultra graphic violent acts (including those involving law enforcement) and injuries; incitement to or glorification of violence",
+              "frame": "phone",
+              "caption": "“No ad earnings”. Tap to open the page.",
+              "href": "https://support.google.com/youtube/answer/6162278"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "YouTube also says context matters: violence where blood, violence or injury is the focal point, “when presented without other context, is not suitable for advertising”, while a news, educational or documentary context is important. That's why the big channels wrap each case in the story and the legal context."
+        },
+        {
+          "type": "callout",
+          "tone": "sand",
+          "icon": "shield-alert",
+          "title": "No “never demonetized” promise",
+          "paras": [
+            "These are guidelines, and YouTube decides video by video. A body cam video can still get limited or no ads, depending on what's in it and how it's framed. Read the full page before you post."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Keep the first 7 seconds clean",
+              "href": "/guide/claude-youtube-video?source=guide-body-cam-niche",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "title": "The kind of niche that *keeps paying*",
+      "nav": "The payoff",
+      "blocks": [
+        {
+          "type": "p",
+          "size": "lead",
+          "text": "“If you actually just want something that you want to invest in and, you know, pay you three to six months later and keep paying you for a long time, that's probably where you want to look.”"
+        },
+        {
+          "type": "p",
+          "text": "That's the trade. A barrier niche is slower to start: you request, wait and pay before video #1. In return, the hits on these Popular tabs are still there years later, and fewer copies show up next to them."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "A newer twist: fraud bodycam with legal analysis (#1 of 7)",
+              "href": "/guide/7-niches?source=guide-body-cam-niche#n1",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "callout",
+          "tone": "sand",
+          "icon": "shield-check",
+          "title": "What this page doesn't promise",
+          "paras": [
+            "**Rules and fees differ by state and department.** Seattle and Vancouver are two real examples, not the rule everywhere. Some footage can be refused, for example while an investigation is active.",
+            "**No income promise.** “Pays you for a long time” is how the niche has behaved for these channels, not a promise for yours.",
+            "**These channels aren't ours.** We show them as public examples, checked on 21 Dec. We're not affiliated with them or with any police department.",
+            "**Mike's result is his channel's.** It shows what the system does, not a body cam result."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Mike, *from the video*",
+    "lead": "His last 28 days, on his own YouTube Studio. Real results, not typical ones.",
+    "ids": [
+      "mike",
+      "mike_revenue"
+    ]
+  },
+  "vsl": {
+    "title": "A niche with a barrier is one part. *The training shows you the rest.*",
+    "body": [
+      "You asked for the free training, so here it is. It covers what this page can't: checking any niche before you commit, the one format to repeat, and a system that keeps the videos going out while you keep your job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The reasons, the barrier (buying and requesting footage, email sequences, clips bought in advance), the rule and the payoff: Kevis's course, youtube.com/watch?v=S1XsTgwZzos, 28:05 to 30:09 (word timings: course-reel-1218/words/w1680, w1705, w1795), as planned in course-variants-1218/v7-entry-barrier.json. The checklist screen is a frame at 28:08.",
+    "PoliceActivity (@PoliceActivity), Real World Police (@RealWorldPolice) and Body Cam Watch (@bodycamwatch): their Popular tabs; Code Blue Cam (@CodeBlueCam): its Videos tab, latest first; Body Cam Watch's newest uploads: its Videos tab. Subscribers, video counts, titles, views and ages read off each page on 21 Dec 2026. We're not affiliated with any of these channels.",
+    "The barrier on real pages: Vancouver Police Department (WA), Frequently Asked Questions About Body Worn Camera Footage Records (cityofvancouver.us), and the Seattle Police Department fee schedule (seattle.gov/police/information-and-data/fee-schedule), both read 21 Dec 2026.",
+    "Law enforcement and violence in ads: YouTube Help, Advertiser-friendly content guidelines (answer 6162278), with all policy details opened, read 21 Dec 2026.",
+    "Proof: big-frontier/personal-brand/proof/pool.json (mike, mike_revenue)."
+  ]
+}
