@@ -1,0 +1,395 @@
+{
+  "slug": "post-every-other-day",
+  "keyword": "CADENCE",
+  "video": {
+    "job": "course-v6",
+    "title": "Stop posting every day"
+  },
+  "promise": "The posting rules from the video: every other day, not every day, and why; two weeks maximum on a niche; one niche at a time until it's built. Plus a two-week planner you can tick, what the winning channels on my screen actually post, and \"views are won, not shared\".",
+  "asOf": "21 December 2026",
+  "meta": {
+    "title": "Stop posting every day: post every other day, two weeks per niche | HeadStart Channels",
+    "description": "Why every AI slop channel posts daily and you shouldn't, the two-week test with a planner you can tick (7 videos, then decide), one niche at a time, and the real upload dates of the winning channels from my course.",
+    "ogImage": "/guide/post-every-other-day/og.jpg"
+  },
+  "hero": {
+    "kicker": "The rules from the video",
+    "title": "Stop posting every day. *Post every other day.*",
+    "sub": "Every AI slop channel posts every day. To YouTube that says how easy your videos are to make. Here are my three posting rules, a two-week plan you can tick off, and the real upload dates of the channels that are winning.",
+    "fan": [
+      {
+        "src": "/guide/post-every-other-day/img/mh-videos.jpg",
+        "alt": "Millennial History's Videos tab on 21 Dec 2026: 64.1K subscribers, 275 videos; Why Soda Caps Stopped Giving Free Drinks 216K views 4 days ago, Why Every Doctors Office Had This Thing 562K 8 days ago, Why Every Guy Had Frosted Tips 111K 9 days ago, Why Every '90s Kid Got This Medicine 213K 12 days ago, Why Every Kid Had This Exact Same Rug 380K 2 weeks ago, Why Every School Served the Same Pizza 664K 2 weeks ago",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/post-every-other-day/img/yt-inauthentic.jpg",
+        "alt": "YouTube Help, YouTube channel monetization policies: July 15, 2025, the repetitious content policy now clearly includes content that is repetitive or mass-produced, renamed to inauthentic content, which has always been ineligible for monetization",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/post-every-other-day/img/airspeed-videos.jpg",
+        "alt": "Airspeed's Videos tab on 21 Dec 2026: 33.6K subscribers, 13 videos; The Supersonic Bomber America Cancelled 212K views 4 days ago, How Three Wings Made the Red Baron Almost Untouchable 450K 2 weeks ago, Why the Huey Changed Warfare Forever 602K 1 month ago, What Made the Douglas DC-3 So Successful? 498K 1 month ago, Why the V-22 Osprey Is So Complicated 1M 2 months ago, Why the B-58 Hustler Became Obsolete So Quickly 844K 2 months ago",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "3 rules from my course",
+      "A 14-day planner you can tick",
+      "Real upload dates, read 21 Dec"
+    ]
+  },
+  "sections": [
+    {
+      "id": "rules",
+      "title": "The three rules, *in my words*",
+      "nav": "The three rules",
+      "blocks": [
+        {
+          "type": "cards",
+          "numbered": true,
+          "items": [
+            {
+              "title": "Every other day, *not every day*",
+              "text": "\"I would say post every other day. Not every day.\""
+            },
+            {
+              "title": "Two weeks maximum on a niche",
+              "text": "\"How long you spend on the niche is 12 days maximum... let's just say two weeks, two weeks maximum.\""
+            },
+            {
+              "title": "One niche at a time",
+              "text": "\"Do not enter five niches at once. Do not even enter two niches at once, especially if you're a beginner. You want to build one, scale it, and start another one.\""
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Watch this part (course, 1:00:50)",
+              "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=3650s",
+              "icon": "play"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "title": "Why *not every day*",
+      "nav": "Why not every day",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/post-every-other-day/img/yt-inauthentic.jpg",
+            "alt": "YouTube Help, YouTube channel monetization policies: July 15, 2025: We're making a minor update to our repetitious content policy to better clarify this includes content that is repetitive or mass-produced. We are also renaming this policy from repetitious content to inauthentic content. This type of content has always been ineligible for monetization under our existing policies, where creators are rewarded for original and authentic content.",
+            "frame": "phone",
+            "caption": "YouTube Help, 21 Dec. Tap to read the policy.",
+            "href": "https://support.google.com/youtube/answer/1311392?hl=en"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "\"Every slop channel is posting every day. Every AI slop channel is posting every day.\""
+            },
+            {
+              "type": "p",
+              "text": "Why that matters: it signals to the algorithm **how easy your videos are to make**, which YouTube doesn't like. A channel pumping out a long video every single day looks like every other mass-produced channel."
+            },
+            {
+              "type": "p",
+              "text": "That part is my read from running channels. What YouTube does put in writing is its monetization policy: since July 2025, content that is **repetitive or mass-produced** is called *inauthentic content*, and it can't be monetized."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "size": "small",
+          "text": "YouTube doesn't publish how upload frequency affects recommendations, so treat \"every other day\" as my rule, not YouTube's. The policy is about what the videos are, not how often they go up: a daily channel of original videos isn't breaking it."
+        }
+      ]
+    },
+    {
+      "id": "planner",
+      "title": "Your two weeks, *tick as you go*",
+      "nav": "The 14-day planner",
+      "lead": "Every other day for two weeks is seven videos on one niche. Then you decide, on the data.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "cadence-14",
+          "title": "One niche, 14 days",
+          "note": "Your ticks are saved in this browser only. Days 2, 4, 6... are for making the next video: research, script, voice, edit.",
+          "items": [
+            {
+              "title": "Before day 1: one niche picked, and only one",
+              "text": "Scored on its last six videos first (link under this plan)."
+            },
+            {
+              "title": "Day 1: video 1 goes up"
+            },
+            {
+              "title": "Day 3: video 2"
+            },
+            {
+              "title": "Day 5: video 3"
+            },
+            {
+              "title": "Day 7: video 4",
+              "text": "Halfway. Don't switch niches yet."
+            },
+            {
+              "title": "Day 9: video 5"
+            },
+            {
+              "title": "Day 11: video 6"
+            },
+            {
+              "title": "Day 13: video 7"
+            },
+            {
+              "title": "Day 14: decide",
+              "text": "Moving? Keep going and build it. Still stuck at zero to a few hundred views? Back to the drawing board and find the next niche."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "In two weeks",
+            "Every day vs every other day"
+          ],
+          "rows": [
+            [
+              "Videos up",
+              "14 vs **7**"
+            ],
+            [
+              "Time per video",
+              "1 day vs **2 days**"
+            ],
+            [
+              "What it looks like",
+              "Every AI slop channel vs **a channel that takes its videos seriously**"
+            ]
+          ]
+        },
+        {
+          "type": "copy",
+          "label": "The plan as text, for your notes or calendar",
+          "text": "ONE NICHE, 14 DAYS\nNiche: ________ (one only)\nDay 1  video 1\nDay 3  video 2\nDay 5  video 3\nDay 7  video 4 (halfway, don't switch)\nDay 9  video 5\nDay 11 video 6\nDay 13 video 7\nDay 14 decide: moving = build it, stuck = next niche\nEven days: make the next video"
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Score a niche before day 1",
+              "href": "/guide/banger-flop-ratio?source=guide-cadence",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "Stuck after two weeks? Restart it",
+              "href": "/guide/consistency-lie?source=guide-cadence",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "winners",
+      "title": "What the winning channels *actually post*",
+      "nav": "Real upload dates",
+      "tone": "sand",
+      "lead": "Neither channel from my course uploads every day.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/post-every-other-day/img/mh-vidiq.jpg",
+            "alt": "Millennial History in my course with vidIQ's quick channel stats: 59.1K subscribers, 274 videos, views gained in 7 days +1,354,933, average video length 6.4 minutes, upload frequency about 2 uploads per week",
+            "frame": "browser",
+            "caption": "On my screen while I said \"every other day\": vidIQ read **about 2 uploads per week** and **+1,354,933 views in 7 days** (course, 1:01:05). Tap to watch.",
+            "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=3661s"
+          }
+        },
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "icon": "tv",
+              "title": "Millennial History: *8 videos in about 3 weeks*",
+              "chips": [
+                "64.1K subscribers",
+                "8 nostalgia videos, 8 past 100K",
+                "One every 2 to 3 days"
+              ],
+              "img": {
+                "src": "/guide/post-every-other-day/img/mh-videos.jpg",
+                "alt": "Millennial History's Videos tab on 21 Dec 2026: 64.1K subscribers, 275 videos; Why Soda Caps Stopped Giving Free Drinks 216K views 4 days ago, Why Every Doctors Office Had This Thing 562K 8 days ago, Why Every Guy Had Frosted Tips 111K 9 days ago, Why Every '90s Kid Got This Medicine 213K 12 days ago, Why Every Kid Had This Exact Same Rug 380K 2 weeks ago, Why Every School Served the Same Pizza 664K 2 weeks ago",
+                "frame": "phone",
+                "href": "https://www.youtube.com/@millennialhistoryofficial/videos"
+              },
+              "rows": [
+                {
+                  "label": "The dates.",
+                  "text": "4 days, 8 days, 9 days, 12 days, 2 weeks, 2 weeks, 3 weeks and 3 weeks ago: eight nostalgia videos, from 111K to 1.2M views."
+                },
+                {
+                  "label": "Before them.",
+                  "text": "The two videos a month ago got 2.9K and 4.8K. The format turned, and the uploads kept a steady pace, not a daily one."
+                },
+                {
+                  "label": "What to copy.",
+                  "text": "The rhythm: a video every two or three days, each one a full 6 to 12-minute video, not a daily rush job.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Millennial History",
+                  "href": "https://www.youtube.com/@millennialhistoryofficial/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "icon": "plane",
+              "title": "Airspeed: *13 videos in about 4 months*",
+              "chips": [
+                "33.6K subscribers",
+                "13 videos",
+                "Every one past 200K"
+              ],
+              "img": {
+                "src": "/guide/post-every-other-day/img/airspeed-videos.jpg",
+                "alt": "Airspeed's Videos tab on 21 Dec 2026: 33.6K subscribers, 13 videos; The Supersonic Bomber America Cancelled 212K views 4 days ago, How Three Wings Made the Red Baron Almost Untouchable 450K 2 weeks ago, Why the Huey Changed Warfare Forever 602K 1 month ago, What Made the Douglas DC-3 So Successful? 498K 1 month ago, Why the V-22 Osprey Is So Complicated 1M 2 months ago, Why the B-58 Hustler Became Obsolete So Quickly 844K 2 months ago",
+                "frame": "phone",
+                "href": "https://www.youtube.com/@AirspeedChannel/videos"
+              },
+              "rows": [
+                {
+                  "label": "The dates.",
+                  "text": "Its first video went up about four months ago. Thirteen since, so roughly one every week or so, each a detailed 3D breakdown of 8 to 15 minutes."
+                },
+                {
+                  "label": "The views.",
+                  "text": "Its newest is 212K after 4 days; its biggest, 2.3M. Not one of the thirteen is under 200K."
+                },
+                {
+                  "label": "What to copy.",
+                  "text": "Not the slower pace: the idea that one great video beats seven rushed ones. This is my six-to-zero example from the course.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Airspeed",
+                  "href": "https://www.youtube.com/@AirspeedChannel/videos",
+                  "icon": "play"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "size": "small",
+          "text": "Upload dates are YouTube's rounded \"x days ago\", read on 21 December. Examples, not channels I'm telling you to copy. We're not affiliated with either."
+        }
+      ]
+    },
+    {
+      "id": "won",
+      "title": "Views are *won*, not shared",
+      "nav": "Views are won",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "From my course (1:02:25)",
+          "icon": "quote",
+          "tone": "green",
+          "paras": [
+            "\"Views are not shared. Views are won. If you get a view, you took it from this guy.\"",
+            "\"There are no participation trophies, right? It's the top 5% gets all of the views and 95% get nothing.\""
+          ]
+        },
+        {
+          "type": "p",
+          "text": "That's the real reason for every other day. The extra day goes into making a video that beats the best one in your niche, because that's the only way the view comes to you."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Watch this part (course, 1:02:25)",
+              "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=3745s",
+              "icon": "play"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "What a posting schedule can't do",
+          "icon": "info",
+          "tone": "sand",
+          "paras": [
+            "**A schedule doesn't fix a dead niche.** Seven videos every other day in a niche YouTube isn't rewarding still go nowhere. The niche comes first.",
+            "**I don't give you a view number for day 14.** In the course I said I'd talk about the numbers to look for and moved on, so there's no magic threshold here. Compare your seven against the channels winning in that niche: if they're getting views and you're stuck at a few hundred, it's the niche or the videos, not the schedule.",
+            "**Every other day is my rule, not YouTube's.** It's what I tell my students for long videos; some winning channels post less."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Watch the full course",
+              "href": "https://www.youtube.com/watch?v=S1XsTgwZzos",
+              "icon": "play"
+            },
+            {
+              "label": "The whole plan from zero",
+              "href": "/guide/from-zero-plan?source=guide-cadence",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Every other day fits *around a job*",
+    "lead": "Noah from the video kept his IT job the whole time. Pamela works on her channel once her kids are in bed.",
+    "ids": [
+      "noah",
+      "pamela"
+    ]
+  },
+  "vsl": {
+    "title": "A schedule is *one part of three*.",
+    "body": [
+      "This page is how often to post and how long to give a niche. The free training covers what decides whether those seven videos get views: picking a niche that's working right now, and the one format to repeat until it pays."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Every other day, not every day; slop channels post every day; it signals how easy your videos are to make; 12 days, two weeks maximum; one niche at a time; views are won, not shared; no participation trophies; top 5% vs 95%: my full course, The NEW Way to Do YouTube Automation With GPT-6.3 Astra (Full Course), youtube.com/watch?v=S1XsTgwZzos, uploaded 14 Dec 2026, at 1:00:50-1:01:45 and 1:02:25-1:02:55. Quotes are tidied from what I said, same meaning. In the same part I said I'd give the numbers to look for before continuing a niche; I didn't, so none are given here.",
+    "The vidIQ screen: a frame of the course at 1:01:05, Millennial History with vidIQ's Quick channel stats (59.1K subscribers, 274 videos, views gained 7 days +1,354,933, avg video length 6.4 minutes, upload frequency ~2 uploads per week). vidIQ's numbers are its own estimates.",
+    "Millennial History (@millennialhistoryofficial), Videos tab read 21 Dec 2026: 64.1K subscribers, 275 videos; Soda Caps 216K (4 days), Doctors Office 562K (8 days), Frosted Tips 111K (9 days), '90s Kid Medicine 213K (12 days), Rug 380K (2 weeks), School Pizza 664K (2 weeks), Home Alone House 1.2M (3 weeks), Coupon Machines 140K (3 weeks); then One-Hit Wonders 2.9K and TLC 4.8K (1 month).",
+    "Airspeed (@AirspeedChannel), Videos tab read 21 Dec 2026: 33.6K subscribers, 13 videos, oldest 4 months; newest 212K (4 days), biggest Why Did the Spirit of St. Louis Have No Front Window? 2.3M (3 months), lowest 212K. We're not affiliated with any channel named here.",
+    "YouTube Help, YouTube channel monetization policies (answer 1311392), the July 15, 2025 note on inauthentic content, read 21 Dec 2026.",
+    "Proof: big-frontier/personal-brand/proof/pool.json (noah: his YouTube Studio, last 28 days; pamela: her YouTube Studio on a call)."
+  ]
+}
