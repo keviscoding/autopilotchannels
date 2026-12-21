@@ -77,7 +77,7 @@ export const PROOF: Record<string, Proof> = {
     interview: 'https://www.youtube.com/watch?v=mcns8yAYJU8',
   },
   // Added 2026-12-21. His Studio as shown in his interview (yt nMcltSa9_vw, ~7:30): best day Wed 3 Jun 2026 US$449.58,
-  // 60.9M views in 2026. Never the $329 or $343 figures (packaging only, never said or shown).
+  // 60.9M views in 2026. Never the interview title or thumbnail figures (packaging only, never said or shown).
   rich: {
     id: 'rich',
     who: 'Rich',
