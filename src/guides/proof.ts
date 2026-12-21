@@ -71,7 +71,6 @@ export const PROOF: Record<string, Proof> = {
     line: 'In his own words: "Just for the record, I am 53." Starting out, "I didn\'t know nothing about YouTube." He was "quite acquainted with the AI", and "my channel got monetized in 17 days."',
     img: '/guide/_shared/proof/sasha-interview-ad.jpg',
     alt: 'Sasha and Kevis on a video call, recorded for his interview',
-    interview: 'https://www.youtube.com/watch?v=YOALp81wuhU',
   },
   // Added 2026-12-16 (RESEARCH page). A frame of his own screen recording (proof pool: headstart/mike-stats.mp4, the pool's
   // crop, so his burned-in captions are out); his avatar is already blurred in the recording. 28 days = 10 Mar to 6 Apr 2026.
