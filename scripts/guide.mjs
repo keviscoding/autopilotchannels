@@ -108,11 +108,11 @@ function proofIds() {
   return new Set([...src.matchAll(/^\s{2}([a-z0-9_]+): \{$/gm)].map((m) => m[1]));
 }
 
-const BLOCK_TYPES = new Set(['p', 'steps', 'copy', 'details', 'figure', 'gallery', 'split', 'cards', 'table', 'board', 'callout', 'links', 'entries', 'proof', 'kit', 'checklist', 'calc']);
+const BLOCK_TYPES = new Set(['p', 'steps', 'copy', 'details', 'figure', 'gallery', 'split', 'cards', 'table', 'board', 'callout', 'links', 'entries', 'proof', 'kit', 'checklist', 'calc', 'hours']);
 
 // The QUALITY FLOOR (owner's kudos 2026-12-15 on /guide/7-niches and /guide/youtube-agent-skill; the full checklist
 // is in the workspace's handoffs/guide-pages.md). These are the parts a script can hold every page to.
-const HANDS_ON = new Set(['copy', 'board', 'entries', 'kit', 'checklist', 'calc']); // the reader does the thing from the video on the page
+const HANDS_ON = new Set(['copy', 'board', 'entries', 'kit', 'checklist', 'calc', 'hours']); // the reader does the thing from the video on the page
 const FLOOR = { images: 3, minWidth: 600, maxKB: 400, sources: 2, proofs: 2 };
 
 // width and height of a JPEG or PNG, read from its header
