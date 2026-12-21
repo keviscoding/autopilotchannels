@@ -1,0 +1,452 @@
+{
+  "slug": "five-niches-working",
+  "keyword": "RIGHTNOW",
+  "video": {
+    "job": "dcd9",
+    "title": "These five faceless niches are working right now, weeks before YouTube doubles the bar"
+  },
+  "promise": "The five faceless niches from the reel with their real channels (archaeology, Ironman stories, college football, places we can't explore, Wall Street news), the rule that doubles for anyone who applies after February 1st (8,000 watch hours instead of 4,000, or 20 million Shorts views in 90 days), and how Claude or ChatGPT gets you there faster: it finds the idea and drafts the script, you add research and your voice, every other day.",
+  "asOf": "21 December 2026",
+  "meta": {
+    "title": "5 faceless niches working right now (not one lucky video) | HeadStart Channels",
+    "description": "The five faceless niches from the reel, each channel's page re-read on 21 Dec, how many of its videos passed 100K, YouTube's rule today vs from February 1st, and the reel's two prompts.",
+    "ogImage": "/guide/five-niches-working/og.jpg"
+  },
+  "hero": {
+    "kicker": "Save this: the five from the reel",
+    "title": "Five faceless niches *working right now*",
+    "sub": "Not one lucky video each. For every niche, the real channel's page on 21 December and how many of its videos passed 100,000 views. Then YouTube's rule today against the rule from February 1st, and the two prompts from the reel.",
+    "fan": [
+      {
+        "src": "/guide/five-niches-working/img/barrenearth.jpg",
+        "alt": "Barren Earth's Videos tab: 11.6K subscribers, 4 videos; Why We Can't Truly Explore Deep Mongolia 1.2M views, Why We Truly Can't Explore Deep Siberia 1M",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@BarrenEarth/videos"
+      },
+      {
+        "src": "/guide/five-niches-working/img/coldestcase.jpg",
+        "alt": "The Coldest Case's Popular tab: 2.43K subscribers, 19 videos; Someone Was in Mexico 250,000 Years Ago 360K views, Someone Was in California 200,000 Years Ago 242K",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@thecoldestcasedocs/videos"
+      },
+      {
+        "src": "/guide/five-niches-working/img/hedgefund.jpg",
+        "alt": "Hedge Fund Explained's Popular tab: 15.4K subscribers, 10 videos; Wall Street Is Selling Tech Stocks. Here's Why. 1.3M views",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@HedgeFundExplained/videos"
+      }
+    ],
+    "facts": [
+      "5 niches, 5 real channels",
+      "26 videos past 100K between them",
+      "Today's rule vs February's, on YouTube's own pages"
+    ]
+  },
+  "sections": [
+    {
+      "id": "hits",
+      "title": "Not *one lucky video*",
+      "nav": "The hit count",
+      "lead": "One big video can be luck. A niche is working when the same channel keeps doing it. So for each one I counted the videos past 100,000 views on its page, on 21 December.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Channel",
+            "Videos past 100K"
+          ],
+          "rows": [
+            [
+              "**Drawn Up**, college football",
+              "**9** of the first 10 on its Popular tab"
+            ],
+            [
+              "**Barren Earth**, places we can't explore",
+              "**3** of its 4 videos, two past a million"
+            ],
+            [
+              "**The Coldest Case**, archaeology",
+              "**7** of its 19, and all 19 are under a month old"
+            ],
+            [
+              "**The Tri Files**, Ironman and endurance",
+              "**4** of its 8 long videos"
+            ],
+            [
+              "**Hedge Fund Explained**, Wall Street news",
+              "**3** of its 10 videos"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "size": "small",
+          "text": "Counted off each channel's own page as it loaded on a phone. Barren Earth, The Tri Files and Hedge Fund Explained have few videos, so a handful is the whole channel."
+        }
+      ]
+    },
+    {
+      "id": "five",
+      "title": "The *five niches*",
+      "nav": "The 5 niches",
+      "lead": "In the order I said them. Tap a screenshot to open the channel.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "icon": "pickaxe",
+              "title": "Archaeology: who was here first",
+              "chips": [
+                "2.43K subscribers",
+                "19 videos",
+                "360K on one video",
+                "7 past 100K"
+              ],
+              "img": {
+                "src": "/guide/five-niches-working/img/coldestcase.jpg",
+                "alt": "The Coldest Case's Popular tab, 21 Dec: 2.43K subscribers, 19 videos; Someone Was in Mexico 250,000 Years Ago, Before Our Species Left Africa 360K views, 2 weeks ago; Someone Was in California 200,000 Years Ago 242K, 11 days ago",
+                "frame": "phone",
+                "caption": "The Coldest Case, Popular, 21 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@thecoldestcasedocs/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**The Coldest Case** (@thecoldestcasedocs): \"Every ruin is a scene. Every artifact is evidence.\" Top: \"Someone Was in Mexico 250,000 Years Ago\" (**360K**), then California (242K), Brazil (231K), Washington (181K)."
+                },
+                {
+                  "label": "Why it's working.",
+                  "text": "One title shape, \"Someone was in X, Y years ago\", repeated, and it keeps landing. All 19 videos came out in about three weeks, and new finds make the news every week."
+                },
+                {
+                  "label": "How it's made.",
+                  "text": "A script, photos and images of the site, your voice. No face.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See The Coldest Case",
+                  "href": "https://www.youtube.com/@thecoldestcasedocs/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "icon": "bike",
+              "title": "Ironman and endurance stories",
+              "chips": [
+                "1.75K subscribers",
+                "1.3M on one video",
+                "4 past 100K"
+              ],
+              "img": {
+                "src": "/guide/five-niches-working/img/trifiles.jpg",
+                "alt": "The Tri Files' Videos tab, 21 Dec: Top 10 Best Cycling Moments of 2026 Part 2 1.5K, Why Are Elite Endurance Athletes Much Faster Than Us? 14K, The Norwegian Method Explained 151K, 130 Years Of Marathon CHEATERS 300K, Nobody Understands How Fast a 7:19 Ironman Really Is 1.3M views, 2 weeks ago",
+                "frame": "phone",
+                "caption": "The Tri Files, Videos tab, 21 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@TheTriFiles/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**The Tri Files** (@TheTriFiles), \"cycling, running, swimming and everything in between\". \"Nobody Understands How Fast a 7:19 Ironman Really Is\": **1.3M** in two weeks, on 1.75K subscribers. Then 300K, 151K, 148K."
+                },
+                {
+                  "label": "Why it's working.",
+                  "text": "The views are hundreds of times the subscriber count, the audience has money, and very few channels make it."
+                },
+                {
+                  "label": "How it's made.",
+                  "text": "A script, data graphics and stills, your voice. Race footage is copyrighted, so use stills and graphics.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See The Tri Files",
+                  "href": "https://www.youtube.com/@TheTriFiles/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "icon": "trophy",
+              "title": "College football history",
+              "chips": [
+                "6.64K subscribers",
+                "12 videos",
+                "456K on one video",
+                "9 past 100K"
+              ],
+              "img": {
+                "src": "/guide/five-niches-working/img/drawnup.jpg",
+                "alt": "Drawn Up's Popular tab, 21 Dec: 6.64K subscribers, 12 videos; The Day the Pac 12 Died 456K views, 1 month ago; How on Earth Did We Get a 24-Team Playoff? 424K",
+                "frame": "phone",
+                "caption": "Drawn Up, Popular, 21 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@SportsDrawnUp/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**Drawn Up** (@SportsDrawnUp), \"just how they drew it up\". \"The Day the Pac 12 Died\": **456K**. Then 424K, 269K, and the next six all between 130K and 162K."
+                },
+                {
+                  "label": "Why it's working.",
+                  "text": "The steadiest channel here: nine of its first ten videos on Popular passed 100K. Older US sports fans are some of the best-paid viewers in sport."
+                },
+                {
+                  "label": "How it's made.",
+                  "text": "Illustrated stills and your voice, one \"why is it like this\" question per video.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Drawn Up",
+                  "href": "https://www.youtube.com/@SportsDrawnUp/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 4,
+              "icon": "mountain-snow",
+              "title": "Places we can't explore",
+              "chips": [
+                "11.6K subscribers",
+                "4 videos",
+                "two past a million"
+              ],
+              "img": {
+                "src": "/guide/five-niches-working/img/barrenearth.jpg",
+                "alt": "Barren Earth's Videos tab, 21 Dec: 11.6K subscribers, 4 videos; Why the Sahara Is More Terrifying Than You Think 31K, 1 day ago; Why We Can't Truly Explore Deep Mongolia 1.2M, 2 weeks ago; Why We Can't Truly Explore Africa's Deadliest Mountains 268K; Why We Truly Can't Explore Deep Siberia 1M, 1 month ago",
+                "frame": "phone",
+                "caption": "Barren Earth, all four videos, 21 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@BarrenEarth/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**Barren Earth** (@BarrenEarth). Four videos in total: Deep Mongolia **1.2M**, Deep Siberia **1M**, Africa's Deadliest Mountains 268K, and the Sahara, a day old, at 31K."
+                },
+                {
+                  "label": "Why it's working.",
+                  "text": "Two videos past a million out of four. Huge demand and almost nobody making it: the gap you want."
+                },
+                {
+                  "label": "How it's made.",
+                  "text": "A script, licensed stock footage, a calm voice. One \"why we can't truly explore X\" per video.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Barren Earth",
+                  "href": "https://www.youtube.com/@BarrenEarth/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 5,
+              "icon": "line-chart",
+              "title": "Wall Street news, explained simply",
+              "chips": [
+                "15.4K subscribers",
+                "10 videos",
+                "1.3M on one video"
+              ],
+              "img": {
+                "src": "/guide/five-niches-working/img/hedgefund.jpg",
+                "alt": "Hedge Fund Explained's Popular tab, 21 Dec: 15.4K subscribers, 10 videos; Wall Street Is Selling Tech Stocks. Here's Why. 1.3M views, 4 weeks ago; Berkshire Bought Google at $350 494K, 3 weeks ago",
+                "frame": "phone",
+                "caption": "Hedge Fund Explained, Popular, 21 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@HedgeFundExplained/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**Hedge Fund Explained** (@HedgeFundExplained) takes the market story in the news and explains what's actually going on. \"Wall Street Is Selling Tech Stocks. Here's Why.\": **1.3M**. Then 494K and 124K."
+                },
+                {
+                  "label": "Why it's working.",
+                  "text": "Every market move is a new video, and finance ads are some of the best paid on YouTube."
+                },
+                {
+                  "label": "How it's made.",
+                  "text": "A script, charts, your voice. The catch: it has to be accurate, posted fast, and never sound like financial advice.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Hedge Fund Explained",
+                  "href": "https://www.youtube.com/@HedgeFundExplained/videos",
+                  "icon": "play"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "title": "The rule today, and from *February 1st*",
+      "nav": "Today vs February 1st",
+      "tone": "sand",
+      "lead": "The bar doubles for anyone who applies after February 1st. Both screens are YouTube's own, on 21 December.",
+      "blocks": [
+        {
+          "type": "gallery",
+          "items": [
+            {
+              "src": "/guide/five-niches-working/img/ypp-today.jpg",
+              "alt": "YouTube Help, YouTube Partner Program overview & eligibility, 21 Dec: How you can become eligible: 1. Get 1,000 subscribers with 4,000 qualified watch hours in the last 12 months, or 2. Get 1,000 subscribers with 10 million qualified Shorts views in the last 90 days",
+              "frame": "phone",
+              "caption": "Today: 4,000 hours or 10M Shorts views. Tap to open it.",
+              "href": "https://support.google.com/youtube/answer/72851"
+            },
+            {
+              "src": "/guide/five-niches-working/img/ypp-feb1-blog-short.jpg",
+              "alt": "YouTube's announcement on YouTube Help: Starting Feb. 1, 2027, YPP entry thresholds for new applicants are changing to 8,000 qualified watch hours in the last 365 days, or 20M qualified Shorts views in the last 90 days. If you are already in YPP, your YPP status and ability to earn is not impacted",
+              "frame": "phone",
+              "caption": "From February 1st: 8,000 hours or 20M. Tap to open it.",
+              "href": "https://support.google.com/youtube/blog/451804019"
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "items": [
+            {
+              "icon": "clock",
+              "title": "8,000 hours, not 4,000",
+              "text": "Qualified watch hours in the last 365 days, for anyone who applies after February 1st."
+            },
+            {
+              "icon": "smartphone",
+              "title": "20M Shorts views, not 10M",
+              "text": "In the last 90 days, the other route in."
+            },
+            {
+              "icon": "shield-check",
+              "title": "Already in? Not affected",
+              "text": "Channels in the Partner Program keep their status. Subscribers stay at 1,000."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Most new channels won't reach 4,000 hours by February, so this isn't a promise. It's why you start now rather than in March."
+        }
+      ]
+    },
+    {
+      "id": "prompts",
+      "title": "How Claude or ChatGPT *gets you there faster*",
+      "nav": "The two prompts",
+      "lead": "The two prompts from the reel. I ran them for archaeology; type any of the five.",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "One niche, one video",
+          "note": "In Claude or ChatGPT, one after the other, in the same chat.",
+          "fields": [
+            {
+              "key": "niche",
+              "label": "Your niche (one of the five)",
+              "placeholder": "archaeology"
+            }
+          ],
+          "items": [
+            {
+              "title": "The idea and the draft",
+              "where": "Claude or ChatGPT · a new chat",
+              "text": "Find me a video idea for an {niche} channel and draft the script"
+            },
+            {
+              "title": "The research and the voiceover",
+              "where": "Same chat · once the draft is back",
+              "text": "Now add the real research and write the voiceover"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "It finds the idea and drafts the script.",
+              "text": "That's the part that used to take a day."
+            },
+            {
+              "title": "You add the research and your voice.",
+              "text": "Check each claim it makes against a real source (for archaeology: the museum, the journal, the dig itself), then say it in your own words."
+            },
+            {
+              "title": "Every other day. Never daily AI slop.",
+              "text": "One good video every other day. YouTube demonetizes mass-produced, templated videos."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Seven more niches, checked the same way",
+              "href": "/guide/7-niches?source=guide-rightnow",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "tone": "sand",
+          "icon": "shield-check",
+          "title": "Working right now isn't working forever",
+          "paras": [
+            "**\"Right now\" means 19 and 21 December.** Open the channel before you commit: if the new uploads stop landing, the window is closing.",
+            "**Their views don't promise yours.** Most new channels take longer than they hope, and plenty never earn.",
+            "**These channels aren't ours,** and we're not affiliated with any of them. Use their shape, never their videos."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Working right now, *on our side too*",
+    "lead": "Two of our clients, from their own screens:",
+    "ids": [
+      "leandro",
+      "guilherme"
+    ]
+  },
+  "vsl": {
+    "title": "A niche that's working is *where you aim*. Not the whole channel.",
+    "body": [
+      "The free training covers the rest: the one format to repeat, and how to keep posting every other day around your job until one video breaks out."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The five niches, the channels, the numbers said on camera (359K, 1.2 million, 454K, two videos past a million, 1.3 million), the rule lines and the AI split: Kevis's script for reel dn05 (big-frontier/personal-brand/requests/deadline-niches-1219/cards.json and 20261219-103931-coach-iKJ_-dn05/lines.txt), filmed as cut dcd9.",
+    "Why each niche works and how it's made (new finds every week, an affluent audience, race footage copyrighted, licensed stock footage, accuracy and no financial advice): the niche research of 19 Dec 2026 (extension/research/ugc-niches-19dec.md), read live from each channel's page that day.",
+    "Subscribers, video counts, titles, views, ages and the count of videos past 100K: each channel's own page, captured 21 Dec 2026 with Chromium as an iPhone 13 (Popular tab; The Tri Files and Barren Earth have no Popular button, so their Videos tab; Drawn Up's first 10 loaded videos). We're not affiliated with any of these channels.",
+    "The two prompts: the ones run on screen in cut dcd9 (Find me a video idea for an archaeology channel and draft the script; Now add the real research and write the voiceover).",
+    "Today's bar (1,000 subscribers with 4,000 qualified watch hours in 12 months, or 10M qualified Shorts views in 90 days): YouTube Help answer 72851, captured 21 Dec 2026. From 1 Feb 2027 for new applicants, 8,000 qualified watch hours in 365 days or 20M qualified Shorts views in 90 days, channels already in YPP not affected: YouTube's announcement (Team YouTube, 10 Aug 2026, support.google.com/youtube/blog/451804019), captured 21 Dec 2026. Subscribers staying at 1,000: vidIQ, YouTube Monetization Requirements Are Changing in 2027 (vidiq.com/blog/post/youtube-partner-program-changes-2027).",
+    "Mass-produced, templated content isn't monetized: YouTube channel monetization policies, YouTube Help answer 1311392.",
+    "RPMs are left out on purpose: the reel didn't say any.",
+    "Proof: big-frontier/personal-brand/proof/pool.json (leandro, the proof the cut showed; guilherme)."
+  ]
+}
