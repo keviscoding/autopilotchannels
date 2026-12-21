@@ -1,0 +1,351 @@
+{
+  "slug": "fix-ai-edit",
+  "keyword": "RERENDER",
+  "video": {
+    "job": "course-v2",
+    "title": "My AI edit failed first, here's the fix"
+  },
+  "promise": "The fix I sent when my first AI edit came out over-animated, the two messages after it, what the AI said back, and the first render next to the fixed one. Every other prompt from the course is linked.",
+  "asOf": "21 December 2026",
+  "meta": {
+    "title": "My AI edit failed first. Here's the fix I sent | HeadStart Channels",
+    "description": "The first render from GPT 6.3 Astra was 18 minutes of cartoons. The three messages that fixed it, what the AI said back, the render before and after, and a checklist for your own first render.",
+    "ogImage": "/guide/fix-ai-edit/og.jpg"
+  },
+  "hero": {
+    "kicker": "The fix from the video",
+    "title": "My AI edit failed first. *Here's the fix I sent.*",
+    "sub": "Straight from my full course. GPT 6.3 Astra edited a whole 18-minute faceless video in code, and the first render was cartoons from start to finish. I didn't start over. I told it exactly what it missed, in three messages. Here they are, ready for your channel, with what it said back and both renders.",
+    "img": {
+      "src": "/guide/fix-ai-edit/img/fix-sent.jpg",
+      "alt": "Higgsfield Supercomputer: my fix highlighted in the chat, good animations but it was over animated and you completely missed the idea of what he does when he makes the videos, there's archival b-roll... B-rolls are incredibly important; under it, Something went wrong, this model isn't responding right now; on the right the first render, Jazz.mp4, 770.3 MB, 18:17 long, paused on 3 OUNCES",
+      "frame": "browser",
+      "caption": "The fix on my screen, next to the first render. Tap to watch from 1:42:04.",
+      "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=6124s"
+    },
+    "facts": [
+      "3 messages, ready to copy",
+      "First render vs fixed render",
+      "Checklist for your first render"
+    ]
+  },
+  "sections": [
+    {
+      "id": "first",
+      "title": "The first render: *18 minutes of cartoons*",
+      "nav": "The first render",
+      "lead": "I gave GPT 6.3 Astra the script and asked it to edit the whole video in code, in the style of Millennial History. This is what came back.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/fix-ai-edit/img/first-cup.jpg",
+            "alt": "The first render at 0:03 of 18:17: a drawn paper cup with a teal and purple squiggle on a pink circle, a banner reading 01 / TASTE MEMORY and a yellow caption TASTE MEMORY",
+            "frame": "browser",
+            "caption": "The first render, 0:03 of 18:17. Every scene looked like this.",
+            "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=6060s"
+          }
+        },
+        {
+          "type": "callout",
+          "title": "My verdict, on camera",
+          "icon": "quote",
+          "tone": "sand",
+          "paras": [
+            "\"Okay, so it f∗cked up pretty badly, to be honest. I mean, the animations are cool and all, but this is a pretty sh∗t video.\" (1:41:48)",
+            "The script was fine. The edit missed **why the model channel works**: real things from the '90s on screen, not graphics."
+          ]
+        },
+        {
+          "type": "checklist",
+          "id": "first-render",
+          "title": "Watch your first render to the end. Tick what's wrong.",
+          "note": "Each tick tells you which message below to send. Your ticks are saved in this browser only.",
+          "items": [
+            {
+              "title": "It's over-animated",
+              "text": "Graphics in every shot and nothing real on screen. Send message 1."
+            },
+            {
+              "title": "It missed what the model channel actually does",
+              "text": "For Millennial History that's archival clips, old encyclopedias, articles, photos from the '90s. Name the thing in message 1."
+            },
+            {
+              "title": "There's no continuity",
+              "text": "Shots don't relate to each other and it feels out of touch. Message 1 says so."
+            },
+            {
+              "title": "The background music sounds generic",
+              "text": "\"Basic, generic AI slop\" was my word for it. Send message 2."
+            },
+            {
+              "title": "The look doesn't match the reference videos",
+              "text": "The animation style, what's in each shot. Send message 3."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fix",
+      "title": "The fix, *in three messages*",
+      "nav": "The three messages",
+      "tone": "sand",
+      "lead": "Send them in the same chat that made the first render, so it still knows the script and the model channel. Fill in yours; the brackets show what I said for Millennial History.",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "Your fix messages",
+          "note": "Send message 1 first. I sent 2 and 3 while it was still working on the recut. If it says the model isn't responding, send it again (that happened to me).",
+          "fields": [
+            {
+              "key": "channel",
+              "label": "Your model channel's name",
+              "placeholder": "Millennial History"
+            },
+            {
+              "key": "missing",
+              "label": "What their videos have that your render doesn't",
+              "placeholder": "archival B-roll, and a kind of nostalgic editing that really makes you feel like you're living in the moment"
+            }
+          ],
+          "items": [
+            {
+              "title": "Say what it missed",
+              "where": "The **same chat** that made the first render (Higgsfield Supercomputer · GPT 6.3 Astra in the course)",
+              "text": "Good animations, but it was over-animated, and you completely missed the idea of what {channel} does when they make their videos. There's {missing}. I need you to copy that style.\n\nGo out of your way to get B-roll from YouTube or wherever else you need to get it, to put together that taste, what actually makes the videos work. Right now there's no continuity: it just feels like it doesn't relate very much. It feels out of touch. So please, B-roll is incredibly important.",
+              "at": "1:42:04",
+              "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=6124s"
+            },
+            {
+              "title": "Fix the music, study the frames",
+              "where": "Same chat, straight after",
+              "text": "I didn't like the background music either. It just kind of sounds like basic, generic AI slop. If you need more understanding of the actual style {channel} is doing, go and take a lot of their videos, watch them bit by bit and break them down into frames, so you understand completely why it's working, and then use Three.js to do what you need to do.",
+              "at": "1:44:31",
+              "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=6271s",
+              "img": {
+                "src": "/guide/fix-ai-edit/img/reply-music.jpg",
+                "alt": "The chat: after Working for 2m 47s the AI answers I missed what made the references work. I'll look for real footage first, then recut around places and actions that carry across shots. I'll keep graphics where they explain something the footage can't. Then my message about the background music, and its answer: I'll replace the score, not just lower it... then use Three.js selectively for the cup and printing mechanics",
+                "frame": "browser",
+                "caption": "Message 2 and its answer, under its reply to message 1."
+              }
+            },
+            {
+              "title": "Make it watch the references closer",
+              "where": "Same chat, once it has started the recut",
+              "text": "Also, even the animation style and the actual stuff you're including: I need you to watch those reference videos way more closely. Literally download them. Analyse them more intricately, to understand more closely how your visual style should look.",
+              "at": "1:46:40",
+              "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=6400s",
+              "img": {
+                "src": "/guide/fix-ai-edit/img/reply-blocked.jpg",
+                "alt": "Message 3 in the chat, then the AI: YouTube blocked the reference download with a sign-in check. I've compared six episodes... but I can't claim a local frame-by-frame review. If you upload the rug or pizza episode, or share an accessible direct video file, I can do that exact pass. Then: I found a rink clip... I also found 1996 mall footage, printing machinery, and period computer demonstrations",
+                "frame": "browser",
+                "caption": "Message 3, and the honest answer it gave."
+              }
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "My first message *exactly as I typed it*",
+          "blocks": [
+            {
+              "type": "copy",
+              "label": "As typed in the course, word for word",
+              "text": "yo good animations but it was over animated and you completely missed the idea of what he does when he makes the videos. There's archival b-roll. There's some kind of nostalgic editing that they do that really makes you feel like you live in the moment. Okay, I need you to copy that style, go out of your way to get B-rolls on YouTube or wherever else you need to get those archival brolls. To put together that taste, to put together what actually makes the videos work right now, it just feels there's no continuity that it just feels like it doesn't relate very much, you know? It feels out of touch. So please, B-rolls are incredibly important."
+            },
+            {
+              "type": "p",
+              "size": "small",
+              "text": "I dictate, so it's rough, and it still worked. The version in the kit above is the same message tidied, with blanks for your channel."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "title": "What the AI *said back*",
+      "nav": "What it said back",
+      "lead": "Read its answers, not just the render. They tell you what it actually did.",
+      "blocks": [
+        {
+          "type": "cards",
+          "items": [
+            {
+              "icon": "film",
+              "title": "To message 1",
+              "text": "\"I missed what made the references work. I'll look for real footage first, then recut around places and actions that carry across shots. I'll keep graphics where they explain something the footage can't.\""
+            },
+            {
+              "icon": "music",
+              "title": "To message 2",
+              "text": "\"I'll replace the score, not just lower it. I'll compare more episodes for where the music changes or drops out.\""
+            },
+            {
+              "icon": "shield-alert",
+              "title": "To message 3",
+              "text": "\"YouTube blocked the reference download with a sign-in check... If you upload the rug or pizza episode, or share an accessible direct video file, I can do that exact pass.\""
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "If it can't download the references",
+          "icon": "info",
+          "tone": "green",
+          "paras": [
+            "It told me straight: it compared six episodes but **couldn't** watch them frame by frame, because YouTube asked it to sign in. It offered the way round itself: give it one of the model channel's videos as a file, and it does that exact pass.",
+            "So when it says that, don't argue with it. Hand it the file."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "after",
+      "title": "First render vs *after the fix*",
+      "nav": "Before and after",
+      "tone": "sand",
+      "lead": "Same script, same narrator, same 18:17. The second file came back as Jazz-Archive-Cut.mp4.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/fix-ai-edit/img/first-3oz.jpg",
+            "alt": "First render at 0:39 of 18:17: a drawn cup beside a cartoon sink and tap, captioned 3 OUNCES",
+            "frame": "browser",
+            "caption": "**Before.** \"The tiny three-ounce version next to the sink\", drawn."
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/fix-ai-edit/img/fixed-mall.jpg",
+            "alt": "Fixed render: real home-video footage looking up at a 1990s mall shop front with a purple squiggle sign, labelled HOME VIDEO / NOVEMBER 1996",
+            "frame": "browser",
+            "caption": "**After.** Real 1996 mall footage, labelled like a documentary.",
+            "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=6480s"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/fix-ai-edit/img/fixed-cup.jpg",
+            "alt": "Fixed render at 0:04 of 18:17: a photo of the real wax paper cup with the teal and purple Jazz pattern, credited SOURCE: 99% INVISIBLE",
+            "frame": "browser",
+            "caption": "**After.** The cup itself is now a real photo, with its source on screen. Compare it with the drawn cup at the top of this page.",
+            "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=6445s"
+          }
+        },
+        {
+          "type": "p",
+          "text": "My reaction to the second render: \"So it did some changes, as you can see. Literally, I think it's pretty much perfected it, but let's see.\" Then, a minute in: **\"That's good. That's really good.\"** (1:47:25 and 1:48:24)"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "title": "Why the fix works: *look at the model channel*",
+      "nav": "Why it works",
+      "lead": "Before I sent anything, I went back to the channel I was copying. The answer was on screen.",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/fix-ai-edit/img/ref-today.jpg",
+            "alt": "Why Every Doctors Office Had This Thing by @millennialhistoryofficial on a phone, 21 Dec 2026: 562K views, 8.1K likes, 8 days ago, 1K comments; the frame is a real photo of a bead maze credited Bead maze, Mvolz, Wikimedia Commons (CC0)",
+            "frame": "phone",
+            "caption": "The video I looked at, today. Tap to open it.",
+            "href": "https://www.youtube.com/watch?v=t32AFJ7A_88"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "\"There's a lot of **concrete stuff** happening. There's an encyclopedia, there's an article, there's B-roll of this, there's archival images from the '90s. There's old videos. This is what brings them in the moment.\" (1:45:38)"
+            },
+            {
+              "type": "p",
+              "text": "Look at the corner of the frame: **\"Bead maze · Mvolz, Wikimedia Commons (CC0)\"**. Real photos, with their source. That's the thing my first render didn't have, and the thing message 1 asks for by name."
+            },
+            {
+              "type": "p",
+              "text": "When I had it open in the course it was **41K views, 15 hours old**. On 21 Dec it's at **562K**, eight days old."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/fix-ai-edit/img/ref-course.jpg",
+            "alt": "The same Millennial History video in the course, 15 hours after upload: 41K views, 59.6K subscribers, 623 likes; the frame is the Educo logo, credited Photo: Kathy Klaus / Educo via surroundedbystory.wordpress.com",
+            "frame": "browser",
+            "caption": "The same video in the course, 15 hours old: 41K views, and a real photo with its credit.",
+            "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=6345s"
+          }
+        },
+        {
+          "type": "p",
+          "text": "\"Obviously, it's actually more important that it failed, so I can tell you this, so you learn why it's important.\" The fix only works because you know **why** the model channel works. Find that first, then say it."
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "nav": "The honest part",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "What this fix doesn't do for you",
+          "icon": "info",
+          "tone": "sand",
+          "paras": [
+            "**The AI has no taste. You do.** The fix worked because I could name what the model channel does. If you can't, watch three of its videos first.",
+            "**It's not perfect after one fix.** It couldn't download the reference videos, and I only watched the start of the second render on camera. Watch yours to the end before you post it.",
+            "**Renders cost credits.** Higgsfield charges for every render, and a re-render is a second full render.",
+            "**Credit what you use.** The fixed render put its sources on screen. Check every clip and photo it pulls in is one you're allowed to use."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Every prompt from the course, in order",
+              "href": "/guide/course-prompts?source=guide-rerender",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "Watch the fix in the course (1:41:41)",
+              "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=6101s",
+              "icon": "play"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Fixing what didn't work *is the job*",
+    "lead": "Guilherme's uploads had flatlined until he changed what wasn't working. Noah fits his channel around an IT job.",
+    "ids": [
+      "guilherme",
+      "noah"
+    ]
+  },
+  "vsl": {
+    "title": "The fix makes the video. *It's one part of three.*",
+    "body": [
+      "A great edit on a dead niche still gets no views. The free training covers the two parts that come before the edit: picking a niche that's working right now, and the one format to repeat until it pays."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The three messages, both renders, the AI's answers and my reactions: my full course, The NEW Way to Do YouTube Automation With GPT-6.3 Astra (Full Course), youtube.com/watch?v=S1XsTgwZzos, recorded 13 Dec and uploaded 14 Dec 2026. The first render is at 1:41:00-1:43:10, the fix at 1:42:04-1:42:56, message 2 at 1:44:31, the model channel at 1:45:18-1:46:30, message 3 at 1:46:40, the second render from 1:47:25. The screens are frames of that recording at 1:41:10, 1:43:10, 1:44:00, 1:46:00, 1:47:00, 1:47:28, 1:47:38 and 1:48:00. The kit's messages are tidied from what I typed and said (messages 2 and 3 lightly tidied from what is on screen), same meaning; the word-for-word first message is in the fold-out.",
+    "File names and sizes as Higgsfield showed them: Jazz.mp4, 770.3 MB, 18:17 (first render); Jazz-Archive-Cut.mp4, 174.6 MB, 18:17 (after the fix).",
+    "Why Every Doctors Office Had This Thing, Millennial History (@millennialhistoryofficial), youtube.com/watch?v=t32AFJ7A_88: 41K views at 15 hours and 59.6K subscribers on my course screen; 562K views, 8.1K likes, 8 days old, read on a phone on 21 Dec 2026. The photo credits are the video's own. We're not affiliated with the channel.",
+    "Left out on purpose: how long the second render took and what it cost, because the course doesn't show either.",
+    "Proof: big-frontier/personal-brand/proof/pool.json (guilherme: his Studio Revenue tab in his interview; noah: his YouTube Studio, last 28 days)."
+  ]
+}
