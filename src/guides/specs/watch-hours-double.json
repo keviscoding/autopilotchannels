@@ -1,0 +1,329 @@
+{
+  "slug": "watch-hours-double",
+  "keyword": "APEX",
+  "video": {
+    "job": "h0on-dn02",
+    "title": "On February 1st, YouTube doubles the watch hours you need to get paid"
+  },
+  "promise": "The catch in YouTube's February 1st change (it only hits channels that aren't in yet), the prompt from the video for Claude or ChatGPT, the honest pace, and three niches to start right now: Famous Last Names, ApexMorph and Barren Earth.",
+  "asOf": "21 December 2026",
+  "meta": {
+    "title": "YouTube doubles the watch hours on February 1st. The catch, and 3 niches | HeadStart Channels",
+    "description": "Who the February 1st change actually hits, in YouTube's own words. The castles prompt from the video, and three niches to start now (Famous Last Names, ApexMorph, Barren Earth), each captured today.",
+    "ogImage": "/guide/watch-hours-double/og.jpg"
+  },
+  "hero": {
+    "kicker": "The catch, and the three niches",
+    "title": "YouTube doubles the watch hours. *Here's the catch.*",
+    "sub": "On February 1st the bar to get paid doubles, but only for channels that aren't in yet. Here's who it hits in YouTube's own words, the prompt from the video, and the three niches I'd start right now.",
+    "fan": [
+      {
+        "src": "/guide/watch-hours-double/img/famous-last-names.jpg",
+        "alt": "Famous Last Names' Popular tab: 1.63K subscribers, 12 videos; Which Scottish Clans Still Live in Their Castle? at 258K views, 2 weeks ago",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/watch-hours-double/img/apexmorph.jpg",
+        "alt": "ApexMorph's Popular tab: 13.8K subscribers, 15 videos; The Only Animals That Make Orcas Run Away at 4.8M views, Why Orcas Are Terrified Of Humpback whales at 4.3M",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/watch-hours-double/img/barren-earth-fan.jpg",
+        "alt": "Barren Earth's Videos tab: 11.6K subscribers, 4 videos on the counter; Why We Can't Truly Explore Deep Mongolia at 1.2M views, 2 weeks ago",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Who it hits, in YouTube's words",
+      "The prompt from the video",
+      "3 niches, captured today"
+    ]
+  },
+  "sections": [
+    {
+      "id": "catch",
+      "title": "The catch: *it only hits channels that aren't in yet*",
+      "nav": "The catch",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/watch-hours-double/img/yt-blog-faq.jpg",
+            "alt": "YouTube's announcement, Q and A: No, beginning Feb. 1st, 2027, the new YPP entry eligibility requirements will only apply to new applicants. If you're already in the program, you won't be removed from YPP",
+            "frame": "phone",
+            "caption": "YouTube's announcement, read 21 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/blog/451804019"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "YouTube's own answer: the new bar “will only apply to new applicants”."
+            },
+            {
+              "type": "p",
+              "text": "Channels already in the Partner Program keep their place. Everyone else gets measured against the new bar if they apply after February 1st. So the question isn't “is the bar going up?”. It's **which side of the line you're on.**"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "Where your channel is",
+            "The bar it gets"
+          ],
+          "rows": [
+            [
+              "**Already monetized**",
+              "Not affected. YouTube: you won't be removed or lose access to monetize your long-form content."
+            ],
+            [
+              "**Not in yet, qualifies and applies before February 1st**",
+              "Today's bar: 4,000 watch hours, or 10 million Shorts views in 90 days"
+            ],
+            [
+              "**Applies after February 1st**",
+              "Double: 8,000 watch hours, or 20 million Shorts views in 90 days"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "size": "small",
+          "text": "Both bars also need 1,000 subscribers. The full rule with YouTube's eligibility page is on [this page](/guide/monetize-before-february?source=guide-apex)."
+        }
+      ]
+    },
+    {
+      "id": "prompt",
+      "title": "The good news: *Claude or ChatGPT*",
+      "nav": "The prompt",
+      "lead": "First, open Claude or ChatGPT and type the line from the video. It finds the idea and drafts the script. You add real research and your own voice.",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "The prompt from the video",
+          "note": "Empty box = the video's own prompt (old castles). Type an ocean predator or a place nobody explores to run it for niches 2 and 3.",
+          "fields": [
+            {
+              "key": "topic",
+              "label": "What the videos are about",
+              "placeholder": "old castles"
+            }
+          ],
+          "items": [
+            {
+              "title": "Ten ideas, then the best one scripted",
+              "where": "Claude or ChatGPT · a **new chat** · one message",
+              "text": "Give me ten YouTube video ideas about {topic}, then script the best one."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Read the ten ideas, keep one.",
+              "text": "The one you'd click yourself, not the first on the list."
+            },
+            {
+              "title": "Edit the script in your own doc.",
+              "text": "Add the real research (dates, names, places, checked against a real source) and rewrite it the way you'd say it."
+            },
+            {
+              "title": "Then one good video every other day.",
+              "text": "Not daily AI slop. The next section shows why."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pace",
+      "title": "Why *every other day*, not daily",
+      "nav": "The pace",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/watch-hours-double/img/yt-inauthentic.jpg",
+            "alt": "YouTube Help, channel monetization policies, What we check when we review your channel: be your original creation, and not be mass-produced, generic, repetitive, or manipulative",
+            "frame": "phone",
+            "caption": "YouTube's monetization policies, read 21 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/1311392"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "This is the page the video showed. When YouTube reviews a channel for money, it checks that the content is your own creation and **not “mass-produced, generic, repetitive, or manipulative”**."
+            },
+            {
+              "type": "p",
+              "text": "A channel that pumps out a templated AI video every day is exactly that. One good video every other day, with your research and your voice in it, is the version that gets through."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "niches",
+      "title": "Three niches *I'd start right now*",
+      "nav": "The 3 niches",
+      "lead": "Tap a screen to open the channel. Numbers as on screen, 21 Dec.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "icon": "castle",
+              "title": "Old families and castles",
+              "chips": [
+                "1.63K subscribers",
+                "258K on one video in 2 weeks",
+                "12 videos"
+              ],
+              "img": {
+                "src": "/guide/watch-hours-double/img/famous-last-names.jpg",
+                "alt": "Famous Last Names' Popular tab: 1.63K subscribers, 12 videos; Which Scottish Clans Still Live in Their Castle? at 258K views, 2 weeks ago; The Line on a Map That Decided Which German Royals Kept at 126K; What's Inside the Romanov Palaces Today? at 64K",
+                "frame": "phone",
+                "href": "https://www.youtube.com/@FamousLastNames/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**Famous Last Names**: “one true story at a time: one house, one family”. Top: “Which Scottish Clans Still Live in Their Castle?” (258K, 2 weeks ago; the video said 239K two days earlier), on 1.63K subscribers."
+                },
+                {
+                  "label": "Why it works.",
+                  "text": "Old money and royal families are a steady draw for older viewers, and every castle is a new episode."
+                },
+                {
+                  "label": "Video #1.",
+                  "text": "The prompt above, as it is: old castles. Script, photos of the castle and the family, your voice.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Famous Last Names",
+                  "href": "https://www.youtube.com/@FamousLastNames/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "icon": "fish",
+              "title": "Ocean predators",
+              "chips": [
+                "4.8M on one video in about a month",
+                "15 videos",
+                "13.8K subscribers"
+              ],
+              "img": {
+                "src": "/guide/watch-hours-double/img/apexmorph.jpg",
+                "alt": "ApexMorph's Popular tab: 13.8K subscribers, 15 videos; The Only Animals That Make Orcas Run Away at 4.8M views, 1 month ago; Why Orcas Are Terrified Of Humpback whales at 4.3M; Scientists Dropped A Cow 1629 Meters Down at 1M",
+                "frame": "phone",
+                "href": "https://www.youtube.com/@ApexmorphOfficial/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**ApexMorph**: “I tell stories about apex predators”. Top: “The Only Animals That Make Orcas Run Away” (4.8M, 1 month ago), then “Why Orcas Are Terrified Of Humpback whales” (4.3M)."
+                },
+                {
+                  "label": "Why it works.",
+                  "text": "Two videos past 4 million on a channel with 15 uploads. The questions (what scares an orca?) sell themselves."
+                },
+                {
+                  "label": "Video #1.",
+                  "text": "Type one predator into the prompt box. Script, ocean footage or images, your voice.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See ApexMorph",
+                  "href": "https://www.youtube.com/@ApexmorphOfficial/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "icon": "mountain",
+              "title": "“Why we can't explore X” nature documentaries",
+              "chips": [
+                "2 videos over a million",
+                "4 videos on the counter",
+                "11.6K subscribers"
+              ],
+              "img": {
+                "src": "/guide/watch-hours-double/img/barren-earth.jpg",
+                "alt": "Barren Earth's Videos tab: 11.6K subscribers, 4 videos on the counter; Why the Sahara Is More Terrifying Than You Think at 31K, 1 day ago; Why We Can't Truly Explore Deep Mongolia at 1.2M, 2 weeks ago; Africa's Deadliest Mountains at 268K; Why We Truly Can't Explore Deep Siberia at 1M",
+                "frame": "phone",
+                "href": "https://www.youtube.com/@BarrenEarth/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**Barren Earth**. “Why We Can't Truly Explore Deep Mongolia” (1.2M, 2 weeks ago) and “Why We Truly Can't Explore Deep Siberia” (1M). That's the whole channel: the counter says 4 videos, and a fifth went up the day before we looked."
+                },
+                {
+                  "label": "Why it works.",
+                  "text": "Huge demand and almost nobody making it. Two of its first four videos passed a million."
+                },
+                {
+                  "label": "Video #1.",
+                  "text": "One place people can't reach, and why. Script, licensed stock footage, a calm voice. The footage is the hard part, so check the licence on every clip.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Barren Earth",
+                  "href": "https://www.youtube.com/@BarrenEarth/videos",
+                  "icon": "play"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "shield-check",
+          "title": "The honest part",
+          "paras": [
+            "**Most new channels won't reach 4,000 hours before February 1st.** So if you want to qualify and apply before then, start now, and don't plan around a date.",
+            "**These channels aren't ours.** Public examples, read off their own pages on 21 Dec. We're not affiliated with any of them."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Once you're in, *the new bar doesn't touch you*",
+    "lead": "Two clients of ours who are already in the Partner Program.",
+    "ids": [
+      "mike_revenue",
+      "leandro_ypp"
+    ]
+  },
+  "vsl": {
+    "title": "Getting in is *one part of three*.",
+    "body": [
+      "You asked for the free training, so here it is. It covers what this page can't: picking your niche, the one format to repeat, and how to keep posting good videos while you keep your job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The hook and the catch, the rule as said, the prompt (“give me ten YouTube video ideas about old castles, then script the best one”), the honest split, one good video every other day, the monetization policies page, and the three niches: Kevis's script for video h0on-dn02 (requests/deadline-niches-1219/cards.json and 20261219-103931-coach-h0on-dn02/sheet.md).",
+    "Who the change hits: YouTube's announcement of 10 Aug 2026 and its Q and A (support.google.com/youtube/blog/451804019): from 1 Feb 2027 new applicants need 8,000 qualified watch hours in 365 days or 20M qualified Shorts views in 90 days, and creators already in YPP won't be removed. Today's bar, 1,000 subscribers with 4,000 qualified watch hours in 12 months or 10M qualified Shorts views in 90 days: YouTube Help answer 72851. Both read 21 Dec 2026.",
+    "“Not be mass-produced, generic, repetitive, or manipulative”: YouTube Help answer 1311392, What we check when we review your channel, read 21 Dec 2026.",
+    "Niches, example channels and why each works: our niche research of 19 Dec 2026 (extension/research/ugc-niches-19dec.md). Subscribers, counts, titles, views and ages: read off each channel's own page on 21 Dec 2026 (Popular tab; Barren Earth's Videos tab, which has no Popular button yet). The video's own figures (239K) were read two days earlier; where they differ, the screen wins.",
+    "Proof: big-frontier/personal-brand/proof/pool.json (mike_revenue, leandro_ypp)."
+  ]
+}
