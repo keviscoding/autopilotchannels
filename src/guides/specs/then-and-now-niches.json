@@ -1,0 +1,388 @@
+{
+  "slug": "then-and-now-niches",
+  "keyword": "THENANDNOW",
+  "ad": true,
+  "video": {
+    "job": "20261221-160000-coach-kkS-ad5-wherever",
+    "title": "7 low-competition long-form niches pulling watch time right now"
+  },
+  "promise": "All 7 long-form niches from the video, in its countdown order: each one's real channel screenshotted today, its numbers now against the reel, why it pulls watch time, and a video #1 you'd make from scratch, plus why to start before the bar doubles on February 1st.",
+  "asOf": "21 December 2026",
+  "meta": {
+    "ogImage": "/guide/then-and-now-niches/og.jpg",
+    "title": "7 long-form faceless niches pulling watch time right now, for a 9-⁠5 | HeadStart Channels",
+    "description": "F1 drivers now, western stars we lost, sports icons now, old game deep dives, celebrity medical mysteries, how the world eats and wildlife in extreme places: the real channel for each, screenshotted today."
+  },
+  "hero": {
+    "kicker": "The 7 niches from the video",
+    "title": "Working a 9-⁠5? Seven long-form niches *pulling watch time right now*",
+    "sub": "All seven, counted down the way I said them. For each one: the real channel, screenshotted today, its numbers now against the reel, why it holds people for 20 to 60 minutes, and a video #1 you'd make from scratch, not a copy.",
+    "fan": [
+      {
+        "src": "/guide/then-and-now-niches/img/the-food-globe-fan.jpg",
+        "alt": "The Food Globe's Popular tab on 21 Dec 2026: 2.26K subscribers, 17 videos; How People Really Eat in Sweden 198K views 3 weeks ago, How People Really Eat in Ireland 175K views 11 days ago",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/then-and-now-niches/img/terra-untold-fan.jpg",
+        "alt": "TERRA UNTOLD's Popular tab on 21 Dec 2026: 406 subscribers, 17 videos; WILD HIMALAYA, Why the Deadliest Cliffs Are the Safest Place for an Ibex, 308K views 13 days ago; WILD NORWAY 25K",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/then-and-now-niches/img/sports-icons-revealed-fan.jpg",
+        "alt": "Sports Icons Revealed's Videos tab on 21 Dec 2026: 1.22K subscribers, 8 videos; At 60, Mike Tyson Finally REVEALS What We All Suspected 182K views 5 days ago, Ilia Malinin Is Breaking The Headlines 73K",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "7 niches, 7 real channels",
+      "Screenshotted 21 Dec",
+      "Your video #1 in each"
+    ]
+  },
+  "sections": [
+    {
+      "id": "countdown",
+      "title": "The countdown, *at a glance*",
+      "nav": "The 7 at a glance",
+      "lead": "In the order I said them, from 7 down to 1. The channels kept moving after I filmed, so here is what I said and what each page shows today.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": ["The niche and its channel", "In the reel → today, 21 Dec"],
+          "rows": [
+            ["**7. F1 driver life stories** · After The Grid", "157.9K → **158K** on a 27-minute video. 434 subscribers."],
+            ["**6. Classic western and TV stars we lost** · Star Figures", "571.8K → **591K** on a 22-minute video. 1.61K subscribers, 5 videos."],
+            ["**5. Sports icons now** · Sports Icons Revealed", "179.4K → **182K** on a 41-minute video. 1.22K subscribers, 8 videos."],
+            ["**4. Old video game deep dives** · Moocheronii", "446.9K → **448K** on a 62-minute video. 3.44K subscribers."],
+            ["**3. Celebrity medical mysteries** · Autopsy Channel", "158K → **159K** on a 42-minute video. 5.63K subscribers, 29 videos."],
+            ["**2. How people eat around the world** · The Food Globe", "174K → **175K** on a 20-minute video. 2.26K subscribers, 17 videos."],
+            ["**1. Wildlife hunts in extreme places** · Terra Untold", "305.6K → **308K** on a 24-minute video. 406 subscribers."]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "What the seven share: **every breakout is 20 to 62 minutes long, made from a script, a voice and pictures**, on a channel most people have never heard of. Nobody is on camera, so the work fits into evenings."
+        }
+      ]
+    },
+    {
+      "id": "niches",
+      "title": "The seven niches, *in full*",
+      "nav": "The seven niches",
+      "lead": "Tap any screen to open the channel and check it yourself. Each one ends with a video #1 you could make: the same kind of story the channel tells, about someone or something it hasn't covered.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 7,
+              "icon": "flag",
+              "title": "F1 driver life stories: where are they now",
+              "chips": ["434 subscribers", "18 videos", "158K on one video", "16–35 minute videos"],
+              "img": {
+                "src": "/guide/then-and-now-niches/img/after-the-grid.jpg",
+                "alt": "After The Grid's Popular tab on 21 Dec 2026: 434 subscribers, 18 videos; Kimi Raikkonen Is Now 47, How He Lives Will SURPRISE You 158K views 1 month ago, 26:35; Alain Prost Is Now 71 18K views 4 weeks ago; Why Is Kimi Raikkonen So Wealthy, Yet Lives Like an Ordinary Man 16K views 4 days ago",
+                "frame": "phone",
+                "caption": "After The Grid, Popular, 21 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@AfterTheGridyt/videos"
+              },
+              "rows": [
+                { "label": "The channel.", "text": "**After The Grid** (@AfterTheGridyt): retired drivers, what they do now and why they walked away. \"Kimi Raikkonen Is Now 47, How He Lives Will SURPRISE You\" is at **158K**." },
+                { "label": "Today vs the reel.", "text": "I said 157.9K on a 27-minute video and 434 subscribers. Today it's 158K on that video (26:35), still 434 subscribers. The page shows 18 videos; one is an 18-second clip, so 17 long ones." },
+                { "label": "Why it pulls watch time.", "text": "F1 fans already know these names, so \"where is he now?\" is a question they want answered in full. A whole career plus a life after it fills 27 minutes without padding." },
+                { "label": "Your video #1, from scratch.", "text": "**\"Jenson Button Is Now 46: The Champion Whose Team Lasted One Season\".** After The Grid hasn't told his story. He won the 2009 title with Brawn GP, a team that raced for one year only, then left full-time F1 after 2016. Tell the title year, why he stepped away, and what he has said since in his own interviews.", "accent": true },
+                { "label": "The catch.", "text": "Real people: stick to what they have said on the record and what named outlets reported. No guessing about their private life. Race footage belongs to F1, so use photos you're allowed to use (licensed, or Wikimedia Commons with the credit) and your own words." }
+              ],
+              "links": [ { "label": "See After The Grid", "href": "https://www.youtube.com/@AfterTheGridyt/videos", "icon": "play" } ]
+            },
+            {
+              "n": 6,
+              "icon": "film",
+              "title": "Classic western and TV stars we lost",
+              "chips": ["1.61K subscribers", "5 videos", "591K on one video", "21–25 minute videos"],
+              "img": {
+                "src": "/guide/then-and-now-niches/img/star-figures.jpg",
+                "alt": "Star Figures' Videos tab on 21 Dec 2026, all 5 videos: 1.61K subscribers; War Movie Stars We Have Lost 6.6K views 6 days ago, Famous Rock Singers and Their First Hit Songs 76, Hollywood Actors and Their First Movie Roles 424, Western Movie Stars We Have Lost | How Old Were They? 591K views 12 days ago, 21:48",
+                "frame": "phone",
+                "caption": "Star Figures, all five videos, 21 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@StarFigur/videos"
+              },
+              "rows": [
+                { "label": "The channel.", "text": "**Star Figures** (@StarFigur): actors who have died, with how old they were, shown one by one on cards. \"Western Movie Stars We Have Lost | How Old Were They?\" is at **591K**." },
+                { "label": "Today vs the reel.", "text": "I said a channel with 5 videos and 1.6K subscribers, at 571.8K on a 22-minute video. Today it's 591K (21:48), 12 days after it went up, on 1.61K subscribers. The other four are between 76 and 23K views: one topic hit." },
+                { "label": "Why it pulls watch time.", "text": "Every card is a face the viewer grew up with, so they keep watching for the next one. One star after another, it's easy to stay for 22 minutes." },
+                { "label": "Your video #1, from scratch.", "text": "**\"1970s Sitcom Stars We Have Lost | How Old Were They?\"** Star Figures has done westerns and war movies; the same idea works for the TV shows your viewers grew up on. One card per actor: the show, the role, the year they were born and the year they died.", "accent": true },
+                { "label": "The catch.", "text": "Every name is a real person with family who may watch. Take dates and ages from obituaries by named outlets, never from a comment or a rumor, and say how they died only if it was reported. Use photos you're allowed to use: licensed, public-domain publicity stills, or Wikimedia Commons with the credit." }
+              ],
+              "links": [ { "label": "See Star Figures", "href": "https://www.youtube.com/@StarFigur/videos", "icon": "play" } ]
+            },
+            {
+              "n": 5,
+              "icon": "trophy",
+              "title": "Sports icons now",
+              "chips": ["1.22K subscribers", "8 videos", "182K on one video", "31–42 minute videos"],
+              "img": {
+                "src": "/guide/then-and-now-niches/img/sports-icons-revealed.jpg",
+                "alt": "Sports Icons Revealed's Videos tab on 21 Dec 2026: 1.22K subscribers, 8 videos; At 60, Mike Tyson Finally REVEALS What We All Suspected 182K views 5 days ago, 40:36; Ilia Malinin Is Breaking The Headlines 73K; At 63, Michael Jordan Finally REVEALS 20K; At 42, Aaron Rodgers Finally REVEALS 177K views 2 weeks ago",
+                "frame": "phone",
+                "caption": "Sports Icons Revealed, Videos, 21 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@IconsRevealedJ7_US2/videos"
+              },
+              "rows": [
+                { "label": "The channel.", "text": "**Sports Icons Revealed** (@IconsRevealedJ7_US2): legends at their age today. \"At 60, Mike Tyson Finally REVEALS What We All Suspected\" is at **182K**." },
+                { "label": "Today vs the reel.", "text": "I said a channel with 8 videos and 1.2K subscribers, at 179.4K on a 41-minute video. Today it's 182K (40:36), 5 days after it went up. And a second one, Aaron Rodgers at 42, is at 177K." },
+                { "label": "Why it pulls watch time.", "text": "Two of eight videos past 170K is a pattern, not luck. The viewer watched these people for decades; a 40-minute look at the whole life, then and now, is what they came for." },
+                { "label": "Your video #1, from scratch.", "text": "**\"Wayne Gretzky at 65: The Life After Hockey\".** The channel does boxing, football and basketball, never hockey. His 894-goal record stood until Alex Ovechkin passed it in April 2025. Tell the career, the record, and what he has said about life since.", "accent": true },
+                { "label": "The catch.", "text": "Titles that promise a secret get clicks, but the video has to be true. Only say what the person said on the record or what named outlets reported, and never present a rumor as fact. Game footage belongs to the leagues and broadcasters: use photos you're allowed to use and tell it in your own words." }
+              ],
+              "links": [ { "label": "See Sports Icons Revealed", "href": "https://www.youtube.com/@IconsRevealedJ7_US2/videos", "icon": "play" } ]
+            },
+            {
+              "n": 4,
+              "icon": "gamepad-2",
+              "title": "Old video game deep dives",
+              "chips": ["3.44K subscribers", "300 videos", "448K on one video", "62-minute deep dive"],
+              "img": {
+                "src": "/guide/then-and-now-niches/img/moocheronii.jpg",
+                "alt": "Moocheronii's Popular tab on 21 Dec 2026: 3.44K subscribers, 300 videos; A Deeper Look into Facade and its Mechanics 21 Years Later 448K views 3 weeks ago, 1:01:36; DISCOVERING LORE IN FACADE 7.1K views 3 years ago",
+                "frame": "phone",
+                "caption": "Moocheronii, Popular, 21 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@moocheronii/videos"
+              },
+              "rows": [
+                { "label": "The channel.", "text": "**Moocheronii** (@moocheronii). \"A Deeper Look into Facade and its Mechanics 21 Years Later\", about a 2005 game, is at **448K**." },
+                { "label": "Today vs the reel.", "text": "I said a channel with 60-plus videos and 3.4K subscribers, at 446.9K on a 62-minute video. Today it's 448K (1:01:36), on 3.44K subscribers. The page shows 300 videos in total: most are older play-throughs, and the next-best video is at 7.1K." },
+                { "label": "Why it pulls watch time.", "text": "That's the lesson: years of play-throughs stayed small, and one proper deep dive took off. People who played a game 20 years ago will sit through an hour on how it really worked." },
+                { "label": "Your video #1, from scratch.", "text": "**\"A Deeper Look at Black & White: The God Game Whose Creature Learned From You, 25 Years Later\".** Lionhead's 2001 PC game gave you a giant creature that learned from how you treated it. Explain how that learning worked, what players did with it, and why nothing quite like it came after.", "accent": true },
+                { "label": "The catch.", "text": "Record your own footage of the game and talk over it: your explanation is the video. Check how the game works against interviews with its makers and reviews from the time, not forum guesses." }
+              ],
+              "links": [ { "label": "See Moocheronii", "href": "https://www.youtube.com/@moocheronii/videos", "icon": "play" } ]
+            },
+            {
+              "n": 3,
+              "icon": "stethoscope",
+              "title": "Celebrity medical mysteries",
+              "chips": ["5.63K subscribers", "29 videos", "159K on one video", "41–43 minute videos"],
+              "img": {
+                "src": "/guide/then-and-now-niches/img/autopsy-channel.jpg",
+                "alt": "Autopsy Channel's Popular tab on 21 Dec 2026: 5.63K subscribers, 29 videos; Investigating the Tragic Death of Reggae Legend Bob Marley 177K views 1 month ago, How Did 80s Poster Boy Corey Haim Meet Such a Tragic End? 171K, How Did a Man with Endless Resources Die from a Curable Cancer? 164K, Why Did David Bowie Keep His Illness A Secret? 159K views 2 weeks ago, 41:55",
+                "frame": "phone",
+                "caption": "Autopsy Channel, Popular, 21 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@AutopsyChannel/videos"
+              },
+              "rows": [
+                { "label": "The channel.", "text": "**Autopsy Channel** (@AutopsyChannel): what really happened to famous people's health, about 42 minutes each. \"Why Did David Bowie Keep His Illness A Secret?\" is at **159K**." },
+                { "label": "Today vs the reel.", "text": "I said 5.6K subscribers, 29 videos and 158K on a 42-minute video. Today it's 159K (41:55), with 5.63K subscribers and 29 videos. Three more are above it: Bob Marley 177K, Corey Haim 171K, and one at 164K." },
+                { "label": "Why it pulls watch time.", "text": "Four videos between 159K and 177K: the format works again and again. Each one is a mystery with a medical answer at the end, so people stay to the end." },
+                { "label": "Your video #1, from scratch.", "text": "**\"What Did Beethoven's Hair Reveal About His Health?\"** The channel covers modern stars; this one is 200 years old and was in the news. In 2023 scientists read his DNA from locks of his hair: they found a high genetic risk of liver disease and signs of hepatitis B, and that one famous lock wasn't his at all. His deafness is still unexplained.", "accent": true },
+                { "label": "The catch.", "text": "This lane needs the most care. Use published sources only: medical journals, official reports, named outlets. Call open questions open, never state a rumor as the cause, and don't play doctor. No pictures of anyone ill or after death: licensed or public-domain portraits only." }
+              ],
+              "links": [ { "label": "See Autopsy Channel", "href": "https://www.youtube.com/@AutopsyChannel/videos", "icon": "play" } ]
+            },
+            {
+              "n": 2,
+              "icon": "utensils",
+              "title": "How people eat around the world",
+              "chips": ["2.26K subscribers", "17 videos", "175K on one video", "20–26 minute videos"],
+              "img": {
+                "src": "/guide/then-and-now-niches/img/the-food-globe.jpg",
+                "alt": "The Food Globe's Popular tab on 21 Dec 2026: 2.26K subscribers, 17 videos; How People Really Eat in Sweden 198K views 3 weeks ago, How People Really Eat in Ireland 175K views 11 days ago, 20:02; How People Really Eat in Puerto Rico 115K views 2 weeks ago",
+                "frame": "phone",
+                "caption": "The Food Globe, Popular, 21 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@TheFoodGlobe1/videos"
+              },
+              "rows": [
+                { "label": "The channel.", "text": "**The Food Globe** (@TheFoodGlobe1): one country per video, what people really eat there. \"How People Really Eat in Ireland\" is at **175K**." },
+                { "label": "Today vs the reel.", "text": "I said 2.2K subscribers, 17 videos and 174K on a 20-minute video. Today it's 175K (20:02), 11 days after it went up, on 2.26K subscribers. Sweden is even higher, at 198K, and Puerto Rico is at 115K." },
+                { "label": "Why it pulls watch time.", "text": "Three videos past 100K in a few weeks. Everyone eats, so the audience is huge, and every country is a new episode: the list of ideas never runs out." },
+                { "label": "Your video #1, from scratch.", "text": "**\"How People Really Eat in Ethiopia\".** The Food Globe hasn't been to Africa yet. Injera made from teff, one big shared plate, feeding a guest by hand (gursha) as a sign of respect, and the fasting days without meat or dairy that make dishes like shiro everyday food.", "accent": true },
+                { "label": "The catch.", "text": "Use footage you're allowed to use: licensed stock or Creative Commons clips with the credit, never a travel vlogger's video. Get the culture right from real sources, and be respectful: it's someone's home." }
+              ],
+              "links": [ { "label": "See The Food Globe", "href": "https://www.youtube.com/@TheFoodGlobe1/videos", "icon": "play" } ]
+            },
+            {
+              "n": 1,
+              "icon": "mountain",
+              "title": "Wildlife hunts in extreme places",
+              "chips": ["406 subscribers", "17 videos", "308K on one video", "19–24 minute videos"],
+              "img": {
+                "src": "/guide/then-and-now-niches/img/terra-untold.jpg",
+                "alt": "TERRA UNTOLD's Popular tab on 21 Dec 2026: 406 subscribers, 17 videos; WILD HIMALAYA, Why the Deadliest Cliffs Are the Safest Place for an Ibex, 308K views 13 days ago, 24:17; WILD NORWAY 25K views 11 days ago; WILD SALISH SEA 15K views 2 weeks ago",
+                "frame": "phone",
+                "caption": "Terra Untold, Popular, 21 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@terra.untold.channel/videos"
+              },
+              "rows": [
+                { "label": "The channel.", "text": "**Terra Untold** (@terra.untold.channel): one place, one hunter, one question. \"WILD HIMALAYA | Why the Deadliest Cliffs Are the Safest Place for an Ibex\" is at **308K**." },
+                { "label": "Today vs the reel.", "text": "I said 15 videos, 305.6K on a 24-minute video and just 403 subscribers. Today it's 308K (24:17), 13 days after it went up, on 406 subscribers and 17 videos." },
+                { "label": "Why it pulls watch time.", "text": "308K views on a channel with about 400 subscribers: YouTube is showing it to people who have never seen the channel. The title asks a \"why\" that only the full 24 minutes answers." },
+                { "label": "Your video #1, from scratch.", "text": "**\"WILD SKELETON COAST | Why Desert Lions Hunt Seals on the Beach\".** Terra Untold hasn't been to Namibia. Some of the desert-adapted lions there have learned to hunt Cape fur seals on the shore, far from any savanna. Same shape as theirs: one place, one hunter, one question.", "accent": true },
+                { "label": "The catch.", "text": "The footage is the hard part: licensed stock or Creative Commons clips with the credit, never a clip from another channel or a TV documentary. Keep it free of gore, and check every animal fact against a field guide or a researcher's work." }
+              ],
+              "links": [ { "label": "See Terra Untold", "href": "https://www.youtube.com/@terra.untold.channel/videos", "icon": "play" } ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "watch-time",
+      "title": "Why long videos, *in one sum*",
+      "nav": "Why long videos",
+      "lead": "YouTube doesn't show how long people watch someone else's channel. So here's an example, not their numbers: if each viewer stays just 5 minutes, this is how many views the Partner Program's watch hours take.",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "table",
+          "head": ["Public watch hours needed", "Views at 5 minutes each"],
+          "rows": [
+            ["4,000 hours (today)", "4,000 × 60 ÷ 5 = **48,000 views**"],
+            ["8,000 hours (from February 1st, 2027)", "8,000 × 60 ÷ 5 = **96,000 views**"]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "That's why all seven niches are long. A viewer who stays for half of a 42-minute video gives you four times the minutes of one who stays 5. A 60-second Short can't do that."
+        }
+      ]
+    },
+    {
+      "id": "february",
+      "title": "Why start *before February 1st*",
+      "nav": "February 1st",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/then-and-now-niches/img/yt-feb-1.jpg",
+            "alt": "YouTube's announcement: Starting Feb. 1, 2027, YPP entry thresholds for new applicants are changing to 8,000 qualified watch hours in the last 365 days, or 20M qualified Shorts views in the last 90 days",
+            "frame": "plain",
+            "caption": "YouTube's announcement, read 21 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/blog/451804019"
+          },
+          "blocks": [
+            { "type": "p", "size": "lead", "text": "**The bar doubles for anyone who applies after February 1st.**" },
+            {
+              "type": "table",
+              "head": ["To join the Partner Program", "Today → from February 1st, 2027"],
+              "rows": [
+                ["Subscribers", "1,000 → 1,000 (stays)"],
+                ["Public watch hours, last 12 months", "4,000 → **8,000**"],
+                ["Or Shorts views, last 90 days", "10 million → **20 million**"]
+              ]
+            },
+            { "type": "p", "text": "It's for new applicants: channels already in the Partner Program aren't affected. What counts is qualifying and applying before February 1st. That's the reason to start now, before the bar doubles." }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            { "label": "Which bar is yours? Check it in one minute", "href": "/guide/february-double-bar?source=guide-thenandnow", "icon": "calendar" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claude",
+      "title": "Your video #1, *with Claude*",
+      "nav": "Video #1 with Claude",
+      "lead": "Claude finds the idea and drafts the script. You check the facts and add your own voice. One good video every other day, never daily AI slop.",
+      "blocks": [
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/then-and-now-niches/img/yt-mass-produced.jpg",
+            "alt": "YouTube Help, what we check when we review your channel: be your original creation, if you borrow content you need to change it significantly to make it your own; not be mass-produced, generic, repetitive, or manipulative",
+            "frame": "plain",
+            "caption": "YouTube Help 1311392, read 21 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/1311392"
+          },
+          "blocks": [
+            { "type": "p", "text": "YouTube reviews your channel before it lets you into the Partner Program, and mass-produced, templated videos don't get in. In these seven niches it matters twice: most are about real people, so a pasted AI script with made-up facts is both slop and unfair to them." },
+            { "type": "p", "text": "So Claude does the first draft fast, and marks every fact for you to check." }
+          ]
+        },
+        {
+          "type": "kit",
+          "title": "Three prompts, in one chat",
+          "note": "Type your niche and your idea once; every prompt fills in. Paste them into Claude (or ChatGPT) one after another, in the same chat.",
+          "fields": [
+            { "key": "niche", "label": "Your niche (one of the seven)", "placeholder": "wildlife hunts in extreme places" },
+            { "key": "idea", "label": "The idea you picked", "placeholder": "WILD SKELETON COAST | Why Desert Lions Hunt Seals on the Beach" }
+          ],
+          "items": [
+            {
+              "title": "1. Twenty ideas",
+              "where": "Claude or ChatGPT · a new chat",
+              "text": "I'm starting a faceless long-form YouTube channel about {niche}. Give me 20 video ideas of 20 to 40 minutes, each one a single question a viewer would want answered. Only real people, places and events, and nothing based on rumors."
+            },
+            {
+              "title": "2. Make sure it isn't a copy",
+              "where": "Same chat · first copy the titles from the channel's page above",
+              "text": "Here are the video titles of a small channel already working in this niche: [paste them]. Cross out any of your 20 ideas that tells the same story as one of these. Keep the ones that ask the same kind of question about someone or something they haven't covered, and rank what's left."
+            },
+            {
+              "title": "3. A draft you can check",
+              "where": "Same chat · once you've picked your idea",
+              "text": "Write a script of about 20 minutes for \"{idea}\". Open with the question in the first 10 seconds. Put [CHECK] after every date, name, age and number so I can verify each one against a real source. If something is disputed or unknown, say so plainly instead of guessing. Leave [MY TAKE] where I should add my own view. Don't invent quotes."
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "id": "then-and-now-before-you-post",
+          "title": "Before video #1 goes up",
+          "note": "Tick as you go. It stays on this phone.",
+          "items": [
+            { "title": "Every [CHECK] checked against a real source.", "text": "An obituary from a named outlet, a medical journal, an interview, a field guide. Not the AI." },
+            { "title": "Nothing said as fact that is only a rumor.", "text": "Open questions are called open. That goes double for illness and death." },
+            { "title": "Every picture is one you're allowed to use.", "text": "Licensed, public domain, or Creative Commons with the credit. No pictures of anyone ill or after death, no gore." },
+            { "title": "Recorded in your own voice.", "text": "Read the script out loud first. If it doesn't sound like you, rewrite it." },
+            { "title": "The title asks one question.", "text": "Like the seven above: where is he now, how old were they, why does the ibex live on cliffs." },
+            { "title": "The next one goes up in two days, not tomorrow.", "text": "One good video every other day." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "Seven channels, not a promise",
+          "paras": [
+            "Most of these channels are weeks old and have one or two big videos. A new channel can stall after one hit, and views are not the Partner Program. Nothing on this page promises you views or monetization.",
+            "What I can show you is where the attention is right now, dated 21 Dec. Tap any screen and check it for yourself. We're not affiliated with any of these channels."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "The same system, *two real people*",
+    "lead": "Leandro's second channel just got into the Partner Program. Noah kept his 9-⁠5 the whole time. Their own screens.",
+    "ids": ["leandro_ypp", "noah_ad"]
+  },
+  "vsl": {
+    "title": "You've picked a lane. *The training covers the rest.*",
+    "body": [
+      "This page gives you seven niches and a video #1 for each. The free training covers what a page can't: choosing the one that fits you, and keeping one good video going out every other day beside a 9-⁠5.",
+      "What comes of it depends on the work you put in, so there are no promises in it: just the steps."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The hook, the seven niches in the reel's countdown order and its numbers (After The Grid 157.9K, a western stars channel 571.8K, a sports icons channel 179.4K, an old game deep dive 446.9K, Autopsy Channel 158K, The Food Globe 174K, Terra Untold 305.6K), the February line and the Leandro line: Kevis's script for request 20261221-160000-coach-kkS-ad5-wherever (lines.txt).",
+    "The handles, video titles, lengths and the brief's numbers behind the reel: the same request's request.json.",
+    "Subscribers, video counts, titles, views, lengths and ages: each channel's own page, captured 21 Dec 2026 (about 23:15 UTC) with Chromium as an iPhone 13. Star Figures and Sports Icons Revealed show no Popular button, so those are their Videos tabs; the rest are Videos, Popular. Star Figures' channel description is blurred; nothing else is changed. We're not affiliated with any of these channels.",
+    "February 1st, 2027 (8,000 hours or 20M Shorts views for new applicants; members not affected): YouTube's announcement, support.google.com/youtube/blog/451804019, read 21 Dec 2026. Today's bar (1,000 subscribers; 4,000 hours or 10M Shorts views): YouTube Help 72851.",
+    "Mass-produced, repetitive content isn't let into the Partner Program: YouTube Help 1311392, read 21 Dec 2026.",
+    "The 5-minute sum is an example, not any channel's real watch time: YouTube doesn't show it publicly.",
+    "The seven video #1 ideas are ours, written for this page; none of them is on these channels as of 21 Dec (we read every title on each channel). The facts in them are public record: Jenson Button (born 1980; 2009 champion with Brawn GP; left full-time F1 after 2016), Wayne Gretzky (born 1961; 894 NHL goals, passed by Alex Ovechkin in April 2025), Black & White (Lionhead Studios, 2001), the 2023 Beethoven hair study (Current Biology), Ethiopian injera, gursha and fasting days, and the desert lions of Namibia's Skeleton Coast. Check every fact before you use it.",
+    "Proof: big-frontier/personal-brand/proof/pool.json (leandro_ypp, noah_ad)."
+  ]
+}
