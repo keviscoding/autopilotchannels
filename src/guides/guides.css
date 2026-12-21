@@ -22,7 +22,7 @@
 }
 
 /* Hero */
-.gd-hero { padding: clamp(20px, 4vw, 56px) 0 clamp(28px, 4vw, 48px); }
+.gd-hero { padding: clamp(20px, 4vw, 56px) 0 clamp(28px, 4vw, 48px); overflow-x: clip; }
 .gd-hero__in { display: grid; gap: 28px; align-items: center; }
 .gd-by { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; text-align: left; }
 .gd-by img { width: 44px; height: 44px; border-radius: 999px; object-fit: cover; flex: none; box-shadow: 0 0 0 2px #fff, 0 0 0 3px var(--green-300); }
