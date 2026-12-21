@@ -1,0 +1,416 @@
+{
+  "slug": "one-ai-five-niches",
+  "keyword": "FEBRUARY",
+  "takesKeywordFrom": "any-niche-before-february",
+  "video": {
+    "job": "1137",
+    "title": "Five niches, one AI, under seven weeks before YouTube doubles the bar"
+  },
+  "promise": "The five niches from the reel with their real channels (geopolitics on animated maps, old-school wrestling, language history, was that show fake?, the deadliest anything ever sold), the February 1st change (8,000 watch hours for anyone who applies after it), and how one AI, Claude or ChatGPT, finds the idea and drafts the script while you add real research and your voice, one good video every other day.",
+  "asOf": "21 December 2026",
+  "meta": {
+    "title": "Five niches, one AI: a prompt for each, before February 1st | HeadStart Channels",
+    "description": "The five niches from the reel with each real channel's page on 21 Dec, one ready prompt per niche for Claude or ChatGPT, and a real search that shows why niche 5 needs a new object.",
+    "ogImage": "/guide/one-ai-five-niches/og.jpg"
+  },
+  "hero": {
+    "kicker": "The five niches and the one AI from the reel",
+    "title": "Five niches. *One AI.* One prompt each.",
+    "sub": "All you need before YouTube doubles the bar on February 1st. The five niches from the reel, each with its real channel as it looked on 21 December, and one prompt per niche you can paste into Claude or ChatGPT tonight.",
+    "fan": [
+      {
+        "src": "/guide/one-ai-five-niches/img/languagemap.jpg",
+        "alt": "TheLanguageMap's Popular tab: 7.26K subscribers, 15 videos; Why Did Spain Rule the Philippines for 300 Years but Leave Almost No Spanish Behind? 1M views",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@TheLanguageMap/videos"
+      },
+      {
+        "src": "/guide/one-ai-five-niches/img/stevetalksfood.jpg",
+        "alt": "Steve Talks Food's Popular tab: 28.5K subscribers, 13 videos; The Deadliest Candy Ever Sold 6.5M views, The Deadliest Snacks Ever Sold 3.3M",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@stevetalksfood/videos"
+      },
+      {
+        "src": "/guide/one-ai-five-niches/img/smallprint.jpg",
+        "alt": "Small Print's Popular tab: 9.49K subscribers, 10 videos; Why Does Russia Want the Donbas So Badly? (The Full Story) 672K views",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@SmallPrint-g2h/videos"
+      }
+    ],
+    "facts": [
+      "5 niches, 5 real channels",
+      "One prompt per niche, ready to paste",
+      "Niche 5's copies, on a real search"
+    ]
+  },
+  "sections": [
+    {
+      "id": "five",
+      "title": "The *five niches*",
+      "nav": "The 5 niches",
+      "lead": "In the order I said them. Every screenshot is the channel's page on 21 December. Tap it to check.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "icon": "globe",
+              "title": "Geopolitics on animated maps",
+              "chips": [
+                "9.49K subscribers",
+                "10 videos",
+                "672K on one video"
+              ],
+              "img": {
+                "src": "/guide/one-ai-five-niches/img/smallprint.jpg",
+                "alt": "Small Print's Popular tab, 21 Dec: 9.49K subscribers, 10 videos; Why Does Russia Want the Donbas So Badly? (The Full Story) 672K views, 3 weeks ago; Why Does America Want Cuba So Badly? 247K; Why Does Russia Want Crimea So Badly? 156K",
+                "frame": "phone",
+                "caption": "Small Print, Popular, 21 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@SmallPrint-g2h/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**Small Print** (@SmallPrint-g2h; several channels share the name, this is the one): \"Every big moment in history has a line nobody read.\" Top: \"Why Does Russia Want the Donbas So Badly? (The Full Story)\", **672K**."
+                },
+                {
+                  "label": "Why it's here.",
+                  "text": "A channel about a month old, with one title shape (\"Why does X want Y so badly?\") already at 672K, 247K and 156K. The news keeps handing it new videos."
+                },
+                {
+                  "label": "The catch.",
+                  "text": "You need simple map animation. A script, the maps, your voice.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Small Print",
+                  "href": "https://www.youtube.com/@SmallPrint-g2h/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "icon": "dumbbell",
+              "title": "Old-school wrestling countdowns",
+              "chips": [
+                "1.48K subscribers",
+                "13 videos",
+                "178K on one video"
+              ],
+              "img": {
+                "src": "/guide/one-ai-five-niches/img/legitlegends.jpg",
+                "alt": "Legit Legends Wrestling's Popular tab, 21 Dec: 1.48K subscribers, 13 videos; 15 Old School Wrestlers Nobody DARED Mess With in Real Life 178K views, 4 weeks ago; 15 More Old School Wrestlers Nobody DARED Mess With 45K",
+                "frame": "phone",
+                "caption": "Legit Legends Wrestling, Popular, 21 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@LegitLegendsWrestling/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**Legit Legends Wrestling** tells \"the true stories of old-school wrestling\", the territory era. \"15 Old School Wrestlers Nobody DARED Mess With in Real Life\": **178K**, on 1.48K subscribers."
+                },
+                {
+                  "label": "Why it's here.",
+                  "text": "Nostalgic men over 35 watch it, and we found no dead copies. Its other videos sit at 45K and below, so the countdown shape is the one to copy."
+                },
+                {
+                  "label": "The catch.",
+                  "text": "One hit and a steady tail, not a string of hits yet. A countdown script, photos, your voice.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Legit Legends Wrestling",
+                  "href": "https://www.youtube.com/@LegitLegendsWrestling/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "icon": "languages",
+              "title": "Language history",
+              "chips": [
+                "7.26K subscribers",
+                "15 videos",
+                "1M on one video"
+              ],
+              "img": {
+                "src": "/guide/one-ai-five-niches/img/languagemap.jpg",
+                "alt": "TheLanguageMap's Popular tab, 21 Dec: 7.26K subscribers, 15 videos; Why Did Spain Rule the Philippines for 300 Years but Leave Almost No Spanish Behind? 1M views, 2 months ago; India Gave English an Expiry Date. Why Is It Still Here? 235K",
+                "frame": "phone",
+                "caption": "TheLanguageMap, Popular, 21 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@TheLanguageMap/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**TheLanguageMap** (@TheLanguageMap). \"Why Did Spain Rule the Philippines for 300 Years but Leave Almost No Spanish Behind?\": **1M**. Then 235K and 230K."
+                },
+                {
+                  "label": "Why it's here.",
+                  "text": "Every title is one \"why does X speak Y\" question, and it wins steadily. The copies we found were tiny, or posting daily."
+                },
+                {
+                  "label": "The catch.",
+                  "text": "It needs maps. This is the niche whose prompt was on screen in the reel.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See TheLanguageMap",
+                  "href": "https://www.youtube.com/@TheLanguageMap/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 4,
+              "icon": "tv",
+              "title": "Was that show fake?",
+              "chips": [
+                "1.42K subscribers",
+                "7 videos",
+                "509K on one video"
+              ],
+              "img": {
+                "src": "/guide/one-ai-five-niches/img/unscripted.jpg",
+                "alt": "Unscripted Garage's Videos tab, 21 Dec: Ranking Every Pimp My Ride Car 1.9K, How One Prank Destroyed Diesel Brothers 4.7K, Was Overhaulin' Actually Fake? 27K, The Real Reason Edd China Left Wheeler Dealers 13K, The Dark Side Of Street Outlaws 120K, The Truth About Gas Monkey Garage 128K, Was Pimp My Ride Actually Fake? 509K views, 3 weeks ago",
+                "frame": "phone",
+                "caption": "Unscripted Garage, all seven videos, 21 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@Unscripted-Garage/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**Unscripted Garage** (@Unscripted-Garage): \"Was it real, or was it all for the cameras?\" \"Was Pimp My Ride Actually Fake?\": **509K** in three weeks. Seven videos in total."
+                },
+                {
+                  "label": "Why it's here.",
+                  "text": "Nostalgia for viewers over 30, and the channel is weeks old. Three of its seven videos are past 120K."
+                },
+                {
+                  "label": "The catch.",
+                  "text": "Clip rules. Keep any show clips short and talk over them: your commentary is the video.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Unscripted Garage",
+                  "href": "https://www.youtube.com/@Unscripted-Garage/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 5,
+              "icon": "skull",
+              "title": "The deadliest anything ever sold",
+              "chips": [
+                "28.5K subscribers",
+                "13 videos",
+                "6.5M on one video",
+                "copies spreading"
+              ],
+              "img": {
+                "src": "/guide/one-ai-five-niches/img/stevetalksfood.jpg",
+                "alt": "Steve Talks Food's Popular tab, 21 Dec: 28.5K subscribers, 13 videos; The Deadliest Candy Ever Sold 6.5M views, 1 month ago; The Deadliest Snacks Ever Sold 3.3M; The Deadliest Fast Food Items Ever Sold 1.6M",
+                "frame": "phone",
+                "caption": "Steve Talks Food, Popular, 21 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@stevetalksfood/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**Steve Talks Food** (@stevetalksfood): \"The Deadliest Candy Ever Sold\", **6.5M**. Then snacks at 3.3M and fast food at 1.6M."
+                },
+                {
+                  "label": "Why it's here.",
+                  "text": "The title shape is the whole idea: \"the deadliest X ever sold\". Swap the X and you have a new video."
+                },
+                {
+                  "label": "The catch.",
+                  "text": "The shape is spreading fast. Don't take food, and see below before you pick your object.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Steve Talks Food",
+                  "href": "https://www.youtube.com/@stevetalksfood/videos",
+                  "icon": "play"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "Niche 5: why \"pick a new object\" (a real search, 21 Dec)",
+          "blocks": [
+            {
+              "type": "figure",
+              "img": {
+                "src": "/guide/one-ai-five-niches/img/search-deadliest.jpg",
+                "alt": "YouTube search for deadliest ever sold, 21 Dec: The Deadliest Toys Ever Sold by C Daily, 215 views, 59 minutes ago; The DEADLIEST Toys Ever Sold.. by Luvhilal, 33K, 1 day ago; The Deadliest Toys Ever Sold by Tyler Vitelli Reacts, 1M, 8 days ago",
+                "frame": "browser",
+                "caption": "YouTube search, deadliest ever sold, 21 Dec. Tap to run it.",
+                "href": "https://www.youtube.com/results?search_query=deadliest+ever+sold"
+              }
+            },
+            {
+              "type": "p",
+              "text": "When we listed this niche, the advice was to leave food and pick something like toys. Two days later, the top of the search is three \"Deadliest Toys Ever Sold\" videos, one at **1M** in 8 days, and further down ToyAutopsy has a whole run of them (80s, 90s, 2010s, dolls)."
+            },
+            {
+              "type": "p",
+              "text": "So: **search \"the deadliest [your object] ever sold\" before you make it.** If the first screen is full of it, pick another object. That is the 30-second check this niche needs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "one-ai",
+      "title": "One AI, *one prompt per niche*",
+      "nav": "Five prompts",
+      "lead": "In the reel, the language history one is the prompt on screen. Here it is for all five, in the same words. Fill in your object for niche 5 first.",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "Five niches, one AI",
+          "note": "Paste any one into Claude or ChatGPT. Run one niche at a time, not all five.",
+          "fields": [
+            {
+              "key": "object",
+              "label": "Niche 5: your object, checked on YouTube first",
+              "placeholder": "your object"
+            }
+          ],
+          "items": [
+            {
+              "title": "Geopolitics on animated maps",
+              "where": "Claude or ChatGPT · a new chat",
+              "text": "Find me a video idea in the geopolitics on animated maps niche and draft the script"
+            },
+            {
+              "title": "Old-school wrestling",
+              "where": "Claude or ChatGPT · a new chat",
+              "text": "Find me a video idea in the old-school wrestling countdowns niche and draft the script"
+            },
+            {
+              "title": "Language history (the one from the reel)",
+              "where": "Claude or ChatGPT · a new chat",
+              "text": "Find me a video idea in the language history niche and draft the script"
+            },
+            {
+              "title": "Was that show fake?",
+              "where": "Claude or ChatGPT · a new chat",
+              "text": "Find me a video idea in the \"was that TV show fake?\" niche and draft the script"
+            },
+            {
+              "title": "The deadliest anything ever sold",
+              "where": "Claude or ChatGPT · after the search check above",
+              "text": "Find me a video idea in the \"deadliest {object} ever sold\" niche and draft the script"
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "numbered": true,
+          "items": [
+            {
+              "title": "The AI finds the idea and drafts",
+              "text": "That's the fast part, and it's the same for all five."
+            },
+            {
+              "title": "You add real research and your voice",
+              "text": "Check every claim against a real source, then rewrite it the way you talk."
+            },
+            {
+              "title": "One good video every other day",
+              "text": "Never daily, templated AI slop: YouTube demonetizes mass-produced videos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "february",
+      "title": "Why *before February 1st*",
+      "nav": "February 1st",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "p",
+          "size": "lead",
+          "text": "The bar doubles for anyone who applies after February 1st, 2027: **8,000 watch hours** in the last 365 days instead of 4,000, or 20 million Shorts views in 90 days instead of 10 million."
+        },
+        {
+          "type": "p",
+          "text": "Channels already in the Partner Program aren't affected, and subscribers stay at 1,000. Most new channels won't reach 4,000 hours by then, so read it as \"start now\", not as a promise. YouTube's own screens are on the page this word used to send you to:"
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Enter any niche with Claude before February 1st",
+              "href": "/guide/any-niche-before-february?source=guide-february-dn06",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "tone": "sand",
+          "icon": "shield-check",
+          "title": "Five niches is a menu, not a plan",
+          "paras": [
+            "**Pick one.** Five half-started channels lose to one channel that posts every other day.",
+            "**These were checked on 19 and 21 December.** Niches move, as niche 5 shows. Open the channel before you commit.",
+            "**Their views don't promise yours.** Most new channels take longer than they hope, and plenty never earn. These channels aren't ours, and we're not affiliated with any of them."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "One niche, done properly. *Here's where it went.*",
+    "lead": "Two of our clients, from their own screens:",
+    "ids": [
+      "bara",
+      "rich"
+    ]
+  },
+  "vsl": {
+    "title": "One AI drafts the video. *The training builds the channel.*",
+    "body": [
+      "A niche and a prompt are where it starts. The free training covers the rest: picking the one niche, the one format to repeat, and a system that ships a good video every other day while you keep your job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The five niches, the channels, the numbers said on camera (668K, 176K, 1 million, 455K, 6.5 million) and the February and AI lines: Kevis's script for reel dn06 (big-frontier/personal-brand/requests/deadline-niches-1219/cards.json and 20261219-103931-coach-iKJ_-dn06/lines.txt), filmed as cut 1137, which says FEBRUARY.",
+    "Why each niche is here and its catch (news-fed maps, nostalgic men over 35 and no dead copies, tiny or daily-posting language copies, clip rules, the deadliest-X shape spreading and the advice to pick a new object): the niche research of 19 Dec 2026 (extension/research/ugc-niches-19dec.md), read live from each channel's page that day.",
+    "Subscribers, video counts, titles, views and ages: each channel's own page, captured 21 Dec 2026 with Chromium as an iPhone 13 (Popular tab; Unscripted Garage has no Popular button, so its Videos tab). We're not affiliated with any of these channels.",
+    "The deadliest-toys copies: YouTube search for deadliest ever sold, captured 21 Dec 2026 (C Daily 215 views, Luvhilal 33K, Tyler Vitelli Reacts 1M in 8 days; ToyAutopsy's 80s, 90s, 2010s and dolls videos further down the same results).",
+    "The prompt: the one typed on screen in cut 1137 (Find me a video idea in the language history niche and draft the script); the other four are the same words with that niche's name.",
+    "8,000 qualified watch hours in the last 365 days or 20M qualified Shorts views in the last 90 days for new applicants from 1 Feb 2027, channels already in YPP not affected: YouTube's announcement (Team YouTube, 10 Aug 2026, support.google.com/youtube/blog/451804019), read 21 Dec 2026. Today's 4,000 hours or 10M: YouTube Help answer 72851. Subscribers staying at 1,000: vidIQ, YouTube Monetization Requirements Are Changing in 2027 (vidiq.com/blog/post/youtube-partner-program-changes-2027).",
+    "Mass-produced, templated content isn't monetized: YouTube channel monetization policies, YouTube Help answer 1311392.",
+    "The reel's \"under seven weeks\" isn't repeated on the page: day counts go stale.",
+    "Proof: big-frontier/personal-brand/proof/pool.json (bara, the proof the cut showed; rich)."
+  ]
+}
