@@ -1,6 +1,7 @@
 {
   "slug": "twice-as-hard",
   "keyword": "DEADLINE",
+  "source": "ig-deadline2",
   "takesKeywordFrom": "claude-youtube-video",
   "video": {
     "job": "h0on-dn03",
