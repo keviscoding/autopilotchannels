@@ -304,6 +304,106 @@ function Hours({ b }: { b: Extract<Block, { type: 'hours' }> }) {
   );
 }
 
+const num = (s: string) => Math.max(0, Math.floor(Number(s.replace(/[^0-9.]/g, '')) || 0));
+const fmt = (n: number) => n.toLocaleString('en-US');
+/** Millions as "9.76M" so Shorts numbers fit a phone column. */
+const big = (n: number) => (n >= 1e6 ? `${Number((n / 1e6).toFixed(2))}M` : fmt(n));
+
+/** "Does this hit me?": in the Partner Program already, or which bar applies and what is left. */
+function BarCheck({ b }: { b: Extract<Block, { type: 'barcheck' }> }) {
+  const [state, setState] = useState<'' | 'in' | 'out' | 'none'>('');
+  const [subs, setSubs] = useState('');
+  const [hours, setHours] = useState('');
+  const [shorts, setShorts] = useState('');
+  const s = num(subs);
+  const h = num(hours);
+  const v = num(shorts);
+  const pick = (k: 'in' | 'out' | 'none') => {
+    setState(k);
+    if (k === 'none') { setSubs('0'); setHours('0'); setShorts('0'); }
+  };
+  const left = (bar: { subs: number; hours: number; shorts: number }) => ({
+    subs: Math.max(0, bar.subs - s),
+    hours: Math.max(0, bar.hours - h),
+    shorts: Math.max(0, bar.shorts - v),
+  });
+  const gaps = b.bars.map(left);
+  const meets = gaps.map((g) => g.subs === 0 && (g.hours === 0 || g.shorts === 0));
+  const [first, later] = gaps;
+  const addHours = later && first ? later.hours - first.hours : 0;
+  const addShorts = later && first ? later.shorts - first.shorts : 0;
+  const views = (hrs: number) => (b.minutes ? Math.ceil((hrs * 60) / b.minutes) : 0);
+  const field = (label: string, val: string, set: (x: string) => void, ph: string) => (
+    <label className="gd-calc__one">
+      <span>{label}</span>
+      <input type="text" inputMode="numeric" value={val} placeholder={ph} onChange={(e) => { set(e.target.value); if (state === 'none') setState('out'); }} />
+    </label>
+  );
+  const choices: [typeof state, string][] = [['in', "Yes, I'm in"], ['out', 'No, not yet'], ['none', 'No channel yet']];
+  return (
+    <div className="gd-calc gd-bar">
+      <b className="gd-calc__title">{b.title}</b>
+      <p className="gd-bar__q">1. Is your channel already in the YouTube Partner Program?</p>
+      <div className="gd-calc__presets" role="group" aria-label="Already in the Partner Program?">
+        {choices.map(([k, label]) => (
+          <button type="button" key={k} onClick={() => pick(k as 'in' | 'out' | 'none')} className={state === k ? 'is-on' : ''} aria-pressed={state === k}>
+            {label}
+          </button>
+        ))}
+      </div>
+      {state === 'in' && (
+        <div className="gd-calc__out gd-bar__in" aria-live="polite">
+          <strong>February 1st doesn't change your bar.</strong>
+          <span><Rich text={b.inAlready} /></span>
+        </div>
+      )}
+      {(state === 'out' || state === 'none') && (
+        <>
+          <p className="gd-bar__q">2. Your numbers today{state === 'none' ? ' (a new channel starts at zero)' : ''}</p>
+          <div className="gd-bar__fields">
+            {field('Subscribers', subs, setSubs, 'e.g. 240')}
+            {field('Public watch hours, last 12 months', hours, setHours, 'e.g. 600')}
+            {field('Shorts views, last 90 days', shorts, setShorts, 'e.g. 150000')}
+          </div>
+          <div className="gd-bar__cols" aria-live="polite">
+            {b.bars.map((bar, i) => {
+              const g = gaps[i];
+              return (
+                <div className={'gd-bar__col' + (meets[i] ? ' is-met' : '')} key={bar.label}>
+                  <b>{bar.label}</b>
+                  <small>{fmt(bar.subs)} subs + {fmt(bar.hours)} hours, or {big(bar.shorts)} Shorts views</small>
+                  {meets[i] ? (
+                    <strong className="gd-bar__big">You meet it</strong>
+                  ) : (
+                    <ul>
+                      <li><span>Subscribers</span><em>{g.subs ? fmt(g.subs) + ' to go' : 'met'}</em></li>
+                      <li><span>Watch hours</span><em>{g.hours ? fmt(g.hours) + ' to go' : 'met'}</em></li>
+                      {b.minutes && g.hours > 0 && (
+                        <li className="gd-bar__views"><span>≈ {fmt(views(g.hours))} views at {b.minutes} min a view</span></li>
+                      )}
+                      <li><span>or Shorts views</span><em>{g.shorts ? big(g.shorts) + ' to go' : 'met'}</em></li>
+                    </ul>
+                  )}
+                </div>
+              );
+            })}
+          </div>
+          {meets[0] ? (
+            <p className="gd-calc__vs"><Rich text={b.met} /></p>
+          ) : (
+            later && (addHours > 0 || addShorts > 0) && (
+              <p className="gd-calc__vs">
+                <Rich text={b.wait} /> <span className="gd-bar__hl">{fmt(addHours)} watch hours</span> (or {big(addShorts)} Shorts views).
+              </p>
+            )
+          )}
+        </>
+      )}
+      {b.note && <p className="gd-calc__note"><Rich text={b.note} /></p>}
+    </div>
+  );
+}
+
 function ProofCards({ ids }: { ids: string[] }) {
   const items = ids.map((id) => PROOF[id]).filter(Boolean);
   return (
@@ -441,6 +541,8 @@ function BlockView({ b }: { b: Block }) {
       return <Calc b={b} />;
     case 'hours':
       return <Hours b={b} />;
+    case 'barcheck':
+      return <BarCheck b={b} />;
     case 'callout':
       return (
         <div className={'gd-callout' + (b.tone === 'sand' ? ' gd-callout--sand' : '')}>
