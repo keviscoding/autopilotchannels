@@ -1,0 +1,475 @@
+{
+  "slug": "start-again",
+  "keyword": "MONETIZE",
+  "takesKeywordFrom": "monetize-before-february",
+  "source": "ig-monetize2",
+  "video": {
+    "job": "3f0d",
+    "title": "If I lost every channel tomorrow and had to start again before February 1st",
+    "url": "https://www.instagram.com/reel/DhL80-HtCrD/"
+  },
+  "promise": "If I lost every channel tomorrow: the bar before and after February 1st as YouTube writes it, the three niches I'd start again in (archaeology, 'why we can't explore it', company collapse stories) with their real channels, the Claude prompts that find the idea and draft the script, and the rule that keeps it from being AI slop.",
+  "asOf": "21 December 2026",
+  "meta": {
+    "title": "If I lost every channel tomorrow, this is where I'd start again | HeadStart Channels",
+    "description": "The three niches from the video (archaeology, why we can't explore it, company collapse stories), each real channel checked today, the two Claude prompts filled in for your niche, and YouTube's February 1st rule in its own words.",
+    "ogImage": "/guide/start-again/og.jpg"
+  },
+  "hero": {
+    "kicker": "Where I'd start again",
+    "title": "If I lost every channel tomorrow, *this is where I'd start again*",
+    "sub": "For anyone who applies after February 1st, the bar to get monetized doubles. These are the three niches from the video, each with its real channel checked today, the two Claude prompts the video typed, ready for your niche, and the one rule that keeps it from being slop.",
+    "fan": [
+      {
+        "src": "/guide/start-again/img/coldest-case.jpg",
+        "alt": "The Coldest Case's Popular tab on 21 Dec 2026: 2.43K subscribers, 19 videos; Someone Was in Mexico 250,000 Years Ago 360K views, 2 weeks ago",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@thecoldestcasedocs/videos"
+      },
+      {
+        "src": "/guide/start-again/img/barren-earth.jpg",
+        "alt": "Barren Earth's Videos tab on 21 Dec 2026: 11.6K subscribers, 4 videos; Why We Can't Truly Explore Deep Mongolia 1.2M views, Why We Truly Can't Explore Deep Siberia 1M views",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@BarrenEarth/videos"
+      },
+      {
+        "src": "/guide/start-again/img/business-stack.jpg",
+        "alt": "Business Stack's Videos tab on 21 Dec 2026: 2.75K subscribers, 8 videos; The Complete and Utter Collapse of Tesla's Cybertruck 97K views, 3 days ago",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@BusinessStackOfficial/videos"
+      }
+    ],
+    "facts": [
+      "3 niches, 3 real channels, checked 21 Dec",
+      "The video's 2 Claude prompts, for your niche",
+      "The rule, in YouTube's own words"
+    ]
+  },
+  "sections": [
+    {
+      "id": "rule",
+      "title": "The bar today, and *after February 1st*",
+      "nav": "The rule, before and after",
+      "lead": "The video opens on YouTube's own eligibility page. Here's what it says, side by side.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "To join the Partner Program",
+            "Apply before Feb 1 → after"
+          ],
+          "rows": [
+            [
+              "Subscribers",
+              "1,000 → still **1,000**"
+            ],
+            [
+              "Long-form watch hours",
+              "4,000 in 12 months → **8,000** in 365 days"
+            ],
+            [
+              "Or Shorts views",
+              "10 million in 90 days → **20 million** in 90 days"
+            ],
+            [
+              "Channels already in the program",
+              "Not affected"
+            ]
+          ]
+        },
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/start-again/img/ypp-feb1.jpg",
+            "alt": "YouTube Help, Changes to YPP: Starting Feb. 1, 2027, YPP entry thresholds for new creators are changing to 8,000 qualified watch hours in the last 365 days, or 20M qualified Shorts views in the last 90 days, in addition to still needing 1k subscribers. If you are already in YPP, your status is not impacted",
+            "frame": "phone",
+            "caption": "YouTube Help, read 21 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/12843009"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "That's the turn in the video: **8,000 watch hours instead of 4,000, or 20 million Shorts views instead of 10 million.**"
+            },
+            {
+              "type": "p",
+              "text": "It's for *new* creators who apply from 1 February 2027. If your channel is already monetized, nothing changes. If you're starting from zero, every hour you earn from now counts towards whichever bar you end up applying under."
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "The page as it reads today (the 4,000 and 10 million)",
+          "blocks": [
+            {
+              "type": "figure",
+              "img": {
+                "src": "/guide/start-again/img/ypp-now.jpg",
+                "alt": "YouTube Help, YouTube Partner Program overview: Get 1,000 subscribers with 4,000 qualified watch hours in the last 12 months, or get 1,000 subscribers with 10 million qualified Shorts views in the last 90 days; Shorts-feed watch hours don't count towards the 4,000",
+                "frame": "phone",
+                "caption": "YouTube Help, YPP overview, read 21 Dec. Tap to open it.",
+                "href": "https://support.google.com/youtube/answer/72851"
+              }
+            },
+            {
+              "type": "p",
+              "size": "small",
+              "text": "Note the grey box: watch hours from the Shorts feed don't count towards the long-form hours. Long videos are how the hours add up."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "calculator",
+          "title": "What 8,000 hours looks like",
+          "paras": [
+            "All three channels below post long videos: **16 to 40 minutes**. Say people watch 10 minutes of each on average (an example, not their real number).",
+            "8,000 hours is 480,000 minutes. At 10 minutes a view, that's **48,000 views** in a year. The Coldest Case has one video at 360K on its own."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "How to apply, and the deadline maths, in full",
+              "href": "/guide/monetize-before-february?source=guide-start-again",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "niches",
+      "title": "The three niches *I'd start today*",
+      "nav": "The 3 niches",
+      "lead": "The same three channels the video showed, opened again on 21 Dec. Tap a screen to open the channel and check it yourself.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "icon": "landmark",
+              "title": "Archaeology: who was here first",
+              "chips": [
+                "2.43K subscribers",
+                "19 videos",
+                "360K on one video, 2 weeks",
+                "27–40 minute videos"
+              ],
+              "img": {
+                "src": "/guide/start-again/img/coldest-case.jpg",
+                "alt": "The Coldest Case's Popular tab on 21 Dec 2026: 2.43K subscribers, 19 videos; Someone Was in Mexico 250,000 Years Ago 360K views 2 weeks ago, Someone Was in California 200,000 Years Ago 242K views 11 days ago, Someone Was in Brazil 300,000 Years Ago 231K views 8 days ago",
+                "frame": "phone",
+                "href": "https://www.youtube.com/@thecoldestcasedocs/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**The Coldest Case**: “Every ruin is a scene. Every artifact is evidence.” Its Popular tab: “Someone Was in Mexico 250,000 Years Ago — Before Our Species Left Africa” (360K, 2 weeks), California (242K, 11 days), Brazil (231K, 8 days)."
+                },
+                {
+                  "label": "Why it works.",
+                  "text": "The video said it: 359K in 2 weeks on a channel about 3 weeks old. When we checked on 19 Dec, all 17 of its videos had come out this month. One title shape (“Someone Was in [place] [N] Years Ago”) on repeat, and new finds make the news every week."
+                },
+                {
+                  "label": "Video #1.",
+                  "text": "One real find, told as a cold case: where, how old, and why it doesn't fit the story we were taught. Script, photos of the site, voice. Run prompt 2 below with “archaeology”.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See The Coldest Case",
+                  "href": "https://www.youtube.com/@thecoldestcasedocs/videos",
+                  "icon": "play"
+                }
+              ],
+              "more": {
+                "label": "Same niche, another channel",
+                "links": [
+                  {
+                    "label": "Archaeological Report",
+                    "href": "https://www.youtube.com/@ArchaeologicalReport/videos"
+                  }
+                ]
+              }
+            },
+            {
+              "n": 2,
+              "icon": "mountain",
+              "title": "“Why we can't explore it” nature documentaries",
+              "chips": [
+                "11.6K subscribers",
+                "4 videos",
+                "1.2M and 1M",
+                "16–24 minute videos"
+              ],
+              "img": {
+                "src": "/guide/start-again/img/barren-earth.jpg",
+                "alt": "Barren Earth's Videos tab on 21 Dec 2026: 11.6K subscribers, 4 videos; Why the Sahara Is More Terrifying Than You Think 31K views 1 day ago, Why We Can't Truly Explore Deep Mongolia 1.2M views 2 weeks ago, Why We Can't Truly Explore Africa's Deadliest Mountains 268K views 1 month ago, Why We Truly Can't Explore Deep Siberia 1M views 1 month ago",
+                "frame": "phone",
+                "href": "https://www.youtube.com/@BarrenEarth/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**Barren Earth**: “Why We Can't Truly Explore Deep Mongolia” (1.2M, 2 weeks), “Why We Truly Can't Explore Deep Siberia” (1M, 1 month), Africa's Deadliest Mountains (268K)."
+                },
+                {
+                  "label": "Why it works.",
+                  "text": "Only 4 videos on the channel, and two of them are over a million. That's huge demand and almost nobody making it. The title is the format: “Why we can't truly explore [place]”."
+                },
+                {
+                  "label": "Video #1.",
+                  "text": "One place people can't easily reach, and every reason why: the cold, the distance, the rules. Script, licensed stock footage, a calm voice.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Barren Earth",
+                  "href": "https://www.youtube.com/@BarrenEarth/videos",
+                  "icon": "play"
+                }
+              ],
+              "more": {
+                "label": "Same niche, another channel",
+                "links": [
+                  {
+                    "label": "Wild Meridian",
+                    "href": "https://www.youtube.com/@WildMeridianDocs/videos"
+                  }
+                ]
+              }
+            },
+            {
+              "n": 3,
+              "icon": "trending-down",
+              "title": "Company collapse stories",
+              "chips": [
+                "2.75K subscribers",
+                "8 videos",
+                "630K on one video, 2 weeks",
+                "17–33 minute videos"
+              ],
+              "img": {
+                "src": "/guide/start-again/img/business-stack-list.jpg",
+                "alt": "Business Stack's Videos tab on 21 Dec 2026, scrolled: Nvidia Achieved Nothing in 2026 12K views, The Complete and Utter Collapse of Ubisoft 60K, I Invested $100k Into Every Trump Business 180K, Truth Social is Collapsing and Trump is Panicking 630K views 2 weeks ago, Anthropic Has an Invisible Disease 134K, The Worst Has Yet To Come For NVIDIA 17K",
+                "frame": "phone",
+                "caption": "Scrolled down its Videos tab: the 630K one. Tap to open it.",
+                "href": "https://www.youtube.com/@BusinessStackOfficial/videos"
+              },
+              "rows": [
+                {
+                  "label": "The channel.",
+                  "text": "**Business Stack**: “Business, layer by layer.” Top: “Truth Social is Collapsing and Trump is Panicking” (630K, 2 weeks), “I Invested $100k Into Every Trump Business” (180K), “The Complete and Utter Collapse of Tesla's Cybertruck” (97K in 3 days)."
+                },
+                {
+                  "label": "Why it works.",
+                  "text": "Eight videos on 2.75K subscribers, and one at 630K. Business viewers tend to be older, with money to spend, which is why ads on money topics can pay more (an estimate for the niche, not a promise for your channel)."
+                },
+                {
+                  "label": "Video #1.",
+                  "text": "One company in trouble right now, and how it got there, step by step. Script, images of the company and its numbers, voice. No face needed.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Business Stack",
+                  "href": "https://www.youtube.com/@BusinessStackOfficial/videos",
+                  "icon": "play"
+                }
+              ],
+              "more": {
+                "label": "Same niche, another channel",
+                "links": [
+                  {
+                    "label": "Mr. Company",
+                    "href": "https://www.youtube.com/@MrCompanyofficial/videos"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "size": "small",
+          "text": "Barren Earth and Business Stack are too new for a Popular button, so these are their Videos tabs: short enough to read in one go."
+        }
+      ]
+    },
+    {
+      "id": "claude",
+      "title": "Then open Claude: *the prompts from the video*",
+      "nav": "The Claude prompts",
+      "tone": "sand",
+      "lead": "The video typed these two into Claude. Type your niche once and the second one fills in. They work the same in ChatGPT.",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "Your two prompts",
+          "note": "Run them in the same chat, so the script knows the niche you picked.",
+          "fields": [
+            {
+              "key": "niche",
+              "label": "Your niche",
+              "placeholder": "archaeology"
+            }
+          ],
+          "items": [
+            {
+              "title": "Pick the niche",
+              "where": "Claude or ChatGPT · a new chat",
+              "text": "I'm starting a YouTube channel from zero today. Which niche should I pick?"
+            },
+            {
+              "title": "Find the idea, draft the script",
+              "where": "Same chat",
+              "text": "Find me a video idea in the {niche} niche and draft the script"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Then the line that matters most in the video: **it finds the idea and drafts the script. You add the real research and your own voice on top.**"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Check every fact in the draft against a real source.",
+              "text": "Dates, numbers, names: the dig report, the company's own filing, the news story. If you can't find it, cut it."
+            },
+            {
+              "title": "Rewrite it in your words, then read it out loud.",
+              "text": "If a line sounds like nobody talks that way, change it. Your take is the part nobody else can copy."
+            },
+            {
+              "title": "Record your own voice.",
+              "text": "That's the “your own voice on top” from the video."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pace",
+      "title": "One good video *every other day*",
+      "nav": "The pace",
+      "blocks": [
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/start-again/img/inauthentic.jpg",
+            "alt": "YouTube Help, channel monetization policies: your content should be original and authentic; be your original creation, and not be mass-produced, generic, repetitive, or manipulative",
+            "frame": "phone",
+            "caption": "YouTube's monetization policies, read 21 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/1311392"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "Not daily AI slop. YouTube's monetization policies ask for content that is not **“mass-produced, generic, repetitive, or manipulative”**."
+            },
+            {
+              "type": "p",
+              "text": "YouTube renamed that rule “inauthentic content” in July 2025, and says this kind of content has always been ineligible for monetization. So the plan is one researched video every other day, not ten templated ones."
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "id": "start-again-plan",
+          "title": "Your restart, in order",
+          "note": "Tick as you go. It stays on this phone.",
+          "items": [
+            {
+              "title": "Pick one of the three niches.",
+              "text": "Open its channel above and read the Popular tab (or the Videos tab) top to bottom."
+            },
+            {
+              "title": "Run prompt 1, then prompt 2, in one chat."
+            },
+            {
+              "title": "Check the facts and rewrite the draft in your words."
+            },
+            {
+              "title": "Record your voice and make video #1."
+            },
+            {
+              "title": "Post it."
+            },
+            {
+              "title": "Two days later, the next one.",
+              "text": "Every other day, every one researched."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "callout",
+          "tone": "sand",
+          "icon": "shield-check",
+          "title": "What this page doesn't promise",
+          "paras": [
+            "**“Start now” isn't “monetized by February”.** Most brand-new channels won't reach 4,000 hours by 31 January. You start now because every hour counts towards whichever bar you apply under.",
+            "**Lost isn't the same as terminated.** If YouTube terminated your channels, its rules on making new ones apply to you. Read that page first.",
+            "**These channels aren't ours.** We show them as public examples, checked on 21 Dec. Numbers move every day, and a niche that works now can slow down.",
+            "**Claude drafts, you decide.** An AI draft with no research and no voice is exactly the content YouTube's policy above won't pay for."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "If your channels were terminated: read this first",
+              "href": "/guide/channel-bans?source=guide-start-again",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "The full from-zero plan, step by step",
+              "href": "/guide/from-zero-plan?source=guide-start-again",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Bara, *from the video*",
+    "lead": "The silver button at the end of the video is his. And Leandro's second channel, accepted three weeks after he joined:",
+    "ids": [
+      "bara",
+      "leandro_ypp"
+    ]
+  },
+  "vsl": {
+    "title": "Three niches and two prompts get you started. *The training shows you the rest.*",
+    "body": [
+      "You asked for the free training, so here it is. It covers what this page can't: picking the niche that fits you, the one format to repeat, and a system that keeps a good video going out every other day while you keep your job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The script, the three niches and the Claude prompts (“I'm starting a YouTube channel from zero today. Which niche should I pick?” and “Find me a video idea in the archaeology niche and draft the script”): Kevis's dn09 script (requests/20261219-103931-coach-iqTz-dn09/lines.txt) and the posted cut (editor run 3f0d-fix, plan.json and sandbox.json; Instagram reel DhL80-HtCrD).",
+    "The Coldest Case (@thecoldestcasedocs, Popular tab), Barren Earth (@BarrenEarth, Videos tab) and Business Stack (@BusinessStackOfficial, Videos tab): subscribers, video counts, titles, views and ages read off each page on 21 Dec 2026. “All 17 videos this month”, the backup channels and the RPM note: our niche check of 19 Dec 2026 (extension/research/ugc-niches-19dec.md). We're not affiliated with any of these channels.",
+    "The bar today (1,000 subscribers with 4,000 watch hours in 12 months or 10 million Shorts views in 90 days; Shorts-feed hours don't count): YouTube Help answer 72851, read 21 Dec 2026. From 1 Feb 2027, new applicants need 8,000 watch hours in 365 days or 20M Shorts views in 90 days, still 1,000 subscribers, and channels already in YPP aren't affected: YouTube Help answer 12843009, read 21 Dec 2026, YouTube's blog post of 10 Aug 2026 (blog.youtube), and vidIQ's blog (vidiq.com/blog/post/youtube-partner-program-changes-2027).",
+    "Mass-produced, generic, repetitive content, and the July 2025 rename to inauthentic content: YouTube Help answer 1311392, read 21 Dec 2026.",
+    "48,000 views: 8,000 hours × 60 = 480,000 minutes, ÷ 10 minutes a view (an example watch time, not a channel's real number).",
+    "Proof: big-frontier/personal-brand/proof/pool.json (bara, leandro_ypp)."
+  ]
+}
