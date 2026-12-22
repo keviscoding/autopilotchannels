@@ -1,0 +1,487 @@
+{
+  "slug": "opus-method",
+  "keyword": "OPUS",
+  "source": "ig-opus",
+  "video": {
+    "job": "1222-005020-6006",
+    "title": "Opus 5.6 just killed the game for faceless YouTube automation"
+  },
+  "promise": "The method from the video: a $20 Claude plan with Opus 5.6, 20 minutes scrolling YouTube for business opportunities (what to look for), copy the channel's link, drop it into Claude and ask for video ideas and the videos (the exact prompts), and 20 to 30 minutes a day to keep it going, moving quick without making slop.",
+  "asOf": "22 December 2026",
+  "meta": {
+    "title": "Opus 5.6 and a faceless YouTube channel: the method from the video | HeadStart Channels",
+    "description": "The method from the video: 20 minutes scrolling YouTube for a channel worth copying the lane of, what to look for, the Claude prompts you paste with its link, and the 30-minutes-a-day routine. With three real channels screenshotted 21 Dec.",
+    "ogImage": "/guide/opus-method/og.jpg"
+  },
+  "hero": {
+    "kicker": "The method from the video",
+    "title": "Opus 5.6, a channel link and *30 minutes a day*",
+    "sub": "Everything from the video: what you need (a $20 Claude plan), the 20-minute scroll and what you're looking for, the exact prompts to paste with a channel's link, and the half hour a day that keeps it going beside a 9-⁠5 job.",
+    "fan": [
+      {
+        "src": "/guide/opus-method/img/aftercore-fan.jpg",
+        "alt": "AfterCore's Videos tab on 21 Dec 2026, all 3 videos: The Sailors Sent Into a Melting Reactor, K-19 Documentary, 13K views, 46:35, 13 days ago; What Is Still Hidden Beneath Chernobyl's Sarcophagus, Full Documentary, 343K views, 56:39, 2 weeks ago; The Men Who Walked Under a Melting Nuclear Core, Chernobyl's Untold Story, 46K views, 58:40, 3 weeks ago",
+        "frame": "phone",
+        "caption": "AfterCore, all three videos, 21 Dec. Tap to open it.",
+        "href": "https://www.youtube.com/@aristas-f2t/videos"
+      },
+      {
+        "src": "/guide/opus-method/img/tri-files-fan.jpg",
+        "alt": "The Tri Files' Videos tab on YouTube, read 21 Dec 2026: 1.77K subscribers, 26 videos; Top 10 Best Cycling Moments of 2026 Part 2 1.7K views 1 day ago; Why Are Elite Endurance Athletes Much Faster Than Us 14K; The Norwegian Method Explained 154K; 130 Years Of Marathon CHEATERS 309K; Nobody Understands How Fast a 7:19 Ironman Really Is 1.3M views 2 weeks ago; Top 10 Best Cycling Moments of 2026 Part 1 149K",
+        "frame": "phone",
+        "caption": "The Tri Files, Videos tab, 21 Dec. Tap to open the channel.",
+        "href": "https://www.youtube.com/@TheTriFiles/videos"
+      },
+      {
+        "src": "/guide/opus-method/img/terra-untold-fan.jpg",
+        "alt": "TERRA UNTOLD's Popular tab on 21 Dec 2026: 406 subscribers, 17 videos; WILD HIMALAYA, Why the Deadliest Cliffs Are the Safest Place for an Ibex, 308K views 13 days ago, 24:17; WILD NORWAY 25K views 11 days ago; WILD SALISH SEA 15K views 2 weeks ago",
+        "frame": "phone",
+        "caption": "Terra Untold, Popular, 21 Dec. Tap to open it.",
+        "href": "https://www.youtube.com/@terra.untold.channel/videos"
+      }
+    ],
+    "facts": [
+      "The 20-minute scroll",
+      "3 prompts to copy",
+      "The 30-minute day"
+    ]
+  },
+  "sections": [
+    {
+      "id": "need",
+      "title": "What you need: *one Claude plan*",
+      "nav": "What you need",
+      "blocks": [
+        {
+          "type": "p",
+          "size": "lead",
+          "text": "Anthropic released **Claude Opus 5.6** on December 21st, 2026, and it's in the Claude apps on every paid plan. The cheapest is **Claude Pro: $20 a month** in the US billed monthly (about $17 a month billed yearly; prices vary by country)."
+        },
+        {
+          "type": "callout",
+          "icon": "split",
+          "title": "What Claude does, and what's still yours",
+          "tone": "sand",
+          "paras": [
+            "Claude does the thinking work fast: it reads a channel's titles, finds the lane, gives you ideas, drafts the script and plans what goes on screen.",
+            "You still check the facts, say it in your own voice, and put the video together. That's the part that stops it being AI slop, and it's why the video says \"obviously there's more to it\"."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Claude Pro, on Claude's pricing page",
+              "href": "https://claude.com/pricing",
+              "icon": "external-link"
+            },
+            {
+              "label": "What Claude does in minutes, and what you still do",
+              "href": "/guide/claude-speed?source=guide-opus",
+              "icon": "zap"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scroll",
+      "title": "Step 1: scroll for 20 minutes, *for business*",
+      "nav": "The 20-minute scroll",
+      "blocks": [
+        {
+          "type": "p",
+          "size": "lead",
+          "text": "Not doom scrolling your favourite channel: you're looking for **a small channel where one kind of video is clearly working**. That's the business opportunity. Five things to look for:"
+        },
+        {
+          "type": "cards",
+          "numbered": true,
+          "items": [
+            {
+              "icon": "users",
+              "title": "Small",
+              "text": "A few hundred to a few thousand subscribers. Big channels prove a topic; small ones prove a newcomer can still get in."
+            },
+            {
+              "icon": "trending-up",
+              "title": "Views way past subscribers",
+              "text": "One video with 100 times more views than the channel has subscribers is YouTube pushing it to strangers."
+            },
+            {
+              "icon": "calendar-clock",
+              "title": "Recent",
+              "text": "Posted in the last few weeks, not three years ago. That's demand now."
+            },
+            {
+              "icon": "clock",
+              "title": "Long",
+              "text": "Ten minutes and up. Long videos are where the watch hours come from."
+            },
+            {
+              "icon": "mic",
+              "title": "No face, made from scratch",
+              "text": "A script, a voice and pictures. Skip channels built on someone else's clips, talks or reuploads."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Here are three I'd have stopped on, screenshotted on 21 Dec. Tap any screen and check it yourself."
+        },
+        {
+          "type": "entries",
+          "items": [
+            {
+              "icon": "bike",
+              "title": "Endurance sport stories · The Tri Files",
+              "chips": [
+                "1.77K subscribers",
+                "26 videos",
+                "1.3M on one video"
+              ],
+              "img": {
+                "src": "/guide/opus-method/img/tri-files.jpg",
+                "alt": "The Tri Files' Videos tab on YouTube, read 21 Dec 2026: 1.77K subscribers, 26 videos; Top 10 Best Cycling Moments of 2026 Part 2 1.7K views 1 day ago; Why Are Elite Endurance Athletes Much Faster Than Us 14K; The Norwegian Method Explained 154K; 130 Years Of Marathon CHEATERS 309K; Nobody Understands How Fast a 7:19 Ironman Really Is 1.3M views 2 weeks ago; Top 10 Best Cycling Moments of 2026 Part 1 149K",
+                "frame": "phone",
+                "caption": "The Tri Files, Videos tab, 21 Dec. Tap to open the channel.",
+                "href": "https://www.youtube.com/@TheTriFiles/videos"
+              },
+              "rows": [
+                {
+                  "label": "What you'd see.",
+                  "text": "\"Nobody Understands How Fast a 7:19 Ironman Really Is\" at **1.3M views**, two weeks old, on a channel with 1.77K subscribers."
+                },
+                {
+                  "label": "Why it's an opportunity.",
+                  "text": "It isn't one lucky video: three more are at 309K, 154K and 149K. The lane works again and again."
+                }
+              ]
+            },
+            {
+              "icon": "radiation",
+              "title": "Disaster aftermath · AfterCore",
+              "chips": [
+                "1.48K subscribers",
+                "3 videos",
+                "343K on one video"
+              ],
+              "img": {
+                "src": "/guide/opus-method/img/aftercore.jpg",
+                "alt": "AfterCore's Videos tab on 21 Dec 2026, all 3 videos: The Sailors Sent Into a Melting Reactor, K-19 Documentary, 13K views, 46:35, 13 days ago; What Is Still Hidden Beneath Chernobyl's Sarcophagus, Full Documentary, 343K views, 56:39, 2 weeks ago; The Men Who Walked Under a Melting Nuclear Core, Chernobyl's Untold Story, 46K views, 58:40, 3 weeks ago",
+                "frame": "phone",
+                "caption": "AfterCore, all three videos, 21 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@aristas-f2t/videos"
+              },
+              "rows": [
+                {
+                  "label": "What you'd see.",
+                  "text": "Three videos, all 46 to 59 minutes long. \"What Is Still Hidden Beneath Chernobyl's Sarcophagus\" is at **343K**, two weeks old."
+                },
+                {
+                  "label": "Why it's an opportunity.",
+                  "text": "Three videos in, and YouTube is already pushing an hour-long one. Hour-long videos fill the watch-hours bar fast."
+                }
+              ]
+            },
+            {
+              "icon": "mountain",
+              "title": "Wildlife in extreme places · Terra Untold",
+              "chips": [
+                "406 subscribers",
+                "17 videos",
+                "308K on one video"
+              ],
+              "img": {
+                "src": "/guide/opus-method/img/terra-untold.jpg",
+                "alt": "TERRA UNTOLD's Popular tab on 21 Dec 2026: 406 subscribers, 17 videos; WILD HIMALAYA, Why the Deadliest Cliffs Are the Safest Place for an Ibex, 308K views 13 days ago, 24:17; WILD NORWAY 25K views 11 days ago; WILD SALISH SEA 15K views 2 weeks ago",
+                "frame": "phone",
+                "caption": "Terra Untold, Popular, 21 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@terra.untold.channel/videos"
+              },
+              "rows": [
+                {
+                  "label": "What you'd see.",
+                  "text": "\"WILD HIMALAYA, Why the Deadliest Cliffs Are the Safest Place for an Ibex\", 24 minutes, at **308K**, 13 days old, on **406 subscribers**."
+                },
+                {
+                  "label": "Why it's an opportunity.",
+                  "text": "Views about 750 times the subscriber count, and the same \"WILD [place]\" title shape on every video: a format you can learn from."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "More channels like these: the niche finder",
+              "href": "/guide/niche-finder?source=guide-opus",
+              "icon": "search"
+            },
+            {
+              "label": "One video beat the rest? What it means",
+              "href": "/guide/outliers?source=guide-opus",
+              "icon": "trending-up"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claude",
+      "title": "Step 2: copy the link, *drop it into Claude*",
+      "nav": "The prompts",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Copy the channel's link (tap Share on its page, then Copy link). Open Claude, start a new chat, and paste these in order. Claude may not be able to open every YouTube page, so paste its top titles too: copy them off the channel's Popular tab."
+        },
+        {
+          "type": "kit",
+          "title": "From a channel link to your first video",
+          "note": "Type the link and your lane once; every prompt fills in. Paste them into Claude one after another, in the same chat.",
+          "fields": [
+            {
+              "key": "link",
+              "label": "The channel's link",
+              "placeholder": "https://www.youtube.com/@TheTriFiles"
+            },
+            {
+              "key": "lane",
+              "label": "The lane, in a few words",
+              "placeholder": "endurance sport stories"
+            }
+          ],
+          "items": [
+            {
+              "title": "1. Look at this business opportunity",
+              "where": "Claude · a new chat · paste the channel's top titles where it says so",
+              "text": "Look at this YouTube channel: {link}. Here are its most popular videos, with views: [paste the titles and views from its Popular tab]. Tell me what question its viewers come for, what its winning videos have in common (topic, title shape, length), and whether a new channel can do this kind of video in {lane} its own way."
+            },
+            {
+              "title": "2. Give me video ideas",
+              "where": "Same chat",
+              "text": "Give me 20 video ideas for my own new channel in {lane}: the same kind of question, for the same viewer, but not copies of their titles. One line each: the title, then why someone would click it. Mark the 5 strongest."
+            },
+            {
+              "title": "3. Make the first one with me",
+              "where": "Same chat · once you've picked one",
+              "text": "Write the script for the strongest idea as a 10-minute video read aloud. Ask the question in the first 10 seconds. Put [CHECK] after every date, name and number so I can verify each one, and don't invent quotes. Then list what to show on screen for each part."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "size": "small",
+          "text": "Before you make it, search the title on YouTube: if that exact video already exists, change the angle."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "How I check every idea an AI gives me",
+              "href": "/guide/idea-check?source=guide-opus",
+              "icon": "check-circle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "day",
+      "title": "Step 3: *20 to 30 minutes* a day",
+      "nav": "The 30-minute day",
+      "blocks": [
+        {
+          "type": "p",
+          "size": "lead",
+          "text": "One video takes more than one sitting, so split it into half hours. The first one takes the longest; it gets faster."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Half hour",
+            "What you do"
+          ],
+          "rows": [
+            [
+              "1",
+              "The 20-minute scroll, then prompt 1 with the channel you picked."
+            ],
+            [
+              "2",
+              "Prompt 2: your 20 ideas. Search the top 5 on YouTube and keep one."
+            ],
+            [
+              "3",
+              "Prompt 3: the script. Check every [CHECK] against a real source."
+            ],
+            [
+              "4",
+              "Rewrite any line you wouldn't say, then record your voice."
+            ],
+            [
+              "5 and 6",
+              "Pictures you're allowed to use, and the edit."
+            ],
+            [
+              "7",
+              "Post it. Back to prompt 2 for the next one."
+            ]
+          ]
+        },
+        {
+          "type": "checklist",
+          "id": "opus-first-week",
+          "title": "Your first week",
+          "note": "Tick as you go. It stays on this phone.",
+          "items": [
+            {
+              "title": "Claude Pro, so you have Opus 5.6."
+            },
+            {
+              "title": "20 minutes of scrolling: one channel that ticks the five boxes."
+            },
+            {
+              "title": "The three prompts, in one chat."
+            },
+            {
+              "title": "Every fact checked, every line in your words."
+            },
+            {
+              "title": "Video 1 posted.",
+              "text": "Then the next idea off your list. Half an hour a day, every day."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Why every other day, not every day",
+              "href": "/guide/post-every-other-day?source=guide-opus",
+              "icon": "calendar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "slop",
+      "title": "Move quick, *not sloppy*",
+      "nav": "Quick, not slop",
+      "blocks": [
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/opus-method/img/yt-not-allowed.jpg",
+            "alt": "YouTube Help, content that violates this guideline: channels where content feels interchangeable from video to video are not allowed to monetize; examples: similar or repetitive content with minimal variation, the same situation over and over with the same outcome, image slideshows or scrolling text with minimal narrative, AI-generated content made with generic or unoriginal templates giving the impression of mass production",
+            "frame": "phone",
+            "caption": "**Not allowed.** YouTube Help, read 21 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/1311392"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "The people who win move quick: by the time you've finished asking \"what if this fails\", they've posted. Speed is the point. Slop isn't."
+            },
+            {
+              "type": "p",
+              "text": "YouTube's own page says channels where videos feel **interchangeable**, or **AI-generated content made with generic templates**, aren't allowed to monetize. So move quick with one real video at a time: your lane, your script, your voice."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Don't fear demonetization: what YouTube actually refuses",
+              "href": "/guide/niche-finder?source=guide-opus",
+              "icon": "shield-check"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "february",
+      "title": "Why start *this week*",
+      "nav": "February 1st",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/opus-method/img/yt-feb-1.jpg",
+            "alt": "YouTube's announcement: Starting Feb. 1, 2027, YPP entry thresholds for new applicants are changing to 8,000 qualified watch hours in the last 365 days, or 20M qualified Shorts views in the last 90 days",
+            "frame": "plain",
+            "caption": "YouTube's announcement, read 21 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/blog/451804019"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "From February 1st, 2027, **new applicants** to the Partner Program need **8,000 watch hours** (today it's 4,000) or **20 million Shorts views** in 90 days. The 1,000 subscribers stays."
+            },
+            {
+              "type": "p",
+              "text": "Channels already in aren't affected. If you start now, every long video before February 1st counts toward the lower bar."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Which bar is yours, and what's left: check it",
+              "href": "/guide/february-double-bar?source=guide-opus",
+              "icon": "calculator"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "A method, not a promise",
+          "paras": [
+            "Claude makes the work faster; it doesn't make a channel succeed. Plenty of people who try this never earn from it, and most channels take longer than they hope. Nothing on this page promises views, monetization or income.",
+            "The three channels above are public examples, screenshotted on 21 Dec, and some are only weeks old: a channel can stall after one big video. We're not affiliated with them, or with Anthropic."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Half an hour a day, *for real*",
+    "lead": "Noah works in IT and built his on about 15 to 20 minutes a day. Leandro's second channel just got into the Partner Program.",
+    "ids": [
+      "noah",
+      "leandro_ypp"
+    ]
+  },
+  "vsl": {
+    "title": "Claude makes it faster. *The training shows you the whole system.*",
+    "body": [
+      "You asked for the method, so here it is. The free training covers what a page can't: picking the niche that fits you, the one format to repeat, and the system that keeps a good video going out while you keep your job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "What the video says (Opus 5.6, the $20 Claude subscription, 20 minutes scrolling for business opportunities, copy the channel's link into Claude for video ideas, 30 minutes a day, moving quick): Kevis's freestyle take, UGC job 1222-005020-6006 (words.json).",
+    "Claude Opus 5.6 released 21 Dec 2026 and available in the Claude apps on all paid plans: Anthropic's launch, as reported by 9to5Mac (9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6/) and SiliconANGLE (siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/).",
+    "Claude Pro: $20 a month billed monthly in the US, about $17 a month billed yearly; prices vary by region: claude.com/pricing and Claude Help Center, What is the Pro plan? (support.claude.com/en/articles/8325606).",
+    "The Tri Files (@TheTriFiles, Videos tab), AfterCore (@aristas-f2t, Videos tab, all three videos) and Terra Untold (@terra.untold.channel, Popular tab): subscribers, video counts, titles, views, lengths and ages read off each channel's page, captured 21 Dec 2026 with Chromium as an iPhone 13. We're not affiliated with any of these channels.",
+    "Interchangeable and mass-produced content isn't allowed to monetize: YouTube Help, channel monetization policies (support.google.com/youtube/answer/1311392), read 21 Dec 2026.",
+    "The February 1st, 2027 change: YouTube's announcement (support.google.com/youtube/blog/451804019), read 21 Dec 2026; today's bar: YouTube Help 72851."
+  ]
+}
