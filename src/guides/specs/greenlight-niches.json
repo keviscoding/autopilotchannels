@@ -1,0 +1,771 @@
+{
+  "slug": "greenlight-niches",
+  "keyword": "GREENLIGHT",
+  "video": {
+    "job": "niche-coach-1222",
+    "title": "The 5-million-subscriber channel that's a NO"
+  },
+  "promise": "A list of niches that pass today, each with the reason, and how to tell a good niche from a dead one yourself, with the four channels from the video as worked examples.",
+  "asOf": "22 December 2026",
+  "meta": {
+    "ogImage": "/guide/greenlight-niches/og.jpg",
+    "title": "Niches that pass today, and how to judge your own | HeadStart Channels",
+    "description": "Eight small channels that pass, one with a warning, and why a channel with 5.19M subscribers is a no. Plus the six questions to judge any niche yourself."
+  },
+  "hero": {
+    "kicker": "The niches from the video, and more",
+    "title": "Niches that pass, and *how to judge your own*",
+    "sub": "The four channels from the video, scored with today's numbers. Then five more niches that pass, one that comes with a warning, and the six questions that tell a good niche from a dead one.",
+    "fan": [
+      {
+        "src": "/guide/greenlight-niches/img/remind-me-fan.jpg",
+        "alt": "Remind Me Again's Videos tab on 22 Dec 2026: 4.82K subscribers, 4 videos; The ENTIRE Narnia Timeline Explained 457K views 3 days ago, 3 Body Problem 765K 13 days ago, Dune 527K, Yellowjackets 615K views 1 month ago",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/greenlight-niches/img/ani-explains-fan.jpg",
+        "alt": "Ani-Explains' Videos tab on 22 Dec 2026: 2.38K subscribers, 6 videos; Black Hawk Down 3.6K views 4 days ago, Operation Kayla Mueller 485K 10 days ago, The Strike on Tehran 60K, Killing Soleimani 31K, The Balcony 1.6M views 3 weeks ago",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/greenlight-niches/img/action-lab-fan.jpg",
+        "alt": "The Action Lab's Videos tab on 22 Dec 2026: 5.19M subscribers, 1K videos; This Bubble Could End the Entire Universe 2.5M views 2 days ago, Seeing Through Walls Using Nothing but Wi-Fi 753K, This Pile of Sticks Reveals a Strange Truth About AI 1.5M",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "8 niches that pass",
+      "All checked 22 Dec",
+      "6 questions to judge yours"
+    ]
+  },
+  "sections": [
+    {
+      "id": "questions",
+      "title": "Six questions, *two minutes on one page*",
+      "nav": "The six questions",
+      "lead": "Open a channel in the niche and tap Videos. Everything except the last question is on that one screen.",
+      "blocks": [
+        {
+          "type": "cards",
+          "numbered": true,
+          "items": [
+            {
+              "title": "Is it under 100K subscribers?",
+              "text": "You want proof that a **new** channel can win here today. A big channel only proves that a big channel can."
+            },
+            {
+              "title": "Does it have only a few videos?",
+              "text": "Under 30 is ideal. Views on video 5 come from the idea. Views on video 1,000 come from years of work."
+            },
+            {
+              "title": "Are the hits recent?",
+              "text": "Look at the last month. A hit from two years ago tells you what people wanted two years ago."
+            },
+            {
+              "title": "Are the views far above the subscribers?",
+              "text": "Divide the best recent video by the subscriber count. **10× or more** means YouTube is showing it to strangers, so it could do the same for you."
+            },
+            {
+              "title": "Is there more than one hit?",
+              "text": "One can be luck or a news story. Two or three on the same kind of video is a pattern you can work with."
+            },
+            {
+              "title": "How are the rivals doing?",
+              "text": "Search the topic and filter to this month. Other small channels winning is good. Good-looking videos stuck at 50 views is a red flag."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The 10× and the 30 are my lines, not YouTube's. They're there to help you say no quickly.",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "id": "video",
+      "title": "The four from the video, *scored*",
+      "nav": "The four from the video",
+      "lead": "Three yes, one no. The numbers are from today, so some have moved since I filmed.",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "The channel",
+            "Best recent video ÷ subscribers"
+          ],
+          "rows": [
+            [
+              "**Ani-Explains** · 2.38K subs, 6 videos",
+              "1.6M = **672×**"
+            ],
+            [
+              "**Old Corps Days** · 2.42K subs, 16 videos",
+              "421K = **174×**"
+            ],
+            [
+              "**Remind Me Again** · 4.82K subs, 4 videos",
+              "765K = **159×**"
+            ],
+            [
+              "**The Action Lab** · 5.19M subs, 1K videos",
+              "2.5M = **about half**"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Read the last row again. The Action Lab has the **most** views of the four and the **weakest** signal for you."
+        },
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": "Yes",
+              "icon": "flag",
+              "title": "Marine Corps boot camp stories",
+              "chips": [
+                "2.42K subscribers",
+                "16 videos",
+                "421K on one video",
+                "Best = 174× its subs"
+              ],
+              "img": {
+                "src": "/guide/greenlight-niches/img/old-corps.jpg",
+                "alt": "Old Corps Days' Popular tab on 22 Dec 2026: 2.42K subscribers, 16 videos; What Parris Island Did to a Recruit Who Hit His Drill Instructor in 1966 421K views 3 weeks ago, Recruits Today Would Be Shocked 82K, The Black Drill Instructor Nobody Talks About 64K, What Full Metal Jacket Got Wrong About Private Pyle 64K",
+                "frame": "phone",
+                "caption": "Old Corps Days, Popular, 22 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@OldCorpsDays/videos"
+              },
+              "rows": [
+                {
+                  "label": "What you see.",
+                  "text": "**Old Corps Days** (@OldCorpsDays): what 1960s Marines lived through, told in about 20 minutes. All 16 videos have more views than the channel has subscribers. The lowest is 4.6K."
+                },
+                {
+                  "label": "The verdict: yes.",
+                  "text": "Tiny, 16 videos, and the newest one did 17K in 4 days. The big one (421K) isn't alone: behind it sit 82K, 64K, 64K and 48K.",
+                  "accent": true
+                },
+                {
+                  "label": "The rivals.",
+                  "text": "Searching the topic for this month, another small channel (2.77K subscribers) has a Parris Island video at 160K. So the demand isn't about one channel. But others on the same titles sit under 1,000 views, so quality decides here."
+                },
+                {
+                  "label": "Your video #1.",
+                  "text": "**\"What Army Basic Training Was Like at Fort Polk in 1967\".** A different branch, so you're not copying. Fort Polk's \"Tigerland\" trained infantry for Vietnam, and the men who went through it have told their stories on the record.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Old Corps Days",
+                  "href": "https://www.youtube.com/@OldCorpsDays/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": "Yes",
+              "icon": "target",
+              "title": "Military operations, rebuilt in 3D",
+              "chips": [
+                "2.38K subscribers",
+                "6 videos",
+                "1.6M on one video",
+                "Best = 672× its subs"
+              ],
+              "img": {
+                "src": "/guide/greenlight-niches/img/ani-explains.jpg",
+                "alt": "Ani-Explains' Videos tab on 22 Dec 2026: 2.38K subscribers, 6 videos; Black Hawk Down 3.6K views 4 days ago, Operation Kayla Mueller 485K 10 days ago, The Strike on Tehran 60K, Killing Soleimani 31K, The Balcony 1.6M views 3 weeks ago",
+                "frame": "phone",
+                "caption": "Ani-Explains, Videos, 22 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@AniExplainsss/videos"
+              },
+              "rows": [
+                {
+                  "label": "What you see.",
+                  "text": "**Ani-Explains** (@AniExplainsss): real operations rebuilt with 3D models, step by step. Its videos: 1.6M, 31K, 60K, 485K, and 3.6K on the newest."
+                },
+                {
+                  "label": "The verdict: yes, with your eyes open.",
+                  "text": "A 2.38K channel reaching 1.6M and then 485K is a real signal. But look how far apart the numbers are. The newest is 4 days old at 3.6K, so not every video lands.",
+                  "accent": true
+                },
+                {
+                  "label": "The rivals.",
+                  "text": "Mixed. We found another small 3D war channel with 18K on a video this month, and several new ones rebuilding raids for under 500 views. Before you pick this, watch two of those: if they look as good as the winner, that's your warning."
+                },
+                {
+                  "label": "Your video #1.",
+                  "text": "**\"The Son Tay Raid: The Perfect Rescue That Found an Empty Camp\".** November 1970, North Vietnam: the raid worked, but the prisoners had been moved months before. It's well documented, and the layout of the camp is what 3D explains best.",
+                  "accent": true
+                },
+                {
+                  "label": "The catch.",
+                  "text": "You need to be able to make the 3D, and these are real events where people died. Use official records and named reporting, and don't turn it into a game."
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Ani-Explains",
+                  "href": "https://www.youtube.com/@AniExplainsss/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": "Yes",
+              "icon": "tv",
+              "title": "The entire timeline of a show or book, explained",
+              "chips": [
+                "4.82K subscribers",
+                "4 videos",
+                "765K on one video",
+                "Best = 159× its subs"
+              ],
+              "img": {
+                "src": "/guide/greenlight-niches/img/remind-me.jpg",
+                "alt": "Remind Me Again's Videos tab on 22 Dec 2026: 4.82K subscribers, 4 videos; The ENTIRE Narnia Timeline Explained 457K views 3 days ago, 3 Body Problem 765K 13 days ago, Dune 527K, Yellowjackets 615K views 1 month ago",
+                "frame": "phone",
+                "caption": "Remind Me Again, all four videos, 22 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@RemindMeAgainTV/videos"
+              },
+              "rows": [
+                {
+                  "label": "What you see.",
+                  "text": "**Remind Me Again** (@RemindMeAgainTV): one story world, start to finish, in 52 to 81 minutes. Four videos, and the **lowest** is 457K."
+                },
+                {
+                  "label": "The verdict: yes, the clearest of the three.",
+                  "text": "Four out of four. No flop to explain away, and the newest did 457K in 3 days.",
+                  "accent": true
+                },
+                {
+                  "label": "The rivals.",
+                  "text": "Busy, and that's the thing to weigh. Another channel with 8.22K subscribers has recaps at 1.2M and 933K, so small channels do win here. The big entertainment channels are in it too, mostly on the biggest films."
+                },
+                {
+                  "label": "Your video #1.",
+                  "text": "**\"The ENTIRE Silo Timeline Explained\".** It's a TV series built on Hugh Howey's books, so there's a long history to put in order. Go for worlds people half-remember, not the film every big channel is covering this month.",
+                  "accent": true
+                },
+                {
+                  "label": "The catch.",
+                  "text": "The film clips belong to the studio. Your explanation has to be the video: your own script, maps, timelines and drawings, with anything you borrow kept short and talked over."
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Remind Me Again",
+                  "href": "https://www.youtube.com/@RemindMeAgainTV/videos",
+                  "icon": "play"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/greenlight-niches/img/action-lab.jpg",
+            "alt": "The Action Lab's Videos tab on 22 Dec 2026: 5.19M subscribers, 1K videos; This Bubble Could End the Entire Universe 2.5M views 2 days ago, Seeing Through Walls Using Nothing but Wi-Fi 753K, This Pile of Sticks Reveals a Strange Truth About AI 1.5M",
+            "frame": "phone",
+            "caption": "The Action Lab, Videos, 22 Dec. Tap to open it.",
+            "href": "https://www.youtube.com/@TheActionLab/videos"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "**The Action Lab: no.**",
+              "size": "lead"
+            },
+            {
+              "type": "p",
+              "text": "It's a great channel. That's exactly the problem. It has 5.19M subscribers and about a thousand videos, and its most-watched ones (31M, 26M, 22M) went up 4 to 8 years ago."
+            },
+            {
+              "type": "p",
+              "text": "So when a new video gets 2.5M in 2 days, you can't tell if people want the **topic** or if they want **him**. He has a PhD in chemical engineering, he does the experiments himself, and his viewers have known him for years. You can't copy that part."
+            },
+            {
+              "type": "p",
+              "text": "**What to do instead:** if you love science, don't drop it. Look for a channel under 100K, started recently, with two or three hits this month. If you can't find one, that's your answer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "passes",
+      "title": "Five more *that pass today*",
+      "nav": "Five more that pass",
+      "lead": "I've shared these channels before. Today I ran all of them through the same six questions, and this time I looked up their rivals too.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "icon": "trophy",
+              "title": "Why sports work the way they do",
+              "chips": [
+                "7.4K subscribers",
+                "12 videos",
+                "458K on one video",
+                "Lowest: 94K"
+              ],
+              "img": {
+                "src": "/guide/greenlight-niches/img/drawn-up.jpg",
+                "alt": "Drawn Up's Videos tab on 22 Dec 2026: 7.4K subscribers, 12 videos; Why Do Touchdowns Even Have Extra Points? 213K views 3 days ago, Why Doesn't Men's College Basketball Use Quarters? 164K, Will Bowl Season Move to August? 149K, The 24-Team Playoff Is Better Than You Think 94K, Why Are the Dallas Cowboys in the NFC East? 162K",
+                "frame": "phone",
+                "caption": "Drawn Up, Videos, 22 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@SportsDrawnUp/videos"
+              },
+              "rows": [
+                {
+                  "label": "Why it passes.",
+                  "text": "**Drawn Up** (@SportsDrawnUp) answers one odd question per video with simple drawings. All 10 long videos are between **94K and 458K**. That's the most even channel on this page."
+                },
+                {
+                  "label": "The rivals.",
+                  "text": "A 1.07K-subscriber channel is getting 76K to 165K on its college football videos. A close look-alike with 815 subscribers has one at 86K and most of the rest between 1K and 6K. The demand is there; a copy of the titles isn't enough."
+                },
+                {
+                  "label": "Your video #1.",
+                  "text": "**\"Why Do Hockey Games Have Three Periods?\"** Same kind of question, a sport it hasn't touched. The game used to be two 30-minute halves, and the switch to three periods came in 1910.",
+                  "accent": true
+                },
+                {
+                  "label": "The catch.",
+                  "text": "It's bowl and playoff season, so college football is hot right now. Pick questions that still work in June."
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Drawn Up",
+                  "href": "https://www.youtube.com/@SportsDrawnUp/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "icon": "languages",
+              "title": "Why a country speaks what it speaks",
+              "chips": [
+                "7.3K subscribers",
+                "15 videos",
+                "1M on one video",
+                "10 of 14 past 90K"
+              ],
+              "img": {
+                "src": "/guide/greenlight-niches/img/language-map.jpg",
+                "alt": "TheLanguageMap's Popular tab on 22 Dec 2026: 7.3K subscribers, 15 videos; Why Did Spain Rule the Philippines for 300 Years but Leave Almost No Spanish Behind? 1M views 2 months ago, India Gave English an Expiry Date 235K, Why Did the Dutch Rule Indonesia 231K, The Entire History of the English Language 173K",
+                "frame": "phone",
+                "caption": "TheLanguageMap, Popular, 22 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@TheLanguageMap/videos"
+              },
+              "rows": [
+                {
+                  "label": "Why it passes.",
+                  "text": "**TheLanguageMap** (@TheLanguageMap): a map, a question about history, 8 to 27 minutes. One at 1M, then 235K, 231K, 173K and 163K. Ten of its 14 long videos are past 90K."
+                },
+                {
+                  "label": "The rivals.",
+                  "text": "A channel with 1.29K subscribers has 181K on \"Europe Is Quietly Switching to English\" from two weeks ago. A second small channel winning on the same idea is what you want to see."
+                },
+                {
+                  "label": "Your video #1.",
+                  "text": "**\"Why Does Mozambique Speak Portuguese When Every Neighbor Uses English?\"** Six neighbors, all with English as an official language, and in 1995 it still joined the Commonwealth. The question carries the video.",
+                  "accent": true
+                },
+                {
+                  "label": "The catch.",
+                  "text": "Its last upload is 3 weeks old and reached 37K, so check whether the newest videos still climb on the day you decide."
+                }
+              ],
+              "links": [
+                {
+                  "label": "See TheLanguageMap",
+                  "href": "https://www.youtube.com/@TheLanguageMap/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "icon": "mountain-snow",
+              "title": "Places nobody can really explore",
+              "chips": [
+                "12.7K subscribers",
+                "4 videos",
+                "1.4M on one video",
+                "Lowest: 98K, 2 days old"
+              ],
+              "img": {
+                "src": "/guide/greenlight-niches/img/barren-earth.jpg",
+                "alt": "Barren Earth's Videos tab on 22 Dec 2026: 12.7K subscribers, 4 videos; Why the Sahara Is More Terrifying Than You Think 98K views 2 days ago, Why We Can't Truly Explore Deep Mongolia 1.4M 2 weeks ago, Africa's Deadliest Mountains 275K, Deep Siberia 1M views 1 month ago",
+                "frame": "phone",
+                "caption": "Barren Earth, all four videos, 22 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@BarrenEarth/videos"
+              },
+              "rows": [
+                {
+                  "label": "Why it passes.",
+                  "text": "**Barren Earth** (@BarrenEarth): four videos, two of them past a million. The lowest, 98K, went up 2 days ago."
+                },
+                {
+                  "label": "The rivals.",
+                  "text": "A channel with 95.3K subscribers uses almost the same titles and gets 107K to 438K on them. Two channels winning on one format is good. New ones copying the title word for word are at 1 to 358 views."
+                },
+                {
+                  "label": "Your video #1.",
+                  "text": "**\"Why Nobody Has Finished the Road Through the Darién Gap\".** The Pan-American Highway runs from Alaska to Argentina, except for one stretch of jungle between Panama and Colombia. A new place and your own title.",
+                  "accent": true
+                },
+                {
+                  "label": "The catch.",
+                  "text": "The idea is getting known. Bring a place and a reason nobody has covered, not \"Why We Can't Truly Explore\" plus a new name."
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Barren Earth",
+                  "href": "https://www.youtube.com/@BarrenEarth/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 4,
+              "icon": "gavel",
+              "title": "Court hearings, explained to the ruling",
+              "chips": [
+                "9.89K subscribers",
+                "11 videos",
+                "3.6M on one video",
+                "8 of 9 past 75K"
+              ],
+              "img": {
+                "src": "/guide/greenlight-niches/img/courtroom.jpg",
+                "alt": "Courtroom Ledger's Videos tab on 22 Dec 2026: 9.89K subscribers, 11 videos; Cop Tickets Work Truck for Drag Racing, Judge Watches Tape 1.8M views 2 days ago, Attorney Caught Lying to 3 Judges About Fake Cases 232K, Cop Mocks Cyclist as Jailhouse Lawyer, Then Faces Judge 3.6M views 2 weeks ago",
+                "frame": "phone",
+                "caption": "Courtroom Ledger, Videos, 22 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@CourtroomLedgerTV/videos"
+              },
+              "rows": [
+                {
+                  "label": "Why it passes.",
+                  "text": "**Courtroom Ledger** (@CourtroomLedgerTV) shows a real hearing and explains it until the judge rules. 3.6M, 1.8M and 1.8M again, and that last one is **2 days old**."
+                },
+                {
+                  "label": "The rivals.",
+                  "text": "A channel with 8.32K subscribers has one at 957K from 6 days ago, and one with 1.46K subscribers has 241K. Lots of newer ones sit under 100 views: they show the clip and skip the explaining."
+                },
+                {
+                  "label": "Your video #1.",
+                  "text": "**One traffic case where a single piece of evidence decides it.** Find a public hearing with a ruling, tell viewers what to watch for before it happens, then explain the rule the judge used.",
+                  "accent": true
+                },
+                {
+                  "label": "The catch.",
+                  "text": "These are real people. Say what the court found and nothing more, and check that court's rules on reusing its recordings. The explaining has to be yours: a raw clip is reused content."
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Courtroom Ledger",
+                  "href": "https://www.youtube.com/@CourtroomLedgerTV/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 5,
+              "icon": "shopping-basket",
+              "title": "Whatever happened to that product?",
+              "chips": [
+                "3.72K subscribers",
+                "5 videos",
+                "646K on one video",
+                "Lowest: 39K"
+              ],
+              "img": {
+                "src": "/guide/greenlight-niches/img/discontinued.jpg",
+                "alt": "The Discontinued Aisle's Videos tab on 22 Dec 2026: 3.72K subscribers, 5 videos; Before Four Loko, There Was Sparks 63K views 3 days ago, Whatever Happened to Brass Monkey? 114K, Whatever Happened to Red Dog? 262K, The Hot One and the Cold One 39K, Why the 40 Ounce Disappeared From American Corner Stores 646K views 3 weeks ago",
+                "frame": "phone",
+                "caption": "The Discontinued Aisle, all five videos, 22 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@TheDiscontinuedAisle/videos"
+              },
+              "rows": [
+                {
+                  "label": "Why it passes.",
+                  "text": "**The Discontinued Aisle** (@TheDiscontinuedAisle): the rise and fall of things you used to buy, in 9 to 22 minutes. 646K, 262K, 114K, 63K and 39K. Even the lowest is 10× its subscribers."
+                },
+                {
+                  "label": "The rivals.",
+                  "text": "This is the one to check hardest. The new channels we found on the same titles this month are at 10 to 813 views. If their videos are as good as this one's, walk away. If they're thin, there's room."
+                },
+                {
+                  "label": "Your video #1.",
+                  "text": "**\"Whatever Happened to Crystal Pepsi?\"** The clear cola of the early '90s: a huge launch, gone within about two years, and fans who got it back for a short run in 2016.",
+                  "accent": true
+                },
+                {
+                  "label": "The catch.",
+                  "text": "Its hits so far are nearly all drinks from the '80s and '90s. We don't know yet that it works for toys or clothes."
+                }
+              ],
+              "links": [
+                {
+                  "label": "See The Discontinued Aisle",
+                  "href": "https://www.youtube.com/@TheDiscontinuedAisle/videos",
+                  "icon": "play"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "warning",
+      "title": "One that passes *with a warning*",
+      "nav": "Passes with a warning",
+      "tone": "sand",
+      "lead": "The numbers say yes. The rivals tell you something the numbers can't.",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/greenlight-niches/img/coldest-case.jpg",
+            "alt": "The Coldest Case's Videos tab on 22 Dec 2026: 2.52K subscribers, 21 videos; Someone Was in Siberia 400,000 Years Ago 49K views 22 hours ago, Someone Was in Oregon 14,000 Years Ago 10K, Someone Was in Brazil 300,000 Years Ago 233K views 9 days ago, Archaeologists Found a Lost City in Central America 118K",
+            "frame": "phone",
+            "caption": "The Coldest Case, Videos, 22 Dec. Tap to open it.",
+            "href": "https://www.youtube.com/@thecoldestcasedocs/videos"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "**Ancient discoveries: who was here first?**",
+              "size": "lead"
+            },
+            {
+              "type": "p",
+              "text": "**The Coldest Case** (@thecoldestcasedocs) has 2.52K subscribers and 21 videos. Seven are past 100K, and the best is 361K. On the first five questions, that's a clear pass."
+            },
+            {
+              "type": "p",
+              "text": "Then check the rivals. A much bigger channel in this space, Uncharted Mysteries (317K subscribers), posted a video this week. Its creator says YouTube removed the channel from the Partner Program on December 1 for \"generic or repetitive content\", and that his appeal was rejected."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "alert-triangle",
+          "tone": "sand",
+          "title": "What I take from that",
+          "paras": [
+            "That's his side of it, and we can't see YouTube's. He says each video took real research and a team. It doesn't mean the niche is dead, and it says nothing about The Coldest Case.",
+            "**But views aren't approval.** If you go into a niche like this, make it obvious that a person made it: your own voice, your own point of view, sources on screen, and videos that don't all follow one template."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Watch his video",
+              "href": "https://www.youtube.com/watch?v=VJdAo5a8f0k",
+              "icon": "play"
+            },
+            {
+              "label": "YouTube's own rule",
+              "href": "https://support.google.com/youtube/answer/1311392",
+              "icon": "external-link"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "avoid",
+      "title": "The ones to *leave alone*",
+      "nav": "What to avoid",
+      "blocks": [
+        {
+          "type": "cards",
+          "items": [
+            {
+              "icon": "landmark",
+              "title": "The established giant",
+              "text": "Millions of subscribers, hundreds of videos. Its views come from an audience it built over years. Learn from it, don't pick a niche because of it."
+            },
+            {
+              "icon": "dices",
+              "title": "The one-hit channel",
+              "text": "One video at 300K, everything else at 300. Nobody has shown the idea works twice, including the person who made it."
+            },
+            {
+              "icon": "history",
+              "title": "The old winner",
+              "text": "Tap Popular, then read the dates. If every hit is a year old and the new uploads are quiet, the moment has passed."
+            },
+            {
+              "icon": "copy-x",
+              "title": "The crowd of good copies",
+              "text": "Several channels, same titles, same quality, and nobody is getting views except the first one. That's what yours would look like."
+            },
+            {
+              "icon": "user-round",
+              "title": "The one that's really a person",
+              "text": "People come for the host, their lab or their job. Take the person away and there's no niche left."
+            },
+            {
+              "icon": "clapperboard",
+              "title": "The one you can't make",
+              "text": "It passes all six questions, but each video needs skills or footage you don't have. For you, that's a no."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "score",
+      "title": "Now score *your own niche*",
+      "nav": "Score your own",
+      "tone": "sand",
+      "lead": "Do this for one channel in the niche, then for two rivals. It's quick, and it stops you from starting on a feeling.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "greenlight-score",
+          "title": "Does it pass?",
+          "note": "Ticks are saved on this phone only. Untick to score the next one.",
+          "items": [
+            {
+              "title": "Under 100K subscribers"
+            },
+            {
+              "title": "Under 30 videos",
+              "text": "30 to 50 can still be fine if the hits are new."
+            },
+            {
+              "title": "At least one hit in the last month"
+            },
+            {
+              "title": "Best recent video is 10× its subscribers or more"
+            },
+            {
+              "title": "Two or more hits on the same kind of video"
+            },
+            {
+              "title": "At least one other small channel is winning too"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "Your ticks",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "**6 of 6**",
+              "Put it on your shortlist. Sleep on it, then pick one."
+            ],
+            [
+              "**4 or 5**",
+              "Look at what's missing. No second hit, or no winning rival? Wait two weeks and check again."
+            ],
+            [
+              "**3 or less**",
+              "Leave it. There's always another niche."
+            ]
+          ]
+        },
+        {
+          "type": "copy",
+          "label": "Copy this into your notes, one per channel",
+          "text": "NICHE:\nChannel:\nSubscribers:            (under 100K?)\nNumber of videos:       (under 30?)\nBest video this month:\nBest video / subscribers =      (10x or more?)\nOther hits on the same idea:    (one or more?)\nRival 1 + its best video this month:\nRival 2 + its best video this month:\nCan I make this every other day?\nVERDICT: yes / wait / no"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Find a channel to score.",
+              "text": "Start with something you'd happily watch yourself, then follow what YouTube suggests next to it. [This page](/guide/custom-feed-niches?source=guide-greenlight) shows how to get YouTube to do the looking."
+            },
+            {
+              "title": "Check two rivals.",
+              "text": "Search the topic, tap Filters, choose This month. Open every small channel making the same kind of video."
+            },
+            {
+              "title": "Pick one, and stay with it.",
+              "text": "Found one that passes? Run my [full checklist](/guide/niche-checklist?source=guide-greenlight) on it before you start. It also shows how to spot which stage a niche is in."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "nav": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "tone": "sand",
+          "title": "A pass is a good start, not a promise",
+          "paras": [
+            "Passing means small channels are getting views there **right now**. It doesn't promise you views, and it doesn't mean YouTube will accept your channel. That depends on the videos you make.",
+            "These numbers are from 22 December and they'll move. Tap any screen and check it again on the day you decide. We're not affiliated with any of these channels, and we only looked at what's public on their pages."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Three more niches, for a 9-⁠5",
+              "href": "/guide/niche-picks?source=guide-greenlight",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "My full niche checklist",
+              "href": "/guide/niche-checklist?source=guide-greenlight",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Two people who *picked one and stayed with it*",
+    "lead": "Noah built his channel next to a 9-⁠5. Leandro's second channel got into the Partner Program. These are their own screens.",
+    "ids": [
+      "noah_ad",
+      "leandro_ypp"
+    ]
+  },
+  "vsl": {
+    "title": "You know how to pick. *The training shows you what's next.*",
+    "body": [
+      "The free training covers what this page can't: choosing the niche that fits you, the one format to repeat, and how to keep a good video going out every other day next to a full-time job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The four channels and the verdicts (Old Corps Days, Ani-Explains and Remind Me Again yes, The Action Lab no): Kevis's take for this reel, 22 Dec 2026.",
+    "Subscribers, video counts, titles, views, lengths and ages: each channel's own page, captured 22 Dec 2026 with Chromium as an iPhone 13 (Popular tab for Old Corps Days and TheLanguageMap, Videos tab for the rest). A channel's video count can include Shorts, so it can be higher than its list of long videos.",
+    "Ratios are the best recent video's views divided by subscribers, both as shown on the page and rounded.",
+    "Rivals: YouTube searches for each topic, limited to uploads from this month, plus the rival channels' own pages, 22 Dec 2026. Small channels that aren't doing well are not named.",
+    "Uncharted Mysteries: the creator's own words in \"YouTube Is Making Us Delete All of Our Videos\" (youtube.com/watch?v=VJdAo5a8f0k), read from its captions 22 Dec 2026. We have not seen YouTube's side.",
+    "The Action Lab's most-watched videos (31M 4 years ago, 26M 8 years ago, 22M 6 and 8 years ago) and the PhD in chemical engineering: its Popular tab and channel description, 22 Dec 2026.",
+    "The under-30-videos ideal and the rival check: Kevis's own niche checklist from his course. The 10× line is a rule of thumb for this page."
+  ]
+}
