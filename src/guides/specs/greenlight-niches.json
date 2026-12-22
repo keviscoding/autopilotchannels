@@ -2,7 +2,7 @@
   "slug": "greenlight-niches",
   "keyword": "GREENLIGHT",
   "video": {
-    "job": "niche-coach-1222",
+    "job": "1222-greenlight",
     "title": "The 5-million-subscriber channel that's a NO"
   },
   "promise": "A list of niches that pass today, each with the reason, and how to tell a good niche from a dead one yourself, with the four channels from the video as worked examples.",
@@ -151,7 +151,7 @@
                 },
                 {
                   "label": "The rivals.",
-                  "text": "Searching the topic for this month, another small channel (2.77K subscribers) has a Parris Island video at 160K. So the demand isn't about one channel. But others on the same titles sit under 1,000 views, so quality decides here."
+                  "text": "Searching the topic for this month, another small channel (2.77K subscribers) has a Parris Island video at 160K. So the demand isn't about one channel. But several others on the same titles sit under 1,000 views, so quality decides here."
                 },
                 {
                   "label": "Your video #1.",
@@ -288,7 +288,7 @@
             },
             {
               "type": "p",
-              "text": "So when a new video gets 2.5M in 2 days, you can't tell if people want the **topic** or if they want **him**. He has a PhD in chemical engineering, he does the experiments himself, and his viewers have known him for years. You can't copy that part."
+              "text": "So when a new video gets 2.5M in 2 days, you can't tell if people want the **topic** or if they want **the host**: a chemical engineering PhD doing real experiments, watched by the same people for years. You can't copy that part."
             },
             {
               "type": "p",
@@ -327,7 +327,7 @@
               "rows": [
                 {
                   "label": "Why it passes.",
-                  "text": "**Drawn Up** (@SportsDrawnUp) answers one odd question per video with simple drawings. All 10 long videos are between **94K and 458K**. That's the most even channel on this page."
+                  "text": "**Drawn Up** (@SportsDrawnUp) answers one odd question per video with simple drawings. All 10 long videos are between **94K and 458K**. No flops to explain away."
                 },
                 {
                   "label": "The rivals.",
@@ -379,7 +379,7 @@
                 },
                 {
                   "label": "Your video #1.",
-                  "text": "**\"Why Does Mozambique Speak Portuguese When Every Neighbor Uses English?\"** Six neighbors, all with English as an official language, and in 1995 it still joined the Commonwealth. The question carries the video.",
+                  "text": "**\"Why Does Mozambique Speak Portuguese When Every Neighbor Uses English?\"** Six neighbors, all using English officially, and in 1995 it still joined the Commonwealth. The question carries the video.",
                   "accent": true
                 },
                 {
@@ -419,7 +419,7 @@
                 },
                 {
                   "label": "The rivals.",
-                  "text": "A channel with 95.3K subscribers uses almost the same titles and gets 107K to 438K on them. Two channels winning on one format is good. New ones copying the title word for word are at 1 to 358 views."
+                  "text": "A channel with 95.3K subscribers uses almost the same titles and gets 107K to 438K on them. Two channels winning on one format is good. Several new ones copying the title are at 1 to 358 views."
                 },
                 {
                   "label": "Your video #1.",
@@ -459,7 +459,7 @@
               "rows": [
                 {
                   "label": "Why it passes.",
-                  "text": "**Courtroom Ledger** (@CourtroomLedgerTV) shows a real hearing and explains it until the judge rules. 3.6M, 1.8M and 1.8M again, and that last one is **2 days old**."
+                  "text": "**Courtroom Ledger** (@CourtroomLedgerTV) shows a real hearing and explains it until the judge rules. 3.6M, 1.8M and 1.8M again, and one of those went up **2 days ago**."
                 },
                 {
                   "label": "The rivals.",
@@ -559,7 +559,7 @@
             },
             {
               "type": "p",
-              "text": "Then check the rivals. A much bigger channel in this space, Uncharted Mysteries (317K subscribers), posted a video this week. Its creator says YouTube removed the channel from the Partner Program on December 1 for \"generic or repetitive content\", and that his appeal was rejected."
+              "text": "Then check the rivals. A much bigger channel in this space, Uncharted Mysteries (317K subscribers), posted a video this week. Its creator says YouTube removed the channel from the Partner Program on December 1 for \"generic or repetitive content\", and that the appeal was rejected."
             }
           ]
         },
@@ -569,7 +569,7 @@
           "tone": "sand",
           "title": "What I take from that",
           "paras": [
-            "That's his side of it, and we can't see YouTube's. He says each video took real research and a team. It doesn't mean the niche is dead, and it says nothing about The Coldest Case.",
+            "That's one side of it, and we can't see YouTube's. The creator says each video took real research and a team. It doesn't mean the niche is dead, and it says nothing about The Coldest Case.",
             "**But views aren't approval.** If you go into a niche like this, make it obvious that a person made it: your own voice, your own point of view, sources on screen, and videos that don't all follow one template."
           ]
         },
@@ -577,7 +577,7 @@
           "type": "links",
           "items": [
             {
-              "label": "Watch his video",
+              "label": "Watch that video",
               "href": "https://www.youtube.com/watch?v=VJdAo5a8f0k",
               "icon": "play"
             },
