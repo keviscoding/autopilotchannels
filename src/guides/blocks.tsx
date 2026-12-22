@@ -166,7 +166,7 @@ function Kit({ b }: { b: Extract<Block, { type: 'kit' }> }) {
                 <p className="gd-kit__where"><Rich text={it.where} /></p>
               </div>
             </div>
-            <CopyBox label="Copy the prompt" text={fill(it.text)} />
+            <CopyBox label={it.copyLabel || 'Copy the prompt'} text={fill(it.text)} />
             {it.href && (
               <a className="gd-kit__watch" href={it.href} target="_blank" rel="noreferrer">
                 <Icon name="play" /> Watch me run it in the course{it.at ? ` at ${it.at}` : ''}
