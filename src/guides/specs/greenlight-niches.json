@@ -10,12 +10,12 @@
   "meta": {
     "ogImage": "/guide/greenlight-niches/og.jpg",
     "title": "Niches that pass today, and how to judge your own | HeadStart Channels",
-    "description": "Eight small channels that pass, one with a warning, and why a channel with 5.19M subscribers is a no. Plus the six questions to judge any niche yourself."
+    "description": "Seven niches that pass today, two that come with a warning, and why a channel with 5.19M subscribers is a no. Plus the six questions to judge any niche yourself."
   },
   "hero": {
     "kicker": "The niches from the video, and more",
     "title": "Niches that pass, and *how to judge your own*",
-    "sub": "The four channels from the video, scored with today's numbers. Then five more niches that pass, one that comes with a warning, and the six questions that tell a good niche from a dead one.",
+    "sub": "The four channels from the video, scored with today's numbers. Then four more niches that pass, two that come with a warning, and the six questions that tell a good niche from a dead one.",
     "fan": [
       {
         "src": "/guide/greenlight-niches/img/remind-me-fan.jpg",
@@ -34,7 +34,7 @@
       }
     ],
     "facts": [
-      "8 niches that pass",
+      "7 niches that pass",
       "All checked 22 Dec",
       "6 questions to judge yours"
     ]
@@ -300,9 +300,9 @@
     },
     {
       "id": "passes",
-      "title": "Five more *that pass today*",
-      "nav": "Five more that pass",
-      "lead": "I've shared these channels before. Today I ran all of them through the same six questions, and this time I looked up their rivals too.",
+      "title": "Four more *that pass today*",
+      "nav": "Four more that pass",
+      "lead": "You may know these channels from my other pages. Today I ran them through the same six questions, and this time I looked up their rivals too.",
       "blocks": [
         {
           "type": "entries",
@@ -463,7 +463,7 @@
                 },
                 {
                   "label": "The rivals.",
-                  "text": "A channel with 8.32K subscribers has one at 957K from 6 days ago, and one with 1.46K subscribers has 241K. Lots of newer ones sit under 100 views: they show the clip and skip the explaining."
+                  "text": "A channel with 8.32K subscribers has one at 957K from 6 days ago, and one with 1.46K subscribers has 241K. Lots of newer ones sit under 100 views, so watch two of those and work out what the winners do that they don't."
                 },
                 {
                   "label": "Your video #1.",
@@ -482,9 +482,23 @@
                   "icon": "play"
                 }
               ]
-            },
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "warning",
+      "title": "Two that come *with a warning*",
+      "nav": "Two with a warning",
+      "tone": "sand",
+      "lead": "On their own numbers, both are a yes. The rivals are why I'd wait and look closer.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
             {
-              "n": 5,
+              "n": "5 of 6",
               "icon": "shopping-basket",
               "title": "Whatever happened to that product?",
               "chips": [
@@ -502,12 +516,12 @@
               },
               "rows": [
                 {
-                  "label": "Why it passes.",
+                  "label": "What you see.",
                   "text": "**The Discontinued Aisle** (@TheDiscontinuedAisle): the rise and fall of things you used to buy, in 9 to 22 minutes. 646K, 262K, 114K, 63K and 39K. Even the lowest is 10× its subscribers."
                 },
                 {
                   "label": "The rivals.",
-                  "text": "This is the one to check hardest. The new channels we found on the same titles this month are at 10 to 813 views. If their videos are as good as this one's, walk away. If they're thin, there's room."
+                  "text": "This is the question it doesn't pass yet. We found no second small channel winning, and the new ones on the same titles this month are at 10 to 813 views. If their videos are as good as this one's, walk away. If they're thin, there's room."
                 },
                 {
                   "label": "Your video #1.",
@@ -528,16 +542,7 @@
               ]
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "warning",
-      "title": "One that passes *with a warning*",
-      "nav": "Passes with a warning",
-      "tone": "sand",
-      "lead": "The numbers say yes. The rivals tell you something the numbers can't.",
-      "blocks": [
+        },
         {
           "type": "split",
           "img": {
@@ -690,7 +695,7 @@
         {
           "type": "copy",
           "label": "Copy this into your notes, one per channel",
-          "text": "NICHE:\nChannel:\nSubscribers:            (under 100K?)\nNumber of videos:       (under 30?)\nBest video this month:\nBest video / subscribers =      (10x or more?)\nOther hits on the same idea:    (one or more?)\nRival 1 + its best video this month:\nRival 2 + its best video this month:\nCan I make this every other day?\nVERDICT: yes / wait / no"
+          "text": "NICHE:\nChannel:\nSubscribers (under 100K?):\nNumber of videos (under 30?):\nBest video this month:\nBest video / subscribers (10x+?):\nOther hits on the same idea:\nRival 1, best video this month:\nRival 2, best video this month:\nCan I make this every other day?\nVERDICT: yes / wait / no"
         },
         {
           "type": "steps",
