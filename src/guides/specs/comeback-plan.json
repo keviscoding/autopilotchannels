@@ -1,0 +1,469 @@
+{
+  "slug": "comeback-plan",
+  "keyword": "COMEBACKPLAN",
+  "source": "ig-comebackplan",
+  "video": {
+    "job": "82a8d4f4",
+    "title": "After your one viral video dies"
+  },
+  "promise": "The comeback plan after your one viral video dies: not getting that video back, but the process you never had behind it. Read the hit once, make the next videos ask the same question, a routine you can stick to (post when you don't feel like it, no shiny objects), and stop refreshing analytics and asking Reddit if you're shadow-banned.",
+  "asOf": "22 December 2026",
+  "meta": {
+    "title": "Your one viral video died. Here's the comeback plan | HeadStart Channels",
+    "description": "The comeback plan from the video: read the hit once, ten follow-ups that ask the same question (prompts to copy), a routine you can stick to beside a job, and the stop list. With three real one-hit channels, screenshotted 21 Dec.",
+    "ogImage": "/guide/comeback-plan/og.jpg"
+  },
+  "hero": {
+    "kicker": "The comeback plan from the video",
+    "title": "Your one viral video died. *Here's the comeback plan.*",
+    "sub": "In the video I said that video was never the key: it was just the only win you had at the time. So the comeback isn't getting it back. It's the process you didn't have when it popped: read the hit once, make the next ones ask the same question, and a routine you can stick to beside a 9-⁠5 job.",
+    "fan": [
+      {
+        "src": "/guide/comeback-plan/img/star-figures-fan.jpg",
+        "alt": "Star Figures' Videos tab on 21 Dec 2026, all 5 videos: 1.61K subscribers; War Movie Stars We Have Lost 6.6K views 6 days ago, Famous Rock Singers and Their First Hit Songs 76, Hollywood Actors and Their First Movie Roles 424, Western Movie Stars We Have Lost | How Old Were They? 591K views 12 days ago, 21:48",
+        "frame": "phone",
+        "caption": "Star Figures, all five videos, 21 Dec. Tap to open it.",
+        "href": "https://www.youtube.com/@StarFigur/videos"
+      },
+      {
+        "src": "/guide/comeback-plan/img/hidden-ages-fan.jpg",
+        "alt": "Hidden Ages' Popular tab on 21 Dec 2026: 1.53K subscribers, 211 videos; How Every Religion Started: The Complete History (From the Stone Age to Today) 263K views, 48:10, 2 weeks ago; The Forgotten Invention That Changed Human Evolution Forever 274 views; The Stone Age Trick to Purify Poisonous Water 228 views",
+        "frame": "phone",
+        "caption": "Hidden Ages, Popular, 21 Dec. Tap to open it.",
+        "href": "https://www.youtube.com/@Hidden_ages/videos"
+      },
+      {
+        "src": "/guide/comeback-plan/img/moocheronii.jpg",
+        "alt": "Moocheronii's Popular tab on 21 Dec 2026: 3.44K subscribers, 300 videos; A Deeper Look into Facade and its Mechanics 21 Years Later 448K views 3 weeks ago, 1:01:36; DISCOVERING LORE IN FACADE 7.1K views 3 years ago",
+        "frame": "phone",
+        "caption": "Moocheronii, Popular, 21 Dec. Tap to open it.",
+        "href": "https://www.youtube.com/@moocheronii/videos"
+      }
+    ],
+    "facts": [
+      "3 steps + the stop list",
+      "3 real one-hit channels",
+      "Prompts to copy"
+    ]
+  },
+  "sections": [
+    {
+      "id": "said",
+      "title": "What I said, *in one line*",
+      "nav": "The video",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "quote",
+          "title": "It was never about that video",
+          "tone": "green",
+          "paras": [
+            "“You realize that video was never the key. It was just the only win you had at the time.”",
+            "When it died, you had nothing to fall back on, because there was no real process behind it. So stop trying to win the algorithm back. Build the process, and the next win isn't the only one you've got."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Here's that process, in the order I'd do it if my one video had just died."
+        }
+      ]
+    },
+    {
+      "id": "read",
+      "title": "Step 1: read the hit *once*, then close Studio",
+      "nav": "Read the hit",
+      "blocks": [
+        {
+          "type": "p",
+          "size": "lead",
+          "text": "One video pops and the rest stay small. That's not a dead channel; it's a channel that found **one question** people wanted answered. Here's the same shape on three real channels today."
+        },
+        {
+          "type": "entries",
+          "items": [
+            {
+              "icon": "flame",
+              "title": "Hidden Ages: 263K, then 274",
+              "chips": [
+                "1.53K subscribers",
+                "263K on one video",
+                "the next-best: 274 views"
+              ],
+              "img": {
+                "src": "/guide/comeback-plan/img/hidden-ages.jpg",
+                "alt": "Hidden Ages' Popular tab on 21 Dec 2026: 1.53K subscribers, 211 videos; How Every Religion Started: The Complete History (From the Stone Age to Today) 263K views, 48:10, 2 weeks ago; The Forgotten Invention That Changed Human Evolution Forever 274 views; The Stone Age Trick to Purify Poisonous Water 228 views",
+                "frame": "phone",
+                "caption": "Hidden Ages, Popular, 21 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@Hidden_ages/videos"
+              },
+              "rows": [
+                {
+                  "label": "The hit.",
+                  "text": "\"How Every Religion Started: The Complete History (From the Stone Age to Today)\", 48 minutes, at **263K**."
+                },
+                {
+                  "label": "The rest.",
+                  "text": "The channel's next-best video is at **274** views. Same channel, same voice."
+                },
+                {
+                  "label": "What it tells them.",
+                  "text": "People came for the long \"how every X started\" question, not the 10-minute videos. The next ten should ask that kind of question."
+                }
+              ]
+            },
+            {
+              "icon": "gamepad-2",
+              "title": "Moocheronii: 448K, then 7.1K",
+              "chips": [
+                "3.44K subscribers",
+                "300 videos",
+                "448K on one video"
+              ],
+              "img": {
+                "src": "/guide/comeback-plan/img/moocheronii.jpg",
+                "alt": "Moocheronii's Popular tab on 21 Dec 2026: 3.44K subscribers, 300 videos; A Deeper Look into Facade and its Mechanics 21 Years Later 448K views 3 weeks ago, 1:01:36; DISCOVERING LORE IN FACADE 7.1K views 3 years ago",
+                "frame": "phone",
+                "caption": "Moocheronii, Popular, 21 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@moocheronii/videos"
+              },
+              "rows": [
+                {
+                  "label": "The hit.",
+                  "text": "\"A Deeper Look into Facade and its Mechanics 21 Years Later\", 62 minutes, at **448K**."
+                },
+                {
+                  "label": "The rest.",
+                  "text": "300 videos, mostly older play-throughs; the next-best is at **7.1K**."
+                },
+                {
+                  "label": "What it tells them.",
+                  "text": "Years of play-throughs stayed small and one proper deep dive took off. The hit is the format to repeat, not the exception to wait for."
+                }
+              ]
+            },
+            {
+              "icon": "star",
+              "title": "Star Figures: 591K, then 76 to 23K",
+              "chips": [
+                "1.61K subscribers",
+                "5 videos",
+                "591K on one video"
+              ],
+              "img": {
+                "src": "/guide/comeback-plan/img/star-figures.jpg",
+                "alt": "Star Figures' Videos tab on 21 Dec 2026, all 5 videos: 1.61K subscribers; War Movie Stars We Have Lost 6.6K views 6 days ago, Famous Rock Singers and Their First Hit Songs 76, Hollywood Actors and Their First Movie Roles 424, Western Movie Stars We Have Lost | How Old Were They? 591K views 12 days ago, 21:48",
+                "frame": "phone",
+                "caption": "Star Figures, all five videos, 21 Dec. Tap to open it.",
+                "href": "https://www.youtube.com/@StarFigur/videos"
+              },
+              "rows": [
+                {
+                  "label": "The hit.",
+                  "text": "\"Western Movie Stars We Have Lost | How Old Were They?\", 22 minutes, at **591K**."
+                },
+                {
+                  "label": "The rest.",
+                  "text": "The other four videos sit between **76** and **23K** views."
+                },
+                {
+                  "label": "What it tells them.",
+                  "text": "One topic hit, the others didn't. The next video is another \"stars we have lost\" for a different crowd, not a new idea."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "id": "comeback-read",
+          "title": "Read your hit in ten minutes",
+          "note": "Tick as you go. It stays on this phone.",
+          "items": [
+            {
+              "title": "The question.",
+              "text": "What did the video answer, in one line? Not the topic: the question."
+            },
+            {
+              "title": "The title shape.",
+              "text": "Write the title as a template, e.g. \"How every X started\"."
+            },
+            {
+              "title": "The length.",
+              "text": "Long or short, and was it longer than your others?"
+            },
+            {
+              "title": "The first 30 seconds.",
+              "text": "What did you promise the viewer they'd find out?"
+            },
+            {
+              "title": "Where the views came from.",
+              "text": "In YouTube Studio, open the video, then Analytics, then Reach: the traffic sources (Browse, Suggested, Search)."
+            },
+            {
+              "title": "Write it down, then close Studio.",
+              "text": "One line. That line is all you need for step 2."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Score any channel's last six: Six for six",
+              "href": "/guide/banger-flop-ratio?source=guide-comebackplan",
+              "icon": "target"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit",
+      "title": "Step 2: the next ten ask *the same question*",
+      "nav": "Ten follow-ups",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Not a copy of the hit, and not a brand-new idea every time. The same kind of question, for the same viewer, about something you haven't covered."
+        },
+        {
+          "type": "kit",
+          "title": "Ten follow-ups from your one hit",
+          "note": "Type your video and your one line once; every prompt fills in. Paste them into Claude (or ChatGPT) one after another, in the same chat.",
+          "fields": [
+            {
+              "key": "hit",
+              "label": "Your video that popped",
+              "placeholder": "How Every Religion Started"
+            },
+            {
+              "key": "why",
+              "label": "Why it worked, in one line (from step 1)",
+              "placeholder": "a long 'how every X started' question, told from the start"
+            }
+          ],
+          "items": [
+            {
+              "title": "1. Ideas that ask the same question",
+              "where": "Claude or ChatGPT · a new chat",
+              "text": "My video \"{hit}\" did far better than everything else on my channel. My best guess why: {why}. Give me 15 new video ideas that ask the same kind of question for the same viewer, without repeating that video. One line each: the title, then why someone who watched \"{hit}\" would click it."
+            },
+            {
+              "title": "2. Keep the ones you can prove",
+              "where": "Same chat · once the list is in",
+              "text": "Pick the 5 strongest. For each, tell me what I'd have to research and which public sources would prove its key facts. Cross out any that rely on rumors or guesses."
+            },
+            {
+              "title": "3. A first minute you can check",
+              "where": "Same chat · for the one you pick",
+              "text": "Write the first 60 seconds of the strongest idea as narration. Ask the question in the first 10 seconds. Put [CHECK] after every date, name and number so I can verify each one, and don't invent quotes."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "size": "small",
+          "text": "Claude drafts; you check every fact and say it in your own words. YouTube's rules don't pay for mass-produced, repetitive videos, so one researched video beats three rushed ones."
+        }
+      ]
+    },
+    {
+      "id": "routine",
+      "title": "Step 3: a routine *you can actually stick to*",
+      "nav": "The routine",
+      "blocks": [
+        {
+          "type": "p",
+          "size": "lead",
+          "text": "“You post when you don't feel like it. You stop jumping to every new shiny object. You build a routine you can actually stick to.” Here's that routine beside a 9-⁠5 job."
+        },
+        {
+          "type": "table",
+          "head": [
+            "When",
+            "What you do"
+          ],
+          "rows": [
+            [
+              "Day 1, evening",
+              "Take the next idea off your list from step 2. Research it and check the facts."
+            ],
+            [
+              "Day 2, evening",
+              "The script in your own words, the voice, the pictures, the edit. Post it."
+            ],
+            [
+              "Day 3",
+              "Start again on the next idea. One good video every other day."
+            ],
+            [
+              "Once a week, same day",
+              "Look at analytics once. Note what moved, then close it."
+            ]
+          ]
+        },
+        {
+          "type": "cards",
+          "items": [
+            {
+              "icon": "refresh-cw",
+              "title": "Stop refreshing your analytics",
+              "text": "Once a week, same day. A number you check hourly doesn't move faster; it just takes your evening."
+            },
+            {
+              "icon": "shield-question",
+              "title": "Stop asking Reddit if you're shadow-banned",
+              "text": "If YouTube removes a video, restricts it or gives your channel a strike, it tells you, by email and in YouTube Studio. Nothing there? Then a quiet video is a video that didn't land. Make the next one."
+            },
+            {
+              "icon": "sparkles",
+              "title": "Stop jumping to shiny objects",
+              "text": "One niche, one format, the next ten videos. A new niche every week means every video starts from zero."
+            },
+            {
+              "icon": "history",
+              "title": "Stop wondering what if it stayed viral",
+              "text": "It didn't. The ten videos on your list are the only part you control."
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "id": "comeback-plan",
+          "title": "Your comeback, in order",
+          "note": "Tick as you go. It stays on this phone.",
+          "items": [
+            {
+              "title": "Read the hit, write the one line (step 1)."
+            },
+            {
+              "title": "Run the three prompts and keep the ideas you can prove (step 2)."
+            },
+            {
+              "title": "Video 1 out, two days later video 2."
+            },
+            {
+              "title": "Analytics once a week, nowhere else."
+            },
+            {
+              "title": "Ten videos before you judge it.",
+              "text": "Then read the ten like you read the hit: which question worked twice?"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Why every other day, not every day",
+              "href": "/guide/post-every-other-day?source=guide-comebackplan",
+              "icon": "calendar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "niche",
+      "title": "If nothing moves, *check the niche*",
+      "nav": "If nothing moves",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The routine fixes the process. It can't fix a niche YouTube isn't rewarding. If your ten follow-ups all stay flat, posting more of the same won't change it: read how to tell whether it's the niche, and how long to test one before you pivot."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "\"Just be consistent\" is the biggest lie",
+              "href": "/guide/consistency-lie?source=guide-comebackplan",
+              "icon": "alert-triangle"
+            },
+            {
+              "label": "If I lost every channel tomorrow: where I'd start again",
+              "href": "/guide/start-again?source=guide-comebackplan",
+              "icon": "rotate-ccw"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "february",
+      "title": "Why start the comeback *now*",
+      "nav": "February 1st",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/comeback-plan/img/yt-feb-1.jpg",
+            "alt": "YouTube's announcement: Starting Feb. 1, 2027, YPP entry thresholds for new applicants are changing to 8,000 qualified watch hours in the last 365 days, or 20M qualified Shorts views in the last 90 days",
+            "frame": "plain",
+            "caption": "YouTube's announcement, read 21 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/blog/451804019"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "From February 1st, 2027, **new applicants** to the Partner Program need **8,000 watch hours** (today it's 4,000) or **20 million Shorts views** in 90 days. The 1,000 subscribers stays."
+            },
+            {
+              "type": "p",
+              "text": "Channels already in aren't affected. If you're not in yet, every week of the routine before February 1st counts toward the lower bar."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Which bar is yours, and what's left: check it",
+              "href": "/guide/february-double-bar?source=guide-comebackplan",
+              "icon": "calculator"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "A plan, not a promise",
+          "paras": [
+            "Nothing on this page promises that your next video pops. Plenty of channels never get a second hit, and plenty of people who try this never earn from it. What the plan does is make the next win less about luck and more about a process you can repeat.",
+            "The three channels above are public examples, screenshotted on 21 Dec; tap any of them and check for yourself. We're not affiliated with any of them."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "What *a few months* looks like",
+    "lead": "In the video I said: build a routine you can stick to, and in a few months, something changes. Guilherme's uploads flatlined first. Noah built his beside a 9-⁠5 job.",
+    "ids": [
+      "guilherme",
+      "noah"
+    ]
+  },
+  "vsl": {
+    "title": "The comeback is a process. *The training shows you the whole process.*",
+    "body": [
+      "You asked for the plan, so here it is. The free training covers what a page can't: picking the niche that fits you, the one format to repeat, and a system that keeps one good video going out every other day while you keep your job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The script and every quoted line: Kevis's Tuesday script for request 20261222-004802-clone-82a8d4f4 (lines.txt; comment word COMEBACKPLAN in sheet.md), a style-only clone of @adamfitty's reel DfViGcUPh6x (\"Win yourself back before trying to win her back\").",
+    "Hidden Ages (@Hidden_ages, Popular tab), Moocheronii (@moocheronii, Popular tab) and Star Figures (@StarFigur, Videos tab, all five videos): subscribers, video counts, titles, views and lengths read off each channel's page, captured 21 Dec 2026 (about 23:15 UTC) with Chromium as an iPhone 13. Star Figures' channel description is blurred. We're not affiliated with any of these channels.",
+    "Where a video's views came from: YouTube Studio, the video's Analytics, Reach tab (traffic source types).",
+    "Strikes and removals are notified by email and shown in YouTube Studio: YouTube Help, Community Guidelines strike basics (support.google.com/youtube/answer/2802032).",
+    "Mass-produced and repetitive content isn't eligible for monetization: YouTube Help, channel monetization policies (support.google.com/youtube/answer/1311392).",
+    "The February 1st, 2027 change: YouTube's announcement (support.google.com/youtube/blog/451804019), read 21 Dec 2026; today's bar: YouTube Help 72851."
+  ]
+}
