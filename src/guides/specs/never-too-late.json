@@ -1,6 +1,7 @@
 {
   "slug": "never-too-late",
   "keyword": "NEVERTOOLATE",
+  "alsoWords": ["GARDEN"],
   "ad": true,
   "video": {
     "job": "20261221-180000-coach-redo-adB-nevertoolate",
@@ -552,7 +553,7 @@
   "vsl": {
     "title": "Your first chat is step one. *The training walks you through the rest.*",
     "body": [
-      "You commented NEVERTOOLATE, so here it is. You don't need to be good with computers. The free training covers what this page can't: picking the topic that fits you, the one kind of video to repeat, and keeping a good one going out every other day while you keep your job."
+      "You commented {{WORD}}, so here it is. You don't need to be good with computers. The free training covers what this page can't: picking the topic that fits you, the one kind of video to repeat, and keeping a good one going out every other day while you keep your job."
     ],
     "button": "Watch the free training"
   },

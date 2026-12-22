@@ -114,6 +114,9 @@ export type GuideSpec = {
   slug: string;
   /** The comment keyword this video uses (chat33 flow). Tracking tag defaults to ig-<keyword lowercase>. */
   keyword: string;
+  /** Other comment words whose DM opens this page with ?source=ig-<word> (a simpler word for a re-worded script).
+   *  The page says "You commented <word>" only for `keyword` or one of these, never text from the URL. */
+  alsoWords?: string[];
   /** A posted reel that SAYS an older guide's word gets its own page: that word's DM points here now (owner 12-21,
    *  MONETIZE on dn9). Names the slug whose keyword this page takes over, so guide:check allows the shared word. */
   takesKeywordFrom?: string;

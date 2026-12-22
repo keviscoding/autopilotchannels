@@ -200,21 +200,28 @@ function check() {
     const bad = (m) => problems.push(`${where}: ${m}`);
     if (spec.slug !== file.replace(/\.json$/, '')) bad(`slug "${spec.slug}" must match the file name`);
     if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(spec.slug || '')) bad('slug must be lowercase words joined by -');
-    if (!/^[A-Z0-9]{2,20}$/.test(spec.keyword || '')) bad('keyword must be one word in capitals (A-Z, 0-9)');
-    else {
-      const k = spec.keyword.toLowerCase();
+    // alsoWords (other words whose DM opens this page) follow the same rules as the keyword
+    for (const word of [spec.keyword, ...(spec.alsoWords || [])]) {
+      if (!/^[A-Z0-9]{2,20}$/.test(word || '')) {
+        bad(`keyword "${word}" must be one word in capitals (A-Z, 0-9)`);
+        continue;
+      }
+      const k = word.toLowerCase();
       const others = [...LIVE_WORDS, ...Object.entries(OWN_TYPOS).filter(([own]) => own !== k).flatMap(([own, t]) => [own, ...t])];
       // HEADSTART (the catch-all free training) is said out loud on filmed reels (ae43): their page rides on it by a
       // post-scoped flow, so its own typo triggers are not a clash.
       const clash = k === 'headstart' ? null : others.find((w) => w !== k && (k.includes(w) || w.includes(k)));
-      if (clash) bad(`keyword ${spec.keyword} overlaps the live chat33 word "${clash}" (substring match)`);
+      if (clash) bad(`keyword ${word} overlaps the live chat33 word "${clash}" (substring match)`);
       for (const [other, f] of keywords) {
         const shared = [spec.takesKeywordFrom, readSpec(f).takesKeywordFrom].some((s) => s && (s === f.replace(/\.json$/, '') || s === file.replace(/\.json$/, '')));
-        if (other === k && !shared) bad(`keyword ${spec.keyword} is also used by ${f}`);
-        else if (other !== k && (other.includes(k) || k.includes(other))) bad(`keyword ${spec.keyword} overlaps ${f}'s keyword (substring match)`);
+        if (other === k && !shared) bad(`keyword ${word} is also used by ${f}`);
+        else if (other !== k && (other.includes(k) || k.includes(other))) bad(`keyword ${word} overlaps ${f}'s keyword (substring match)`);
       }
       keywords.set(k, file);
     }
+    // {{WORD}} (the word the reader commented) is only filled in inside vsl.body
+    if (JSON.stringify({ ...spec, vsl: { ...spec.vsl, body: [] } }).includes('{{')) bad('{{WORD}} only works in vsl.body');
+    if ((spec.vsl?.body || []).some((p) => p.replaceAll('{{WORD}}', '').includes('{{'))) bad('unknown {{...}} in vsl.body');
     if (spec.source && !/^[a-z0-9][a-z0-9_-]{0,60}$/.test(spec.source)) bad('source must be lowercase letters, digits, - or _');
     for (const key of ['video', 'promise', 'asOf', 'meta', 'hero', 'sections', 'proof', 'vsl', 'sources']) if (!spec[key]) bad(`missing "${key}"`);
     const text = JSON.stringify(spec);
