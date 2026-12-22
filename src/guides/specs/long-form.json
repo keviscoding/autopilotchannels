@@ -1,6 +1,7 @@
 {
   "slug": "long-form",
   "keyword": "LONGFORM",
+  "alsoWords": ["MARATHON"],
   "video": {
     "job": "ae51",
     "title": "You only have 47 days left to monetize"

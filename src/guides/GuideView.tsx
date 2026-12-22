@@ -15,6 +15,13 @@ export function guideSource(spec: GuideSpec): string {
   return spec.source || `ig-${spec.keyword.toLowerCase()}`;
 }
 
+/** The word this reader commented: ?source=ig-<word> when it is one of this page's own words, else the page's keyword.
+ *  It always returns a string from the spec, so nothing typed into the URL can reach the page. */
+export function commentedWord(spec: GuideSpec, source: string): string {
+  const said = source.toLowerCase();
+  return [spec.keyword, ...(spec.alsoWords || [])].find((w) => said === `ig-${w.toLowerCase()}`) || spec.keyword;
+}
+
 function Logo() {
   return (
     <a href="#/" className="logo" aria-label="HeadStart Channels home" style={{ textDecoration: 'none' }}>
@@ -34,6 +41,7 @@ function Title({ text }: { text: string }) {
 
 export default function GuideView({ spec }: { spec: GuideSpec }) {
   const source = guideSource(spec);
+  const word = commentedWord(spec, source);
   const training = `/free-training?source=${encodeURIComponent(source)}`;
   const toc = spec.sections.filter((s) => s.title);
 
@@ -66,7 +74,7 @@ export default function GuideView({ spec }: { spec: GuideSpec }) {
               <div>
                 <b>Kevis Marr</b> <span className="gd-by__h">@kevis.marr</span>
                 <span className="gd-by__v">
-                  You commented <b>{spec.keyword}</b> on “{spec.video.title}”. Here is all of it.
+                  You commented <b>{word}</b> on “{spec.video.title}”. Here is all of it.
                 </span>
               </div>
             </div>
@@ -144,7 +152,7 @@ export default function GuideView({ spec }: { spec: GuideSpec }) {
           <span className="gd-vsl-sec__kicker">Free 22-minute training</span>
           <h2><Rich text={spec.vsl.title} /></h2>
           {spec.vsl.body.map((p, i) => (
-            <p className="gd-vsl-sec__p" key={i}><Rich text={p} /></p>
+            <p className="gd-vsl-sec__p" key={i}><Rich text={p.replaceAll('{{WORD}}', word)} /></p>
           ))}
           <a className="gd-vsl" href={training} aria-label="Play the free 22-minute training">
             <span className="gd-vsl__screen">
