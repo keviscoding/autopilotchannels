@@ -1,0 +1,562 @@
+{
+  "slug": "youtube-settings",
+  "keyword": "BUTTON",
+  "video": {
+    "job": "165f3041",
+    "title": "Give me the best YouTube settings to go viral!"
+  },
+  "promise": "Every setting and habit from the video, step by step: the phone verification in Feature eligibility, the Google account to use, the same file on four platforms, a brand-new follow-up to your best Short, up to twice a day for 21 days, one kind of video for one viewer, and 10 straight uploads changing one thing at a time.",
+  "asOf": "22 December 2026",
+  "meta": {
+    "title": "The YouTube settings to check before you post | HeadStart Channels",
+    "description": "The Feature eligibility setting step by step, which Google account to use, posting one file on four platforms, following up your best Short, and a 10-upload test to tick off. With YouTube's own pages beside it.",
+    "ogImage": "/guide/youtube-settings/og.jpg"
+  },
+  "hero": {
+    "kicker": "Every step from the video",
+    "title": "The YouTube settings to check *before you post*",
+    "sub": "One setting takes two minutes. The rest are habits. Here's every step from the video in order, where to click, and what YouTube's own pages say about it.",
+    "fan": [
+      {
+        "src": "/guide/youtube-settings/img/yt-phone-steps.jpg",
+        "alt": "YouTube Help, Complete phone verification: sign in to YouTube Studio, click Settings, click Channel, click Feature eligibility, Intermediate features, Verify phone number",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/youtube-settings/img/historymarche-shorts.jpg",
+        "alt": "HistoryMarche's Shorts tab sorted by Popular: four animated battle maps, the top two at 5.3M and 3.1M views",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/youtube-settings/img/yt-top-shorts.jpg",
+        "alt": "YouTube Help, Top Shorts by views: a list of your most popular Shorts sorted by views",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "1 setting, about 2 minutes",
+      "A follow-up planner",
+      "10 uploads to tick off"
+    ]
+  },
+  "sections": [
+    {
+      "id": "plan",
+      "title": "The whole video, *on one page*",
+      "nav": "The checklist",
+      "lead": "Tick these off as you go. Each one is explained below.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "youtube-settings",
+          "title": "Settings first, then habits",
+          "note": "Your ticks are saved in this browser only.",
+          "items": [
+            {
+              "title": "Verify your phone number in Feature eligibility",
+              "text": "On a computer: YouTube Studio, Settings, Channel."
+            },
+            {
+              "title": "Use a Google account you've had for a while",
+              "text": "Or warm up a new one first."
+            },
+            {
+              "title": "Post the same clean file to TikTok, Instagram and Facebook Reels"
+            },
+            {
+              "title": "Find your best performing Short"
+            },
+            {
+              "title": "Upload a brand-new follow-up, with a new edit"
+            },
+            {
+              "title": "Do that up to twice a day for 21 days"
+            },
+            {
+              "title": "Stick to one kind of video and one viewer"
+            },
+            {
+              "title": "Commit to 10 straight uploads, changing one thing each time"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "setting",
+      "title": "The setting: *Feature eligibility*",
+      "nav": "The setting",
+      "tone": "sand",
+      "lead": "Do this one on a computer. These pictures are from YouTube's own help page.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Open YouTube Studio and click Settings.",
+              "text": "Go to [studio.youtube.com](https://studio.youtube.com). **Settings** is at the bottom of the left menu.",
+              "img": {
+                "src": "/guide/youtube-settings/img/studio-settings.jpg",
+                "alt": "YouTube's illustration of the Studio dashboard, with the cursor on Settings at the bottom of the left menu",
+                "frame": "browser"
+              }
+            },
+            {
+              "title": "Click Channel.",
+              "text": "It's the second item. Three tabs appear: Basic info, Advanced settings and Feature eligibility.",
+              "img": {
+                "src": "/guide/youtube-settings/img/studio-channel.jpg",
+                "alt": "YouTube's illustration of the Settings box: Channel selected, with the tabs Basic info, Advanced settings and Feature eligibility",
+                "frame": "browser"
+              }
+            },
+            {
+              "title": "Click Feature eligibility, then open Intermediate features.",
+              "text": "Click **Verify phone number**, enter your number, and type in the code YouTube sends by text or voice call.",
+              "img": {
+                "src": "/guide/youtube-settings/img/studio-feature-eligibility.jpg",
+                "alt": "YouTube's illustration of the Feature eligibility tab: 1. Standard features, Enabled in green; 2. Intermediate features, Eligible; 3. Advanced features, Eligible",
+                "frame": "browser",
+                "caption": "Before verifying: only the first one is green. Tap for YouTube's steps.",
+                "href": "https://support.google.com/youtube/answer/9891124"
+              }
+            },
+            {
+              "title": "Check that the first two are green.",
+              "text": "**Standard** and **Intermediate** should both say Enabled. That's what you want before you post."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "Feature level",
+            "What it opens"
+          ],
+          "rows": [
+            [
+              "1. Standard",
+              "Uploading videos and Shorts, playlists, the Posts tab. You get it when you create a channel."
+            ],
+            [
+              "2. Intermediate",
+              "**Phone verified:** videos over 15 minutes, custom thumbnails, live streaming on a computer, podcasts."
+            ],
+            [
+              "3. Advanced",
+              "**Channel history, or an ID or video check:** clickable links, pinned comments, A/B testing, and being able to apply for monetization once you meet the requirements."
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "shield-check",
+          "title": "What this setting doesn't do",
+          "paras": [
+            "It opens features. YouTube doesn't say it gets your videos more views. I still do it first, because you don't want to find out you can't add a thumbnail on the day you post."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "account",
+      "title": "The account: *not five minutes old*",
+      "nav": "The account",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/youtube-settings/img/yt-channel-history.jpg",
+            "alt": "YouTube Help, Build and maintain your channel history: channel activity, when and how your account was created, how often your account is used, your method of connecting to Google services",
+            "frame": "phone",
+            "caption": "YouTube Help, 22 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/9891124"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "Use a Google account you've already had for a while. The one you watch YouTube on is fine."
+            },
+            {
+              "type": "p",
+              "text": "YouTube's page says your **channel history** includes when and how your account was created, and how often it's used. That history is one way to unlock Advanced features."
+            },
+            {
+              "type": "p",
+              "text": "**Only have a new one?** Warm it up: use it like a normal person for a while. Watch videos in your niche, subscribe to a few channels, leave a real comment. Then post."
+            },
+            {
+              "type": "p",
+              "size": "small",
+              "text": "That an older account gets a better start is my experience, not a YouTube rule. The YouTube page above is about unlocking features, not views."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "platforms",
+      "title": "One file, *four platforms*",
+      "nav": "Four platforms",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/youtube-settings/img/ig-watermarks.jpg",
+            "alt": "Instagram's creator page on recommendations: Avoid visibly recycled content. Don't post reels that contain watermarks, that are blurry or otherwise low quality",
+            "frame": "phone",
+            "caption": "Instagram for Creators, 22 Dec. Tap to open it.",
+            "href": "https://creators.instagram.com/blog/instagram-recommendations-eligibility-tips-creators"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "You already made the edit. Post it as a Short, then on **TikTok**, **Instagram** and **Facebook Reels** too."
+            },
+            {
+              "type": "p",
+              "text": "**Upload the original file from your editor to each one.** Don't download it from TikTok and post that copy: it has TikTok's logo on it. Instagram tells creators not to post reels with watermarks, and Facebook says to avoid them too."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "label": "Facebook's page on watermarks",
+                  "href": "https://creators.facebook.com/blog/combating-unoriginal-content",
+                  "icon": "arrow-right"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "follow-up",
+      "title": "Find your winner, *then follow it up*",
+      "nav": "Follow up your winner",
+      "lead": "If one of your Shorts already did well, you know people want that subject. So give them a brand-new video on it.",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/youtube-settings/img/yt-top-shorts.jpg",
+            "alt": "YouTube Help, Top Shorts by views: this is a list of your most popular Shorts sorted by views. Are you seeing a pattern in the Shorts that get the most views? This could give you ideas for new content",
+            "frame": "phone",
+            "caption": "YouTube Help, 22 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/12942217"
+          },
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "title": "In YouTube Studio, click Insights.",
+                  "text": "It was called **Analytics** until recently, and some screens may still say that."
+                },
+                {
+                  "title": "Open the Content tab, then Shorts."
+                },
+                {
+                  "title": "Look at Top Shorts.",
+                  "text": "The one at the top is your winner. No Shorts yet? Start with the 10 uploads below."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/youtube-settings/img/historymarche-shorts.jpg",
+            "alt": "HistoryMarche's Shorts tab sorted by Popular: animated battle maps, with Hannibal at Trebia at 5.3M views and the Battle of Yarmuk at 3.1M views",
+            "frame": "phone",
+            "caption": "HistoryMarche, 22 Dec. Tap to open the channel.",
+            "href": "https://www.youtube.com/@HistoryMarche/shorts"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "What a follow-up looks like: HistoryMarche and **Hannibal**."
+            },
+            {
+              "type": "p",
+              "text": "In February 2023 they posted a Short on how Hannibal trapped the Roman army at **Cannae**. It has **1.7M views**."
+            },
+            {
+              "type": "p",
+              "text": "In May they posted another: Hannibal against the Romans at **Trebia**. Same general, same enemy, same map style. A different battle and a new edit. It has **5.3M views**."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "label": "Cannae, 26 Feb 2023",
+                  "href": "https://www.youtube.com/shorts/w67bLjsn8RI",
+                  "icon": "play"
+                },
+                {
+                  "label": "Trebia, 10 May 2023",
+                  "href": "https://www.youtube.com/shorts/uY-Iu-LJk1I",
+                  "icon": "play"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "items": [
+            {
+              "title": "Keep",
+              "icon": "check",
+              "text": "The subject people liked, the kind of video, and the viewer it's for."
+            },
+            {
+              "title": "Change",
+              "icon": "pencil",
+              "text": "The story, the first line, the first picture, the clips and the whole edit."
+            }
+          ]
+        },
+        {
+          "type": "kit",
+          "title": "Plan your follow-up",
+          "note": "Type your own answers and the plan fills in. Copy it into your notes before you edit.",
+          "fields": [
+            {
+              "key": "winner",
+              "label": "Your best Short",
+              "placeholder": "How did Hannibal trap the Roman army at Cannae?"
+            },
+            {
+              "key": "subject",
+              "label": "What people liked about it",
+              "placeholder": "Hannibal beating the Romans"
+            },
+            {
+              "key": "next",
+              "label": "The new story",
+              "placeholder": "the ambush at Trebia"
+            }
+          ],
+          "items": [
+            {
+              "title": "Your follow-up plan",
+              "where": "Your notes app",
+              "text": "My winner: {winner}\nKeep: {subject}\nNew story: {next}\n\nBefore I hit publish:\n- New first line\n- New first picture\n- New clips and a new edit\n- Not the same file I already posted",
+              "copyLabel": "Copy it into your notes"
+            }
+          ]
+        },
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/youtube-settings/img/yt-restricted.jpg",
+            "alt": "YouTube Help, Understand delayed or restricted feature access: examples include posting the same content repeatedly across one or more channels",
+            "frame": "phone",
+            "caption": "YouTube Help, 22 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/9891124"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "**Never post the same file twice on YouTube.**"
+            },
+            {
+              "type": "p",
+              "text": "YouTube lists “posting the same content repeatedly across one or more channels” as something that can delay or restrict your features."
+            },
+            {
+              "type": "p",
+              "text": "The same file on TikTok and Instagram is a different thing. That's the step above."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "21-days",
+      "title": "Up to twice a day, *for 21 days*",
+      "nav": "21 days",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "split",
+          "flip": true,
+          "img": {
+            "src": "/guide/youtube-settings/img/yt-upload-daily.jpg",
+            "alt": "YouTube Help, Do I need to upload daily or at least once a week? No, growth in views across uploads is not correlated with time between uploads",
+            "frame": "phone",
+            "caption": "YouTube Help, 22 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/141805"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "That's **21 to 42 Shorts** if you post once or twice a day. Two is the most, not the target."
+            },
+            {
+              "type": "p",
+              "text": "**This is my challenge, not a YouTube rule.** YouTube says you don't need to upload daily, and that growth in views isn't linked to the time between uploads."
+            },
+            {
+              "type": "p",
+              "text": "So why do it? Practice. You get a lot of tries in three weeks, and you see quickly which subjects people want. If a second Short means a rushed one, post one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ten",
+      "title": "10 uploads, one kind of video, *one change each*",
+      "nav": "The 10 uploads",
+      "lead": "Pick one kind of video and one viewer, and keep both the same for all 10. Then change one thing per upload, so you can see what made the difference.",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "Your one kind of video",
+          "note": "Fill in both. If a new idea doesn't fit this line, it isn't one of your 10.",
+          "fields": [
+            {
+              "key": "kind",
+              "label": "The kind of video",
+              "placeholder": "50-second battle maps"
+            },
+            {
+              "key": "viewer",
+              "label": "The one viewer",
+              "placeholder": "someone who loves ancient history"
+            }
+          ],
+          "items": [
+            {
+              "title": "Your line",
+              "where": "Top of your notes",
+              "text": "For my next 10 uploads I only make {kind} for {viewer}. I change one thing per upload.",
+              "copyLabel": "Copy it into your notes"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "id": "youtube-settings-ten",
+          "title": "The 10 uploads",
+          "note": "A suggested order. After each one, write down what you changed and how many people chose to view it.",
+          "items": [
+            {
+              "title": "Upload 1: your normal version",
+              "text": "Everything else is compared with this one."
+            },
+            {
+              "title": "Upload 2: a new first line"
+            },
+            {
+              "title": "Upload 3: a new first picture"
+            },
+            {
+              "title": "Upload 4: a shorter video"
+            },
+            {
+              "title": "Upload 5: a different style of title"
+            },
+            {
+              "title": "Upload 6: start in the middle of the story"
+            },
+            {
+              "title": "Upload 7: bigger or fewer captions"
+            },
+            {
+              "title": "Upload 8: different music, or none"
+            },
+            {
+              "title": "Upload 9: a new ending"
+            },
+            {
+              "title": "Upload 10: your best changes together",
+              "text": "Then follow up whichever upload did best."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "items": [
+            {
+              "title": "Did people stay?",
+              "text": "In Insights, Content, Shorts, look at how many **chose to view** and how many swiped away.",
+              "icon": "eye"
+            },
+            {
+              "title": "Who's watching?",
+              "text": "The **Audience** tab in Insights shows how many of your viewers are new, casual and regular.",
+              "icon": "users"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "In the video I say this teaches YouTube who to send your videos to. In YouTube's words, recommendations follow **what viewers watch and enjoy**, and each video is judged on its own numbers. Making one kind of video for one viewer gives the right people more reasons to keep watching."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "How YouTube says recommendations work",
+              "href": "https://support.google.com/youtube/answer/16533387",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "shield-check",
+          "title": "What's YouTube's, and what's mine",
+          "paras": [
+            "**From YouTube:** the phone verification steps, what each feature level opens, and the warning about posting the same content repeatedly.",
+            "**From me:** the older account, twice a day, 21 days and 10 uploads. They're habits I'd use, not rules, and 10 is not a magic number.",
+            "**No setting makes a video go viral.** A Short that did well makes a follow-up a better bet, never a sure thing.",
+            "**HistoryMarche isn't ours.** It's a public example, checked on 22 Dec."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Two who *passed 100,000*",
+    "lead": "Both got the 100,000-subscriber award from YouTube:",
+    "ids": [
+      "rich_plate",
+      "bara"
+    ]
+  },
+  "vsl": {
+    "title": "The settings take two minutes. *The training covers what to post.*",
+    "body": [
+      "You came for the settings, and now they're done. The free training covers what this page can't: picking your niche, choosing the one kind of video to repeat, and making it without showing your face."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The steps and lines from the video: our script for reel 165f3041. Its line about what 21 days can pay is left out on purpose: this page makes no income claim.",
+    "Phone verification, channel history and restricted features: YouTube Help, answer 9891124, read 22 Dec 2026. The three Studio pictures are stills from the animation on that page.",
+    "What each feature level opens: YouTube Help, answer 9890437, read 22 Dec 2026.",
+    "Upload frequency: YouTube Help, answer 141805. How recommendations work: answer 16533387. Top Shorts and how many chose to view: answer 12942217. Analytics renamed to Insights, and the Audience tab: answer 9002587. All read 22 Dec 2026.",
+    "Watermarks: Instagram for Creators (recommendations and eligibility tips) and Facebook for Creators (combating unoriginal content), read 22 Dec 2026.",
+    "HistoryMarche's Shorts tab, read 22 Dec 2026: Cannae, posted 26 Feb 2023, 1,732,672 views; Trebia, posted 10 May 2023, 5,368,411 views."
+  ]
+}

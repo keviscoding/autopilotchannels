@@ -54,7 +54,8 @@ export type Block =
       title: string;
       note?: string;
       fields: { key: string; label: string; placeholder: string }[];
-      items: { title: string; where: string; text: string; at?: string; href?: string; img?: Img }[];
+      /** copyLabel: the label on the copy box when the text isn't a prompt (default "Copy the prompt"). */
+      items: { title: string; where: string; text: string; copyLabel?: string; at?: string; href?: string; img?: Img }[];
     }
   /** A tickable plan. Ticks stay in this browser (localStorage, if it is allowed) under the block's id. */
   | { type: 'checklist'; id: string; title: string; note?: string; items: { title: string; text?: string }[] }
