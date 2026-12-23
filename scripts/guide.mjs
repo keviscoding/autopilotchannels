@@ -108,11 +108,11 @@ function proofIds() {
   return new Set([...src.matchAll(/^\s{2}([a-z0-9_]+): \{$/gm)].map((m) => m[1]));
 }
 
-const BLOCK_TYPES = new Set(['p', 'steps', 'copy', 'details', 'figure', 'gallery', 'split', 'cards', 'table', 'board', 'callout', 'links', 'entries', 'proof', 'kit', 'checklist', 'calc', 'hours', 'barcheck']);
+const BLOCK_TYPES = new Set(['p', 'steps', 'copy', 'details', 'figure', 'gallery', 'split', 'cards', 'table', 'board', 'callout', 'links', 'entries', 'proof', 'kit', 'checklist', 'calc', 'hours', 'costs', 'barcheck']);
 
 // The QUALITY FLOOR (owner's kudos 2026-12-15 on /guide/7-niches and /guide/youtube-agent-skill; the full checklist
 // is in the workspace's handoffs/guide-pages.md). These are the parts a script can hold every page to.
-const HANDS_ON = new Set(['copy', 'board', 'entries', 'kit', 'checklist', 'calc', 'hours', 'barcheck']); // the reader does the thing from the video on the page
+const HANDS_ON = new Set(['copy', 'board', 'entries', 'kit', 'checklist', 'calc', 'hours', 'costs', 'barcheck']); // the reader does the thing from the video on the page
 // Paid follower ads (spec "ad": true): Meta removes ads whose page promises income. Only proof with no money in it.
 const AD_PROOF = new Set(['noah_ad', 'leandro_ypp', 'leandro', 'sasha_ad']);
 const AD_MONEY = /\$|\bRPM\b|\bCPM\b|\bincome\b|\bget paid\b|\bpassive\b|\brevenue\b|\bpaycheck|\bsalary|\bprofit|\bdollars?\b|\bmoney\b|\bcash\b|\bearn(?:s|ed|ing|ings)?\b|\bEarnings?\b|\bside hustle/i;

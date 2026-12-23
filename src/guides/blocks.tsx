@@ -272,6 +272,61 @@ function Calc({ b }: { b: Extract<Block, { type: 'calc' }> }) {
   );
 }
 
+function Costs({ b }: { b: Extract<Block, { type: 'costs' }> }) {
+  const [on, setOn] = useState(b.items.map((i) => i.on));
+  const [videos, setVideos] = useState(String(b.videos));
+  const [pay, setPay] = useState(String(b.pay));
+  const [rpm, setRpm] = useState(String(b.rpm));
+  const read = (x: string) => Math.max(0, Number(x.replace(/[^0-9.]/g, '')) || 0);
+  const n = read(videos);
+  const r = read(rpm);
+  const self = b.items.reduce((sum, it, i) => sum + (on[i] ? it.cost * (it.per === 'video' ? n : 1) : 0), 0);
+  const paid = n * read(pay);
+  const cover = (x: number) => (r > 0 ? Math.ceil((x / r) * 1000).toLocaleString('en-US') + ' views' : 'type a rate');
+  const field = (label: string, val: string, set: (x: string) => void) => (
+    <label className="gd-calc__one">
+      <span>{label}</span>
+      <input type="text" inputMode="decimal" value={val} onChange={(e) => set(e.target.value)} />
+    </label>
+  );
+  const col = (label: string, total: number, small: string) => (
+    <div className="gd-bar__col">
+      <b>{label}</b>
+      <strong className="gd-bar__big">{money(total)}</strong>
+      <small>{small}</small>
+      <ul>
+        <li><span>Per video</span><em>{n > 0 ? money(total / n) : '-'}</em></li>
+        <li><span>Covered by</span><em>{cover(total)}</em></li>
+      </ul>
+    </div>
+  );
+  return (
+    <div className="gd-calc gd-bar">
+      <b className="gd-calc__title">{b.title}</b>
+      <p className="gd-bar__q">Tap what you'd pay for</p>
+      <div className="gd-calc__presets">
+        {b.items.map((it, i) => (
+          <button type="button" key={it.label} aria-pressed={on[i]} className={on[i] ? 'is-on' : ''} onClick={() => setOn(on.map((x, j) => (j === i ? !x : x)))}>
+            {it.label}
+          </button>
+        ))}
+      </div>
+      <p className="gd-bar__q">Your numbers</p>
+      <div className="gd-bar__fields">
+        {field('Videos a month', videos, setVideos)}
+        {field('If you pay someone, $ per video', pay, setPay)}
+        {field('Example rate, $ per 1,000 views', rpm, setRpm)}
+      </div>
+      <div className="gd-bar__cols" aria-live="polite">
+        {col('Yourself, with AI', self, 'a month in tools')}
+        {col('Paying someone', paid, 'a month for the videos')}
+      </div>
+      {b.cap && n > b.cap.videos && <p className="gd-calc__vs"><Rich text={b.cap.text} /></p>}
+      {b.note && <p className="gd-calc__note"><Rich text={b.note} /></p>}
+    </div>
+  );
+}
+
 function Hours({ b }: { b: Extract<Block, { type: 'hours' }> }) {
   const [mins, setMins] = useState(String(b.minutes));
   const m = Math.max(0, Number(mins.replace(/[^0-9.]/g, '')) || 0);
@@ -541,6 +596,8 @@ function BlockView({ b }: { b: Block }) {
       return <Calc b={b} />;
     case 'hours':
       return <Hours b={b} />;
+    case 'costs':
+      return <Costs b={b} />;
     case 'barcheck':
       return <BarCheck b={b} />;
     case 'callout':

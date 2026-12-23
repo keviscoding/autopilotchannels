@@ -1,0 +1,416 @@
+{
+  "slug": "channel-costs",
+  "keyword": "BUDGET",
+  "video": {
+    "job": "d503bf67",
+    "title": "What a faceless YouTube channel really costs a month"
+  },
+  "promise": "The free training, plus every cost from the video: what each tool costs, the month doing it yourself against paying someone, and how many views cover it.",
+  "asOf": "23 December 2026",
+  "meta": {
+    "title": "What a faceless YouTube channel costs a month | HeadStart Channels",
+    "description": "Every cost from the video with its price page: about $45 a month doing it yourself with AI, about $420 paying someone for 12 videos, and a calculator for your own numbers.",
+    "ogImage": "/guide/channel-costs/og.jpg"
+  },
+  "hero": {
+    "kicker": "Every cost from the video",
+    "title": "What a faceless channel *really costs a month*",
+    "sub": "About $45 if you do it yourself with AI. About $420 if you pay someone for 12 videos. Here's what's in both numbers, and a calculator for yours.",
+    "fan": [
+      {
+        "src": "/guide/channel-costs/img/ffmpeg.jpg",
+        "alt": "FFmpeg's home page: a complete, cross-platform solution to record, convert and stream audio and video",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/channel-costs/img/elevenlabs-creator.jpg",
+        "alt": "ElevenLabs pricing page: Creator plan, $11 first month, then $22 per month",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/channel-costs/img/nano-banana-price.jpg",
+        "alt": "Google's price table for Nano Banana 3: equivalent to $0.0336 per 1K image, $0.0504 per 2K image, $0.113 per 4K image",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Prices checked 23 Dec",
+      "US dollars, before tax",
+      "Calculator included"
+    ]
+  },
+  "sections": [
+    {
+      "id": "calculator",
+      "title": "Work out *your own month*",
+      "nav": "The calculator",
+      "lead": "It starts with the numbers from the video. Change anything.",
+      "blocks": [
+        {
+          "type": "costs",
+          "title": "What will it cost me?",
+          "videos": 12,
+          "pay": 35,
+          "rpm": 12,
+          "items": [
+            {
+              "label": "Claude Pro, $20",
+              "cost": 20,
+              "per": "month",
+              "on": true
+            },
+            {
+              "label": "AI voice, $22",
+              "cost": 22,
+              "per": "month",
+              "on": true
+            },
+            {
+              "label": "Thumbnails, $0.20 a video",
+              "cost": 0.2,
+              "per": "video",
+              "on": true
+            },
+            {
+              "label": "ChatGPT Plus, $20",
+              "cost": 20,
+              "per": "month",
+              "on": false
+            }
+          ],
+          "cap": {
+            "videos": 12,
+            "text": "More than 12 ten-minute videos won't fit in the $22 voice plan. Add the cost of a bigger one."
+          },
+          "note": "In the video I round thumbnails up to $3, which makes $45. The rate is **an example, not what you'll earn**. Yours depends on your niche and your viewers, and a new channel earns nothing from ads until YouTube accepts it into the Partner Program."
+        }
+      ]
+    },
+    {
+      "id": "yourself",
+      "title": "Doing it yourself: *about $45*",
+      "nav": "Doing it yourself",
+      "tone": "sand",
+      "lead": "This is for about 12 ten-minute videos a month.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": "$20",
+              "icon": "pen-line",
+              "title": "Claude Pro",
+              "chips": [
+                "Every month"
+              ],
+              "rows": [
+                {
+                  "label": "What it does.",
+                  "text": "Your scripts. **Claude Code** comes with the same plan, so it can edit your videos too."
+                },
+                {
+                  "label": "Good to know.",
+                  "text": "Both share the plan's usage limits, so a big editing day can use them up. Paid yearly, it works out at $17 a month."
+                }
+              ],
+              "links": [
+                {
+                  "label": "Claude's prices",
+                  "href": "https://claude.com/pricing",
+                  "icon": "external-link"
+                }
+              ]
+            },
+            {
+              "n": "$22",
+              "icon": "audio-lines",
+              "title": "An AI voice",
+              "chips": [
+                "Every month",
+                "ElevenLabs Creator"
+              ],
+              "img": {
+                "src": "/guide/channel-costs/img/elevenlabs-creator.jpg",
+                "alt": "ElevenLabs pricing page: Creator plan, $11 first month, then $22 per month",
+                "frame": "phone",
+                "caption": "ElevenLabs, 23 Dec. Tap to open it.",
+                "href": "https://elevenlabs.io/pricing"
+              },
+              "rows": [
+                {
+                  "label": "What it does.",
+                  "text": "Reads your scripts out loud. The plan covers about 121 minutes a month."
+                },
+                {
+                  "label": "Good to know.",
+                  "text": "Twelve ten-minute videos use 120 of those minutes. That leaves almost nothing for retakes, so get the script right first."
+                },
+                {
+                  "label": "Cheaper.",
+                  "text": "Record your own voice and this line is **$0**.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": "$3",
+              "icon": "image",
+              "title": "Thumbnails",
+              "chips": [
+                "About 5 cents a try",
+                "Nano Banana 3"
+              ],
+              "img": {
+                "src": "/guide/channel-costs/img/nano-banana-price.jpg",
+                "alt": "Google's price table for Nano Banana 3: equivalent to $0.0336 per 1K image, $0.0504 per 2K image, $0.113 per 4K image",
+                "frame": "phone",
+                "caption": "Google's price table, 23 Dec: $0.0504 for a 2K image. Tap to open it.",
+                "href": "https://ai.google.dev/gemini-api/docs/pricing"
+              },
+              "rows": [
+                {
+                  "label": "The sum.",
+                  "text": "Four tries for each of 12 videos is 48 images, about $2.40. I round it up to $3."
+                },
+                {
+                  "label": "Good to know.",
+                  "text": "This is Google's pay-as-you-go price, and it needs a card on file."
+                }
+              ]
+            },
+            {
+              "n": "$0",
+              "icon": "scissors",
+              "title": "The editing tools",
+              "chips": [
+                "Free",
+                "Open source"
+              ],
+              "img": {
+                "src": "/guide/channel-costs/img/whisper.jpg",
+                "alt": "OpenAI's Whisper on GitHub: speech recognition, MIT license",
+                "frame": "phone",
+                "caption": "Whisper on GitHub, 23 Dec. Tap to open it.",
+                "href": "https://github.com/openai/whisper"
+              },
+              "rows": [
+                {
+                  "label": "What they do.",
+                  "text": "Claude Code uses them on your computer. **FFmpeg** cuts and joins the video. **Whisper** turns speech into text for the captions."
+                }
+              ],
+              "links": [
+                {
+                  "label": "FFmpeg",
+                  "href": "https://ffmpeg.org/",
+                  "icon": "external-link"
+                },
+                {
+                  "label": "Whisper",
+                  "href": "https://github.com/openai/whisper",
+                  "icon": "external-link"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**$20 + $22 + $3 = $45 a month.** ChatGPT Plus is another $20 if you want it, but you don't need both to start. What this doesn't count is your time."
+        }
+      ]
+    },
+    {
+      "id": "paying",
+      "title": "Paying someone: *about $35 a video*",
+      "nav": "Paying someone",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/channel-costs/img/opening-the-books.jpg",
+            "alt": "The thumbnail of Kevis's video about the costs, revenue and mistakes of a faceless YouTube channel: opening the books",
+            "frame": "browser",
+            "caption": "My video on what a channel costs. Tap to watch from 7:38.",
+            "href": "https://www.youtube.com/watch?v=wpz_d52Tb28&t=458s"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "Once you find someone to make the videos for you, I'd budget **about $35 a video**, all in. For 12 videos, that's **$420 a month**."
+            },
+            {
+              "type": "p",
+              "text": "That's my own estimate, not a market price. I aim for $30 to $50. Ask for one paid test video before you agree to a month."
+            }
+          ]
+        },
+        {
+          "type": "copy",
+          "label": "Ask this before you pay anyone",
+          "text": "Hi! I'm looking for someone to make [NUMBER] videos a month, about [MINUTES] minutes each. Here's one in the style I want: [LINK]\n\n1. What's your price per finished video?\n2. Does that include the script, the voice, the edit and the thumbnail?\n3. How many rounds of changes are included?\n4. Do you have the rights to all the clips and music you use?\n5. Could we start with one paid test video?"
+        }
+      ]
+    },
+    {
+      "id": "break-even",
+      "title": "How many views *cover a video*?",
+      "nav": "Break-even",
+      "tone": "sand",
+      "lead": "Take what the video cost, divide it by what you earn per 1,000 views, and multiply by 1,000.",
+      "blocks": [
+        {
+          "type": "cards",
+          "items": [
+            {
+              "title": "At $12 per 1,000 views",
+              "icon": "calculator",
+              "text": "$35 ÷ $12 × 1,000 = about 2,900 views."
+            },
+            {
+              "title": "At $8 per 1,000 views",
+              "icon": "calculator",
+              "text": "$35 ÷ $8 × 1,000 = about 4,400 views."
+            }
+          ]
+        },
+        {
+          "type": "calc",
+          "title": "Try your own rate",
+          "views": 2917,
+          "rpm": 12,
+          "note": "Both rates are **examples to show the sum**, not income to expect. Some niches earn far less. Already earning? Use the RPM in your own YouTube Studio."
+        },
+        {
+          "type": "p",
+          "text": "You're only in profit once the views have covered the cost. Until YouTube accepts you into the Partner Program, count the whole amount as money spent."
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "title": "What to pay for, *and when*",
+      "nav": "What to pay for first",
+      "lead": "You don't need all of it on day one. This is the order I'd do it in.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "channel-costs",
+          "title": "Spend in this order",
+          "note": "Your ticks are saved in this browser only.",
+          "items": [
+            {
+              "title": "Open the channel",
+              "text": "It's free."
+            },
+            {
+              "title": "Pick your niche and write the first script on a free plan",
+              "text": "Find out if you like the work before you pay."
+            },
+            {
+              "title": "Set the most you'll spend each month",
+              "text": "An amount you'd be fine never seeing again."
+            },
+            {
+              "title": "Pay for Claude when the free plan stops you"
+            },
+            {
+              "title": "Pay for the voice when a script is ready to read"
+            },
+            {
+              "title": "Make thumbnails one video at a time"
+            },
+            {
+              "title": "Write down every renewal date",
+              "text": "Cancel anything you didn't use this month."
+            },
+            {
+              "title": "Pay a person last",
+              "text": "Once you know what a good video on your channel looks like."
+            }
+          ]
+        },
+        {
+          "type": "kit",
+          "title": "Your budget, on one page",
+          "note": "Fill it in and copy it into your notes.",
+          "fields": [
+            {
+              "key": "max",
+              "label": "The most I'll spend a month",
+              "placeholder": "$45"
+            },
+            {
+              "key": "videos",
+              "label": "Videos a month",
+              "placeholder": "12"
+            },
+            {
+              "key": "tools",
+              "label": "What I'm paying for",
+              "placeholder": "Claude Pro and a voice plan"
+            },
+            {
+              "key": "check",
+              "label": "When I'll look at it again",
+              "placeholder": "the 1st of next month"
+            }
+          ],
+          "items": [
+            {
+              "title": "My channel budget",
+              "where": "Your notes app",
+              "text": "Most I'll spend a month: {max}\nVideos a month: {videos}\nPaying for: {tools}\nI'll check it again on: {check}\n\nOn that day:\n- What did I really spend?\n- Which tool didn't I use? Cancel it.\n- What did one video cost me?",
+              "copyLabel": "Copy it into your notes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "shield-check",
+          "title": "What these numbers leave out",
+          "paras": [
+            "**Tax and currency.** Prices are in US dollars before tax. You may see a different price where you live.",
+            "**Your time.** Doing it yourself is cheaper because you do the work.",
+            "**Longer or more videos.** The voice plan is the first thing you'll outgrow.",
+            "**First-month offers.** ElevenLabs shows $11 for the first month. I count the full $22, because that's what you pay after that.",
+            "**None of this promises income.** It's what a channel costs, not what it earns. Prices change, so check each page before you buy."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "From *people we work with*",
+    "lead": "Their own screens. They're results, not what a budget buys.",
+    "ids": [
+      "noah",
+      "leandro"
+    ]
+  },
+  "vsl": {
+    "title": "Now you know the cost. *Here's the free training.*",
+    "body": [
+      "You asked for the free training, so here it is. It covers what comes before you spend anything: picking the niche, choosing a format you can repeat, and making the videos around your job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Costs checked by our team on 23 Dec 2026 (handover note 2026-12-23-budget-checked-costs), in US dollars before tax.",
+    "Claude Pro, $20 monthly or $17 a month paid yearly, Claude Code included: claude.com/pricing. ChatGPT Plus, $20: chatgpt.com/pricing.",
+    "ElevenLabs Creator, $22 a month ($11 first month), 121k credits, about 121 minutes: elevenlabs.io/pricing.",
+    "Nano Banana 3, $0.0504 per 2K image: ai.google.dev/gemini-api/docs/pricing. 48 images is about $2.42.",
+    "FFmpeg (ffmpeg.org) and Whisper (github.com/openai/whisper, MIT license): free and open source.",
+    "About $35 a video, and the $30 to $50 target: Kevis's own estimate, youtube.com/watch?v=wpz_d52Tb28 at 7:38 and 9:59.",
+    "We're not affiliated with Anthropic, OpenAI, ElevenLabs or Google.",
+    "Proof: big-frontier/personal-brand/proof/pool.json (noah, leandro)."
+  ]
+}
