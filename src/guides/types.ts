@@ -154,6 +154,8 @@ export type GuideSpec = {
     /** Use *word* for the green emphasis. */
     title: string;
     sub: string;
+    /** The reel promised "the free training": a button to it at the top, with this line under it. */
+    training?: string;
     img?: Img;
     /** Several phone screenshots fanned out instead of one picture. */
     fan?: Img[];
