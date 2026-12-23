@@ -1,6 +1,9 @@
 {
   "slug": "solo-costs",
-  "keyword": "WALLET",
+  "keyword": "RECEIPT",
+  "alsoWords": [
+    "WALLET"
+  ],
   "video": {
     "job": "f7082cc6",
     "title": "Every single cost of running a faceless channel by yourself"

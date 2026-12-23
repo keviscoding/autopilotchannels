@@ -202,11 +202,11 @@ function check() {
     if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(spec.slug || '')) bad('slug must be lowercase words joined by -');
     // alsoWords (other words whose DM opens this page) follow the same rules as the keyword
     for (const word of [spec.keyword, ...(spec.alsoWords || [])]) {
-      if (!/^[A-Z0-9]{2,20}$/.test(word || '')) {
-        bad(`keyword "${word}" must be one word in capitals (A-Z, 0-9)`);
+      if (!/^[A-Z0-9]{2,20}( [A-Z0-9]{2,20})?$/.test(word || '')) {
+        bad(`keyword "${word}" must be capitals (A-Z, 0-9): one word, or two only when he said two on the reel`);
         continue;
       }
-      const k = word.toLowerCase();
+      const k = word.toLowerCase().replaceAll(' ', '');
       const others = [...LIVE_WORDS, ...Object.entries(OWN_TYPOS).filter(([own]) => own !== k).flatMap(([own, t]) => [own, ...t])];
       // HEADSTART (the catch-all free training) is said out loud on filmed reels (ae43): their page rides on it by a
       // post-scoped flow, so its own typo triggers are not a clash.
@@ -258,7 +258,7 @@ function check() {
     floor(spec, bad);
     adCheck(spec, bad);
     if (!problems.some((p) => p.startsWith(where))) {
-      const src = spec.source || `ig-${(spec.keyword || '').toLowerCase()}`;
+      const src = spec.source || `ig-${(spec.keyword || '').toLowerCase().replaceAll(' ', '')}`;
       console.log(`ok  ${spec.slug.padEnd(24)} keyword ${spec.keyword.padEnd(10)} DM link ${SITE}/guide/${spec.slug}?source=${src}`);
     }
   }

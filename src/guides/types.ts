@@ -131,7 +131,7 @@ export type Section = {
 
 export type GuideSpec = {
   slug: string;
-  /** The comment keyword this video uses (chat33 flow). Tracking tag defaults to ig-<keyword lowercase>. */
+  /** The comment keyword he SAYS on the reel (chat33 flow). Tracking tag defaults to ig-<keyword lowercase, no space>. */
   keyword: string;
   /** Other comment words whose DM opens this page with ?source=ig-<word> (a simpler word for a re-worded script).
    *  The page says "You commented <word>" only for `keyword` or one of these, never text from the URL. */
