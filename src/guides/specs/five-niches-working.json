@@ -425,11 +425,11 @@
     }
   ],
   "proof": {
-    "title": "Working right now, *on our side too*",
-    "lead": "Two of our clients, from their own screens:",
+    "title": "Two of our clients, *on their own screens*",
+    "lead": "They're examples, not promises.",
     "ids": [
       "leandro",
-      "guilherme"
+      "noah"
     ]
   },
   "vsl": {
@@ -447,6 +447,6 @@
     "Today's bar (1,000 subscribers with 4,000 qualified watch hours in 12 months, or 10M qualified Shorts views in 90 days): YouTube Help answer 72851, captured 21 Dec 2026. From 1 Feb 2027 for new applicants, 8,000 qualified watch hours in 365 days or 20M qualified Shorts views in 90 days, channels already in YPP not affected: YouTube's announcement (Team YouTube, 10 Aug 2026, support.google.com/youtube/blog/451804019), captured 21 Dec 2026. Subscribers staying at 1,000: vidIQ, YouTube Monetization Requirements Are Changing in 2027 (vidiq.com/blog/post/youtube-partner-program-changes-2027).",
     "Mass-produced, templated content isn't monetized: YouTube channel monetization policies, YouTube Help answer 1311392.",
     "RPMs are left out on purpose: the reel didn't say any.",
-    "Proof: big-frontier/personal-brand/proof/pool.json (leandro, the proof the cut showed; guilherme)."
+    "Proof: big-frontier/personal-brand/proof/pool.json (leandro, the proof the cut showed; noah)."
   ]
 }

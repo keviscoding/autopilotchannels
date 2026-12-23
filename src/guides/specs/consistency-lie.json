@@ -428,11 +428,11 @@
     }
   ],
   "proof": {
-    "title": "Once the niche was right, *the uploads counted*",
-    "lead": "Guilherme from the video, and Leandro, whose channel for older viewers took off about three weeks after he joined.",
+    "title": "Two more clients, *on their own screens*",
+    "lead": "Leandro's channel for older viewers took off about three weeks after he joined. Noah built his beside an IT job.",
     "ids": [
-      "guilherme",
-      "leandro"
+      "leandro",
+      "noah"
     ]
   },
   "vsl": {
@@ -447,6 +447,6 @@
     "Guilherme: his interview on my channel, Forget Selling PDFs, This AI Hustle Paid Him $7k/Month In 28 Days.. (youtube.com/watch?v=mcns8yAYJU8, uploaded 9 Sep 2026). The body-cam niche and the first uploads, the push and the older videos are his words at 3:25-4:00 and 10:11-11:45. The screen is a frame at 14:03: How much you're earning, estimated, last 6 months (April-June US$0.00, July US$1,374.00, August US$7,324.03, September ongoing US$2,060.20). No channel name is shown.",
     "The graveyard table: YouTube search \"Why the Boeing 377 Failed\", read 21 Dec 2026: Airspeed (@AirspeedChannel) 904K views, 4 months; four uploads by other channels with the same title, 1.2K (3 weeks), 355 (2 months), 105 (3 months) and 102 (4 weeks). Results differ by person and day. Small channels left unnamed on purpose; we're not affiliated with any channel named here.",
     "YouTube Help, Understand your YouTube audience (answer 9314416, Computer): the Audience tab's Age and gender, Channels that your audience watches and What your audience watches reports, read 21 Dec 2026.",
-    "Proof: big-frontier/personal-brand/proof/pool.json (guilherme: his Studio in his interview, \"from flatlined uploads to $7K a month\"; leandro: his channel insights, blurred)."
+    "Proof: big-frontier/personal-brand/proof/pool.json (leandro: his channel insights, blurred; noah: his YouTube Studio, 28 days)."
   ]
 }
