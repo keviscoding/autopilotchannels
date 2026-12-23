@@ -5,17 +5,17 @@
     "job": "d503bf67",
     "title": "What a faceless YouTube channel really costs a month"
   },
-  "promise": "The free training, plus every cost from the video: what each tool costs, the month doing it yourself against paying someone, and how many views cover it.",
+  "promise": "The free training, plus every cost from the video: what each tool costs, the month doing it yourself against using an AI video tool, and how many views cover it.",
   "asOf": "23 December 2026",
   "meta": {
     "title": "What a faceless YouTube channel costs a month | HeadStart Channels",
-    "description": "Every cost from the video with its price page: about $45 a month doing it yourself with AI, about $420 paying someone for 12 videos, and a calculator for your own numbers.",
+    "description": "Every cost from the video with its price page: about $45 a month doing it yourself with AI, about $35 for a 30-minute video built by an AI video tool, and a calculator for your own numbers.",
     "ogImage": "/guide/channel-costs/og.jpg"
   },
   "hero": {
     "kicker": "Every cost from the video",
     "title": "What a faceless channel *really costs a month*",
-    "sub": "About $45 if you do it yourself with AI. About $420 if you pay someone for 12 videos. Here's what's in both numbers, and a calculator for yours.",
+    "sub": "About $45 if you do it yourself with AI. About $420 if an AI video tool builds you 12 long videos. Here's what's in both numbers, and a calculator for yours.",
     "fan": [
       {
         "src": "/guide/channel-costs/img/ffmpeg.jpg",
@@ -51,6 +51,8 @@
           "title": "What will it cost me?",
           "videos": 12,
           "pay": 35,
+          "payTitle": "AI video tool",
+          "payField": "AI video tool, $ per video",
           "rpm": 12,
           "items": [
             {
@@ -82,7 +84,7 @@
             "videos": 12,
             "text": "More than 12 ten-minute videos won't fit in the $22 voice plan. Add the cost of a bigger one."
           },
-          "note": "In the video I round thumbnails up to $3, which makes $45. The rate is **an example, not what you'll earn**. Yours depends on your niche and your viewers, and a new channel earns nothing from ads until YouTube accepts it into the Partner Program."
+          "note": "I round thumbnails up to $3, which makes $45. The $35 is for a video of about 30 minutes, so the two columns aren't the same length of video. The rate is **an example, not what you'll earn**. Yours depends on your niche and your viewers, and a new channel earns nothing from ads until YouTube accepts it into the Partner Program."
         }
       ]
     },
@@ -221,9 +223,9 @@
       ]
     },
     {
-      "id": "paying",
-      "title": "Paying someone: *about $35 a video*",
-      "nav": "Paying someone",
+      "id": "tool",
+      "title": "An AI video tool: *about $35 a video*",
+      "nav": "Using a video tool",
       "blocks": [
         {
           "type": "split",
@@ -231,25 +233,44 @@
             "src": "/guide/channel-costs/img/opening-the-books.jpg",
             "alt": "The thumbnail of Kevis's video about the costs, revenue and mistakes of a faceless YouTube channel: opening the books",
             "frame": "browser",
-            "caption": "My video on what a channel costs. Tap to watch from 7:38.",
-            "href": "https://www.youtube.com/watch?v=wpz_d52Tb28&t=458s"
+            "caption": "My video on what a channel costs. Tap to watch from 6:52.",
+            "href": "https://www.youtube.com/watch?v=wpz_d52Tb28&t=412s"
           },
           "blocks": [
             {
               "type": "p",
               "size": "lead",
-              "text": "Once you find someone to make the videos for you, I'd budget **about $35 a video**, all in. For 12 videos, that's **$420 a month**."
+              "text": "If an AI video tool builds the whole video, I'd budget **about $35 for one of about 30 minutes**. For 12 a month, that's about **$420**."
             },
             {
               "type": "p",
-              "text": "That's my own estimate, not a market price. I aim for $30 to $50. Ask for one paid test video before you agree to a month."
+              "text": "That's my own estimate, not a price list. I aim for $30 to $50. A shorter video, or a different tool, will cost something else."
             }
           ]
         },
         {
-          "type": "copy",
-          "label": "Ask this before you pay anyone",
-          "text": "Hi! I'm looking for someone to make [NUMBER] videos a month, about [MINUTES] minutes each. Here's one in the style I want: [LINK]\n\n1. What's your price per finished video?\n2. Does that include the script, the voice, the edit and the thumbnail?\n3. How many rounds of changes are included?\n4. Do you have the rights to all the clips and music you use?\n5. Could we start with one paid test video?"
+          "type": "p",
+          "text": "**Which one is for you?** Doing it yourself costs less money and more time. The tool costs more money and less time. Before you pay for a month, make one video and check these:"
+        },
+        {
+          "type": "cards",
+          "items": [
+            {
+              "title": "What did it really cost?",
+              "icon": "receipt",
+              "text": "Look at the credits you had before and after. Count the scenes you had to make again."
+            },
+            {
+              "title": "Would you post it?",
+              "icon": "eye",
+              "text": "Watch it all the way through with the sound on. Paying for a video you won't post is the expensive kind."
+            },
+            {
+              "title": "Can you use it to earn?",
+              "icon": "scale",
+              "text": "Check that your plan allows commercial use of the voice, the pictures and the music."
+            }
+          ]
         }
       ]
     },
@@ -326,7 +347,7 @@
               "text": "Cancel anything you didn't use this month."
             },
             {
-              "title": "Pay a person last",
+              "title": "Pay for a video tool last",
               "text": "Once you know what a good video on your channel looks like."
             }
           ]
@@ -409,7 +430,7 @@
     "ElevenLabs Creator, $22 a month ($11 first month), 121k credits, about 121 minutes: elevenlabs.io/pricing.",
     "Nano Banana 3, $0.0504 per 2K image: ai.google.dev/gemini-api/docs/pricing. 48 images is about $2.42.",
     "FFmpeg (ffmpeg.org) and Whisper (github.com/openai/whisper, MIT license): free and open source.",
-    "About $35 a video, and the $30 to $50 target: Kevis's own estimate, youtube.com/watch?v=wpz_d52Tb28 at 7:38 and 9:59.",
+    "About $35 for a video of about 30 minutes built with an AI video tool, and the $30 to $50 target: Kevis's own estimate, youtube.com/watch?v=wpz_d52Tb28 at 6:52 to 7:38 and 9:59. No price is given for hiring an editor: we have no checked one.",
     "We're not affiliated with Anthropic, OpenAI, ElevenLabs or Google.",
     "Proof: big-frontier/personal-brand/proof/pool.json (noah, leandro)."
   ]

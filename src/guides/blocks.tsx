@@ -314,12 +314,12 @@ function Costs({ b }: { b: Extract<Block, { type: 'costs' }> }) {
       <p className="gd-bar__q">Your numbers</p>
       <div className="gd-bar__fields">
         {field('Videos a month', videos, setVideos)}
-        {field('If you pay someone, $ per video', pay, setPay)}
+        {field(b.payField, pay, setPay)}
         {field('Example rate, $ per 1,000 views', rpm, setRpm)}
       </div>
       <div className="gd-bar__cols" aria-live="polite">
         {col('Yourself, with AI', self, 'a month in tools')}
-        {col('Paying someone', paid, 'a month for the videos')}
+        {col(b.payTitle, paid, 'a month for the videos')}
       </div>
       {b.cap && n > b.cap.videos && <p className="gd-calc__vs"><Rich text={b.cap.text} /></p>}
       {b.note && <p className="gd-calc__note"><Rich text={b.note} /></p>}
