@@ -50,6 +50,14 @@ export const PROOF: Record<string, Proof> = {
     img: '/guide/_shared/proof/leandro-insights.jpg',
     alt: "Leandro's channel insights: 236.9K views, 7.2K watch hours, 101,553 views in 48 hours",
   },
+  // Added 2026-12-23 (HUMAN page): the same screen, saying only what it shows.
+  leandro_views: {
+    id: 'leandro_views',
+    who: 'Leandro, Brazil',
+    line: '236.9K views in 28 days, on his own channel insights.',
+    img: '/guide/_shared/proof/leandro-insights.jpg',
+    alt: "Leandro's channel insights: 236.9K views in 28 days",
+  },
   // Added 2026-12-16 (RESEARCH page). His own WhatsApp to Kevis: YouTube Studio's Partner Program welcome, 15 Dec 2026,
   // "that second channel rn". The screen names no channel: it is his SECOND channel, not the one in 'leandro' above.
   // Profile photo left in, Kevis's call for WhatsApp win proof (proof pool, 2026-12-15).
