@@ -143,7 +143,9 @@ export type GuideSpec = {
   ad?: boolean;
   source?: string;
   /** The video this page belongs to: our job id and its title/hook, so a reader knows they are in the right place. */
-  video: { job: string; title: string; url?: string };
+  video: { job: string; title: string;
+    /** Shown instead of the quoted title, e.g. "my view jail reel": fits however he films the opening line. */
+    ref?: string; url?: string };
   /** What the video promised, in one line. The page must deliver all of it. */
   promise: string;
   /** Date the figures and screenshots were taken, shown under the page. */

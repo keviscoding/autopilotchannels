@@ -74,7 +74,7 @@ export default function GuideView({ spec }: { spec: GuideSpec }) {
               <div>
                 <b>Kevis Marr</b> <span className="gd-by__h">@kevis.marr</span>
                 <span className="gd-by__v">
-                  You commented <b>{word}</b> on “{spec.video.title}”. Here is all of it.
+                  You commented <b>{word}</b> on {spec.video.ref || `“${spec.video.title}”`}. Here is all of it.
                 </span>
               </div>
             </div>
