@@ -275,7 +275,7 @@ function Calc({ b }: { b: Extract<Block, { type: 'calc' }> }) {
 function Costs({ b }: { b: Extract<Block, { type: 'costs' }> }) {
   const [on, setOn] = useState(b.items.map((i) => i.on));
   const [videos, setVideos] = useState(String(b.videos));
-  const [pay, setPay] = useState(String(b.pay));
+  const [pay, setPay] = useState(String(b.pay ?? 0));
   const [rpm, setRpm] = useState(String(b.rpm));
   const read = (x: string) => Math.max(0, Number(x.replace(/[^0-9.]/g, '')) || 0);
   const n = read(videos);
@@ -314,12 +314,12 @@ function Costs({ b }: { b: Extract<Block, { type: 'costs' }> }) {
       <p className="gd-bar__q">Your numbers</p>
       <div className="gd-bar__fields">
         {field('Videos a month', videos, setVideos)}
-        {field(b.payField, pay, setPay)}
+        {b.payTitle && field(b.payField ?? b.payTitle, pay, setPay)}
         {field('Example rate, $ per 1,000 views', rpm, setRpm)}
       </div>
-      <div className="gd-bar__cols" aria-live="polite">
+      <div className="gd-bar__cols" aria-live="polite" style={b.payTitle ? undefined : { gridTemplateColumns: '1fr' }}>
         {col('Yourself, with AI', self, 'a month in tools')}
-        {col(b.payTitle, paid, 'a month for the videos')}
+        {b.payTitle && col(b.payTitle, paid, 'a month for the videos')}
       </div>
       {b.cap && n > b.cap.videos && <p className="gd-calc__vs"><Rich text={b.cap.text} /></p>}
       {b.note && <p className="gd-calc__note"><Rich text={b.note} /></p>}

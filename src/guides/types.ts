@@ -76,10 +76,11 @@ export type Block =
       note?: string;
       /** Start values. */
       videos: number;
-      pay: number;
+      /** Optional second column: a price per video to compare with. Leave the three out for one column. */
+      pay?: number;
       /** What the per-video price buys: the column's title and the input's label. */
-      payTitle: string;
-      payField: string;
+      payTitle?: string;
+      payField?: string;
       rpm: number;
       items: { label: string; cost: number; per: 'month' | 'video'; on: boolean }[];
       /** Shown when the reader types more videos than one plan covers. */

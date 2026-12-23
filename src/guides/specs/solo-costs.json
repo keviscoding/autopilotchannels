@@ -1,0 +1,379 @@
+{
+  "slug": "solo-costs",
+  "keyword": "WALLET",
+  "video": {
+    "job": "f7082cc6",
+    "title": "Every single cost of running a faceless channel by yourself"
+  },
+  "promise": "The free training, plus every cost of the solo setup from the video, a calculator, and the prompts for each step: ideas, thumbnail, script and edit.",
+  "asOf": "23 December 2026",
+  "meta": {
+    "title": "What it costs to run a faceless channel by yourself | HeadStart Channels",
+    "description": "The solo setup from the video, about $50 a month to start: Claude, ChatGPT, a starter voice plan and thumbnails. With a calculator and the prompts for each step.",
+    "ogImage": "/guide/solo-costs/og.jpg"
+  },
+  "hero": {
+    "kicker": "The solo setup from the video",
+    "title": "Run a faceless channel by yourself, *for about $50 a month*",
+    "sub": "Two AI plans, a starter voice and a few cents for each thumbnail. Here's every cost, how many videos it covers, and the prompts to make one.",
+    "fan": [
+      {
+        "src": "/guide/solo-costs/img/claude-code.jpg",
+        "alt": "Claude Code's own docs: an agentic coding tool that edits files and runs commands, available in your terminal, IDE, desktop app and browser",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/solo-costs/img/elevenlabs-starter.jpg",
+        "alt": "ElevenLabs pricing page: Starter plan, $1 first month, then $6 per month, with a commercial license",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/solo-costs/img/nano-banana-price.jpg",
+        "alt": "Google's price table for Nano Banana 3: equivalent to $0.0336 per 1K image, $0.0504 per 2K image, $0.113 per 4K image",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Prices checked 23 Dec",
+      "US dollars, before tax",
+      "5 prompts to copy"
+    ]
+  },
+  "sections": [
+    {
+      "id": "costs",
+      "title": "Every cost, *one by one*",
+      "nav": "Every cost",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": "$20",
+              "icon": "pen-line",
+              "title": "Claude Pro",
+              "chips": [
+                "Every month"
+              ],
+              "img": {
+                "src": "/guide/solo-costs/img/claude-code.jpg",
+                "alt": "Claude Code's own docs: an agentic coding tool that edits files and runs commands, available in your terminal, IDE, desktop app and browser",
+                "frame": "phone",
+                "caption": "Claude Code's own page, 23 Dec. Tap to open it.",
+                "href": "https://code.claude.com/docs/en/overview"
+              },
+              "rows": [
+                {
+                  "label": "What it does.",
+                  "text": "Writes your scripts. **Claude Code** comes with the plan and can edit your videos on your computer."
+                },
+                {
+                  "label": "Good to know.",
+                  "text": "Both share the plan's usage limits, so don't leave all your editing for one day."
+                }
+              ],
+              "links": [
+                {
+                  "label": "Claude's prices",
+                  "href": "https://claude.com/pricing",
+                  "icon": "external-link"
+                }
+              ]
+            },
+            {
+              "n": "$20",
+              "icon": "lightbulb",
+              "title": "ChatGPT Plus",
+              "chips": [
+                "Every month",
+                "You can add it later"
+              ],
+              "rows": [
+                {
+                  "label": "What it does.",
+                  "text": "Gives you a second set of ideas. Ask it the same question as Claude and keep the better answer."
+                },
+                {
+                  "label": "Cheaper.",
+                  "text": "Start with ChatGPT's free plan and this line is **$0** until you hit its limits.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "ChatGPT's prices",
+                  "href": "https://chatgpt.com/pricing/",
+                  "icon": "external-link"
+                }
+              ]
+            },
+            {
+              "n": "$6",
+              "icon": "audio-lines",
+              "title": "A starter voice",
+              "chips": [
+                "Every month",
+                "ElevenLabs Starter"
+              ],
+              "img": {
+                "src": "/guide/solo-costs/img/elevenlabs-starter.jpg",
+                "alt": "ElevenLabs pricing page: Starter plan, $1 first month, then $6 per month, with a commercial license",
+                "frame": "phone",
+                "caption": "ElevenLabs, 23 Dec. Tap to open it.",
+                "href": "https://elevenlabs.io/pricing"
+              },
+              "rows": [
+                {
+                  "label": "What it does.",
+                  "text": "Reads your scripts out loud. You get about 30 minutes a month, and it includes a commercial license."
+                },
+                {
+                  "label": "Good to know.",
+                  "text": "That's **about three ten-minute videos**. For more, the next plan is $22 for about 121 minutes."
+                }
+              ]
+            },
+            {
+              "n": "5¢",
+              "icon": "image",
+              "title": "Each thumbnail try",
+              "chips": [
+                "Pay as you go",
+                "Nano Banana 3"
+              ],
+              "img": {
+                "src": "/guide/solo-costs/img/nano-banana-price.jpg",
+                "alt": "Google's price table for Nano Banana 3: equivalent to $0.0336 per 1K image, $0.0504 per 2K image, $0.113 per 4K image",
+                "frame": "phone",
+                "caption": "Google's price table, 23 Dec: $0.0504 for a 2K image. Tap to open it.",
+                "href": "https://ai.google.dev/gemini-api/docs/pricing"
+              },
+              "rows": [
+                {
+                  "label": "The sum.",
+                  "text": "Four tries is about 20 cents a video."
+                },
+                {
+                  "label": "Good to know.",
+                  "text": "This is Google's pay-as-you-go price, and it needs a card on file."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**$20 + $20 + $6 + a little for thumbnails = about $47.** Call it $50. The tools Claude Code edits with, [FFmpeg](https://ffmpeg.org/) and [Whisper](https://github.com/openai/whisper), are free. So is opening the channel."
+        }
+      ]
+    },
+    {
+      "id": "calculator",
+      "title": "What will *your month* cost?",
+      "nav": "The calculator",
+      "tone": "sand",
+      "lead": "Tap a tool to add it or take it out.",
+      "blocks": [
+        {
+          "type": "costs",
+          "title": "My solo month",
+          "videos": 3,
+          "rpm": 8,
+          "items": [
+            {
+              "label": "Claude Pro, $20",
+              "cost": 20,
+              "per": "month",
+              "on": true
+            },
+            {
+              "label": "ChatGPT Plus, $20",
+              "cost": 20,
+              "per": "month",
+              "on": true
+            },
+            {
+              "label": "Starter voice, $6",
+              "cost": 6,
+              "per": "month",
+              "on": true
+            },
+            {
+              "label": "Bigger voice plan, $22",
+              "cost": 22,
+              "per": "month",
+              "on": false
+            },
+            {
+              "label": "Thumbnails, $0.20 a video",
+              "cost": 0.2,
+              "per": "video",
+              "on": true
+            }
+          ],
+          "cap": {
+            "videos": 3,
+            "text": "More than three ten-minute videos? Turn the starter voice off and the bigger voice plan on. That one covers about 12."
+          },
+          "note": "The rate is **an example, not what you'll earn**. A new channel earns nothing from ads until YouTube accepts it into the Partner Program."
+        },
+        {
+          "type": "p",
+          "text": "**Where does the $100 come from?** In the video I say it's closer to $100 if you post a lot. That's the round number I'd set aside for a busy month, not a price list: you'd need the bigger voice plan, more thumbnails, and maybe more room on your AI plans."
+        }
+      ]
+    },
+    {
+      "id": "one-video",
+      "title": "Make one video *with it*",
+      "nav": "The five prompts",
+      "lead": "Fill in the boxes and the prompts fill themselves in. Use them in order.",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "One video, start to finish",
+          "note": "Give the first prompt to Claude and to ChatGPT. Everything after that goes where it says.",
+          "fields": [
+            {
+              "key": "niche",
+              "label": "Your niche",
+              "placeholder": "how things were built before machines"
+            },
+            {
+              "key": "viewer",
+              "label": "Who it's for",
+              "placeholder": "people who like engineering and history"
+            },
+            {
+              "key": "title",
+              "label": "The title you picked",
+              "placeholder": "How did they cut gears before machines?"
+            }
+          ],
+          "items": [
+            {
+              "title": "Get ideas from both",
+              "where": "Claude, then ChatGPT",
+              "text": "I make faceless YouTube videos about {niche}, for {viewer}.\n\nBelow are titles and transcripts from videos in this niche that got a lot of views. First tell me what the best ones have in common. Then give me 10 new video ideas, each with a title.\n\nDon't copy their stories. Mark any idea where the facts need checking.\n\n[PASTE TITLES AND TRANSCRIPTS]"
+            },
+            {
+              "title": "Keep the better idea",
+              "where": "Claude",
+              "text": "Here are two lists of video ideas for {viewer}.\n\nLIST A:\n[PASTE CLAUDE'S IDEAS]\n\nLIST B:\n[PASTE CHATGPT'S IDEAS]\n\nPick the three strongest. For each one, say in one sentence why someone would click, and what the video has to show to keep the title's promise."
+            },
+            {
+              "title": "Make the thumbnail",
+              "where": "Nano Banana 3",
+              "text": "Make a YouTube thumbnail, 16:9, for a video called \"{title}\".\n\nOne clear subject, one thing that makes people curious, and a simple background. It has to be readable on a phone. No more than four words of text, and don't repeat the title."
+            },
+            {
+              "title": "Write the script",
+              "where": "Claude",
+              "text": "Write a ten-minute script for \"{title}\", for {viewer}.\n\n- Open with the question in the title, not a greeting.\n- Tell one story from start to finish.\n- Answer the title's question before the end.\n- Use short, spoken sentences.\n\nAfter the script, list every fact I need to check, with where I could check it."
+            },
+            {
+              "title": "Edit the video",
+              "where": "Claude Code, in the video's folder",
+              "text": "This folder has everything for my video \"{title}\": voice.mp3, script.txt and a pictures folder.\n\nFirst show me your plan and wait for my OK. Then:\n- use Whisper to get the timing of each sentence\n- put the matching picture on screen for each part\n- add captions that are easy to read on a phone\n- export a 1080p MP4 with FFmpeg\n\nWork on copies and never change my original files. If something isn't installed, tell me what it is before you install it."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "ear",
+          "title": "Before you post it",
+          "paras": [
+            "Watch the whole video once with the sound on. Check the facts, the captions and that every picture fits what's being said. If the next video would come out looking the same, change the story, not just the topic."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "title": "Pay for it *in this order*",
+      "nav": "What to pay for first",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "solo-costs",
+          "title": "Start small",
+          "note": "Your ticks are saved in this browser only.",
+          "items": [
+            {
+              "title": "Open the channel",
+              "text": "Free."
+            },
+            {
+              "title": "Get your first ideas on the free plans"
+            },
+            {
+              "title": "Pay for Claude when you're ready to write and edit",
+              "text": "$20."
+            },
+            {
+              "title": "Read the first script yourself, or get the starter voice",
+              "text": "$0 or $6."
+            },
+            {
+              "title": "Make the thumbnail",
+              "text": "About 20 cents."
+            },
+            {
+              "title": "Post three videos before you add anything else"
+            },
+            {
+              "title": "Add ChatGPT Plus or the bigger voice plan if you keep hitting the limits"
+            },
+            {
+              "title": "Check your renewals on the 1st of every month",
+              "text": "Cancel what you didn't use."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "shield-check",
+          "title": "What the $50 doesn't tell you",
+          "paras": [
+            "**It covers about three ten-minute videos.** The voice plan runs out first.",
+            "**Your time isn't in it.** Soloing it is cheap because you do the picking, checking and fixing.",
+            "**Prices are in US dollars before tax.** ElevenLabs shows $1 for the first month right now. I count the full $6, because that's what you pay after that.",
+            "**None of this promises views or income.** It's what the tools cost. Prices change, so check each page before you buy."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "From *people we work with*",
+    "lead": "Their own screens. They're results, not what $50 buys.",
+    "ids": [
+      "noah",
+      "leandro"
+    ]
+  },
+  "vsl": {
+    "title": "The tools are the cheap part. *The training covers the rest.*",
+    "body": [
+      "You asked for the free training, so here it is. It covers what no tool decides for you: which niche to pick, which format to repeat, and how to keep it going around your job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Costs checked by our team on 23 Dec 2026 (handover note 2026-12-23-budget-checked-costs), in US dollars before tax.",
+    "Claude Pro, $20 monthly, Claude Code included: claude.com/pricing. Claude Code: code.claude.com/docs. ChatGPT Plus, $20: chatgpt.com/pricing.",
+    "ElevenLabs Starter, $6 a month ($1 first month until 29 Dec), 30k credits, about 30 minutes, commercial license; Creator, $22, about 121 minutes: elevenlabs.io/pricing.",
+    "Nano Banana 3, $0.0504 per 2K image: ai.google.dev/gemini-api/docs/pricing.",
+    "FFmpeg (ffmpeg.org) and Whisper (github.com/openai/whisper, MIT license): free and open source.",
+    "About $50 to start and closer to $100 for a lot of videos: Kevis's own round numbers from the script.",
+    "We're not affiliated with Anthropic, OpenAI, ElevenLabs or Google.",
+    "Proof: big-frontier/personal-brand/proof/pool.json (noah, leandro)."
+  ]
+}
