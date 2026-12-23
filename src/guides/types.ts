@@ -68,6 +68,20 @@ export type Block =
       rpm: number;
       presets?: { label: string; views: number }[];
     }
+  /** A month's costs, with the reader's own numbers: tick the tools, set the number of videos, and compare the total with
+   *  paying someone per video. Then the views that cover it, at an example rate the reader can change. */
+  | {
+      type: 'costs';
+      title: string;
+      note?: string;
+      /** Start values. */
+      videos: number;
+      pay: number;
+      rpm: number;
+      items: { label: string; cost: number; per: 'month' | 'video'; on: boolean }[];
+      /** Shown when the reader types more videos than one plan covers. */
+      cap?: { videos: number; text: string };
+    }
   /** Watch hours into views: minutes watched per view in, views needed for each hours bar out. */
   | {
       type: 'hours';
