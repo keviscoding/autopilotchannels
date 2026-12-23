@@ -5,6 +5,9 @@ import { Rich } from './rich';
 import { captureAttribution } from '../attribution';
 import './guides.css';
 
+/** "START HERE" -> ig-starthere: a word said as two is shown with its space, and tagged without it. */
+const tagOf = (word: string) => `ig-${word.toLowerCase().replaceAll(' ', '')}`;
+
 /** The tag that follows the reader to the free training: whatever ?source= the DM link carried, else ig-<keyword>. */
 export function guideSource(spec: GuideSpec): string {
   const q = new URLSearchParams(
@@ -12,14 +15,14 @@ export function guideSource(spec: GuideSpec): string {
   );
   const incoming = (q.get('source') || '').trim();
   if (/^[a-z0-9][a-z0-9_-]{0,60}$/i.test(incoming)) return incoming;
-  return spec.source || `ig-${spec.keyword.toLowerCase()}`;
+  return spec.source || tagOf(spec.keyword);
 }
 
 /** The word this reader commented: ?source=ig-<word> when it is one of this page's own words, else the page's keyword.
  *  It always returns a string from the spec, so nothing typed into the URL can reach the page. */
 export function commentedWord(spec: GuideSpec, source: string): string {
   const said = source.toLowerCase();
-  return [spec.keyword, ...(spec.alsoWords || [])].find((w) => said === `ig-${w.toLowerCase()}`) || spec.keyword;
+  return [spec.keyword, ...(spec.alsoWords || [])].find((w) => said === tagOf(w)) || spec.keyword;
 }
 
 function Logo() {

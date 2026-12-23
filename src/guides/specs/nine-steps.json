@@ -1,6 +1,9 @@
 {
   "slug": "nine-steps",
-  "keyword": "BEGIN",
+  "keyword": "START HERE",
+  "alsoWords": [
+    "BEGIN"
+  ],
   "video": {
     "job": "5935e739",
     "title": "No idea where to start? The step-by-step system I'd use in 2027"
