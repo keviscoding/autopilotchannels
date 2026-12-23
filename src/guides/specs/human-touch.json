@@ -1,0 +1,365 @@
+{
+  "slug": "human-touch",
+  "keyword": "HUMAN",
+  "video": {
+    "job": "95f685af",
+    "title": "Why does everyone's AI video look the same right now?"
+  },
+  "promise": "The free training, plus the four fixes from the video as messages you can copy, where to get safe sound effects, and a check before you post.",
+  "asOf": "23 December 2026",
+  "meta": {
+    "title": "Make your AI videos stop looking like everyone else's | HeadStart Channels",
+    "description": "The four fixes from the video: the right model and effort, real sound effects, better pacing and the 2% message. With safe places to get sounds and a check before you post.",
+    "ogImage": "/guide/human-touch/og.jpg"
+  },
+  "hero": {
+    "kicker": "The four fixes from the video",
+    "title": "Your AI video looks like everyone's. *Here's how to fix it.*",
+    "sub": "The model, the sounds, the pace, and one extra line in your message. Copy each fix, and learn where to get sound effects you're allowed to use.",
+    "fan": [
+      {
+        "src": "/guide/human-touch/img/claude-opus.jpg",
+        "alt": "Anthropic's Claude Opus page: Claude Opus 5.6, new, 21 December 2026",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/human-touch/img/pixabay-sfx.jpg",
+        "alt": "Pixabay's sound effects page: royalty-free sound effects for download, with whoosh, riser, pop and click as searches",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/human-touch/img/yt-audio-library.jpg",
+        "alt": "YouTube Help: music and sound effects from the YouTube Audio Library are copyright-safe; the library is found only in YouTube Studio",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "4 fixes to copy",
+      "3 places for sounds",
+      "A check before you post"
+    ]
+  },
+  "sections": [
+    {
+      "id": "test",
+      "title": "First, *watch your last video*",
+      "nav": "The quick test",
+      "blocks": [
+        {
+          "type": "p",
+          "size": "lead",
+          "text": "Watch it once with the sound on, and once with your eyes closed. Tick what you notice."
+        },
+        {
+          "type": "checklist",
+          "id": "human-test",
+          "title": "What gives it away?",
+          "note": "Each tick tells you which fix to use. Saved in this browser only.",
+          "items": [
+            {
+              "title": "The same whoosh or pop plays again and again",
+              "text": "Use fix 2."
+            },
+            {
+              "title": "The sounds don't match what's on screen",
+              "text": "Use fix 2."
+            },
+            {
+              "title": "A picture stays up after you've understood it",
+              "text": "Use fix 3."
+            },
+            {
+              "title": "Every scene lasts about the same time",
+              "text": "Use fix 3."
+            },
+            {
+              "title": "You could swap in another channel's name and nobody would notice",
+              "text": "Use fix 4."
+            },
+            {
+              "title": "It's drawings and moving text from start to finish",
+              "text": "Use fix 4, and add real pictures or footage."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "model",
+      "title": "Fix 1: the *model and the effort*",
+      "nav": "Fix 1: the model",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/human-touch/img/claude-opus.jpg",
+            "alt": "Anthropic's Claude Opus page: Claude Opus 5.6, new, 21 December 2026",
+            "frame": "phone",
+            "caption": "Claude Opus 5.6, 23 Dec. Tap to open it.",
+            "href": "https://www.anthropic.com/claude/opus"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "Use **Claude Opus 5.6** on **medium effort** or higher."
+            },
+            {
+              "type": "p",
+              "text": "Effort is how much thinking Claude puts in before it answers. You choose it along with the model. Higher effort uses more of your plan, so start at medium."
+            },
+            {
+              "type": "p",
+              "text": "In my own use, it makes better choices about what goes on screen. It still needs you to say what good looks like, and that's what the next three fixes do."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sounds",
+      "title": "Fix 2: *real sound effects*",
+      "nav": "Fix 2: the sounds",
+      "blocks": [
+        {
+          "type": "p",
+          "size": "lead",
+          "text": "If you don't give Claude any sounds, it often makes its own with code. That's why so many AI videos sound alike. **Give it a folder of real ones.**"
+        },
+        {
+          "type": "entries",
+          "items": [
+            {
+              "icon": "shield-check",
+              "title": "YouTube Audio Library",
+              "chips": [
+                "Free",
+                "Start here"
+              ],
+              "img": {
+                "src": "/guide/human-touch/img/yt-audio-library.jpg",
+                "alt": "YouTube Help: music and sound effects from the YouTube Audio Library are copyright-safe; the library is found only in YouTube Studio",
+                "frame": "phone",
+                "caption": "YouTube Help on its Audio Library, 23 Dec. Tap to open it.",
+                "href": "https://support.google.com/youtube/answer/3376882"
+              },
+              "rows": [
+                {
+                  "label": "Why.",
+                  "text": "YouTube says these sounds are copyright-safe and won't get claimed, and you can earn from videos that use them."
+                },
+                {
+                  "label": "Where.",
+                  "text": "YouTube Studio, Audio Library, then the Sound effects tab."
+                }
+              ]
+            },
+            {
+              "icon": "music",
+              "title": "Pixabay",
+              "chips": [
+                "Free",
+                "130,000+ sounds"
+              ],
+              "img": {
+                "src": "/guide/human-touch/img/pixabay-sfx.jpg",
+                "alt": "Pixabay's sound effects page: royalty-free sound effects for download, with whoosh, riser, pop and click as searches",
+                "frame": "phone",
+                "caption": "Pixabay's sound effects, 23 Dec. Tap to open it.",
+                "href": "https://pixabay.com/sound-effects/"
+              },
+              "rows": [
+                {
+                  "label": "Why.",
+                  "text": "Lots of choice, and you don't have to credit anyone."
+                },
+                {
+                  "label": "Good to know.",
+                  "text": "You can't resell the sounds by themselves."
+                }
+              ],
+              "links": [
+                {
+                  "label": "Read the license",
+                  "href": "https://pixabay.com/service/license-summary/",
+                  "icon": "external-link"
+                }
+              ]
+            },
+            {
+              "icon": "audio-lines",
+              "title": "Freesound",
+              "chips": [
+                "Free",
+                "Check each sound"
+              ],
+              "rows": [
+                {
+                  "label": "Why.",
+                  "text": "Real recordings: doors, streets, machines, rain."
+                },
+                {
+                  "label": "Careful.",
+                  "text": "Each sound has its own license. Choose **Creative Commons 0**. Skip any that say **noncommercial** if you want to earn from the video."
+                }
+              ],
+              "links": [
+                {
+                  "label": "Open Freesound",
+                  "href": "https://freesound.org/",
+                  "icon": "external-link"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "Don't take sounds from any YouTube video",
+          "tone": "sand",
+          "paras": [
+            "In the video I say to get no-copyright sounds from YouTube. \"No copyright\" in a title doesn't make it true. YouTube says it only knows its **own** Audio Library to be safe, so begin there."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "messages",
+      "title": "The four fixes, *ready to copy*",
+      "nav": "Copy the fixes",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "Fix your video",
+          "note": "Send these where you made the video, one at a time. Watch the result before you send the next one.",
+          "fields": [
+            {
+              "key": "style",
+              "label": "The channel or style you're learning from",
+              "placeholder": "calm history documentaries with old footage"
+            },
+            {
+              "key": "folder",
+              "label": "Your folder of sounds",
+              "placeholder": "sounds"
+            }
+          ],
+          "items": [
+            {
+              "title": "Use my sounds",
+              "where": "Claude Code",
+              "text": "Don't make any sound effects with code. Only use the files in the \"{folder}\" folder.\n\nFirst list the moments that need a sound and which file fits, and wait for my OK. Put each sound on the exact moment it happens. Leave some moments quiet, and don't use the same sound twice in a row. Keep them under the voice."
+            },
+            {
+              "title": "Fix the pacing",
+              "where": "Same session",
+              "text": "The pacing feels slow. Go through the video line by line. Cut dead air, and change the picture when the idea changes, not on a timer.\n\nHold the shot when something important or surprising happens. Give me a list of every cut you made with its time, so I can undo any I don't like."
+            },
+            {
+              "title": "Make it 2% better",
+              "where": "Same session",
+              "text": "This follows the style of {style}. Don't just copy it: make it 2% better.\n\nSuggest three small ideas that channel doesn't use and that make this story clearer or more fun to watch. Tell me where each one goes. Then wait for me to choose one."
+            },
+            {
+              "title": "Check your own work",
+              "where": "Same session, at the end",
+              "text": "Take a frame from every scene and look at them in order. Tell me which scenes look alike, which have too much on screen, and which don't match what's being said. Fix the three worst and show me before and after."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two",
+      "title": "Why *\"2% better\"* works",
+      "nav": "Why 2% better",
+      "blocks": [
+        {
+          "type": "p",
+          "size": "lead",
+          "text": "Ask Claude to copy a style and it stops when it looks the same. Ask for **a little better** and it has to add an idea of its own."
+        },
+        {
+          "type": "p",
+          "text": "The 2% isn't something you measure. It's a small push: enough for something new, but not so much that you lose the style that works."
+        },
+        {
+          "type": "p",
+          "text": "This is one of my own edits, before and after I told the AI what it got wrong:"
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/fix-ai-edit/img/first-cup.jpg",
+            "alt": "My first AI render: a drawn paper cup with a squiggle on a pink circle and the words TASTE MEMORY",
+            "frame": "browser",
+            "caption": "**Before.** My first AI edit: drawings in every scene.",
+            "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=6060s"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/fix-ai-edit/img/fixed-mall.jpg",
+            "alt": "The fixed render: real footage of a 1990s shopping mall",
+            "frame": "browser",
+            "caption": "**After.** Same script, with real footage of the time.",
+            "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=6480s"
+          }
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "The three messages I sent to fix it",
+              "href": "/guide/fix-ai-edit?source=guide-human",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What these fixes can't do",
+          "paras": [
+            "**They won't save a weak idea.** Better sound and pace help people stay. The title and the story get them there.",
+            "**You're the human touch.** Claude can suggest. You decide what's funny, what's boring and what to cut.",
+            "**You may still need to say it's AI.** If your video has realistic scenes that didn't happen, YouTube asks you to tick the altered content box when you upload."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Faceless channels *still work*",
+    "lead": "Real screens from people we work with. They're examples, not promises.",
+    "ids": [
+      "leandro",
+      "noah"
+    ]
+  },
+  "vsl": {
+    "title": "A better edit needs *a better idea first*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training. It shows how we choose the niche and the format, so the time you spend on the edit goes into a video people want."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The four fixes and the 2% line: Kevis's own advice in the video, from his own use.",
+    "Claude Opus 5.6, released 21 December 2026: anthropic.com/claude/opus.",
+    "YouTube Audio Library, copyright-safe and allowed in monetized videos: support.google.com/youtube/answer/3376882.",
+    "Pixabay: pixabay.com/sound-effects and pixabay.com/service/license-summary. Freesound licenses: freesound.org/help/faq. All read 23 December 2026.",
+    "Before and after: Kevis's course, youtube.com/watch?v=S1XsTgwZzos at 1:41:00 and 1:48:00.",
+    "We're not affiliated with Anthropic, Pixabay or Freesound."
+  ]
+}
