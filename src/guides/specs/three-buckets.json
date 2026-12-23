@@ -1,0 +1,596 @@
+{
+  "slug": "three-buckets",
+  "keyword": "BUCKET",
+  "video": {
+    "job": "a2984ea6",
+    "title": "Is YouTube killing faceless channels?"
+  },
+  "promise": "The free checklist from the video, step by step: the four fixes, the three buckets for copyright risk, one email per channel with you as manager, and what to do if a strike is wrong.",
+  "asOf": "23 December 2026",
+  "meta": {
+    "title": "The faceless channel checklist: 4 fixes and 3 buckets | HeadStart Channels",
+    "description": "Four fixes for repetitive videos, three buckets for copyright risk, one email per channel, and what to do about a false strike. Step by step, with YouTube's own rules linked.",
+    "ogImage": "/guide/three-buckets/og.jpg"
+  },
+  "hero": {
+    "kicker": "The checklist from the video",
+    "title": "Faceless isn't the problem. *Here's what to fix.*",
+    "sub": "Four fixes for your videos, three buckets for copyright, and one safer way to log in. Start with the checklist, then use the steps under it.",
+    "fan": [
+      {
+        "src": "/guide/three-buckets/img/sportsdrawnup-videos.jpg",
+        "alt": "SportsDrawnUp's newest five videos: How the NFL Stole Christmas, Why Do Touchdowns Even Have Extra Points?, Why Doesn't Men's College Basketball Use Quarters?, Will Bowl Season Move to August?, The 24-Team Playoff Is Better Than You Think",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/three-buckets/img/historymarche-videos.jpg",
+        "alt": "HistoryMarche's newest five videos: the same painted map look on every one, and a different battle each time",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/three-buckets/img/pexels-license.jpg",
+        "alt": "Pexels licence page, What is allowed: all photos and videos on Pexels are free to use, attribution is not required, you can modify them",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "4 fixes",
+      "3 buckets",
+      "YouTube's rules linked"
+    ]
+  },
+  "sections": [
+    {
+      "id": "checklist",
+      "title": "The whole checklist, *on one page*",
+      "nav": "The checklist",
+      "lead": "Tick these off as you go. Do it once for every channel you run.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "three-buckets",
+          "title": "One channel at a time",
+          "note": "Your ticks are saved in this browser only.",
+          "items": [
+            {
+              "title": "Put your last five uploads side by side",
+              "text": "Titles and thumbnails. If they look identical, change them."
+            },
+            {
+              "title": "Give every video its own story",
+              "text": "A new background on the same story doesn't count."
+            },
+            {
+              "title": "Check that each video shows what its title promises"
+            },
+            {
+              "title": "Remove any fake AI doctor, lawyer or money expert"
+            },
+            {
+              "title": "Put the channel in a bucket: green, yellow or red"
+            },
+            {
+              "title": "Yellow: check the rights on every clip that isn't yours"
+            },
+            {
+              "title": "Red: stop uploading and sort the strike first"
+            },
+            {
+              "title": "Give the channel its own email, used for nothing else"
+            },
+            {
+              "title": "Add your main account as a manager"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "title": "What gets channels *demonetized*",
+      "nav": "What went wrong",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/three-buckets/img/audit-video.jpg",
+            "alt": "The thumbnail of Kevis's video, I Audited 50 Demonetized AI Faceless Channels and Learned This: 50 channels demonetized",
+            "frame": "browser",
+            "caption": "My audit video. Tap to watch it.",
+            "href": "https://www.youtube.com/watch?v=6vWdQkc1u_U"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "My team went through **50 AI faceless channels** that got demonetized. None of them was hit just for using AI. They were flagged for **generic or repetitive content**."
+            },
+            {
+              "type": "p",
+              "text": "YouTube's own page describes that as videos that look made with a template, or that feel interchangeable from one to the next. It also names AI videos made from generic templates without the creator's own insight."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "label": "Read YouTube's monetization rules",
+                  "href": "https://support.google.com/youtube/answer/1311392",
+                  "icon": "arrow-right"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Are faceless channels being shut out?** One count from 15 October found ads on **60.8%** of faceless channels and **64.1%** of on-camera ones. It covers the channels one tool tracks, not all of YouTube, and it can't show anything that happened after that date."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "See the count (TubeGen)",
+              "href": "https://www.tubegen.ai/blog/faceless-youtube-statistics",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fixes",
+      "title": "The *four fixes*",
+      "nav": "The four fixes",
+      "lead": "Do them in this order. The first one shows you how much work the others need.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "icon": "images",
+              "title": "Compare your last five uploads",
+              "img": {
+                "src": "/guide/three-buckets/img/sportsdrawnup-videos.jpg",
+                "alt": "SportsDrawnUp's newest five videos: How the NFL Stole Christmas, Why Do Touchdowns Even Have Extra Points?, Why Doesn't Men's College Basketball Use Quarters?, Will Bowl Season Move to August?, The 24-Team Playoff Is Better Than You Think",
+                "frame": "phone",
+                "caption": "SportsDrawnUp, 23 Dec. Five different subjects. Tap to open it.",
+                "href": "https://www.youtube.com/@SportsDrawnUp/videos"
+              },
+              "rows": [
+                {
+                  "label": "Look for.",
+                  "text": "The same title with one word swapped, or thumbnails you can't tell apart."
+                },
+                {
+                  "label": "A good example.",
+                  "text": "SportsDrawnUp keeps one drawing style, but every title is about something different."
+                },
+                {
+                  "label": "Do it.",
+                  "text": "Open your channel's **Videos** tab and look at the newest five in a row. Cover the thumbnails and read only the titles. Then cover the titles and look only at the thumbnails.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "icon": "book-open",
+              "title": "Give every video its own story",
+              "img": {
+                "src": "/guide/three-buckets/img/historymarche-videos.jpg",
+                "alt": "HistoryMarche's newest five videos: the same painted map look on every one, and a different battle each time",
+                "frame": "phone",
+                "caption": "HistoryMarche, 23 Dec. Same look, a new battle each time. Tap to open it.",
+                "href": "https://www.youtube.com/@HistoryMarche/videos"
+              },
+              "rows": [
+                {
+                  "label": "Look for.",
+                  "text": "The same person, the same problem and the same ending, with only the place changed. YouTube lists that as something it won't monetize."
+                },
+                {
+                  "label": "A good example.",
+                  "text": "HistoryMarche's look stays the same. The people, the battle and the ending change."
+                },
+                {
+                  "label": "Do it.",
+                  "text": "Write each video's story in one sentence. If two sentences match, one of those videos needs a new story.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "icon": "target",
+              "title": "Deliver what the title promises",
+              "rows": [
+                {
+                  "label": "Look for.",
+                  "text": "A title or thumbnail showing something the video never gets to."
+                },
+                {
+                  "label": "Do it.",
+                  "text": "Write down the minute where the promise is shown. Can't find one? Add it to the video before you publish, or change the title.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 4,
+              "icon": "user-x",
+              "title": "No AI doctors or money experts",
+              "rows": [
+                {
+                  "label": "The rule.",
+                  "text": "YouTube won't monetize channels that use AI personas posing as human experts on **health, legal issues, finances or politics**."
+                },
+                {
+                  "label": "Do it.",
+                  "text": "Take the made-up expert out. A plain narrator who says where the facts come from isn't pretending to be anyone.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "The rule, on YouTube's page",
+                  "href": "https://support.google.com/youtube/answer/1311392",
+                  "icon": "external-link"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "items": [
+            {
+              "title": "Five that look alike",
+              "icon": "x",
+              "text": "5 Foods to Avoid After 50. 5 Foods to Avoid After 60. 5 Drinks to Avoid After 60. 5 Fruits to Avoid After 60. 5 Snacks to Avoid After 60."
+            },
+            {
+              "title": "Five of their own",
+              "icon": "check",
+              "text": "Why Hospital Food Tastes of Nothing. The Breakfast That Started as a Medicine. Who Decided Milk Was for Adults? The Town That Banned Sugar. What Sailors Ate for Six Months."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "size": "small",
+          "text": "I made both lists up to show the difference. They aren't from real channels, and the second list needs its facts checked before anyone films it."
+        },
+        {
+          "type": "kit",
+          "title": "Check your own five",
+          "note": "Type your last five titles. Copy the prompt into ChatGPT, Claude or Gemini for a second opinion.",
+          "fields": [
+            {
+              "key": "t1",
+              "label": "Newest title",
+              "placeholder": "title 1"
+            },
+            {
+              "key": "t2",
+              "label": "The one before",
+              "placeholder": "title 2"
+            },
+            {
+              "key": "t3",
+              "label": "Third",
+              "placeholder": "title 3"
+            },
+            {
+              "key": "t4",
+              "label": "Fourth",
+              "placeholder": "title 4"
+            },
+            {
+              "key": "t5",
+              "label": "Fifth",
+              "placeholder": "title 5"
+            }
+          ],
+          "items": [
+            {
+              "title": "The side-by-side check",
+              "where": "Any AI chat",
+              "text": "These are my last five YouTube titles:\n1. {t1}\n2. {t2}\n3. {t3}\n4. {t4}\n5. {t5}\n\nBe strict. Tell me:\n- which ones a viewer could mix up\n- which ones sound like the same story told again\n- for each of those, one new angle that gives it its own story\n\nDon't invent facts. If an angle needs checking, say so."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buckets",
+      "title": "The *three buckets*",
+      "nav": "The three buckets",
+      "tone": "sand",
+      "lead": "Now copyright. Sort every channel you run by one question: do you have the rights to what's in it?",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": "Green",
+              "icon": "circle-check",
+              "title": "You made it, or you own the rights",
+              "rows": [
+                {
+                  "label": "What's in it.",
+                  "text": "Your own script, voice and pictures, and anything you have a licence for."
+                },
+                {
+                  "label": "Do it.",
+                  "text": "Keep going. Save every licence and receipt in one folder per channel.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": "Yellow",
+              "icon": "triangle-alert",
+              "title": "You use other people's clips",
+              "rows": [
+                {
+                  "label": "What's in it.",
+                  "text": "Film and TV clips, sports footage, news, songs, or anything saved from another channel."
+                },
+                {
+                  "label": "Do it.",
+                  "text": "Check every clip, one by one. No licence and no permission? Swap it for something you made or licensed.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": "Red",
+              "icon": "octagon-alert",
+              "title": "It already has a strike",
+              "rows": [
+                {
+                  "label": "Why it's urgent.",
+                  "text": "A channel with **three active copyright strikes** can be terminated, and so can the channels linked to it."
+                },
+                {
+                  "label": "Do it.",
+                  "text": "Stop uploading there and sort the strike first. The steps are below.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "YouTube's page on copyright strikes",
+                  "href": "https://support.google.com/youtube/answer/2814000",
+                  "icon": "external-link"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**How to check a clip.** Find the licence on the page you got it from, and read what it doesn't allow. These two both say you can use the work, but only one fits a channel that earns money:"
+        },
+        {
+          "type": "gallery",
+          "items": [
+            {
+              "src": "/guide/three-buckets/img/pexels-license.jpg",
+              "alt": "Pexels licence page, What is allowed: all photos and videos on Pexels are free to use, attribution is not required, you can modify them",
+              "frame": "phone",
+              "caption": "Pexels: free to use, and you can edit it. The same page lists what isn't allowed. Tap to read it.",
+              "href": "https://www.pexels.com/license/"
+            },
+            {
+              "src": "/guide/three-buckets/img/cc-noncommercial.jpg",
+              "alt": "Creative Commons BY-NC page, Under the following terms: Attribution, you must give appropriate credit; NonCommercial, you may not use the material for commercial purposes",
+              "frame": "phone",
+              "caption": "“NonCommercial”: not for commercial use, so leave it out of a channel you want to earn from. Tap to read it.",
+              "href": "https://creativecommons.org/licenses/by-nc/4.0/deed.en"
+            }
+          ]
+        },
+        {
+          "type": "kit",
+          "title": "Your clip list",
+          "note": "For yellow channels: one entry per clip. If you can't fill in the licence, don't use the clip.",
+          "fields": [
+            {
+              "key": "clip",
+              "label": "The clip",
+              "placeholder": "harbour at night, 0:42"
+            },
+            {
+              "key": "from",
+              "label": "Where you got it",
+              "placeholder": "link to the page"
+            },
+            {
+              "key": "lic",
+              "label": "The licence or permission",
+              "placeholder": "Pexels licence, saved 23 Dec"
+            }
+          ],
+          "items": [
+            {
+              "title": "One clip, written down",
+              "where": "Your notes or a sheet",
+              "text": "CLIP: {clip}\nFROM: {from}\nLICENCE: {lic}\nLets me earn from it: yes / no\nNeeds a credit: yes / no\nBUCKET: green / yellow / red",
+              "copyLabel": "Copy it into your notes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "login",
+      "title": "One email per channel, *you as manager*",
+      "nav": "Your logins",
+      "lead": "If one login gets into the wrong hands, you don't want it to open every channel you have.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Give each channel its own email.",
+              "text": "Use it for that channel and nothing else: no newsletters, no other sign-ups."
+            },
+            {
+              "title": "Signed in as that channel, open YouTube Studio.",
+              "text": "Go to **Settings**, then **Permissions**. An older Brand Account has to switch to channel permissions first."
+            },
+            {
+              "title": "Click Invite and enter your main account's email.",
+              "text": "Choose **Manager**. A manager can run the channel and its permissions, but can't delete it."
+            },
+            {
+              "title": "Accept the invite from your main account.",
+              "text": "Do it the same day. Invites expire after 30 days."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Now you work from one account, and nobody needs a channel's password. That account opens everything, so turn on 2-Step Verification for it. If you hire an editor, invite them the same way with a smaller role."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "YouTube's page on permissions",
+              "href": "https://support.google.com/youtube/answer/9481328",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "strike",
+      "title": "If you *get a strike*",
+      "nav": "If you get a strike",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "p",
+          "size": "lead",
+          "text": "Read YouTube's email first. It says which video it was and who asked for the removal. Then pick the one that fits:"
+        },
+        {
+          "type": "cards",
+          "items": [
+            {
+              "title": "The strike is right",
+              "icon": "clock",
+              "text": "Finish Copyright School. With fewer than three strikes, it expires after 90 days."
+            },
+            {
+              "title": "You can sort it out with them",
+              "icon": "message-circle",
+              "text": "Ask the person who filed it for a retraction. If they agree, they withdraw it and the strike clears."
+            },
+            {
+              "title": "The strike is wrong",
+              "icon": "scale",
+              "text": "If the removal was a mistake, or an exception like fair use applies, you can send a counter notification."
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "How to send a counter notification",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "title": "In YouTube Studio, click Content, then filter by Copyright."
+                },
+                {
+                  "title": "Find the removed video and hover over Copyright in the Restrictions column.",
+                  "text": "Click **See details**."
+                },
+                {
+                  "title": "Click Take action, then Submit a counter notification."
+                },
+                {
+                  "title": "Fill in your details and explain why it was a mistake.",
+                  "text": "It needs your full legal name and your physical address."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "text": "The person who filed the claim then has 10 US business days to answer with proof of legal action."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "label": "YouTube's full steps",
+                  "href": "https://support.google.com/youtube/answer/2807684",
+                  "icon": "arrow-right"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "shield-check",
+          "title": "Before you send one",
+          "paras": [
+            "**It's a legal request.** YouTube shares it with the person who filed the claim, including your details. Only send one if you really believe it was a mistake. If you're not sure, ask a lawyer first.",
+            "**Deleting the video doesn't clear the strike.** The exception is a scheduled removal: then you have 7 days to delete it first. The email tells you."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "shield-check",
+          "title": "What's YouTube's, and what's mine",
+          "paras": [
+            "**From YouTube:** the rules on repetitive videos and AI experts, how strikes work, and channel permissions.",
+            "**From me:** the audit, the three buckets and one email per channel. They're how I'd sort it, not YouTube rules.",
+            "**Separate emails don't get you around a ban.** If YouTube terminates a channel, you're [not allowed to use or create another one](https://support.google.com/youtube/answer/2802168). Appeal it instead: you have up to a year.",
+            "**This checklist lowers your risk.** It can't promise that a channel gets monetized or stays monetized.",
+            "**SportsDrawnUp and HistoryMarche aren't ours.** They're public examples, and I haven't checked their rights or their monetization."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "From *people we work with*",
+    "lead": "Leandro's second channel was accepted on 15 December. Mike's screen shows his last 28 days.",
+    "ids": [
+      "leandro_ypp",
+      "mike"
+    ]
+  },
+  "vsl": {
+    "title": "The checklist cleans up a channel. *The training helps you build one.*",
+    "body": [
+      "You came for the checklist, and now you have it. The free training covers what comes next: picking a niche, choosing a format you can keep fresh, and making videos every week around your job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Facts checked by our team on 23 Dec 2026 (handover note 2026-12-23-bucket-checked-facts) and read again against YouTube Help the same day.",
+    "The 50-channel audit: Kevis's own video, youtube.com/watch?v=6vWdQkc1u_U (0:05 to 0:42). It is his claim; we hold no separate sheet.",
+    "Ads found on 60.8% of faceless and 64.1% of on-camera channels: TubeGen, 15 Oct 2026. Tracked channels only, and TubeGen sells its own video tool. We're not affiliated.",
+    "Generic or repetitive content, and AI personas on sensitive topics: YouTube Help 1311392.",
+    "Copyright strikes, linked channels, Copyright School, 90 days, 7-day scheduled removals: YouTube Help 2814000. Counter notifications: 2807684. Retractions: 2807691.",
+    "Terminations and appeals: YouTube Help 2802168. Channel permissions and the 30-day invite: 9481328.",
+    "SportsDrawnUp and HistoryMarche: their public Videos tabs, 23 Dec 2026. Pexels licence and Creative Commons BY-NC 4.0: their own pages, 23 Dec 2026.",
+    "Proof: big-frontier/personal-brand/proof/pool.json (leandro_ypp, mike). Leandro's screen names no channel."
+  ]
+}
