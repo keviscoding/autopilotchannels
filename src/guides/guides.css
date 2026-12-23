@@ -40,6 +40,9 @@
 .gd-facts { list-style: none; padding: 0; margin: 18px 0 0; display: flex; flex-wrap: wrap; gap: 8px 16px; }
 .gd-facts li { display: inline-flex; align-items: center; gap: 6px; font-size: 14.5px; font-weight: 600; color: var(--ink-700); }
 .gd-facts .gd-ic { color: var(--green-600); font-size: 16px; }
+.gd-hero__training { margin: 22px 0 0; }
+.gd-hero__training p { margin: 10px 0 0; font-size: 14.5px; color: var(--fg-muted); }
+@media (max-width: 560px) { .gd-hero__training .btn { width: 100%; justify-content: center; } }
 .gd-hero__media { justify-self: center; width: 100%; max-width: 360px; }
 
 /* Fan of three phones */

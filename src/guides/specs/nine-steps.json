@@ -16,6 +16,7 @@
     "kicker": "The system from the video",
     "title": "No idea where to start? *Do these nine steps.*",
     "sub": "Everything from the video, in the order I'd do it: my niche checklist, what to type into Claude, and how to get voices and thumbnails.",
+    "training": "Free, 22 minutes. The nine steps are right below.",
     "fan": [
       {
         "src": "/guide/nine-steps/img/claude-opus.jpg",
@@ -92,11 +93,11 @@
         {
           "type": "figure",
           "img": {
-            "src": "/guide/niche-checklist/img/checklist-doc.jpg",
-            "alt": "My checklist doc in the course: consistent views, 7:1 banger to flop, has competitors, at least 2 doing well, can't find any failing competitors doing similar quality (crucial), emergence stage, the recipe is clear, monetizable",
+            "src": "/guide/nine-steps/img/niche-checklist-slide.jpg",
+            "alt": "My niche checklist slide: videos are getting consistent views on average (not random outliers); recent videos are consistent, 7:1 banger to flop ratio; has competitors; at least 2 competitors doing well; can't find any failing competitors doing similar quality and recipe (crucial); somewhat of an entry barrier (not required); is the niche in its emergence stage; the recipe is clear and we know why it's working and its audience; monetizable",
             "frame": "browser",
-            "caption": "My own checklist, on screen in the course at 31:02. Tap to watch.",
-            "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=1862s"
+            "caption": "My own checklist, from my full course at 31:00. Tap to watch.",
+            "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=1860s"
           }
         },
         {
@@ -267,7 +268,7 @@
             },
             {
               "type": "p",
-              "text": "There's no subscription, and credits don't expire. One credit is about half a cent, so $5 is about 1,000 credits. A 2K thumbnail costs 6 credits, or about 3 cents."
+              "text": "There's no subscription, and credits don't expire. One credit is about half a cent, so a dollar is about 200 credits. A 2K thumbnail costs 6 credits, or about 3 cents."
             }
           ]
         },
@@ -276,7 +277,7 @@
           "items": [
             {
               "title": "Make an account and add a small amount.",
-              "text": "I'd start with $5. Check the top-up page for the smallest amount it takes."
+              "text": "A few dollars is enough to start. Check the top-up page for the smallest amount it takes."
             },
             {
               "title": "Create an API key.",
@@ -422,7 +423,7 @@
     "button": "Watch the free training"
   },
   "sources": [
-    "The steps, $5 and the 33-cent example: Kevis's own words in the video. The checklist: his course, youtube.com/watch?v=S1XsTgwZzos at 22:49 and 31:02.",
+    "The steps and the 33-cent example: Kevis's own words in the video. The checklist: his course, youtube.com/watch?v=S1XsTgwZzos at 22:49 and 31:00.",
     "Claude Pro, $20 billed monthly: claude.com/pricing. Claude Max, $100 a month: support.claude.com/en/articles/11049741. Claude Code is included in paid plans.",
     "KIE.ai credits, no subscription, no expiry: kie.ai/pricing. Nano Banana 3, 6 credits for 2K: kie.ai/nano-banana-3. Read 23 December 2026.",
     "Phone verification and custom thumbnails: support.google.com/youtube/answer/171664.",

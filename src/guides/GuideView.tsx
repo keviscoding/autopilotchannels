@@ -81,6 +81,14 @@ export default function GuideView({ spec }: { spec: GuideSpec }) {
             <span className="pill-tag gd-hero__kicker">{spec.hero.kicker}</span>
             <h1><Title text={spec.hero.title} /></h1>
             <p className="gd-hero__sub"><Rich text={spec.hero.sub} /></p>
+            {spec.hero.training && (
+              <div className="gd-hero__training">
+                <a className="btn btn--primary btn--lg" href={training}>
+                  <Icon name="play" /> Watch the free training
+                </a>
+                <p><Rich text={spec.hero.training} /></p>
+              </div>
+            )}
             {spec.hero.facts && (
               <ul className="gd-facts">
                 {spec.hero.facts.map((f) => (

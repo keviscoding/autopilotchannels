@@ -16,6 +16,7 @@
     "kicker": "The check from the video",
     "title": "Every upload stops at the same views? *Check your competitors.*",
     "sub": "Good retention, long enough videos, and still stuck. Here's how to see if your niche is full, how to find an angle that isn't, and what we changed for Ryan.",
+    "training": "Free, 22 minutes. The check and Ryan's story are right below.",
     "img": {
       "src": "/guide/view-jail/img/ryan-dm.jpg",
       "alt": "My chat with Ryan, 21 December: I ask for his analytics, he says he's at work and sends phone screenshots showing US$2.2k estimated revenue and 2.0M views from 23 November to 20 December",
@@ -41,7 +42,7 @@
         },
         {
           "type": "p",
-          "text": "It's my name for it, not a YouTube setting. The person in the video was at 1.2K views each time, with over 75% retention. They'd tried other niches too, but every one was already full of channels just like theirs."
+          "text": "It's my name for it, not a YouTube setting. You can have good retention and long enough videos and still be in it, because the problem isn't your video. It's how many others just like it are already there."
         },
         {
           "type": "p",
@@ -153,8 +154,8 @@
           "icon": "flag",
           "title": "What if you can't find any competitors?",
           "paras": [
-            "It can mean the angle is **untapped**, but only if it's brand new, like something that happened this week.",
-            "If the idea has been around for more than about two weeks and nobody's there, be careful. People may have tried it and got so few views that you can't find them."
+            "**Don't count that as a green flag.** You want to see small channels already getting views with it.",
+            "If the idea has been around for a couple of weeks and nobody's there, people may have tried it and got so few views that you can't find them."
           ]
         },
         {
@@ -290,7 +291,7 @@
           "tone": "sand",
           "paras": [
             "**It's not always the niche.** A weak title or thumbnail can hold you back too. In Ryan's case, about 10% of the few people who saw his videos clicked, so we knew to look at the ideas.",
-            "**In the video I say you can get monetized in about three weeks.** That's how fast it can go when the angle is right. It's not normal, and it's not a promise. Most channels take longer, and many never get there.",
+            "**Ryan's speed isn't normal, and it's not a promise.** Most channels take a lot longer to reach YouTube's bar, and many never get there.",
             "**A green flag today can turn red.** Do the check again every few weeks."
           ]
         }
@@ -298,7 +299,7 @@
     }
   ],
   "proof": {
-    "title": "Both of them *were stuck too*",
+    "title": "From a slow start *to these screens*",
     "lead": "Real screens from people we work with.",
     "ids": [
       "ryan",
@@ -313,7 +314,7 @@
     "button": "Watch the free training"
   },
   "sources": [
-    "The 1.2K views and 75% retention: a question sent to Kevis, in his words. View jail, supply and demand and three weeks are his opinions, not YouTube rules.",
+    "View jail, and supply and demand: Kevis's own words and opinion, not YouTube rules.",
     "Ryan: youtube.com/watch?v=qgKsMsmUq5c at 0:00, 5:22, 6:41 and 12:21, and youtube.com/watch?v=6vWdQkc1u_U at 8:58. His phone screenshots, 21 December 2026.",
     "Flags and ratios: Kevis's course, youtube.com/watch?v=S1XsTgwZzos at 22:58, 26:26, 33:08 and 34:34.",
     "Search filters: youtube.com, read 23 December 2026.",
