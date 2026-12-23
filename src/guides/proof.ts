@@ -98,6 +98,9 @@ export const PROOF: Record<string, Proof> = {
   },
   // Added 2026-12-21 (guide backlog). His own interview on Kevis Unfiltered (yt mcns8yAYJU8) at 854 s, the Studio
   // Revenue tab; the crop cuts the sidebar, so no channel name or avatar shows. Header Aug 11 - Sep 7, 2026 as recorded.
+  // ON HOLD 2026-12-23 (hub): the date box says Aug 11 - Sep 7, 2026 but the chart under it runs Mar 3 - Mar 30, 2026. Don't
+  // use this card until Kevis confirms which 28 days it covers. It was on: comeback-plan, consistency-lie,
+  // five-niches-working, fix-ai-edit, view-jail (their old wording is in git, before this change).
   guilherme: {
     id: 'guilherme',
     who: 'Guilherme',
