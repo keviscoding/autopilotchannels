@@ -1,0 +1,322 @@
+{
+  "slug": "view-jail",
+  "keyword": "STUCK",
+  "video": {
+    "job": "13d3dce5",
+    "title": "Why are you stuck at 1.2K views on every upload?"
+  },
+  "promise": "The free training, plus the check from the video: how to tell if your niche is full, a sheet to count red and green flags, and what we changed for Ryan.",
+  "asOf": "23 December 2026",
+  "meta": {
+    "title": "Stuck at the same views on every upload? Check this | HeadStart Channels",
+    "description": "How to tell if your niche is full of small channels failing, how to find an angle that isn't, and what we changed for Ryan after 92 impressions on three videos.",
+    "ogImage": "/guide/view-jail/og.jpg"
+  },
+  "hero": {
+    "kicker": "The check from the video",
+    "title": "Every upload stops at the same views? *Check your competitors.*",
+    "sub": "Good retention, long enough videos, and still stuck. Here's how to see if your niche is full, how to find an angle that isn't, and what we changed for Ryan.",
+    "img": {
+      "src": "/guide/view-jail/img/ryan-dm.jpg",
+      "alt": "My chat with Ryan, 21 December: I ask for his analytics, he says he's at work and sends phone screenshots showing US$2.2k estimated revenue and 2.0M views from 23 November to 20 December",
+      "frame": "phone",
+      "caption": "Ryan's screenshots, sent from work on 21 Dec."
+    },
+    "facts": [
+      "A 15-minute check",
+      "Red and green flags",
+      "Ryan's story, with dates"
+    ]
+  },
+  "sections": [
+    {
+      "id": "jail",
+      "title": "What I mean by *view jail*",
+      "nav": "What view jail is",
+      "blocks": [
+        {
+          "type": "p",
+          "size": "lead",
+          "text": "Your niche has **more videos than viewers who want them**. So every channel making that kind of video stops at about the same place, including yours."
+        },
+        {
+          "type": "p",
+          "text": "It's my name for it, not a YouTube setting. The person in the video was at 1.2K views each time, with over 75% retention. They'd tried other niches too, but every one was already full of channels just like theirs."
+        },
+        {
+          "type": "p",
+          "text": "So before you change your editing again, look at who you're up against."
+        }
+      ]
+    },
+    {
+      "id": "check",
+      "title": "The *15-minute* check",
+      "nav": "The 15-minute check",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/view-jail/img/search-filters.jpg",
+            "alt": "YouTube's search filters: type, duration, upload date with This week and This month, and Prioritize with Relevance and Popularity",
+            "frame": "browser",
+            "caption": "YouTube's search filters, 23 Dec. Pick This week, then Popularity.",
+            "href": "https://www.youtube.com/"
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Search your video idea the way a viewer would.",
+              "text": "Use the words from your titles, not the name of your niche."
+            },
+            {
+              "title": "Open Filters. Pick **This week**, then **Popularity**.",
+              "text": "If there's too little to judge, change it to This month."
+            },
+            {
+              "title": "Open 10 small channels making your kind of video.",
+              "text": "Same style and about the same quality as yours. Skip the big names and the lazy copies."
+            },
+            {
+              "title": "Look at the last five uploads on each one.",
+              "text": "Is it getting views again and again, or stuck like you?"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "id": "view-jail-flags",
+          "title": "What did you find?",
+          "note": "Tick what's true. Your ticks are saved in this browser only.",
+          "items": [
+            {
+              "title": "Red: most of the small channels are stuck at low views",
+              "text": "If they're as good as you, those are the views to expect."
+            },
+            {
+              "title": "Red: the titles and thumbnails could all be from one channel"
+            },
+            {
+              "title": "Red: the hits are old, and this week's uploads are flopping"
+            },
+            {
+              "title": "Green: at least two small channels are doing well this week"
+            },
+            {
+              "title": "Green: their last five videos nearly all worked, not just one"
+            },
+            {
+              "title": "Green: you can say in one sentence why people click"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Any red tick means stop and change the angle.** All three green and no red means it's worth making a video."
+        }
+      ]
+    },
+    {
+      "id": "flags",
+      "title": "What a *green flag* looks like",
+      "nav": "Green and red, on screen",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/niche-checklist/img/ratio-good.jpg",
+            "alt": "A channel of 3D plane breakdowns: its six newest videos all performing, from 125K to 877K views",
+            "frame": "browser",
+            "caption": "**Green flag.** Six new videos, all working: 125K to 877K. Tap to watch.",
+            "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=2074s"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/niche-checklist/img/ratio-bad.jpg",
+            "alt": "A workout channel's five newest videos: 1.7M and 265K views, then 64K, 10K and 10K",
+            "frame": "browser",
+            "caption": "**Not enough.** Two hits and three flops. Tap to watch.",
+            "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=2010s"
+          }
+        },
+        {
+          "type": "p",
+          "text": "The second one is tempting because of the 1.7M video. But one or two hits next to flops isn't a format you can count on."
+        },
+        {
+          "type": "callout",
+          "icon": "flag",
+          "title": "What if you can't find any competitors?",
+          "paras": [
+            "It can mean the angle is **untapped**, but only if it's brand new, like something that happened this week.",
+            "If the idea has been around for more than about two weeks and nobody's there, be careful. People may have tried it and got so few views that you can't find them."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "My full niche checklist",
+              "href": "/guide/niche-checklist?source=guide-stuck",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "angle",
+      "title": "Find an angle *that isn't full*",
+      "nav": "Find a new angle",
+      "tone": "sand",
+      "lead": "You don't always need a new niche. Often you need a different kind of video for the same viewer.",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "From stuck to a new angle",
+          "note": "Paste these into one Claude chat, in order. Bring the real titles and views you found: Claude can't always open YouTube.",
+          "fields": [
+            {
+              "key": "niche",
+              "label": "Your niche",
+              "placeholder": "gaming videos about one big new release"
+            },
+            {
+              "key": "now",
+              "label": "What your videos are like now",
+              "placeholder": "long essays that explain the story"
+            }
+          ],
+          "items": [
+            {
+              "title": "Read the flags",
+              "where": "Claude, new chat",
+              "text": "I make YouTube videos about {niche}. Right now mine are {now}, and every upload stops at about the same views.\n\nBelow are 10 small channels in this niche, with the titles, views and dates of their last five videos. Which kinds of video are failing on most channels? Which kinds are working on two or more small channels right now?\n\nOnly use the numbers I gave you. If there isn't enough to judge, say so.\n\n[PASTE THE 10 CHANNELS]"
+            },
+            {
+              "title": "Find the new angle",
+              "where": "Same chat",
+              "text": "Give me 5 different angles for the same viewer, moving away from what's failing. For each one, tell me: what the viewer wants to know or do, an example title, and which of the working videos above shows there's demand.\n\nDon't copy any of their titles."
+            },
+            {
+              "title": "Try to prove it wrong",
+              "where": "Same chat",
+              "text": "For the best angle, give me 5 searches I should do on YouTube to find channels that already tried it and failed. Tell me exactly what I'd see if this angle is full too."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Do those last five searches. If the same red flags come back, pick the next angle. It costs you ten minutes instead of a month of uploads."
+        }
+      ]
+    },
+    {
+      "id": "ryan",
+      "title": "What we changed for *Ryan*",
+      "nav": "Ryan's story",
+      "blocks": [
+        {
+          "type": "p",
+          "size": "lead",
+          "text": "Ryan had never run a faceless channel. He already had the same AI tools. **What we changed was his ideas.**"
+        },
+        {
+          "type": "table",
+          "head": [
+            "When",
+            "What happened"
+          ],
+          "rows": [
+            [
+              "Mid November",
+              "He starts, and posts long essays about a huge new game."
+            ],
+            [
+              "18 November",
+              "**92 impressions** across three videos."
+            ],
+            [
+              "22 November",
+              "On our call we look at what small channels are getting views with in the last 48 hours. It's short, direct advice for people already playing."
+            ],
+            [
+              "26 November",
+              "A 12-minute video in that style takes off. It goes on to about 335K views."
+            ],
+            [
+              "Day 13",
+              "He's past **1,000 subscribers and 4,000 watch hours**."
+            ],
+            [
+              "Day 18",
+              "The channel is near **800K views**."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Passing the bar isn't the same as getting paid. The hours took days to show up in his account, and only then could he apply."
+        },
+        {
+          "type": "p",
+          "text": "The timing helped too: millions of people had just started playing that game. That's the point of the check. He made what people were looking for that week."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Watch the raw calls (6:41)",
+              "href": "https://www.youtube.com/watch?v=qgKsMsmUq5c&t=401s",
+              "icon": "play"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this check can't do",
+          "tone": "sand",
+          "paras": [
+            "**It's not always the niche.** A weak title or thumbnail can hold you back too. In Ryan's case, about 10% of the few people who saw his videos clicked, so we knew to look at the ideas.",
+            "**In the video I say you can get monetized in about three weeks.** That's how fast it can go when the angle is right. It's not normal, and it's not a promise. Most channels take longer, and many never get there.",
+            "**A green flag today can turn red.** Do the check again every few weeks."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Both of them *were stuck too*",
+    "lead": "Real screens from people we work with.",
+    "ids": [
+      "ryan",
+      "guilherme"
+    ]
+  },
+  "vsl": {
+    "title": "Now find a niche *with room for you*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training. It shows how we pick a niche and a format before making a single video, and how to keep going around a job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The 1.2K views and 75% retention: a question sent to Kevis, in his words. View jail, supply and demand and three weeks are his opinions, not YouTube rules.",
+    "Ryan: youtube.com/watch?v=qgKsMsmUq5c at 0:00, 5:22, 6:41 and 12:21, and youtube.com/watch?v=6vWdQkc1u_U at 8:58. His phone screenshots, 21 December 2026.",
+    "Flags and ratios: Kevis's course, youtube.com/watch?v=S1XsTgwZzos at 22:58, 26:26, 33:08 and 34:34.",
+    "Search filters: youtube.com, read 23 December 2026.",
+    "Guilherme: his interview, youtube.com/watch?v=mcns8yAYJU8 at 14:14."
+  ]
+}

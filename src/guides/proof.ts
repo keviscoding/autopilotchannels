@@ -98,6 +98,16 @@ export const PROOF: Record<string, Proof> = {
     alt: "Guilherme's YouTube Studio Revenue tab: estimated revenue US$7,317.16, last 28 days, Aug 11 to Sep 7, 2026",
     interview: 'https://www.youtube.com/watch?v=mcns8yAYJU8',
   },
+  // Added 2026-12-23 (STUCK page). His phone screenshots in his DM to Kevis, 21 Dec 2026 (cleared, owner 12-21); top
+  // content titles blurred. Never show or quote the line under them, and never the figure on his video's thumbnail.
+  ryan: {
+    id: 'ryan',
+    who: 'Ryan, HeadStart mentoring',
+    line: '92 impressions across three videos on 18 November. 2.0M views and US$2,210.78 in estimated revenue by 20 December.',
+    img: '/guide/_shared/proof/ryan-studio.jpg',
+    alt: "Ryan's YouTube Studio app: US$2.2k estimated revenue and 2.0M views from 23 November to 20 December 2026, December so far US$2,210.78",
+    interview: 'https://www.youtube.com/watch?v=qgKsMsmUq5c',
+  },
   // Added 2026-12-21. His Studio as shown in his interview (yt nMcltSa9_vw, ~7:30): best day Wed 3 Jun 2026 US$449.58,
   // 60.9M views in 2026. Never the interview title or thumbnail figures (packaging only, never said or shown).
   rich: {

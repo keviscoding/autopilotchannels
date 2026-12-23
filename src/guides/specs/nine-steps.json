@@ -1,0 +1,432 @@
+{
+  "slug": "nine-steps",
+  "keyword": "BEGIN",
+  "video": {
+    "job": "5935e739",
+    "title": "No idea where to start? The step-by-step system I'd use in 2027"
+  },
+  "promise": "The free training, plus every step from the video in order: the niche checklist, the messages for Claude, the voice and thumbnail setup and the 30-day plan.",
+  "asOf": "23 December 2026",
+  "meta": {
+    "title": "Where to start with a faceless YouTube channel, in nine steps | HeadStart Channels",
+    "description": "The system from the video, in order: a niche checklist, 30 minutes a day on YouTube, the messages to give Claude, voices and thumbnails, and a 30-day posting plan.",
+    "ogImage": "/guide/nine-steps/og.jpg"
+  },
+  "hero": {
+    "kicker": "The system from the video",
+    "title": "No idea where to start? *Do these nine steps.*",
+    "sub": "Everything from the video, in the order I'd do it: my niche checklist, what to type into Claude, and how to get voices and thumbnails.",
+    "fan": [
+      {
+        "src": "/guide/nine-steps/img/claude-opus.jpg",
+        "alt": "Anthropic's Claude Opus page: Claude Opus 5.6, new, 21 December 2026",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/nine-steps/img/kie-pricing.jpg",
+        "alt": "KIE.ai's pricing page: pay as you go with credits, 1 credit is about $0.005, failed tasks are never charged",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/nine-steps/img/yt-verify.jpg",
+        "alt": "YouTube Help, Verify your YouTube account: enter a phone number, get a code by text or call; once verified you can upload videos longer than 15 minutes and add custom thumbnails",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "9 steps to tick off",
+      "5 messages to copy",
+      "My niche checklist"
+    ]
+  },
+  "sections": [
+    {
+      "id": "steps",
+      "title": "The nine steps, *on one page*",
+      "nav": "The nine steps",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "nine-steps",
+          "title": "Start here",
+          "note": "Your ticks are saved in this browser only.",
+          "items": [
+            {
+              "title": "Read the niche checklist"
+            },
+            {
+              "title": "Scroll YouTube for 30 minutes a day",
+              "text": "You're looking for faceless channels that fit the checklist."
+            },
+            {
+              "title": "Pick one channel and copy its link"
+            },
+            {
+              "title": "Open Claude, choose Opus 5.6 and set it to medium"
+            },
+            {
+              "title": "Have Claude learn the style, then plan your first video"
+            },
+            {
+              "title": "Get a KIE.ai key for the voice and thumbnails"
+            },
+            {
+              "title": "Have Claude edit the video using code"
+            },
+            {
+              "title": "Watch it, fix it, and verify your phone number on YouTube"
+            },
+            {
+              "title": "Post every day for at least 30 days"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "niche",
+      "title": "Step 1: what a *good niche* looks like",
+      "nav": "The niche checklist",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/niche-checklist/img/checklist-doc.jpg",
+            "alt": "My checklist doc in the course: consistent views, 7:1 banger to flop, has competitors, at least 2 doing well, can't find any failing competitors doing similar quality (crucial), emergence stage, the recipe is clear, monetizable",
+            "frame": "browser",
+            "caption": "My own checklist, on screen in the course at 31:02. Tap to watch.",
+            "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=1862s"
+          }
+        },
+        {
+          "type": "cards",
+          "items": [
+            {
+              "icon": "trending-up",
+              "title": "The views are consistent",
+              "text": "Look at this month's videos. About seven should do well for every one that flops."
+            },
+            {
+              "icon": "users",
+              "title": "Two others are doing well",
+              "text": "At least two more channels get views with the same kind of video."
+            },
+            {
+              "icon": "flag",
+              "title": "Nobody good is failing",
+              "text": "If channels as good as yours are stuck, leave that niche. This is the big one."
+            },
+            {
+              "icon": "lightbulb",
+              "title": "You know why it works",
+              "text": "You can say who watches and why, in one sentence."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "The full checklist, with a live example",
+              "href": "/guide/niche-checklist?source=guide-begin",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scroll",
+      "title": "Step 2: *30 minutes a day* on YouTube",
+      "nav": "The 30-minute scroll",
+      "blocks": [
+        {
+          "type": "p",
+          "size": "lead",
+          "text": "Scroll like you're looking for a business, not something to watch. Stop when a **small faceless channel** gets far more views than it has subscribers."
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/niche-checklist/img/ratio-good.jpg",
+            "alt": "A channel of 3D plane breakdowns: its six newest videos all performing, from 125K to 877K views",
+            "frame": "browser",
+            "caption": "**Green flag.** Six new videos, all working: 125K to 877K. Tap to watch.",
+            "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=2074s"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Save three channels before you choose one. Then open the one you like best, tap Share and copy its link."
+        }
+      ]
+    },
+    {
+      "id": "claude",
+      "title": "Steps 3 to 5: *hand it to Claude*",
+      "nav": "The Claude messages",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/nine-steps/img/claude-opus.jpg",
+            "alt": "Anthropic's Claude Opus page: Claude Opus 5.6, new, 21 December 2026",
+            "frame": "phone",
+            "caption": "Claude Opus 5.6, 23 Dec. Tap to open it.",
+            "href": "https://www.anthropic.com/claude/opus"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "Choose **Opus 5.6** and set the effort to **medium**. The $20 Pro plan is enough to start."
+            },
+            {
+              "type": "p",
+              "text": "The $100 Max plan does the same things. It just gives you more use before you hit a limit, so only move up if you keep running out."
+            },
+            {
+              "type": "p",
+              "text": "For the editing, use **Claude Code**. It comes with both plans and works with the files on your computer."
+            }
+          ]
+        },
+        {
+          "type": "kit",
+          "title": "Your first video",
+          "note": "Fill in the boxes, then send these in order.",
+          "fields": [
+            {
+              "key": "link",
+              "label": "The channel's link",
+              "placeholder": "https://www.youtube.com/@channel"
+            },
+            {
+              "key": "topic",
+              "label": "What your channel is about",
+              "placeholder": "how old machines were built"
+            }
+          ],
+          "items": [
+            {
+              "title": "Learn the style",
+              "where": "Claude",
+              "text": "Study this YouTube channel: {link}\n\nHere are its best titles with their views, and three transcripts:\n[PASTE THEM HERE]\n\nTell me what makes its videos work: the kind of idea, the title, the first 10 seconds, the pace and what's on screen. If you can't open the link or see the videos, say so and tell me what to send you."
+            },
+            {
+              "title": "Make it yours",
+              "where": "Same chat",
+              "text": "Use what you learned to plan my own channel about {topic}. Give me 10 video ideas with titles. Keep the kind of video, but don't copy their topics, titles, words or pictures."
+            },
+            {
+              "title": "Write the script",
+              "where": "Same chat, once you've picked an idea",
+              "text": "Write the script for the idea I picked. Start with the question in the title, use short spoken sentences, and answer it before the end. Put [CHECK] after every fact I should look up."
+            },
+            {
+              "title": "Edit it using code",
+              "where": "Claude Code, in the video's folder",
+              "text": "Edit my video using code. This folder has the script and my pictures. If you need a voiceover, tell me what to set up first.\n\nShow me your plan before you start. Match the picture to what's being said, add captions that are easy to read on a phone, and don't change my original files."
+            },
+            {
+              "title": "Fix the pace",
+              "where": "Same Claude Code session, after you've watched it",
+              "text": "I watched the whole video. These parts are too slow: [TIMES]. These parts are too fast: [TIMES]. Fix only those parts and show me the new version."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "size": "small",
+          "text": "Claude can't always open a YouTube link by itself. That's why the first message has room for titles and transcripts."
+        }
+      ]
+    },
+    {
+      "id": "kie",
+      "title": "Step 6: *voices and thumbnails*",
+      "nav": "Voices and thumbnails",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/nine-steps/img/kie-pricing.jpg",
+            "alt": "KIE.ai's pricing page: pay as you go with credits, 1 credit is about $0.005, failed tasks are never charged",
+            "frame": "phone",
+            "caption": "KIE.ai's prices, 23 Dec. Tap to open it.",
+            "href": "https://kie.ai/pricing"
+          },
+          "flip": true,
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "Claude can't make voiceovers itself. **KIE.ai** gives it AI voices, and Nano Banana 3 for thumbnails, with one key."
+            },
+            {
+              "type": "p",
+              "text": "There's no subscription, and credits don't expire. One credit is about half a cent, so $5 is about 1,000 credits. A 2K thumbnail costs 6 credits, or about 3 cents."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Make an account and add a small amount.",
+              "text": "I'd start with $5. Check the top-up page for the smallest amount it takes."
+            },
+            {
+              "title": "Create an API key.",
+              "text": "It's like a password that lets Claude use your credits."
+            },
+            {
+              "title": "Ask Claude Code where to keep it.",
+              "text": "Say: \"Help me save my KIE.ai key in a .env file, and never show it on screen.\""
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "shield-check",
+          "title": "Keep the key private",
+          "paras": [
+            "Anyone who has it can spend your credits. Don't show it in a video, a screenshot or a public folder. If it gets out, delete it on KIE.ai and make a new one."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verify",
+      "title": "Step 8: *verify your phone number*",
+      "nav": "Verify your channel",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/nine-steps/img/yt-verify.jpg",
+            "alt": "YouTube Help, Verify your YouTube account: enter a phone number, get a code by text or call; once verified you can upload videos longer than 15 minutes and add custom thumbnails",
+            "frame": "phone",
+            "caption": "YouTube Help, 23 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/171664"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "size": "lead",
+              "text": "YouTube only lets you add **custom thumbnails** once you've verified a phone number."
+            },
+            {
+              "type": "p",
+              "text": "It sends you a code by text or call. It also unlocks videos longer than 15 minutes."
+            },
+            {
+              "type": "p",
+              "text": "In the video I say to use an old YouTube channel. I mean one you already own, like an account you've only ever watched on. Don't buy one. No old account? A new one is fine."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "label": "Verify at youtube.com/verify",
+                  "href": "https://www.youtube.com/verify",
+                  "icon": "external-link"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "post",
+      "title": "Step 9: 30 days, *and the maths*",
+      "nav": "30 days and the maths",
+      "blocks": [
+        {
+          "type": "p",
+          "size": "lead",
+          "text": "Post a Short every day for at least 30 days. After each one, write down what held people and what didn't, and change one thing in the next."
+        },
+        {
+          "type": "calc",
+          "title": "Views × what YouTube pays per 1,000",
+          "views": 3000000,
+          "rpm": 0.33,
+          "presets": [
+            {
+              "label": "100K",
+              "views": 100000
+            },
+            {
+              "label": "1M",
+              "views": 1000000
+            },
+            {
+              "label": "3M, the video",
+              "views": 3000000
+            }
+          ],
+          "note": "33 cents is the example from the video, not a rate YouTube promises. You earn nothing from ads until you're in the Partner Program."
+        },
+        {
+          "type": "p",
+          "text": "From **1 February 2027**, Shorts only share ad money on channels with **10 million Shorts views in the last 90 days**. If you're making long videos, post every other day instead, so you have time to make each one good."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "What changes on 1 February, for your channel",
+              "href": "/guide/february-double-bar?source=guide-begin",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "Before you start",
+          "tone": "sand",
+          "paras": [
+            "**This is a system, not a promise.** The video talks about $10K a month. That's a goal, not what you should expect. Many channels never earn anything.",
+            "**3 million views is a lot.** Copying what works in a style gives you a better chance. It doesn't give you the views.",
+            "**Learn the style, don't copy the videos.** Your own ideas, words and pictures. YouTube can refuse to pay channels whose videos look mass-produced."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "People who *already started*",
+    "lead": "Real screens from our students, 28 days each. They're examples, not what's normal.",
+    "ids": [
+      "noah",
+      "mike_revenue"
+    ]
+  },
+  "vsl": {
+    "title": "You know the steps. *Start with the right niche.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training. It goes deeper on the first and hardest step: choosing a niche and a format you can keep making."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The steps, $5 and the 33-cent example: Kevis's own words in the video. The checklist: his course, youtube.com/watch?v=S1XsTgwZzos at 22:49 and 31:02.",
+    "Claude Pro, $20 billed monthly: claude.com/pricing. Claude Max, $100 a month: support.claude.com/en/articles/11049741. Claude Code is included in paid plans.",
+    "KIE.ai credits, no subscription, no expiry: kie.ai/pricing. Nano Banana 3, 6 credits for 2K: kie.ai/nano-banana-3. Read 23 December 2026.",
+    "Phone verification and custom thumbnails: support.google.com/youtube/answer/171664.",
+    "Shorts from 1 February 2027: support.google.com/youtube/blog/451804019.",
+    "We're not affiliated with Anthropic, KIE.ai or YouTube."
+  ]
+}
