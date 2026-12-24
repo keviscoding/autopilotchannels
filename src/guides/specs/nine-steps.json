@@ -353,16 +353,16 @@
         {
           "type": "p",
           "size": "lead",
-          "text": "Post a Short every day for at least 30 days. After each one, write down what held people and what didn't, and change one thing in the next."
+          "text": "Post every day for at least 30 days. After each video, write down what held people and what didn't, and change one thing in the next."
         },
         {
           "type": "calc",
           "title": "Views × what YouTube pays per 1,000",
-          "views": 3000000,
-          "rpm": 0.33,
+          "views": 100000,
+          "rpm": 3,
           "presets": [
             {
-              "label": "100K",
+              "label": "100K, the video",
               "views": 100000
             },
             {
@@ -370,15 +370,15 @@
               "views": 1000000
             },
             {
-              "label": "3M, the video",
+              "label": "3M",
               "views": 3000000
             }
           ],
-          "note": "33 cents is the example from the video, not a rate YouTube promises. You earn nothing from ads until you're in the Partner Program."
+          "note": "In the video I say $3 to $15 per 1,000 views. At $3, 100,000 views is $300. At $10, it's $1,000. These are examples, not a rate YouTube promises, and you earn nothing from ads until you're in the Partner Program."
         },
         {
           "type": "p",
-          "text": "From **1 February 2027**, Shorts only share ad money on channels with **10 million Shorts views in the last 90 days**. If you're making long videos, post every other day instead, so you have time to make each one good."
+          "text": "That range is for long videos. Shorts usually pay far less, and from **1 February 2027** they only share ad money on channels with **10 million Shorts views in the last 90 days**. If a long video every day means rushing, post every other day and make each one good."
         },
         {
           "type": "links",
@@ -403,7 +403,7 @@
           "tone": "sand",
           "paras": [
             "**This is a system, not a promise.** The video talks about $10K a month. That's a goal, not what you should expect. Many channels never earn anything.",
-            "**3 million views is a lot.** Copying what works in a style gives you a better chance. It doesn't give you the views.",
+            "**100,000 views is a lot for a new channel.** Copying what works in a style gives you a better chance. It doesn't give you the views.",
             "**Learn the style, don't copy the videos.** Your own ideas, words and pictures. YouTube can refuse to pay channels whose videos look mass-produced."
           ]
         }
