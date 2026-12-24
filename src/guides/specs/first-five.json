@@ -1,0 +1,363 @@
+{
+  "slug": "first-five",
+  "keyword": "PLANT",
+  "video": {
+    "job": "raw-talk-1224-3",
+    "title": "Your first video is supposed to do nothing",
+    "ref": "my reel about 12 impressions"
+  },
+  "promise": "The plan for your first five videos, and what to change if all five do nothing.",
+  "asOf": "24 December 2026",
+  "meta": {
+    "title": "Your first five videos: the plan | HeadStart Channels",
+    "description": "What to make, when to look at the numbers, and what to change if all five do nothing. With Vikash's real line and a log to fill in.",
+    "ogImage": "/guide/first-five/og.jpg"
+  },
+  "hero": {
+    "kicker": "The plan for your first five",
+    "title": "One video can't tell you anything. *Give it five.*",
+    "sub": "What each of the five is for, when to look at your numbers, and exactly what to change if they do nothing.",
+    "fan": [
+      {
+        "src": "/guide/bedtime-hour/img/specimen-popular.jpg",
+        "alt": "Specimen's Videos tab sorted by Popular: 6.36K subscribers; 1.1M, 286K and 272K views",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/first-five/img/small-print-oldest.jpg",
+        "alt": "Small Print's Videos tab sorted by Oldest: 11.3K subscribers, 10 videos; 3.9K, 158K, 690K and 33K views",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@SmallPrint-g2h/videos"
+      },
+      {
+        "src": "/guide/first-hour/img/language-map.jpg",
+        "alt": "TheLanguageMap's Videos tab sorted by Popular: 7.38K subscribers, 15 videos; 1M, 235K and 231K views",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@TheLanguageMap/videos"
+      }
+    ],
+    "facts": [
+      "Five videos",
+      "A log to fill in",
+      "What to change, line by line"
+    ]
+  },
+  "sections": [
+    {
+      "id": "plan",
+      "title": "The plan: *five videos, one idea*",
+      "nav": "The five videos",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Make all five for **the same viewer, in the same style**. If you change everything each time, you learn nothing from any of them.",
+          "size": "lead"
+        },
+        {
+          "type": "checklist",
+          "id": "first-five-plan",
+          "title": "Your first five",
+          "note": "Your ticks are saved in this browser only.",
+          "items": [
+            {
+              "title": "Video 1: get it out",
+              "text": "Pick a format that already works for small channels. Yours will be rough. Post it anyway."
+            },
+            {
+              "title": "Video 2: same kind of video, new subject",
+              "text": "Start it before you've looked at how video 1 did."
+            },
+            {
+              "title": "Video 3: a stronger title and thumbnail",
+              "text": "Keep the style. This time, spend your extra hour on the part people see first."
+            },
+            {
+              "title": "Video 4: a stronger opening",
+              "text": "Rewatch your first 30 seconds. Cut everything before the interesting part."
+            },
+            {
+              "title": "Video 5: your best idea so far",
+              "text": "By now you know which one felt easy to click. Make another in that direction."
+            },
+            {
+              "title": "Then look at all five together",
+              "text": "Not before. The table below tells you what to change."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Post as often as your week allows. What matters is that you get to five."
+        }
+      ]
+    },
+    {
+      "id": "vikash",
+      "title": "What happened *with Vikash*",
+      "nav": "Vikash's line",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/first-five/img/vikash-views.jpg",
+            "alt": "Vikash's YouTube Studio, views over 365 days: a flat line until late 2026, then a peak of about 18K a day; 120,104 views in total",
+            "frame": "phone",
+            "caption": "Vikash's views, 23 Dec. Flat, then up."
+          },
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "When",
+                "What happened"
+              ],
+              "rows": [
+                [
+                  "15 November",
+                  "His video has been up for a day: **12 impressions**. The next one had 1."
+                ],
+                [
+                  "Same call",
+                  "I tell him 12 is completely normal, and to make two or three more."
+                ],
+                [
+                  "After that",
+                  "He keeps going, about four videos a week."
+                ],
+                [
+                  "23 December",
+                  "**120,104 views** and 7,699 watch hours."
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "He isn't monetized yet. He'd gained 281 subscribers by then, and he still needs more. But if he'd judged it on that first day, there'd be no line to show you."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "example",
+      "title": "A quiet first video, *then 690K*",
+      "nav": "A channel that did it",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/first-five/img/small-print-oldest.jpg",
+            "alt": "Small Print's Videos tab sorted by Oldest: 11.3K subscribers, 10 videos; 3.9K, 158K, 690K and 33K views",
+            "frame": "phone",
+            "caption": "Small Print, oldest first, 24 Dec. Tap to open.",
+            "href": "https://www.youtube.com/@SmallPrint-g2h/videos"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Small Print has 11.3K subscribers and ten videos. This is all public, on its own page. Its first five, in order:"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Video",
+            "Views, 24 December"
+          ],
+          "rows": [
+            [
+              "1. Why Greenland Belongs to Denmark, Not America",
+              "3.9K"
+            ],
+            [
+              "2. Why Does Russia Want Crimea So Badly?",
+              "**158K**"
+            ],
+            [
+              "3. Why Does Russia Want the Donbas So Badly?",
+              "**690K**"
+            ],
+            [
+              "4. Why Argentina Still Wants the Falklands",
+              "33K"
+            ],
+            [
+              "5. Why Does America Want Cuba So Badly?",
+              "**404K**"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Now read the titles again. The three biggest all ask the same question: **why does this country want that place so badly?** That's what five videos can show you and one can't."
+        },
+        {
+          "type": "p",
+          "text": "Its newest three are between 3.5K and 11K so far. So even a channel that's working has quiet videos."
+        }
+      ]
+    },
+    {
+      "id": "log",
+      "title": "Your *log*",
+      "nav": "Your log",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Look **24 to 30 hours after you post**, write four numbers down, then start the next video. Don't check every hour."
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/first-five/img/yt-impressions.jpg",
+            "alt": "YouTube Help's Metrics to know: thumbnail impressions are how many times your thumbnails were shown to viewers; click-through rate is how often viewers watched after seeing a thumbnail",
+            "frame": "browser",
+            "caption": "YouTube's own words, 24 Dec. Tap to read the page.",
+            "href": "https://support.google.com/youtube/answer/9314355"
+          }
+        },
+        {
+          "type": "kit",
+          "title": "My first five",
+          "note": "Type your idea once, then copy the log into your notes.",
+          "fields": [
+            {
+              "key": "viewer",
+              "label": "Who it's for",
+              "placeholder": "people who like maps and history"
+            },
+            {
+              "key": "style",
+              "label": "My kind of video",
+              "placeholder": "why one country wants another place"
+            }
+          ],
+          "items": [
+            {
+              "title": "The log",
+              "where": "Your notes app",
+              "copyLabel": "Copy the log",
+              "text": "MY FIRST FIVE\nFor: {viewer}\nStyle: {style}\n\nVideo 1 | title:\nImpressions:     Click-through:     Average % viewed:     Views:\n\nVideo 2 | title:\nImpressions:     Click-through:     Average % viewed:     Views:\n\nVideo 3 | title:\nImpressions:     Click-through:     Average % viewed:     Views:\n\nVideo 4 | title:\nImpressions:     Click-through:     Average % viewed:     Views:\n\nVideo 5 | title:\nImpressions:     Click-through:     Average % viewed:     Views:\n\nI don't decide anything before video 5."
+            },
+            {
+              "title": "After five: read the log",
+              "where": "Claude, new chat",
+              "text": "I've posted five YouTube videos for {viewer}. The style is: {style}. My log is below.\n\nCompare the five with each other, not with big channels.\n1. Which one did best, and what's different about its title or subject?\n2. Is my biggest problem that few people were shown the videos, that few clicked, or that people left early?\n3. Tell me the ONE thing to change for the next five.\n\nThese are small numbers, so tell me where you're not sure.\n\n[PASTE YOUR LOG]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "change",
+      "title": "If all five *do nothing*",
+      "nav": "What to change",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Change the idea. Don't quit. This is how I'd find out which part to change.",
+          "size": "lead"
+        },
+        {
+          "type": "table",
+          "head": [
+            "What you see",
+            "What to change"
+          ],
+          "rows": [
+            [
+              "One video is clearly ahead of the rest",
+              "**Make the next one like it.** Keep the way its title is built and change the subject."
+            ],
+            [
+              "Hardly any impressions on all five",
+              "**The idea.** Find a format where several small channels are getting views right now."
+            ],
+            [
+              "People see it but don't click",
+              "**The title and thumbnail.** Fewer things in the picture, and a title that adds something new."
+            ],
+            [
+              "People click but leave early",
+              "**The opening, then the script.** For documentaries, I like to see people watch about 40 to 50% of it."
+            ],
+            [
+              "Everything looks fine, but small",
+              "**Nothing yet.** Make the next five."
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/first-five/img/yt-performance.jpg",
+            "alt": "YouTube Help: its systems look at whether viewers choose to watch a video, whether they stick around, and whether they enjoyed it",
+            "frame": "browser",
+            "caption": "What YouTube says it looks at, 24 Dec. Tap to read the page.",
+            "href": "https://support.google.com/youtube/answer/11914225"
+          }
+        },
+        {
+          "type": "p",
+          "text": "That's the same order as the table: do they choose it, do they stay, did they enjoy it."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Stuck at the same views? Check your niche",
+              "href": "/guide/view-jail?source=guide-plant",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "Pick the next idea with my checklist",
+              "href": "/guide/niche-checklist?source=guide-plant",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What five videos can't promise",
+          "tone": "sand",
+          "paras": [
+            "**Five is my rule, not YouTube's.** I tell people to give it three to five before they change the plan.",
+            "**Vikash's line isn't normal, and it's not a promise.** Some people need a lot more than five, and many channels never take off.",
+            "**Small Print isn't a client of mine.** It's a public channel I picked as an example."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Two people who *nearly nobody saw* at first",
+    "lead": "They're examples, not promises.",
+    "ids": [
+      "vikash",
+      "ryan"
+    ]
+  },
+  "vsl": {
+    "title": "Five videos need *one good idea*.",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before video one, so your first five have a fair chance."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Vikash: our call on 15 November 2026, and his YouTube Studio on 23 December 2026.",
+    "Small Print: youtube.com/@SmallPrint-g2h, subscribers, titles, views and order read 24 December 2026.",
+    "Impressions and click-through rate: support.google.com/youtube/answer/9314355, read 24 December 2026.",
+    "What YouTube looks at: support.google.com/youtube/answer/11914225, read 24 December 2026.",
+    "Three to five videos, 24 to 30 hours, 40 to 50%: Kevis's own teaching, not YouTube rules.",
+    "Ryan: his phone screenshots, 21 December 2026."
+  ]
+}

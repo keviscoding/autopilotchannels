@@ -41,6 +41,23 @@ export const PROOF: Record<string, Proof> = {
     video: { src: '/pamela-stats.mp4', poster: '/pamela-poster.jpg' },
     alt: "Pamela's YouTube Studio on a call: 40.3M views and $10,212.36 in 28 days",
   },
+  // Added 2026-12-24 (FACTORY, BEDTIME pages): the same screen with its dates. She edits her own videos; never say she
+  // used the Claude Code system.
+  pamela_june: {
+    id: 'pamela_june',
+    who: 'Pamela, Australia',
+    line: '$10,212.36 in 28 days, 23 May to 19 June 2026, working on it once her kids were in bed.',
+    video: { src: '/pamela-stats.mp4', poster: '/pamela-poster.jpg' },
+    alt: "Pamela's YouTube Studio on a call: 40.3M views and $10,212.36 in 28 days",
+  },
+  // Added 2026-12-24 (BEDTIME, PLANT pages). First name only. NOT monetized: never hint that he earns.
+  vikash: {
+    id: 'vikash',
+    who: 'Vikash, HeadStart mentoring',
+    line: '12 impressions a day after posting, on 15 November. 120,104 views by 23 December. Not monetized yet: he still needs the subscribers.',
+    img: '/guide/_shared/proof/vikash-views.jpg',
+    alt: "Vikash's YouTube Studio: a flat line, then 120,104 views in 365 days",
+  },
   // Added 2026-12-15 (posts chat, Kevis's new win). Blurred: channel name, avatar, thumbnails. Never claim an RPM for
   // him. Monetized is on screen for his SECOND channel only (leandro_ypp below); never say this channel is monetized.
   leandro: {
