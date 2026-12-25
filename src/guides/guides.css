@@ -181,6 +181,30 @@
 .gd-check li.is-done .gd-check__txt b { text-decoration: line-through; text-decoration-color: var(--green-300); color: var(--fg-muted); }
 .gd-check__note { margin: 6px 0 0; font-size: 13px; color: var(--fg-subtle); }
 
+/* Tracker: a box per video, then sorted by views */
+.gd-track__week { margin: 16px 0 6px; font-size: 13px; font-weight: 800; color: var(--green-800); }
+.gd-track__box { border: 1px solid var(--line); border-radius: 12px; margin: 8px 0; }
+.gd-track__box summary { display: flex; align-items: center; gap: 12px; padding: 11px 12px; cursor: pointer; list-style: none; min-width: 0; }
+.gd-track summary::-webkit-details-marker { display: none; }
+.gd-track__box summary i { flex: none; width: 28px; height: 28px; border-radius: 8px; background: var(--green-50); color: var(--green-800); font-style: normal; font-weight: 800; font-size: 14px; display: grid; place-items: center; }
+.gd-track__box summary span { min-width: 0; overflow-wrap: anywhere; font-weight: 700; font-size: 15px; color: var(--ink-900); }
+.gd-track__box summary::after { content: '+'; margin-left: auto; font-size: 20px; color: var(--fg-subtle); }
+.gd-track__box[open] summary::after { content: '\2013'; }
+.gd-track__fields { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 2px 12px 14px; }
+.gd-track__f { display: grid; gap: 5px; align-content: end; min-width: 0; font-size: 13px; font-weight: 700; color: var(--fg-muted); }
+.gd-track__f--title, .gd-track__f--better, .gd-track__f--date { grid-column: 1 / -1; }
+.gd-check .gd-track__f input, .gd-track__f select { position: static; opacity: 1; font: inherit; font-size: 16px; font-weight: 500; color: var(--ink-900); background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 10px; width: 100%; height: 44px; min-width: 0; box-sizing: border-box; }
+.gd-check .gd-track__f { cursor: default; padding: 0; }
+.gd-check label.gd-track__f { display: grid; gap: 5px; align-items: end; }
+.gd-track__f input:focus, .gd-track__f select:focus { outline: 2px solid var(--green-500); outline-offset: 1px; }
+.gd-track__sort { background: var(--green-50); border-radius: 12px; padding: 13px 14px; margin: 16px 0 8px; }
+.gd-track__sort p { margin: 4px 0 0; font-size: 14.5px; color: var(--fg-muted); line-height: 1.5; }
+.gd-track__sort ol { margin: 8px 0 0; padding-left: 22px; }
+.gd-track__sort li { border: 0; padding: 3px 0; font-size: 15px; }
+.gd-track__sort li span { overflow-wrap: anywhere; }
+.gd-track__sort li b { margin-left: 8px; color: var(--green-800); }
+.gd-track__copy summary { cursor: pointer; font-size: 14.5px; font-weight: 700; color: var(--green-800); padding: 8px 0; }
+
 /* Calculator: the video's maths with the reader's numbers */
 .gd-calc { background: var(--dark-bg); color: var(--dark-text); border-radius: 20px; padding: 16px; margin: 12px 0 8px; box-shadow: 0 22px 48px rgba(17, 32, 27, .24); }
 .gd-calc__title { display: block; font-family: var(--font-display); font-size: 17px; margin-bottom: 12px; }

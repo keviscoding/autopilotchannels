@@ -59,6 +59,9 @@ export type Block =
     }
   /** A tickable plan. Ticks stay in this browser (localStorage, if it is allowed) under the block's id. */
   | { type: 'checklist'; id: string; title: string; note?: string; items: { title: string; text?: string }[] }
+  /** A row per video the reader fills in and sorts by views. What they type stays in this browser (localStorage, if it
+   *  is allowed) under the block's id. The copy box holds the same rows as text. */
+  | { type: 'tracker'; id: string; title: string; note?: string; videos: number; perWeek: number; better: string[]; end: string }
   /** Views times $ per 1,000 views, with the video's own numbers as the start values. */
   | {
       type: 'calc';

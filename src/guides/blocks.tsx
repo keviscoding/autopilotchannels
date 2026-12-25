@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, type InputHTMLAttributes } from 'react';
 import type { Block, Img, Link } from './types';
 import { Rich } from './rich';
 import { PROOF, PROOF_NOTE } from './proof';
@@ -227,6 +227,89 @@ function Checklist({ b }: { b: Extract<Block, { type: 'checklist' }> }) {
         ))}
       </ul>
       {b.note && <p className="gd-check__note"><Rich text={b.note} /></p>}
+    </div>
+  );
+}
+
+type TrackRow = { date?: string; title?: string; better?: string; week?: string; end?: string };
+const views = (s?: string) => {
+  const m = (s || '').replace(/[,\s]/g, '').match(/^(\d+(?:\.\d+)?)([km]?)$/i);
+  return m ? Number(m[1]) * ({ k: 1e3, m: 1e6 }[m[2].toLowerCase()] || 1) : null;
+};
+
+/** One box per video: what it was, the one thing made better, and its views. Then the boxes sorted by views. */
+function Tracker({ b }: { b: Extract<Block, { type: 'tracker' }> }) {
+  const key = `gd-track-${b.id}`;
+  const [rows, setRows] = useState<Record<number, TrackRow>>({});
+  useEffect(() => {
+    try {
+      const raw = window.localStorage.getItem(key);
+      if (raw) setRows(JSON.parse(raw) || {});
+    } catch {
+      /* private mode or blocked storage: it just isn't saved */
+    }
+  }, [key]);
+  const set = (i: number, k: keyof TrackRow, v: string) => {
+    const next = { ...rows, [i]: { ...rows[i], [k]: v } };
+    setRows(next);
+    try {
+      window.localStorage.setItem(key, JSON.stringify(next));
+    } catch {
+      /* ignore */
+    }
+  };
+  const all = Array.from({ length: b.videos }, (_, i) => ({ i, r: rows[i] || {} }));
+  const named = all.filter(({ r }) => (r.title || '').trim()).length;
+  const sorted = all
+    .map(({ i, r }) => ({ i, title: (r.title || '').trim() || `Video ${i + 1}`, v: views(r.end) }))
+    .filter((x): x is { i: number; title: string; v: number } => x.v !== null)
+    .sort((x, y) => y.v - x.v);
+  const text = all
+    .map(({ i, r }) => `Video ${i + 1} | posted: ${r.date || ''} | title: ${r.title || ''}\n  made better: ${r.better || ''} | after 7 days: ${r.week || ''} | ${b.end.toLowerCase()}: ${r.end || ''}`)
+    .join('\n');
+  const input = (i: number, k: keyof TrackRow, label: string, extra: InputHTMLAttributes<HTMLInputElement> = {}) => (
+    <label className={`gd-track__f gd-track__f--${k}`}>
+      <span>{label}</span>
+      <input type="text" autoComplete="off" value={rows[i]?.[k] || ''} onChange={(e) => set(i, k, e.target.value)} {...extra} />
+    </label>
+  );
+  return (
+    <div className="gd-check gd-track">
+      <div className="gd-check__top">
+        <b>{b.title}</b>
+        <span className="gd-check__count">{named} of {b.videos} filled in</span>
+      </div>
+      {all.map(({ i, r }) => (
+        <div key={i}>
+          {i % b.perWeek === 0 && <p className="gd-track__week">Week {i / b.perWeek + 1}</p>}
+          <details className="gd-track__box" open={i === 0 || undefined}>
+            <summary><i>{i + 1}</i><span>{(r.title || '').trim() || 'Empty'}</span></summary>
+            <div className="gd-track__fields">
+              {input(i, 'title', 'Title')}
+              {input(i, 'date', 'Posted', { type: 'date' })}
+              <label className="gd-track__f gd-track__f--better">
+                <span>The one thing I made better</span>
+                <select value={r.better || ''} onChange={(e) => set(i, 'better', e.target.value)}>
+                  <option value="">Pick one</option>
+                  {b.better.map((o) => <option key={o}>{o}</option>)}
+                </select>
+              </label>
+              {input(i, 'week', 'Views after 7 days', { inputMode: 'numeric' })}
+              {input(i, 'end', `Views, ${b.end.toLowerCase()}`, { inputMode: 'numeric' })}
+            </div>
+          </details>
+        </div>
+      ))}
+      <div className="gd-track__sort" aria-live="polite">
+        <b>Sorted by views</b>
+        {sorted.length ? (
+          <ol>{sorted.map((x) => <li key={x.i}><span>{x.title}</span><b>{x.v.toLocaleString('en-US')}</b></li>)}</ol>
+        ) : (
+          <p>Fill in the last box for each video and they'll line up here, biggest first.</p>
+        )}
+      </div>
+      {b.note && <p className="gd-check__note"><Rich text={b.note} /></p>}
+      <details className="gd-track__copy"><summary>Copy it into your notes</summary><CopyBox label="My videos" text={text} /></details>
     </div>
   );
 }
@@ -592,6 +675,8 @@ function BlockView({ b }: { b: Block }) {
       return <Kit b={b} />;
     case 'checklist':
       return <Checklist b={b} />;
+    case 'tracker':
+      return <Tracker b={b} />;
     case 'calc':
       return <Calc b={b} />;
     case 'hours':
