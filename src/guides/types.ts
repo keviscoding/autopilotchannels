@@ -61,6 +61,16 @@ export type Block =
   | { type: 'checklist'; id: string; title: string; note?: string; items: { title: string; text?: string }[] }
   /** A row per video the reader fills in and sorts by views. What they type stays in this browser (localStorage, if it
    *  is allowed) under the block's id. The copy box holds the same rows as text. */
+  /** Two niches side by side: tap 0, 1 or 2 for each question, and it adds up the points. `bands` go from the top down:
+   *  the first whose `min` the total reaches is the grade. Answers stay in this browser under the block's id. */
+  | {
+      type: 'grader';
+      id: string;
+      title: string;
+      note?: string;
+      items: { q: string; how?: string; options: [string, string, string] }[];
+      bands: { min: number; label: string; text: string }[];
+    }
   | { type: 'tracker'; id: string; title: string; note?: string; videos: number; perWeek: number; better: string[]; end: string }
   /** Views times $ per 1,000 views, with the video's own numbers as the start values. */
   | {

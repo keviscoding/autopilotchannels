@@ -181,6 +181,25 @@
 .gd-check li.is-done .gd-check__txt b { text-decoration: line-through; text-decoration-color: var(--green-300); color: var(--fg-muted); }
 .gd-check__note { margin: 6px 0 0; font-size: 13px; color: var(--fg-subtle); }
 
+/* Grader: two niches, 0 to 2 points a question, a total and a grade */
+.gd-grade__tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 12px 0 10px; }
+.gd-grade button { font: inherit; text-align: left; cursor: pointer; background: #fff; border: 1px solid var(--line); border-radius: 12px; color: var(--ink-900); min-width: 0; }
+.gd-grade button:focus-visible, .gd-grade__name:focus { outline: 2px solid var(--green-500); outline-offset: 1px; }
+.gd-grade__tabs button { display: grid; gap: 2px; padding: 10px 12px; }
+.gd-grade__tabs span { font-weight: 700; font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.gd-grade__tabs small { font-size: 13px; color: var(--fg-muted); }
+.gd-grade button.is-on { background: var(--green-50); border-color: var(--green-600); }
+.gd-check input.gd-grade__name { position: static; opacity: 1; font: inherit; font-size: 16px; color: var(--ink-900); background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; width: 100%; height: 46px; box-sizing: border-box; }
+.gd-grade__q { border-top: 1px solid var(--line); margin-top: 16px; padding-top: 14px; }
+.gd-grade__q > b { font-size: 16px; color: var(--ink-900); }
+.gd-grade__q > p { margin: 3px 0 4px; font-size: 14.5px; line-height: 1.5; color: var(--fg-muted); }
+.gd-grade__q button { display: flex; align-items: center; gap: 11px; width: 100%; padding: 10px 12px; margin-top: 7px; min-height: 46px; font-size: 15px; line-height: 1.4; }
+.gd-grade__q i { flex: none; width: 26px; height: 26px; border-radius: 8px; background: var(--sand); font-style: normal; font-weight: 800; font-size: 14px; display: grid; place-items: center; }
+.gd-grade__q .is-on i { background: var(--green-600); color: #fff; }
+.gd-grade__out { display: grid; gap: 5px; background: var(--green-50); border-radius: 12px; padding: 13px 14px; margin: 18px 0 10px; font-size: 15px; line-height: 1.5; overflow-wrap: anywhere; }
+.gd-grade__out b { font-size: 17px; color: var(--green-800); }
+.gd-grade .gd-grade__clear { border: 0; background: none; padding: 8px 0; font-size: 14px; color: var(--fg-muted); text-decoration: underline; max-width: 100%; overflow-wrap: anywhere; }
+
 /* Tracker: a box per video, then sorted by views */
 .gd-track__week { margin: 16px 0 6px; font-size: 13px; font-weight: 800; color: var(--green-800); }
 .gd-track__box { border: 1px solid var(--line); border-radius: 12px; margin: 8px 0; }
