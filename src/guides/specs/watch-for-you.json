@@ -326,7 +326,7 @@
     "button": "Watch the free training"
   },
   "sources": [
-    "YouTube links, no charge during the preview, public videos, 8 hours a day: ai.google.dev/gemini-api/docs/video-understanding, read 25 December 2026. That page describes Google's Gemini models; we haven't tested every way of pasting a link in AI Studio.",
+    "YouTube links, no charge during the preview, public videos, 8 hours a day: ai.google.dev/gemini-api/docs/video-understanding, read 25 December 2026. That page describes Google's Gemini models; we haven't tested pasting a link in AI Studio itself yet.",
     "Free tier content used to improve products: ai.google.dev/gemini-api/docs/pricing, read 25 December 2026.",
     "Small Print and The Food Globe: their own YouTube pages, read 25 December 2026.",
     "Scene length, how it's made, the cheapest way, and the 60 videos: Kevis's own teaching."
