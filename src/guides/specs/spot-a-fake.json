@@ -1,0 +1,345 @@
+{
+  "slug": "spot-a-fake",
+  "keyword": "PROOF",
+  "video": {
+    "job": "larping-DhJDZ-1225",
+    "title": "You're clearly just larping bruh",
+    "ref": "my reply to \"you're clearly just larping bruh\""
+  },
+  "promise": "Who's real before you pay anybody: the five checks. And do them on me first.",
+  "asOf": "25 December 2026",
+  "meta": {
+    "title": "Five checks before you pay a YouTube coach | HeadStart Channels",
+    "description": "One message to send any YouTube coach before you pay, what a good answer looks like, when to walk away, and what to get in writing.",
+    "ogImage": "/guide/spot-a-fake/og.jpg"
+  },
+  "hero": {
+    "kicker": "The five checks from the video",
+    "title": "Who's real, *before you pay anybody.*",
+    "sub": "One message to send any coach, and what to make of the answer. **Send it to me too.**",
+    "facts": [
+      "Copy one message",
+      "Five checks",
+      "Works on any coach"
+    ]
+  },
+  "sections": [
+    {
+      "id": "send",
+      "title": "The message *to send*",
+      "nav": "The message to send",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "Message",
+          "text": "Hey, before I pay I've got five quick questions:\n1. Can you open YouTube Studio on a call and refresh the page while I watch?\n2. Can you show me the currency and the dates on those numbers?\n3. Can you show me one real channel you run or built that isn't the course?\n4. If this works, why do you teach it?\n5. Can I hear from a client who's done it, not just see a screenshot?"
+        },
+        {
+          "type": "p",
+          "text": "**Anyone real can answer these.** Send it to me too."
+        }
+      ]
+    },
+    {
+      "id": "checks",
+      "title": "What a good answer *looks like*",
+      "nav": "What a good answer looks like",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "Make them refresh it",
+              "rows": [
+                {
+                  "label": "Why",
+                  "text": "A picture can be edited. A page that reloads on a call is much harder to fake."
+                },
+                {
+                  "label": "Good",
+                  "text": "They do it while you watch.",
+                  "accent": true
+                },
+                {
+                  "label": "Walk away",
+                  "text": "\"I'll send you a screenshot.\""
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "title": "Currency and dates",
+              "img": {
+                "src": "/guide/spot-a-fake/img/dates.jpg",
+                "alt": "A client's YouTube Studio: Mar 10 to Apr 6, 2026, last 28 days, with estimated revenue of $16,427.30",
+                "frame": "plain",
+                "caption": "Two things to look for: the dates at the top right, and the currency sign. This is Mike, a client."
+              },
+              "rows": [
+                {
+                  "label": "Why",
+                  "text": "Big numbers can be in another currency, or years added together."
+                },
+                {
+                  "label": "Good",
+                  "text": "You can see dollars or pounds, and the dates, like \"Last 28 days\".",
+                  "accent": true
+                },
+                {
+                  "label": "Walk away",
+                  "text": "They won't show you the dates. A cropped picture isn't proof of a fake on its own, so ask for the full one first."
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "title": "One real channel that isn't the course",
+              "img": {
+                "src": "/guide/spot-a-fake/img/channel.jpg",
+                "alt": "A public YouTube channel's Videos tab on Latest, showing its subscribers, views and dates",
+                "frame": "phone",
+                "caption": "What a live channel looks like: anyone can open it, and it posted today. Not ours, and not a coach.",
+                "href": "https://www.youtube.com/@HowitSimplyWorks/videos"
+              },
+              "rows": [
+                {
+                  "label": "Why",
+                  "text": "For a fake, the course is the whole business."
+                },
+                {
+                  "label": "Good",
+                  "text": "A live channel, or a client's with their OK. Tap **Latest** and see when it last posted.",
+                  "accent": true
+                },
+                {
+                  "label": "Fair",
+                  "text": "They keep their best channels private, as long as they can still show you one."
+                },
+                {
+                  "label": "Walk away",
+                  "text": "\"I can't show you any of them.\""
+                }
+              ]
+            },
+            {
+              "n": 4,
+              "title": "\"If it works, why are you selling it?\"",
+              "rows": [
+                {
+                  "label": "Why",
+                  "text": "It's the smartest thing you can ask."
+                },
+                {
+                  "label": "Good",
+                  "text": "A straight answer about what teaching does for them.",
+                  "accent": true
+                },
+                {
+                  "label": "Walk away",
+                  "text": "They dodge it, or get annoyed."
+                }
+              ]
+            },
+            {
+              "n": 5,
+              "title": "A client talking, not a screenshot",
+              "rows": [
+                {
+                  "label": "Why",
+                  "text": "A picture can't answer a question."
+                },
+                {
+                  "label": "Good",
+                  "text": "A face, their own words, and what was hard.",
+                  "accent": true
+                },
+                {
+                  "label": "Walk away",
+                  "text": "Only cropped pictures. No names, no voices."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "score",
+      "title": "Score *what they said*",
+      "nav": "Score it",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "fake-score",
+          "title": "Tick what they passed",
+          "note": "Checking someone else? Untick them all and start again.",
+          "items": [
+            {
+              "title": "They refreshed the page while I watched"
+            },
+            {
+              "title": "I saw the currency and the dates"
+            },
+            {
+              "title": "I saw one real channel that isn't the course"
+            },
+            {
+              "title": "They told me straight why they teach it"
+            },
+            {
+              "title": "I heard a client in their own words"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "How many",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "**5**",
+              "Worth a call."
+            ],
+            [
+              "**3 or 4**",
+              "Ask again for the missing ones."
+            ],
+            [
+              "**2 or fewer**",
+              "Keep your money."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Passing all five means they're probably real.** It doesn't mean you'll get the same results. Nobody can promise you that."
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "title": "Before you pay, *get this in writing*",
+      "nav": "Get this in writing",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "fake-writing",
+          "title": "Four things to have in writing",
+          "items": [
+            {
+              "title": "What you get"
+            },
+            {
+              "title": "For how long"
+            },
+            {
+              "title": "What it costs in total",
+              "text": "Tools too."
+            },
+            {
+              "title": "What happens if you want your money back"
+            }
+          ]
+        },
+        {
+          "type": "copy",
+          "label": "Message",
+          "text": "Before I pay, can you send me these in writing?\n1. What do I get?\n2. For how long?\n3. What will it cost in total, including any tools I need?\n4. What happens if I want my money back?"
+        },
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/spot-a-fake/img/citizens-advice.jpg",
+            "alt": "Citizens Advice: it might be a scam if you're not dealing with a real company, you've been asked to transfer money quickly, or to pay in an unusual way",
+            "frame": "phone",
+            "caption": "Citizens Advice, 25 Dec. Tap to read the full list.",
+            "href": "https://www.citizensadvice.org.uk/consumer/scams/check-if-something-might-be-a-scam/"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "**Being rushed is a warning sign too.** Citizens Advice lists being asked to transfer money quickly, or to pay in an unusual way. It also lists not getting written confirmation of what you agreed."
+            },
+            {
+              "type": "p",
+              "text": "If someone's rushing you, sleep on it before you pay."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "me",
+      "title": "Do them *on me first*",
+      "nav": "Do them on me first",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "I meant it. Send me the five on Instagram and I'll answer them."
+        },
+        {
+          "type": "callout",
+          "icon": "users",
+          "title": "My answer to number 4",
+          "paras": [
+            "My channels are capped by my time, and teaching isn't.",
+            "Turning attention into a business is the skill I teach. So of course I do it too."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Message me on Instagram",
+              "href": "https://www.instagram.com/kevis.marr/",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What these checks can't do",
+          "tone": "sand",
+          "paras": [
+            "**They can't prove someone's a good teacher.** They only tell you if the results look real.",
+            "**One no doesn't make someone a fake.** Some people have a fair reason. Ask what it is, and see if you believe it.",
+            "**This isn't legal advice.** If you've already paid and something's wrong, talk to your bank first. In the UK, Citizens Advice can tell you what to do next."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Start with *ours*",
+    "lead": "Two parts of the same screen, from one client's 28 days. By our own rule, a picture isn't enough. So ask me about it.",
+    "ids": [
+      "mike",
+      "mike_revenue"
+    ]
+  },
+  "vsl": {
+    "title": "Still here? *See how it works first.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. Watch it before you pay me or anyone else."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The five checks: Kevis's own videos and coaching calls. The scoring and the list of things to get in writing are ours.",
+    "Signs of a scam: citizensadvice.org.uk/consumer/scams/check-if-something-might-be-a-scam, read 25 December 2026.",
+    "Mike's screen: his own YouTube Studio, 10 March to 6 April 2026. The blurred part hides his channel.",
+    "The example channel: its own YouTube page, read 25 December 2026."
+  ]
+}
