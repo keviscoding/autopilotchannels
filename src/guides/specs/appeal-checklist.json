@@ -1,0 +1,447 @@
+{
+  "slug": "appeal-checklist",
+  "keyword": "LETTER",
+  "video": {
+    "job": "batch-1225-9",
+    "title": "YouTube said no. Don't delete the channel.",
+    "ref": "my reel about the rejection email"
+  },
+  "promise": "The appeal checklist, taken from YouTube's own appeal page.",
+  "asOf": "25 December 2026",
+  "meta": {
+    "title": "YouTube said no? The appeal checklist | HeadStart Channels",
+    "description": "You have 21 days. What to check first, what to film, what to say, and where to send it, from YouTube's own appeal page.",
+    "ogImage": "/guide/appeal-checklist/og.jpg"
+  },
+  "hero": {
+    "kicker": "From YouTube's own appeal page",
+    "title": "Don't delete the channel. *You've got 21 days.*",
+    "sub": "What to check first, what to film, what to say and where to send it. Most people don't even know what to send, so here it is.",
+    "fan": [
+      {
+        "src": "/guide/appeal-checklist/img/yt-submit.jpg",
+        "alt": "YouTube Help, how to submit: sign in to YouTube Studio, upload as unlisted and copy the URL, go to Earn, start the appeal, enter the URL and click Submit",
+        "frame": "phone",
+        "href": "https://support.google.com/youtube/answer/9564590"
+      },
+      {
+        "src": "/guide/appeal-checklist/img/yt-format.jpg",
+        "alt": "YouTube Help, the appeal video's format: video only, less than 5 minutes, unlisted, uploaded to the channel you're appealing, in a supported language or with English subtitles",
+        "frame": "phone",
+        "href": "https://support.google.com/youtube/answer/9564590"
+      },
+      {
+        "src": "/guide/appeal-checklist/img/yt-include.jpg",
+        "alt": "YouTube Help, what to include: the channel's URL in the first 30 seconds, the program policies, the channel as a whole, visual examples of how it was made; yourself or a voiceover",
+        "frame": "phone",
+        "href": "https://support.google.com/youtube/answer/9564590"
+      }
+    ],
+    "facts": [
+      "21 days",
+      "Under 5 minutes",
+      "Your voice is fine"
+    ]
+  },
+  "sections": [
+    {
+      "id": "first",
+      "title": "Before you film: *should you appeal?*",
+      "nav": "Should you appeal?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Put your last five videos side by side. **If they're all the same video, an appeal won't save you.** Fix that first, then apply again.",
+          "size": "lead"
+        },
+        {
+          "type": "checklist",
+          "id": "letter-first",
+          "title": "Do these today",
+          "note": "Your ticks are saved in this browser only.",
+          "items": [
+            {
+              "title": "Read the email, then open Earn in YouTube Studio",
+              "text": "The Earn tab shows which policy they say you broke. Write it down word for word."
+            },
+            {
+              "title": "Write down your last day",
+              "text": "21 days from the rejection. YouTube Studio shows a date next to the Start Appeal button."
+            },
+            {
+              "title": "Don't delete anything",
+              "text": "They look at the channel as it is now. YouTube's page says not to delete videos before you appeal."
+            },
+            {
+              "title": "Open your last five videos",
+              "text": "Same story, same order, same lines with a new name dropped in? Be honest."
+            },
+            {
+              "title": "Check you can show your work",
+              "text": "Research, script, project files. If you can't show how you made them, that's what to fix."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "clock",
+          "title": "Already earning, and they say they'll suspend you?",
+          "paras": [
+            "That's a different clock. If YouTube tells you a suspension is **coming**, you have 7 days to appeal before it happens. Miss it, and you still have 21 days after the suspension."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "film",
+      "title": "What to film, *minute by minute*",
+      "nav": "What to film",
+      "tone": "sand",
+      "lead": "The rules are YouTube's. The minutes are my suggestion.",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/appeal-checklist/img/yt-include.jpg",
+            "alt": "YouTube Help, what to include: the channel's URL in the first 30 seconds, the program policies, the channel as a whole, visual examples of how it was made; yourself or a voiceover",
+            "frame": "phone",
+            "caption": "What it has to show. Tap to read it.",
+            "href": "https://support.google.com/youtube/answer/9564590"
+          },
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "When",
+                "What they see and hear"
+              ],
+              "rows": [
+                [
+                  "0:00 to 0:30",
+                  "**Your channel's address**, on screen and out loud. They ask for it in the first 30 seconds."
+                ],
+                [
+                  "0:30 to 1:00",
+                  "What the whole channel is about, who it's for, and which policy you're answering."
+                ],
+                [
+                  "1:00 to 2:00",
+                  "**Your research.** The pages you opened, your notes, the source for one fact."
+                ],
+                [
+                  "2:00 to 2:45",
+                  "**Your script.** Scroll through it. Show what you changed and why."
+                ],
+                [
+                  "2:45 to 3:45",
+                  "**The project open on your screen**, with all the layers. Play a few seconds."
+                ],
+                [
+                  "3:45 to 4:30",
+                  "Two or three **other videos**, and what's different about each one."
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Stop there. It has to be **under five minutes**, so give yourself room."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "title": "What to *say*",
+      "nav": "What to say",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Fill this in with the truth. If a line isn't true for you, take it out. Read it out loud twice before you record."
+        },
+        {
+          "type": "kit",
+          "title": "My appeal script",
+          "note": "Type your answers and the script fills itself in.",
+          "fields": [
+            {
+              "key": "url",
+              "label": "My channel's address",
+              "placeholder": "youtube.com/@yourchannel"
+            },
+            {
+              "key": "about",
+              "label": "What the channel is about",
+              "placeholder": "the real stories behind old maps"
+            },
+            {
+              "key": "policy",
+              "label": "The policy shown in Earn",
+              "placeholder": "the exact words YouTube used"
+            },
+            {
+              "key": "research",
+              "label": "How I research",
+              "placeholder": "I read old newspapers and two history books"
+            },
+            {
+              "key": "mine",
+              "label": "What I add myself",
+              "placeholder": "I compare the maps and say what I think happened"
+            },
+            {
+              "key": "made",
+              "label": "How I put it together",
+              "placeholder": "I write the script, record my voice and place every map myself"
+            }
+          ],
+          "items": [
+            {
+              "title": "The script",
+              "where": "Read it over your screen recording",
+              "copyLabel": "Copy the script",
+              "text": "Hi. My channel is {url}.\n\nIt's about {about}. You turned it down for this reason: {policy}. I'd like to show you how I make my videos.\n\nThis is my research. {research}. Here's the source for one of the facts in this video.\n\nThis is my script. {mine}. This is the part I changed, and why.\n\nThis is the project. {made}. You can see all the layers here.\n\nIt isn't just this video. Here are two more. This one is different because [SAY WHY]. And this one is different because [SAY WHY].\n\nThat's how I make every video on the channel. Thank you for looking at it again."
+            },
+            {
+              "title": "Have Claude check it against the rules",
+              "where": "Claude, new chat",
+              "text": "I'm appealing a YouTube Partner Program rejection. The reason they gave: {policy}.\n\nBelow is what I plan to say, and the text of YouTube's channel monetization policies that I copied from their help page.\n\n1. Which part of the policy do I not answer?\n2. Where am I claiming something without showing it?\n3. What would a reviewer still doubt?\n\nDon't write anything that isn't true for my channel. If my own description sounds like it breaks the policy, tell me.\n\n[PASTE YOUR SCRIPT]\n\n[PASTE THE POLICY]"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "If you use AI, say where. **YouTube allows it.** What they're looking for is what you did yourself."
+        }
+      ]
+    },
+    {
+      "id": "check",
+      "title": "The *appeal checklist*",
+      "nav": "The checklist",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "letter-appeal",
+          "title": "Before you press Submit",
+          "note": "Every line here is from YouTube's page, read 25 December 2026.",
+          "items": [
+            {
+              "title": "Under 5 minutes"
+            },
+            {
+              "title": "A new upload, on the channel you're appealing for",
+              "text": "Not on your second channel, and not an old video."
+            },
+            {
+              "title": "Set to unlisted",
+              "text": "Not private. They have to be able to open it."
+            },
+            {
+              "title": "The channel's URL is in the first 30 seconds"
+            },
+            {
+              "title": "It talks about the program policies",
+              "text": "Say which part, and show how your channel follows it."
+            },
+            {
+              "title": "It's about the whole channel",
+              "text": "Not just your best video."
+            },
+            {
+              "title": "You can see how the videos were made",
+              "text": "Filming or editing, on screen. Your face or a voiceover, both are fine."
+            },
+            {
+              "title": "Nothing about the appeal in the description",
+              "text": "Everything goes in the video."
+            },
+            {
+              "title": "A language they support, or English subtitles",
+              "text": "If you add subtitles, they can't be the automatic ones."
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "items": [
+            {
+              "src": "/guide/appeal-checklist/img/yt-format.jpg",
+              "alt": "YouTube Help, the appeal video's format: video only, less than 5 minutes, unlisted, uploaded to the channel you're appealing, in a supported language or with English subtitles",
+              "frame": "phone",
+              "caption": "The format, in YouTube's words, 25 Dec. Tap to read it.",
+              "href": "https://support.google.com/youtube/answer/9564590"
+            },
+            {
+              "src": "/guide/appeal-checklist/img/yt-submit.jpg",
+              "alt": "YouTube Help, how to submit: sign in to YouTube Studio, upload as unlisted and copy the URL, go to Earn, start the appeal, enter the URL and click Submit",
+              "frame": "phone",
+              "caption": "Where to send it. Tap to read it.",
+              "href": "https://support.google.com/youtube/answer/9564590"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Upload it as unlisted in YouTube Studio, and copy the link."
+            },
+            {
+              "title": "Open **Earn**."
+            },
+            {
+              "title": "Start the appeal, paste the link and press Submit.",
+              "text": "Don't see a video option? The same page can show an appeal through Creator Support instead."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Read YouTube's appeal page yourself",
+              "href": "https://support.google.com/youtube/answer/9564590",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "The policies to answer",
+              "href": "https://support.google.com/youtube/answer/1311392",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "after",
+      "title": "What happens *next*",
+      "nav": "After you send it",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "What happens",
+            "What YouTube says"
+          ],
+          "rows": [
+            [
+              "You sent it",
+              "An answer within **14 days**."
+            ],
+            [
+              "They say yes",
+              "You're approved **within 30 days**."
+            ],
+            [
+              "They say no",
+              "You can fix the channel and **apply again**. Their appeal page says 90 days after the rejection."
+            ],
+            [
+              "You didn't appeal",
+              "Another page says 30 days after a first rejection, and 90 if it wasn't your first. **Go by the email and the Earn tab for your own channel.**"
+            ]
+          ]
+        },
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/appeal-checklist/img/yt-review.jpg",
+            "alt": "YouTube Help, What we check when we review your channel: main theme, most viewed videos, newest videos, biggest proportion of watch time",
+            "frame": "phone",
+            "caption": "What their reviewers may look at. Tap to read it.",
+            "href": "https://support.google.com/youtube/answer/1311392"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Use the waiting time. This is what their reviewers may look at, so it's what to fix first if you apply again:"
+            },
+            {
+              "type": "cards",
+              "items": [
+                {
+                  "title": "Your most viewed videos",
+                  "text": "Start here. They say the most about the channel."
+                },
+                {
+                  "title": "Your newest videos",
+                  "text": "This is where they can see that you changed."
+                },
+                {
+                  "title": "Titles, thumbnails and the About section",
+                  "text": "Do they look like one person's channel, or a hundred copies?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "Applying again: YouTube's own words",
+          "blocks": [
+            {
+              "type": "figure",
+              "img": {
+                "src": "/guide/appeal-checklist/img/yt-again.jpg",
+                "alt": "YouTube Help, Can I apply again: 30 days after a first rejection, 90 days if it's not the first; an appeal within 21 days",
+                "frame": "phone",
+                "caption": "Applying again, 25 Dec. Tap to read it.",
+                "href": "https://support.google.com/youtube/answer/9235730"
+              }
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Is it a template? Do the swap test on your scripts",
+              "href": "/guide/swap-test?source=guide-letter",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What an appeal can't do",
+          "tone": "sand",
+          "paras": [
+            "**A lot of appeals fail, and this page can't promise yours won't.** It makes sure you send what they asked for.",
+            "**Never show work you didn't do.** If you can't show your process, change the process first.",
+            "**Rules change.** Everything here was read on 25 December 2026, so open YouTube's page before you upload."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "What good news from YouTube *looks like*",
+    "lead": "They're examples, not promises. Neither of these is about an appeal.",
+    "ids": [
+      "leandro_ypp",
+      "bara"
+    ]
+  },
+  "vsl": {
+    "title": "Fixing the channel? *Start with the format.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we choose a niche and a format where every video has its own story, which is what YouTube wants to see."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The appeal video, how to submit it, the 7, 14, 21, 30 and 90 days: support.google.com/youtube/answer/9564590, read 25 December 2026.",
+    "The 21 days and applying again: support.google.com/youtube/answer/9235730, read 25 December 2026.",
+    "What can earn and what reviewers look at: support.google.com/youtube/answer/1311392, read 25 December 2026.",
+    "Five videos side by side: Kevis's own teaching. The minute-by-minute plan and the script: written for this page."
+  ]
+}

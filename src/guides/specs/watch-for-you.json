@@ -1,0 +1,334 @@
+{
+  "slug": "watch-for-you",
+  "keyword": "POPCORN",
+  "video": {
+    "job": "batch-1225-5",
+    "title": "Google will watch the video for you. Free.",
+    "ref": "my popcorn reel"
+  },
+  "promise": "The three questions to paste into Google AI Studio.",
+  "asOf": "25 December 2026",
+  "meta": {
+    "title": "The three questions to paste into Google AI Studio | HeadStart Channels",
+    "description": "Copy a YouTube link, paste three questions, and find out how the video was made. Free for now.",
+    "ogImage": "/guide/watch-for-you/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free for now, from Google",
+    "title": "Paste the link. *Ask these three things.*",
+    "sub": "Google AI Studio can go through a YouTube video for you. Here are the three questions, how to check the answer, and what to do if a link doesn't work.",
+    "fan": [
+      {
+        "src": "/guide/watch-for-you/img/small-print.jpg",
+        "alt": "Small Print's Videos tab sorted by Popular: 11.6K subscribers, 10 videos; 696K, 427K and 158K views",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@SmallPrint-g2h/videos"
+      },
+      {
+        "src": "/guide/watch-for-you/img/ai-studio.jpg",
+        "alt": "Google AI Studio's welcome page on a phone, with a Get started button",
+        "frame": "phone",
+        "href": "https://aistudio.google.com/"
+      },
+      {
+        "src": "/guide/watch-for-you/img/youtube-links.jpg",
+        "alt": "Google's documentation, Pass YouTube URLs: the YouTube URL feature is in preview and is available at no charge; pricing and rate limits are likely to change",
+        "frame": "phone",
+        "href": "https://ai.google.dev/gemini-api/docs/video-understanding"
+      }
+    ],
+    "facts": [
+      "3 questions",
+      "Public videos only",
+      "18 and over"
+    ]
+  },
+  "sections": [
+    {
+      "id": "questions",
+      "title": "The *three questions*",
+      "nav": "The three questions",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Copy the link of the video.",
+              "text": "Pick a normal one from the channel, not its biggest hit. You want to know what every week looks like."
+            },
+            {
+              "title": "Open Google AI Studio and start a new chat.",
+              "text": "Sign in with a Google account. Choose a model that's on the free tier.",
+              "img": {
+                "src": "/guide/watch-for-you/img/ai-studio.jpg",
+                "alt": "Google AI Studio's welcome page on a phone, with a Get started button",
+                "frame": "phone",
+                "caption": "Google AI Studio, 25 Dec. Tap to open.",
+                "href": "https://aistudio.google.com/"
+              }
+            },
+            {
+              "title": "Paste the link, then this.",
+              "copy": {
+                "label": "All three questions",
+                "text": "Go through this video and answer three things.\n\n1. How long is each scene? Give me the average, the shortest and the longest, with timestamps so I can check.\n\n2. What am I looking at? For each part, say if it looks like stock footage, animation, screen recording, photos or AI, and what makes you think so. If you can't tell, say you can't tell.\n\n3. If I made this myself, what would I need, and what's the cheapest way to do it? Split it into script, voice, pictures and putting it together.\n\nKeep it simple. I've never made a video before."
+              }
+            },
+            {
+              "title": "Not sure? Ask for proof.",
+              "copy": {
+                "label": "The follow-up",
+                "text": "Show me three timestamps for each thing you said in question 2. I'm going to open the video and check them."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "check",
+      "title": "Check it *in two minutes*",
+      "nav": "Check the answer",
+      "tone": "sand",
+      "lead": "It can sound sure and still be wrong. So test it before you plan around it.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "popcorn-check",
+          "title": "Two minutes, with the video open",
+          "items": [
+            {
+              "title": "Open three of its timestamps",
+              "text": "Is the thing it described really there?"
+            },
+            {
+              "title": "Count the cuts in one minute yourself",
+              "text": "Divide 60 by your number. That's seconds per scene. Is it close to what it said?"
+            },
+            {
+              "title": "Read the video's description",
+              "text": "Some channels list their music, their footage or their tools there."
+            },
+            {
+              "title": "Check a second video from the same channel",
+              "text": "One video can be the odd one out."
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "The link won't load? Do it by hand",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "First check the video is public. Then try a shorter one. If it still won't work, you can answer the same three questions yourself:"
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "title": "Watch from 2:00 to 4:00 and count every cut.",
+                  "text": "120 divided by the cuts is your seconds per scene."
+                },
+                {
+                  "title": "Pause on ten different scenes.",
+                  "text": "Write one word for each: stock, photo, drawing, map, AI, not sure."
+                },
+                {
+                  "title": "Take the most common word.",
+                  "text": "That's the thing you'd have to make every week."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "try",
+      "title": "Try it on *one of these*",
+      "nav": "Two to try",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Two channels that look nothing like each other. Guess first, then paste the link and see if it agrees with you."
+        },
+        {
+          "type": "gallery",
+          "items": [
+            {
+              "src": "/guide/watch-for-you/img/small-print.jpg",
+              "alt": "Small Print's Videos tab sorted by Popular: 11.6K subscribers, 10 videos; 696K, 427K and 158K views",
+              "frame": "phone",
+              "caption": "Small Print, 25 Dec. Tap to open.",
+              "href": "https://www.youtube.com/@SmallPrint-g2h/videos"
+            },
+            {
+              "src": "/guide/watch-for-you/img/food-globe.jpg",
+              "alt": "The Food Globe's Videos tab sorted by Popular: 2.38K subscribers, 17 videos; 209K, 190K and 128K views",
+              "frame": "phone",
+              "caption": "The Food Globe, 25 Dec. Tap to open.",
+              "href": "https://www.youtube.com/@TheFoodGlobe1/videos"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Small Print: Why Does America Want Cuba So Badly?",
+              "href": "https://www.youtube.com/watch?v=tkxWheLAdcs",
+              "icon": "play"
+            },
+            {
+              "label": "The Food Globe: How People Really Eat in Sweden",
+              "href": "https://www.youtube.com/watch?v=i5qCWPLinAc",
+              "icon": "play"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sixty",
+      "title": "Now the real question: *60 of them?*",
+      "nav": "The 60 test",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "This is why you do it **before** you pick a niche. Fill in what you learned and be honest with yourself."
+        },
+        {
+          "type": "kit",
+          "title": "Could I make 60 of these?",
+          "note": "Type your answers, then copy the sheet.",
+          "fields": [
+            {
+              "key": "ch",
+              "label": "The channel",
+              "placeholder": "Small Print"
+            },
+            {
+              "key": "look",
+              "label": "What I'd have to make",
+              "placeholder": "drawn maps and simple characters"
+            },
+            {
+              "key": "sec",
+              "label": "Seconds per scene",
+              "placeholder": "6"
+            },
+            {
+              "key": "hrs",
+              "label": "Hours I think one video takes me",
+              "placeholder": "12"
+            },
+            {
+              "key": "week",
+              "label": "Hours I have in a week",
+              "placeholder": "7"
+            }
+          ],
+          "items": [
+            {
+              "title": "Your sheet",
+              "where": "Your notes app",
+              "copyLabel": "Copy the sheet",
+              "text": "COULD I MAKE 60?\nChannel: {ch}\nWhat I'd have to make: {look}\nSeconds per scene: {sec}\n\nOne video takes me about {hrs} hours.\nI have {week} hours a week.\n\nThe part I'd hate by video 10:\nThe part I'd still enjoy by video 60:\n\nYes or no:"
+            },
+            {
+              "title": "Ask for the simplest version",
+              "where": "Same chat",
+              "text": "One of these would take me about {hrs} hours, and I have {week} hours a week.\n\nWhat's the simplest version of this video that a viewer would still enjoy? Tell me what I can leave out, and what I can't."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**If you can't see yourself making 60, it's not your niche.** I don't care how many views it gets."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "What Google says *about the limits*",
+      "nav": "The limits",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/watch-for-you/img/youtube-links.jpg",
+            "alt": "Google's documentation, Pass YouTube URLs: the YouTube URL feature is in preview and is available at no charge; pricing and rate limits are likely to change",
+            "frame": "phone",
+            "caption": "Google's own page. \"Pricing and rate limits are likely to change.\" Tap to read it.",
+            "href": "https://ai.google.dev/gemini-api/docs/video-understanding"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            "The question",
+            "Google's answer, 25 December"
+          ],
+          "rows": [
+            [
+              "Does it cost anything?",
+              "YouTube links are free **for now**. It's a preview, and they say that's likely to change."
+            ],
+            [
+              "Which videos?",
+              "Public ones. Not private or unlisted."
+            ],
+            [
+              "How much?",
+              "Up to 8 hours of YouTube video a day on the free tier."
+            ],
+            [
+              "Is it private?",
+              "No. On the free tier Google can use what you type to improve its products, so keep personal things out."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this can't do",
+          "tone": "sand",
+          "paras": [
+            "**It describes the video. It doesn't know how they really made it.** Treat the answer as a good guess.",
+            "**Knowing how it's made isn't permission to copy it.** Use it to decide if the work suits you, then make your own videos.",
+            "**These channels aren't clients of mine.** They're public examples."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Two people who *kept making them*",
+    "lead": "They're examples, not promises.",
+    "ids": [
+      "mike",
+      "rich_plate"
+    ]
+  },
+  "vsl": {
+    "title": "Now you know how it's made. *Should you make it?*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we choose the niche and the format first, so you're not making 60 of the wrong video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "YouTube links, no charge during the preview, public videos, 8 hours a day: ai.google.dev/gemini-api/docs/video-understanding, read 25 December 2026. That page describes Google's Gemini models; we haven't tested every way of pasting a link in AI Studio.",
+    "Free tier content used to improve products: ai.google.dev/gemini-api/docs/pricing, read 25 December 2026.",
+    "Small Print and The Food Globe: their own YouTube pages, read 25 December 2026.",
+    "Scene length, how it's made, the cheapest way, and the 60 videos: Kevis's own teaching."
+  ]
+}

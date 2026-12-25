@@ -1,0 +1,330 @@
+{
+  "slug": "dinner-channel",
+  "keyword": "DINNER",
+  "video": {
+    "job": "batch-1225-4",
+    "title": "This channel is about what people eat for dinner",
+    "ref": "my dinner reel"
+  },
+  "promise": "The four steps from the video, with the channel's 17 titles and views ready to paste.",
+  "asOf": "25 December 2026",
+  "meta": {
+    "title": "17 videos about what people eat: the four steps | HeadStart Channels",
+    "description": "All 17 titles with their views, ready to paste into Claude, and the four steps to find your own version after work.",
+    "ogImage": "/guide/dinner-channel/og.jpg"
+  },
+  "hero": {
+    "kicker": "The four steps from the video",
+    "title": "Same kind of video. *Better question.*",
+    "sub": "All 17 titles with their views are here, ready to paste. Then the four steps I'd do after work to find my own version.",
+    "fan": [
+      {
+        "src": "/guide/dinner-channel/img/food-globe-oldest.jpg",
+        "alt": "The Food Globe's Videos tab, oldest first: Inside China's INSANE Food Markets 6.1K, Food of Mexico 5.2K, Inside India's Incredible Food Culture 13K",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@TheFoodGlobe1/videos"
+      },
+      {
+        "src": "/guide/dinner-channel/img/food-globe-popular.jpg",
+        "alt": "The Food Globe's Videos tab sorted by Popular: How People Really Eat in Sweden 209K, Ireland 190K, Puerto Rico 128K",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@TheFoodGlobe1/videos"
+      },
+      {
+        "src": "/guide/dinner-channel/img/food-globe-latest.jpg",
+        "alt": "The Food Globe's Videos tab, newest first: 2.38K subscribers, 17 videos; How People Really Eat in Ukraine 9.9K after 3 days, Jamaica 46K, Vietnam 43K",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@TheFoodGlobe1/videos"
+      }
+    ],
+    "facts": [
+      "17 titles, with views",
+      "4 steps to paste",
+      "One video first"
+    ]
+  },
+  "sections": [
+    {
+      "id": "titles",
+      "title": "What *changed*",
+      "nav": "The 17 titles",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/dinner-channel/img/food-globe-popular.jpg",
+            "alt": "The Food Globe's Videos tab sorted by Popular: How People Really Eat in Sweden 209K, Ireland 190K, Puerto Rico 128K",
+            "frame": "phone",
+            "caption": "Its three biggest. Tap to open.",
+            "href": "https://www.youtube.com/@TheFoodGlobe1/videos"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "**The Food Globe** has 17 videos and 2.38K subscribers. The first eight had titles like \"Inside Thailand's Extraordinary Food Culture\". Then it switched to **\"How People Really Eat in...\"**"
+            },
+            {
+              "type": "table",
+              "head": [
+                "The titles",
+                "Videos over 40K views"
+              ],
+              "rows": [
+                [
+                  "The first 8, mostly \"Inside...\"",
+                  "**2 of 8** (Japan 115K, Peru 99K)"
+                ],
+                [
+                  "The next 9, \"How People Really Eat in...\"",
+                  "**7 of 9**"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "\"Inside Thailand's food culture\" sounds like a lesson. **\"How people really eat in Sweden\" makes you wonder what they're not telling you.** The word doing the work is *really*."
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "See all 17, in the order they went up",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Title",
+                "Views, 25 December"
+              ],
+              "rows": [
+                [
+                  "Inside China's INSANE Food Markets",
+                  "6.1K"
+                ],
+                [
+                  "Food of Mexico | Inside Mexico's INSANE Food Culture",
+                  "5.2K"
+                ],
+                [
+                  "Inside India's Incredible Food Culture",
+                  "13K"
+                ],
+                [
+                  "Inside Peru's Incredible Food Culture",
+                  "99K"
+                ],
+                [
+                  "Inside Japan's Incredible Food Culture",
+                  "115K"
+                ],
+                [
+                  "Inside Mongolia's Fascinating Food Culture",
+                  "8.3K"
+                ],
+                [
+                  "Inside Thailand's Extraordinary Food Culture",
+                  "3.3K"
+                ],
+                [
+                  "Inside Taiwan's Incredible Food Culture",
+                  "6.2K"
+                ],
+                [
+                  "How People Really Eat in Malaysia",
+                  "11K"
+                ],
+                [
+                  "How People Really Eat in Sweden",
+                  "209K"
+                ],
+                [
+                  "How People Really Eat in Puerto Rico",
+                  "128K"
+                ],
+                [
+                  "How People Really Eat in Norway",
+                  "85K"
+                ],
+                [
+                  "How People Really Eat in Australia",
+                  "117K"
+                ],
+                [
+                  "How People Really Eat in Ireland",
+                  "190K"
+                ],
+                [
+                  "How People Really Eat in Vietnam",
+                  "43K"
+                ],
+                [
+                  "How People Really Eat in Jamaica",
+                  "46K"
+                ],
+                [
+                  "How People Really Eat in Ukraine",
+                  "9.9K"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "title": "The *four steps*",
+      "nav": "The four steps",
+      "tone": "sand",
+      "lead": "Use one Claude chat for all of it.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Ask why the good ones worked.",
+              "text": "The list is already in here. Just paste it.",
+              "copy": {
+                "label": "Step 1: the 17 titles and the question",
+                "text": "These are all 17 videos of one YouTube channel, in the order they were posted, with their views on 25 December 2026.\n\n1. Inside China's INSANE Food Markets - 6.1K views\n2. Food of Mexico | Inside Mexico's INSANE Food Culture - 5.2K views\n3. Inside India's Incredible Food Culture - 13K views\n4. Inside Peru's Incredible Food Culture - 99K views\n5. Inside Japan's Incredible Food Culture - 115K views\n6. Inside Mongolia's Fascinating Food Culture - 8.3K views\n7. Inside Thailand's Extraordinary Food Culture - 3.3K views\n8. Inside Taiwan's Incredible Food Culture - 6.2K views\n9. How People Really Eat in Malaysia - 11K views\n10. How People Really Eat in Sweden - 209K views\n11. How People Really Eat in Puerto Rico - 128K views\n12. How People Really Eat in Norway - 85K views\n13. How People Really Eat in Australia - 117K views\n14. How People Really Eat in Ireland - 190K views\n15. How People Really Eat in Vietnam - 43K views\n16. How People Really Eat in Jamaica - 46K views\n17. How People Really Eat in Ukraine - 9.9K views\n\nWhy did the good ones work? Look at how the title is written and at which country it is. Then tell me what else could explain it, because the channel was also newer when the first ones went up.\n\nOnly use this list."
+              }
+            },
+            {
+              "title": "Ask for ten countries they haven't done.",
+              "text": "And something of your own to add, so it isn't their video again.",
+              "copy": {
+                "label": "Step 2",
+                "text": "Give me 10 countries that aren't in that list, where what people eat at home would surprise someone from the US or the UK.\n\nFor each one: the most surprising thing I could check, and one angle this channel hasn't used, like one family's week, school lunches, or what people eat when money is tight.\n\nMark anything you're not sure about."
+              }
+            },
+            {
+              "title": "Pick one, and get the sources.",
+              "text": "Open every link yourself. If it doesn't say what Claude says, drop the fact.",
+              "copy": {
+                "label": "Step 3",
+                "text": "I'm picking [COUNTRY], with this angle: [ANGLE].\n\nFind me sources for what people there eat at home on a normal day. I want national statistics, food surveys, and people from that country describing their own meals. Give me the link for each one and the one fact it supports.\n\nIf you can't find a source for something, tell me. Don't fill the gap."
+              }
+            },
+            {
+              "title": "Write it like you're telling a mate.",
+              "text": "Read it out loud. If you wouldn't say it at dinner, change it.",
+              "copy": {
+                "label": "Step 4",
+                "text": "Here are the facts I checked myself, with where each one comes from:\n\n[PASTE YOUR FACTS]\n\nHelp me tell this like I'm telling a friend over dinner. Start with the most surprising meal. Short sentences, no \"rich culinary tapestry\", nothing I didn't give you."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mine",
+      "title": "Make it *yours, not theirs*",
+      "nav": "Make it yours",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "We found another small channel using almost the same title, country by country. Its first video is two weeks old, and **not one had passed 2,000 views** on 25 December. It's early, so that could change. But the title alone clearly isn't enough."
+        },
+        {
+          "type": "cards",
+          "items": [
+            {
+              "icon": "users",
+              "title": "One family, one week",
+              "text": "Everything they cooked, bought and threw away."
+            },
+            {
+              "icon": "clock",
+              "title": "The same meal, 50 years apart",
+              "text": "What dinner looked like then, and what's on the table now."
+            },
+            {
+              "icon": "map",
+              "title": "Two towns, one country",
+              "text": "The coast and the mountains rarely eat the same dinner."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/dinner-channel/img/food-globe-oldest.jpg",
+            "alt": "The Food Globe's Videos tab, oldest first: Inside China's INSANE Food Markets 6.1K, Food of Mexico 5.2K, Inside India's Incredible Food Culture 13K",
+            "frame": "phone",
+            "caption": "Where it started. Tap to open.",
+            "href": "https://www.youtube.com/@TheFoodGlobe1/videos"
+          }
+        }
+      ]
+    },
+    {
+      "id": "footage",
+      "title": "Footage *you're allowed to use*",
+      "nav": "The footage",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "dinner-footage",
+          "title": "Before a clip goes in",
+          "items": [
+            {
+              "title": "I filmed it, made it, or have a licence for it",
+              "text": "\"I found it on YouTube\" is not a licence."
+            },
+            {
+              "title": "I read the licence on the page I got it from",
+              "text": "Some free clips can't be used commercially, and some need a credit."
+            },
+            {
+              "title": "It really shows that country",
+              "text": "A street market in the wrong country is the first thing someone from there will comment on."
+            },
+            {
+              "title": "I saved the link",
+              "text": "If anyone asks, you can show where each clip came from."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this doesn't prove",
+          "tone": "sand",
+          "paras": [
+            "**The title probably isn't the whole story.** The early videos came from a brand new channel, and two of them did well anyway. Malaysia got the new title and only 11K.",
+            "**One video won't tell you much.** Make it, see what happens, then make the next one.",
+            "**The Food Globe isn't a client of mine.** It's a public channel, and its numbers will have changed by the time you read this."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Two people we work with, *and what YouTube sent them*",
+    "lead": "They're examples, not promises.",
+    "ids": [
+      "leandro_ypp",
+      "bara"
+    ]
+  },
+  "vsl": {
+    "title": "You've got the steps. *Here's how we pick the channel.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we find formats like this one before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The Food Globe: youtube.com/@TheFoodGlobe1, all 17 titles, views, order and subscribers read 25 December 2026. Titles are shortened to the part before the first line.",
+    "The other channel: read on YouTube on 25 December 2026. Not named, because it's small and just getting started.",
+    "The three angles: ideas written for this page."
+  ]
+}

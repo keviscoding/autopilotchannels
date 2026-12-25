@@ -12,7 +12,7 @@
   "meta": {
     "ogImage": "/guide/storytime-niches/og.jpg",
     "title": "7 long-form story niches pulling watch time right now, with a 9-5 | HeadStart Channels",
-    "description": "Movie timelines, rock and country untold stories, TV and movie recaps, scrapped endings and hip hop history: the real channel for each, screenshotted today, and a video #1 you'd tell in your own words."
+    "description": "Movie timelines, rock and country untold stories, TV and movie recaps, scenes cut from famous films and hip hop history: the real channel for each, screenshotted today, and a video #1 you'd tell in your own words."
   },
   "hero": {
     "kicker": "The 7 story niches from the video",
@@ -68,7 +68,7 @@
               "343.3K → **346K** on a 22-minute video, 2.33K subscribers"
             ],
             [
-              "**4. Scrapped movie endings** · StrangeFacts",
+              "**4. Scenes cut from famous films** · StrangeFacts",
               "315.7K → **315K** on a 21-minute video (rounded), 5.11K subscribers, 11 videos"
             ],
             [
@@ -247,7 +247,7 @@
             {
               "n": 4,
               "icon": "scissors",
-              "title": "Scrapped movie endings",
+              "title": "Scenes cut from famous films",
               "chips": [
                 "5.11K subscribers",
                 "11 videos",
@@ -264,7 +264,7 @@
               "rows": [
                 {
                   "label": "The channel.",
-                  "text": "**StrangeFacts** (@StrangeFactsY): deleted scenes and lost endings from classic films. \"Contact (1997): The Scrapped Ending That Revealed the Aliens' True Purpose\" is at **315K**."
+                  "text": "**StrangeFacts** (@StrangeFactsY): scenes that were cut from famous films, and why. Only one of its 11 videos is about a scrapped ending: \"Contact (1997): The Scrapped Ending That Revealed the Aliens' True Purpose\" is at **315K**."
                 },
                 {
                   "label": "Today vs the reel.",
@@ -272,11 +272,11 @@
                 },
                 {
                   "label": "Why it pulls watch time.",
-                  "text": "Everyone has seen the movie; almost nobody knows the version that was almost made. \"The ending you never saw\" is a question people need answered, and it's built for 20 minutes: the film, the cut, the reason, what it would have changed."
+                  "text": "Everyone has seen the movie; almost nobody knows what was cut from it. \"The scene you never saw\" is a question people need answered, and it's built for 20 minutes: the film, the cut, the reason, what it would have changed."
                 },
                 {
                   "label": "Your video #1, from scratch.",
-                  "text": "**\"Blade Runner (1982): The Happy Ending the Studio Bolted On\"**. The 1982 cinema version added Deckard's voice-over and a drive into the countryside; the 1992 Director's Cut took both out, and the 2007 Final Cut is the one Ridley Scott fully controlled. Three endings, one film.",
+                  "text": "**\"Blade Runner (1982): The Unicorn Scene They Cut\"**. A few seconds of a unicorn were filmed, then left out of the 1982 cinema version. The 1992 Director's Cut put a unicorn dream back in, and it changed what people think Deckard is. One short scene, and fans still argue about it.",
                   "accent": true
                 },
                 {

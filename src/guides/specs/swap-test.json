@@ -1,0 +1,335 @@
+{
+  "slug": "swap-test",
+  "keyword": "SWAP",
+  "video": {
+    "job": "batch-1225-6",
+    "title": "Do this test before YouTube does",
+    "ref": "my swap test reel"
+  },
+  "promise": "The swap test as a checklist, how to fix a script that fails, and what to do if YouTube already said no.",
+  "asOf": "25 December 2026",
+  "meta": {
+    "title": "The swap test: is your script a template? | HeadStart Channels",
+    "description": "Change the topic in your last script. If it still works, here's how to fix it, and what to do if YouTube already said no.",
+    "ogImage": "/guide/swap-test/og.jpg"
+  },
+  "hero": {
+    "kicker": "The swap test, step by step",
+    "title": "Change the topic. *Does your script still work?*",
+    "sub": "If it does, that's the problem. Here's the test, a script that fails it, the same script fixed, and what to do if you've already been rejected.",
+    "fan": [
+      {
+        "src": "/guide/swap-test/img/yt-ai-ok.jpg",
+        "alt": "YouTube Help: disclosing AI content alone won't limit a video's audience or impact its eligibility to earn money",
+        "frame": "phone",
+        "href": "https://support.google.com/youtube/answer/14328491"
+      },
+      {
+        "src": "/guide/swap-test/img/yt-review.jpg",
+        "alt": "YouTube Help, What we check when we review your channel: main theme, most viewed videos, newest videos, biggest proportion of watch time",
+        "frame": "phone",
+        "href": "https://support.google.com/youtube/answer/1311392"
+      },
+      {
+        "src": "/guide/swap-test/img/yt-appeal.jpg",
+        "alt": "YouTube Help, what to include in a video appeal: your channel's URL in the first 30 seconds, the program policies, the channel as a whole, and how the content was made",
+        "frame": "phone",
+        "href": "https://support.google.com/youtube/answer/9564590"
+      }
+    ],
+    "facts": [
+      "Takes 5 minutes",
+      "A script, before and after",
+      "YouTube's own words"
+    ]
+  },
+  "sections": [
+    {
+      "id": "test",
+      "title": "The *swap test*",
+      "nav": "The test",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "swap-test",
+          "title": "Do it on your last script",
+          "note": "Your ticks are saved in this browser only.",
+          "items": [
+            {
+              "title": "Open your last script",
+              "text": "The one you posted, not your favourite."
+            },
+            {
+              "title": "Swap the topic for another one",
+              "text": "Shark to lion. Rome to Egypt. Change every mention."
+            },
+            {
+              "title": "Read it out loud",
+              "text": "Does it still sound fine? Then it was never really about sharks."
+            },
+            {
+              "title": "Mark every line that broke",
+              "text": "Those are your good lines. They only fit this video."
+            },
+            {
+              "title": "Count them",
+              "text": "None or one? Fix it before you post. Lots? You're fine."
+            },
+            {
+              "title": "Do it with the last three videos",
+              "text": "If the same script fits all three, that's what a reviewer sees too."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Or let Claude do the swap for you.** Paste this, then your script."
+        },
+        {
+          "type": "copy",
+          "label": "Paste this, then your script",
+          "text": "Below is my YouTube script. Its topic is [YOUR TOPIC].\n\n1. Rewrite it for [A DIFFERENT TOPIC] by changing as few words as possible.\n2. List every sentence that still works after the swap.\n3. List every sentence that broke, and why.\n4. Tell me honestly: is this a script about my topic, or a template with my topic dropped in?\n\nDon't add any new facts.\n\n[PASTE YOUR SCRIPT]"
+        }
+      ]
+    },
+    {
+      "id": "example",
+      "title": "The same video, *before and after*",
+      "nav": "Before and after",
+      "tone": "sand",
+      "lead": "I wrote both of these for this page, so you can hear the difference.",
+      "blocks": [
+        {
+          "type": "cards",
+          "items": [
+            {
+              "icon": "x",
+              "title": "Fails the test",
+              "text": "\"The shark is one of the most feared animals on Earth. But there's a side to it most people never see. Today we'll look at five facts that will change how you see it forever.\" Now say it with lion. Nothing breaks."
+            },
+            {
+              "icon": "check",
+              "title": "Passes the test",
+              "text": "\"There's a shark near Greenland that could be older than the United States. Nobody knew how old, because you can't count rings on it. So scientists looked inside its eye.\" Now say it with lion. It makes no sense, and that's what you want."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The second one has a real source behind it: a 2016 study in Science that dated Greenland sharks from the lenses of their eyes. **The oldest one they looked at was probably close to 400 years old.**"
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Read about the study",
+              "href": "https://doi.org/10.1126/science.aaf1703",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "title": "What YouTube *actually says*",
+      "nav": "YouTube's rule",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/swap-test/img/yt-templates.jpg",
+            "alt": "YouTube's examples of what can't earn: similar or repetitive content, the same storyline template across videos, templated storylines, and AI-generated content made with generic or unoriginal templates",
+            "frame": "browser",
+            "caption": "YouTube's own examples, 25 Dec. Tap to read the page.",
+            "href": "https://support.google.com/youtube/answer/1311392"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Read the last one again. It isn't \"no AI\". It's AI **with a generic template, and nothing of yours in it**."
+        },
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/swap-test/img/yt-ai-ok.jpg",
+            "alt": "YouTube Help: disclosing AI content alone won't limit a video's audience or impact its eligibility to earn money",
+            "frame": "phone",
+            "caption": "YouTube on using AI, 25 Dec. Tap to read it.",
+            "href": "https://support.google.com/youtube/answer/14328491"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "And here they say that telling people you used AI doesn't, by itself, affect whether a video can earn."
+            },
+            {
+              "type": "p",
+              "text": "Using AI to edit your script, or to make a background for your own story, is on their list of things that are **allowed**."
+            },
+            {
+              "type": "p",
+              "text": "You do have to say so when it could fool someone: a real person saying something they never said, or a real place or event that's been changed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fix",
+      "title": "How to *fix it*",
+      "nav": "The fix",
+      "tone": "sand",
+      "lead": "Put these three in every video. One of each is enough.",
+      "blocks": [
+        {
+          "type": "cards",
+          "numbered": true,
+          "items": [
+            {
+              "title": "One real source",
+              "text": "A study, an old newspaper, a court file, a person. Something you opened yourself."
+            },
+            {
+              "title": "One thing you noticed",
+              "text": "\"Look at the date on this photo.\" Nobody else's script has that line."
+            },
+            {
+              "title": "One opinion you'd defend",
+              "text": "\"I don't think the captain was to blame, and here's why.\""
+            }
+          ]
+        },
+        {
+          "type": "kit",
+          "title": "Fix my last script",
+          "note": "Fill these in before you open Claude. That part has to come from you.",
+          "fields": [
+            {
+              "key": "topic",
+              "label": "My topic",
+              "placeholder": "the Greenland shark"
+            },
+            {
+              "key": "src",
+              "label": "My real source",
+              "placeholder": "a 2016 study in Science that dated them from their eye lenses"
+            },
+            {
+              "key": "saw",
+              "label": "What I noticed",
+              "placeholder": "some alive today may have been born before steam engines"
+            },
+            {
+              "key": "op",
+              "label": "The opinion I'd defend",
+              "placeholder": "we shouldn't be fishing up animals this old by accident"
+            }
+          ],
+          "items": [
+            {
+              "title": "The rewrite",
+              "where": "Claude, with your script",
+              "text": "This is my script about {topic}. It fails the swap test: I can change the topic and it still works.\n\nRewrite it so it only works for this topic. Build it around these three things, which are mine:\n- Source: {src}\n- What I noticed: {saw}\n- My opinion: {op}\n\nCut every line that would fit any other topic. Don't add facts I didn't give you. If a part needs a fact I don't have, write [NEEDS A FACT].\n\n[PASTE YOUR SCRIPT]"
+            },
+            {
+              "title": "Then test it again",
+              "where": "Same chat",
+              "text": "Now swap {topic} for something completely different and read your version again. Which lines survive? Those are still template. Show them to me."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Your intro can stay the same every time. YouTube says so too. **It's the middle that has to be new.**"
+        }
+      ]
+    },
+    {
+      "id": "rejected",
+      "title": "Already *rejected?*",
+      "nav": "If you were rejected",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "It's not over. You've got two ways back in.",
+          "size": "lead"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Your way back",
+            "When it makes sense"
+          ],
+          "rows": [
+            [
+              "**Appeal**, within 21 days",
+              "You can show that you really do make each video. If you can't, an appeal won't help."
+            ],
+            [
+              "**Fix it and apply again**",
+              "Your last five videos are nearly the same video. Change what you make first. The email and the Earn tab in YouTube Studio tell you where you stand."
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "alert-triangle",
+          "title": "Don't delete videos before you appeal",
+          "paras": [
+            "YouTube looks at the channel as it is now, and its appeal page tells you not to delete anything first."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "The appeal checklist, step by step",
+              "href": "/guide/appeal-checklist?source=guide-swap",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this test isn't",
+          "tone": "sand",
+          "paras": [
+            "**The swap test is mine, not YouTube's.** Passing it doesn't mean you'll be accepted. It catches one common problem.",
+            "**YouTube also checks other things**, like reused clips and its Community Guidelines.",
+            "**Leandro's result is his.** Plenty of channels get turned down."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "People are *still getting in*",
+    "lead": "They're examples, not promises.",
+    "ids": [
+      "leandro_ypp",
+      "leandro"
+    ]
+  },
+  "vsl": {
+    "title": "A script that passes *starts with the idea*.",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we choose the niche and the format, so every video has something of its own to say."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "What can't earn, what can, and what reviewers look at: support.google.com/youtube/answer/1311392, read 25 December 2026.",
+    "Using AI and saying so: support.google.com/youtube/answer/14328491, read 25 December 2026.",
+    "Appeals: support.google.com/youtube/answer/9564590 and /9235730, read 25 December 2026.",
+    "The Greenland shark: Nielsen and others, Science, 12 August 2016, doi.org/10.1126/science.aaf1703.",
+    "Leandro: YouTube's welcome on his second channel, 15 December 2026."
+  ]
+}

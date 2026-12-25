@@ -88,6 +88,57 @@
         {
           "type": "p",
           "text": "What the seven share: **every one is a long video, 29 to 65 minutes, made from a script, a voice and pictures.** Nobody is on camera and nothing gets filmed, so the work fits into evenings. And a long video that holds people is where watch hours come from (the maths is further down)."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Big videos on four of these channels",
+            "Views, 25 December"
+          ],
+          "rows": [
+            [
+              "**What Is Still Hidden Beneath Chernobyl's Sarcophagus** · AfterCore, 3 videos",
+              "**365K**"
+            ],
+            [
+              "**Every Major War and How It Ended** · History Suitcase, 16 videos",
+              "**445K**"
+            ],
+            [
+              "**Driving the Lost Highway: America's Forgotten Towns** · Unseen Planet TV, 61 videos",
+              "**1M**"
+            ],
+            [
+              "**Earth 20,000 Years Ago** · WUFO Earth, 115 videos",
+              "**1.8M**"
+            ]
+          ]
+        },
+        {
+          "type": "gallery",
+          "items": [
+            {
+              "src": "/guide/deep-dive-niches/img/suitcase-war.jpg",
+              "alt": "History Suitcase's Popular tab on 25 Dec 2026: 6.03K subscribers, 16 videos; Every Major War and How It Ended 445K views, Every Major Empire and How It Fell 236K",
+              "frame": "phone",
+              "caption": "How it ended. Tap to open.",
+              "href": "https://www.youtube.com/watch?v=kglaEKjC0bc"
+            },
+            {
+              "src": "/guide/deep-dive-niches/img/unseen-lost-highway.jpg",
+              "alt": "Unseen Planet TV's Popular tab on 25 Dec 2026: 22K subscribers, 61 videos; Driving the Lost Highway, America's Forgotten Towns 1M views",
+              "frame": "phone",
+              "caption": "Old America. Tap to open.",
+              "href": "https://www.youtube.com/watch?v=bWc8zOA8An4"
+            },
+            {
+              "src": "/guide/deep-dive-niches/img/wufo-ice-age.jpg",
+              "alt": "WUFO Earth's Popular tab on 25 Dec 2026: 38.6K subscribers, 115 videos; Earth 20,000 Years Ago 1.8M views",
+              "frame": "phone",
+              "caption": "The far past. Tap to open.",
+              "href": "https://www.youtube.com/watch?v=fd2R6uypV7A"
+            }
+          ]
         }
       ]
     },
@@ -609,6 +660,7 @@
     "button": "Watch the free training"
   },
   "sources": [
+    "The four big videos: read on each channel's own YouTube page, 25 December 2026.",
     "The hook, the seven niches in the reel's countdown order with its numbers (339.3K, 261.8K, 283.2K, 207.5K, 288.4K, 426.5K, 243.2K views; the video counts, subscribers and lengths), the February line and the Leandro line: Kevis's script for request 20261221-160000-coach-kkS-ad3-deepdive (lines.txt), from the brief in the same request's request.json.",
     "Subscribers, video counts, titles, views, lengths and ages: each channel's own page, captured 21 Dec 2026 (about 23:15 UTC) with Chromium as an iPhone 13. AfterCore is its Videos tab (all three videos); Hidden Ages, FossilPark and History Suitcase are Videos, Popular; Unseen Planet TV, WUFO Earth and Ziro History are the channel's own search for the video, because on their Popular tabs it sits too far down for one screen. We're not affiliated with any of these channels.",
     "Where the reel and the page differ, the page wins. The reel's video counts for Hidden Ages (47), FossilPark (7), Unseen Planet TV (48), WUFO Earth (60+) and Ziro History (60+) came from the brief's count of long videos; the pages count 211, 16, 60, 113 and 79 today.",

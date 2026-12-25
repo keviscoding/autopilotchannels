@@ -1,0 +1,306 @@
+{
+  "slug": "lunch-break",
+  "keyword": "LUNCH",
+  "video": {
+    "job": "batch-1225-3",
+    "title": "What I'd ask Claude on a 30-minute lunch break",
+    "ref": "my lunch break reel"
+  },
+  "promise": "The exact questions to paste into Claude on a lunch break, one per step.",
+  "asOf": "25 December 2026",
+  "meta": {
+    "title": "What to ask Claude on your lunch break | HeadStart Channels",
+    "description": "Four steps, 15 minutes, on your phone. The exact question to paste for each one, and a real channel to practise on.",
+    "ogImage": "/guide/lunch-break/og.jpg"
+  },
+  "hero": {
+    "kicker": "15 minutes, on your phone",
+    "title": "The questions to paste, *one per step*",
+    "sub": "Take the screenshots, paste the questions, pick one idea. You go back to work knowing what you're making tonight.",
+    "fan": [
+      {
+        "src": "/guide/lunch-break/img/unseen-latest.jpg",
+        "alt": "Unseen Planet TV's Videos tab sorted by Latest: 5.1K views after 2 days, 25K after 5 days, 5.3K after 9 days",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@UnseenPlanetTV/videos"
+      },
+      {
+        "src": "/guide/lunch-break/img/unseen-popular.jpg",
+        "alt": "Unseen Planet TV's Videos tab sorted by Popular: 22K subscribers, 61 videos; 1.2M, 1M and 766K views",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@UnseenPlanetTV/videos"
+      },
+      {
+        "src": "/guide/lunch-break/img/history-popular.jpg",
+        "alt": "History Suitcase's Videos tab sorted by Popular: 6.03K subscribers, 16 videos; 445K, 236K and 234K views",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@HistorySuitcase/videos"
+      }
+    ],
+    "facts": [
+      "4 steps",
+      "15 minutes",
+      "Copy and paste"
+    ]
+  },
+  "sections": [
+    {
+      "id": "questions",
+      "title": "The *four questions*",
+      "nav": "The four questions",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Do them in order, **in the same Claude chat**, so it remembers what you showed it.",
+          "size": "lead"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Screenshot a small channel (5 minutes)",
+              "text": "Pick one you'd actually watch. Open its Videos tab, scroll, and screenshot until you've got about 40 videos. The titles and the views both need to be readable. If it has fewer than 40, take them all.",
+              "copy": {
+                "label": "Paste this with your screenshots",
+                "text": "These screenshots show the videos of one YouTube channel.\n\nMake me one list: title, views, and how long ago it was posted. Put the most viewed at the top.\n\nIf you can't read something, write \"can't read\". Don't guess."
+              }
+            },
+            {
+              "title": "Ask about the big ones and the flops (4 minutes)",
+              "text": "Everyone forgets the flops. They tell you what to stay away from.",
+              "copy": {
+                "label": "Question 2",
+                "text": "Look at that list.\n\n1. What do the biggest videos have in common? Look at the subject, and at how the title is written.\n2. What do the flops have in common?\n3. Which videos break your pattern? Show me those too.\n\nLeave out anything posted in the last week, it's too early to judge. Only use what's in the list."
+              }
+            },
+            {
+              "title": "Ask for ten new ideas (3 minutes)",
+              "text": "Same reason to click, different stories.",
+              "copy": {
+                "label": "Question 3",
+                "text": "Give me 10 new video ideas that fit what's working and stay away from what flopped.\n\nNew stories only. Don't remake or reword any title in the list.\n\nFor each one: a title, and one line on why the same viewer would click."
+              }
+            },
+            {
+              "title": "Pick one, and ask what you need to prove (3 minutes)",
+              "text": "This is the one most people skip. The answer is your research list for tonight.",
+              "copy": {
+                "label": "Question 4",
+                "text": "I'm picking this one: [PASTE THE TITLE]\n\nWhat would I need to prove for this title to be true?\n\nGive me a short list of facts to find. For each one, tell me what kind of source to look for. Don't tell me the facts yet, and if the title promises too much, say so."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "example",
+      "title": "Step 2, *done on a real channel*",
+      "nav": "A real example",
+      "tone": "sand",
+      "lead": "Unseen Planet TV has 22K subscribers and 61 videos. These are its own numbers, from 25 December.",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/lunch-break/img/unseen-popular.jpg",
+            "alt": "Unseen Planet TV's Videos tab sorted by Popular: 22K subscribers, 61 videos; 1.2M, 1M and 766K views",
+            "frame": "phone",
+            "caption": "Sorted by Popular, 25 Dec. Tap to open.",
+            "href": "https://www.youtube.com/@UnseenPlanetTV/videos"
+          },
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "The big ones",
+                "Views"
+              ],
+              "rows": [
+                [
+                  "Living in Appalachia's oldest mountains",
+                  "**1.2M**"
+                ],
+                [
+                  "Driving the Lost Highway: America's forgotten towns",
+                  "**1M**"
+                ],
+                [
+                  "Louisiana: the forgotten world of the Cajun bayou",
+                  "**766K**"
+                ],
+                [
+                  "Living in the Ozarks: America's forgotten mountains",
+                  "**422K**"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "head": [
+                "The flops",
+                "Views"
+              ],
+              "rows": [
+                [
+                  "Iceland",
+                  "1.1K"
+                ],
+                [
+                  "Siberia",
+                  "2.8K"
+                ],
+                [
+                  "Ireland",
+                  "5K"
+                ],
+                [
+                  "California, the Golden State",
+                  "9.6K"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Look at the words. **Forgotten. Lost. Old America.** The big ones are about places Americans feel are disappearing. Iceland and Ireland are beautiful, but this viewer came for something else."
+        },
+        {
+          "type": "p",
+          "text": "And here's why question 2 asks what breaks the pattern: **Japan's infrastructure got 374K**, and a video on another old American road, the Lincoln Highway, has 13K. A pattern is a good guess. It isn't a law."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Practise on this channel",
+              "href": "https://www.youtube.com/@UnseenPlanetTV/videos",
+              "icon": "play"
+            },
+            {
+              "label": "Or on a smaller one: History Suitcase",
+              "href": "https://www.youtube.com/@HistorySuitcase/videos",
+              "icon": "play"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "proof-list",
+      "title": "What a *good answer to question 4* looks like",
+      "nav": "Your research list",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Say you picked **\"The Town That Moved Before the Lake Came\"**. Claude shouldn't give you a script yet. It should give you homework, something like this:"
+        },
+        {
+          "type": "checklist",
+          "id": "lunch-prove",
+          "title": "What this title has to prove",
+          "note": "An example I wrote. Your own list will be different.",
+          "items": [
+            {
+              "title": "Which town, and when",
+              "text": "A local archive or an old newspaper."
+            },
+            {
+              "title": "Who decided to flood it, and why",
+              "text": "The dam or water company, or a government record."
+            },
+            {
+              "title": "How many people had to leave",
+              "text": "A census. If two sources disagree, say so in the video."
+            },
+            {
+              "title": "What's still there today",
+              "text": "A recent photo you're allowed to use, or a map."
+            },
+            {
+              "title": "One person who lived it",
+              "text": "A name and their own words. This is what people remember."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "If you can't prove it, **change the title before you write anything**. That's ten minutes lost instead of a week."
+        }
+      ]
+    },
+    {
+      "id": "tonight",
+      "title": "Then *tonight*",
+      "nav": "Then tonight",
+      "blocks": [
+        {
+          "type": "cards",
+          "numbered": true,
+          "items": [
+            {
+              "title": "Open your research list",
+              "text": "You're not starting from a blank page."
+            },
+            {
+              "title": "Find and open every source",
+              "text": "Don't take Claude's word for a fact. Open the page and read it."
+            },
+            {
+              "title": "Write the first 30 seconds",
+              "text": "Just that. Tomorrow you carry on."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Want to check the niche first? My checklist",
+              "href": "/guide/niche-checklist?source=guide-lunch",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "Before you paste",
+          "tone": "sand",
+          "paras": [
+            "**Claude can misread a screenshot.** Check the top five views yourself before you trust the answer.",
+            "**Fifteen minutes gets you an idea, not a video.** The video still takes evenings.",
+            "**The channels here aren't clients of mine.** They're public examples, and their numbers will have moved by the time you look."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Two people we work with, *on their own screens*",
+    "lead": "They're examples, not promises.",
+    "ids": [
+      "leandro",
+      "mike"
+    ]
+  },
+  "vsl": {
+    "title": "That's lunch. *Here's the rest of the day.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick a niche and a format, and what happens after you've got the idea."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Unseen Planet TV and History Suitcase: their own YouTube pages, subscribers, titles and views read 25 December 2026.",
+    "The order (about 40 videos, winners and flops, new ideas from the pattern): Kevis's own teaching.",
+    "The question \"what would I need to prove\" and the flooded town example: written for this page."
+  ]
+}
