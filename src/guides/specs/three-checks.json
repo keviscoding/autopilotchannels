@@ -88,7 +88,7 @@
       "title": "The checks, *on real channels*",
       "nav": "Four real channels",
       "tone": "sand",
-      "lead": "We ran them on 24 and 25 December. Tap any screen to look for yourself.",
+      "lead": "We ran them on 24 and 25 December. Tap the first three screens to look for yourself.",
       "blocks": [
         {
           "type": "entries",
@@ -187,18 +187,17 @@
             {
               "n": 4,
               "icon": "x",
-              "title": "Odd Atlas Files: why you tap Latest",
+              "title": "A channel we looked at: why you tap Latest",
               "chips": [
                 "35 videos",
                 "10.2K subscribers",
-                "Newest four: under 1K each"
+                "Four in a row under 3K"
               ],
               "img": {
-                "src": "/guide/three-checks/img/odd-atlas-latest.jpg",
-                "alt": "Odd Atlas Files' Videos tab, newest first: 10.2K subscribers, 35 videos; the newest three have 134, 898 and 376 views",
+                "src": "/guide/three-checks/img/slowing-channel-latest.jpg",
+                "alt": "A channel's Videos tab, newest first, with its name, pictures and titles blurred: 10.2K subscribers, 35 videos; the newest three have 134, 898 and 376 views",
                 "frame": "phone",
-                "caption": "Odd Atlas Files, newest first, 24 Dec. Tap to open.",
-                "href": "https://www.youtube.com/@OddAtlasFiles/videos"
+                "caption": "Newest first, 24 Dec. Name and titles blurred."
               },
               "rows": [
                 {
@@ -207,7 +206,7 @@
                 },
                 {
                   "label": "On Latest.",
-                  "text": "134, 898, 376 and 652 views. **Popular would have told you yes. Latest says wait.**",
+                  "text": "Skip the newest, they're only days old. The four before that, from 7 to 17 December, have 902, 376, 652 and about 2,900 views. **Popular would have told you yes. Latest says wait.**",
                   "accent": true
                 }
               ]
@@ -350,7 +349,7 @@
   },
   "sources": [
     "StrangeFacts, Just Iconic Rewinds and The Food Globe: their own YouTube pages, read 25 December 2026.",
-    "Odd Atlas Files: its own YouTube page, read 24 December 2026.",
+    "The channel we don't name: its own YouTube page. Screenshot 24 December 2026, the four videos from 7 to 17 December read 25 December 2026.",
     "Latest instead of Popular, under 50 videos, a second channel, and 60 videos: Kevis's own teaching."
   ]
 }
