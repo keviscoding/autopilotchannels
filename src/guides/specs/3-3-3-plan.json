@@ -1,6 +1,6 @@
 {
   "slug": "3-3-3-plan",
-  "keyword": "THREE",
+  "keyword": "BOARD",
   "video": {
     "job": "important-DhR85-1225",
     "title": "The 3-3-3 plan",
@@ -85,7 +85,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Haven't got a niche yet? [Check it here first](/guide/before-you-enter?source=guide-three)."
+          "text": "Haven't got a niche yet? [Check it here first](/guide/before-you-enter?source=guide-board)."
         },
         {
           "type": "entries",
@@ -296,7 +296,7 @@
               "links": [
                 {
                   "label": "Not sure which one is you? Check your numbers",
-                  "href": "/guide/why-no-views?source=guide-three",
+                  "href": "/guide/why-no-views?source=guide-board",
                   "icon": "arrow-right"
                 }
               ]
