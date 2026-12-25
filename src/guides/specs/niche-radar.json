@@ -16,7 +16,7 @@
   "hero": {
     "kicker": "The full guide from the video",
     "title": "Let YouTube *show you niches.*",
-    "sub": "**Custom feeds are US only for now, in English.** Haven't got it? [Go straight to the way that works anywhere](#train). You run the same checks either way.",
+    "sub": "**Custom feeds work in English for now, and not everyone has them yet.** Open YouTube Home and look for **+ Custom feed** at the top (just a **+** on a phone). Not there? [Go straight to the way that works anywhere](#train). You run the same checks either way.",
     "fan": [
       {
         "src": "/guide/niche-radar/img/yt-need.jpg",
@@ -52,9 +52,10 @@
         {
           "type": "callout",
           "icon": "map",
-          "title": "US only for now",
+          "title": "Check if you've got it",
           "paras": [
-            "YouTube announced it for people in the US, and it only works in English. If you're somewhere else, or it isn't showing, [use this way instead](#train)."
+            "It started in the US in October. Mine works in the UK now. YouTube hasn't published a list of countries, so just look: **Home**, then **+ Custom feed**.",
+            "If it isn't showing, [use this way instead](#train)."
           ]
         },
         {
@@ -269,6 +270,10 @@
           ]
         },
         {
+          "type": "p",
+          "text": "**And one from my own feed.** CarsWithCarl has 4,320 subscribers, and [this Top Gear video](https://www.youtube.com/watch?v=XWl1TrUFJso) has 286,344 views since 8 December. That passes the first two checks. The third isn't as clear: two of the last six videos have 146K and 65K, and the other four have between 8.6K and 14K. So look closer before you save it."
+        },
+        {
           "type": "links",
           "items": [
             {
@@ -421,8 +426,9 @@
   },
   "sources": [
     "Custom feeds, for computer, Android and iPhone: support.google.com/youtube/answer/17081258, read 25 December 2026. It says English, and doesn't name a country.",
-    "US only: YouTube's own announcement, blog.youtube/news-and-events/made-on-youtube-viewer-custom-feeds-shopping-tools, read 25 December 2026.",
+    "Launched in the US first: YouTube's own announcement, blog.youtube/news-and-events/made-on-youtube-viewer-custom-feeds-shopping-tools, read 25 December 2026. Seen working on a UK account on 25 December 2026.",
+    "The October start: ppc.land's report on the rollout, which began on 22 October 2026.",
     "What to type and what to check: Kevis's full course, youtube.com/watch?v=S1XsTgwZzos, and coaching calls. The 45-minute plan and most of the prompts are ours.",
-    "Millennial History: its own YouTube page, read 25 December 2026. Views change every day."
+    "Millennial History and CarsWithCarl: their own YouTube pages, read 25 December 2026. Views change every day."
   ]
 }
