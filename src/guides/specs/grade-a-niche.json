@@ -77,7 +77,7 @@
           "items": [
             {
               "q": "How steady is it?",
-              "how": "Look at the last ten videos. Doing well means at least three times the channel's subscribers, or over 30,000 views.",
+              "how": "Look at the last ten videos, but skip any from the last week: they haven't had time yet. Doing well means at least three times the channel's subscribers, or over 30,000 views.",
               "options": [
                 "Half are tiny",
                 "7 or 8 do well",
@@ -230,15 +230,15 @@
               ],
               "img": {
                 "src": "/guide/grade-a-niche/img/good.jpg",
-                "alt": "Six what-if cartoons with 153K, 776K, 302K, 144K, 63K and 40K views",
+                "alt": "Ten what-if animations about animals, planets and superpowers, with 16K, 91K, 350K, 346K, 139K, 866K, 229K, 47K, 17K and 1.1M views",
                 "frame": "plain",
-                "caption": "Nick ifverse, 25 Dec. Tap to look for yourself.",
-                "href": "https://www.youtube.com/@orangenickistaken/videos"
+                "caption": "IF Animations, 25 Dec. Tap to look for yourself.",
+                "href": "https://www.youtube.com/@IFAnimationVerse/videos"
               },
               "rows": [
                 {
                   "label": "Steady? 2",
-                  "text": "The last ten all have over 35,000 views. One has 1.1M."
+                  "text": "Seven of its 11 videos have over 90,000 views, and the best has 1.1M. Leave out the three from the last week, and seven of the other eight do well."
                 },
                 {
                   "label": "Others winning? 2",
@@ -254,7 +254,7 @@
                 },
                 {
                   "label": "Who for? 0",
-                  "text": "Mostly teens, going by the subjects and titles."
+                  "text": "Teens, going by the subjects and titles. That's our guess."
                 },
                 {
                   "label": "One prompt? 1",
@@ -278,7 +278,7 @@
               "rows": [
                 {
                   "label": "Steady? 2",
-                  "text": "Nine of the last ten have over 90,000. The tenth has 44K after 14 hours. The channel has 9.15K subscribers."
+                  "text": "Ten of its 12 videos have over 100,000 views, on a channel with 9.15K subscribers. The newest has 44K after 14 hours."
                 },
                 {
                   "label": "Others winning? 2",
@@ -328,7 +328,7 @@
             "**It isn't a promise.** A 12 can still flop, and nobody can tell you how many views you'll get.",
             "**We made up the points.** They help you compare two niches the same way. They aren't YouTube's rules.",
             "**We can't see who watches.** Only the channel's owner can. \"Who's it for\" is a guess from the subjects and titles.",
-            "**Good doesn't mean bad.** The cartoon channel is doing well. It's just harder to join now.",
+            "**Good doesn't mean bad.** The \"what if\" channel is doing well. It's just a harder place to start now.",
             "**We haven't tested the prompt.** Views were read on 25 December 2026, and they change every day."
           ]
         }
