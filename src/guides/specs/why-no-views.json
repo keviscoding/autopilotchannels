@@ -1,0 +1,350 @@
+{
+  "slug": "why-no-views",
+  "keyword": "REPAIR",
+  "video": {
+    "job": "low-views-double-1225",
+    "title": "I hate making videos nobody watches",
+    "ref": "my low views reel"
+  },
+  "promise": "The whole prompt that finds why your videos get low views, the two screenshots it needs, and the fix for each answer.",
+  "asOf": "25 December 2026",
+  "meta": {
+    "title": "Why is nobody watching? The prompt | HeadStart Channels",
+    "description": "Two screenshots and one prompt. Find out if your videos aren't shown, aren't clicked or aren't watched, and fix that one thing.",
+    "ogImage": "/guide/why-no-views/og.jpg"
+  },
+  "hero": {
+    "kicker": "The whole prompt from the video",
+    "title": "Nobody's watching? *Find out why.*",
+    "sub": "Take two screenshots, paste one prompt, and Claude tells you which of three things is broken. A free Claude account is enough.",
+    "fan": [
+      {
+        "src": "/guide/why-no-views/img/studio-metrics.jpg",
+        "alt": "YouTube Help, Use Metrics: you can add or remove specific metrics to customize your own report",
+        "frame": "phone",
+        "href": "https://support.google.com/youtube/answer/9717005"
+      },
+      {
+        "src": "/guide/why-no-views/img/videos-page.jpg",
+        "alt": "A channel's Videos page on a phone: thumbnails, titles, lengths, views and how old each video is",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@NovaBoxing1/videos"
+      },
+      {
+        "src": "/guide/why-no-views/img/yt-ctr.jpg",
+        "alt": "YouTube Help: half of all channels and videos on YouTube have an impressions click-through rate between 2% and 10%",
+        "frame": "phone",
+        "href": "https://support.google.com/youtube/answer/7628154"
+      }
+    ],
+    "facts": [
+      "2 screenshots",
+      "1 prompt",
+      "1 thing to fix"
+    ]
+  },
+  "sections": [
+    {
+      "id": "shots",
+      "title": "First, the *two screenshots*",
+      "nav": "The two screenshots",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "clock",
+          "title": "Is it too early?",
+          "paras": [
+            "You need **at least 3 long videos that have been up for 7 days**. Before that, the numbers jump around too much. If you're not there yet, save this page and keep posting."
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Your numbers, from YouTube Studio",
+              "text": "On a computer, open YouTube Studio. Click **Insights** on the left (it used to be called Analytics). Under a report, click **Advanced Mode** or **See more**.",
+              "img": {
+                "src": "/guide/why-no-views/img/studio-advanced.jpg",
+                "alt": "YouTube Help, Access Advanced Mode in YouTube Studio: sign in, select Insights from the left menu, then click Advanced Mode or See more under a report",
+                "frame": "phone",
+                "caption": "YouTube's own steps, 25 Dec. Tap to read them.",
+                "href": "https://support.google.com/youtube/answer/9717005"
+              }
+            },
+            {
+              "title": "Show these four numbers",
+              "text": "**Views, impressions, impressions click-through rate, and average percentage viewed.** If one's missing, add it under **Metrics**. YouTube may write \"thumbnail impressions\", that's the same thing.",
+              "img": {
+                "src": "/guide/why-no-views/img/studio-metrics.jpg",
+                "alt": "YouTube Help, Use Metrics: you can add or remove specific metrics to customize your own report",
+                "frame": "phone",
+                "caption": "Where it says you can add numbers. Tap to read it.",
+                "href": "https://support.google.com/youtube/answer/9717005"
+              }
+            },
+            {
+              "title": "Check it shows your last 10 long videos",
+              "text": "Change the dates so they're all included. The list may not start with your newest one. Fewer than 10 is fine. **Leave the revenue column out**, then take the screenshot."
+            },
+            {
+              "title": "Your channel's Videos page",
+              "text": "Open your channel like a viewer would and tap **Videos**. Claude needs to see your titles, your thumbnails and how old each one is.",
+              "img": {
+                "src": "/guide/why-no-views/img/videos-page.jpg",
+                "alt": "A channel's Videos page on a phone: thumbnails, titles, lengths, views and how old each video is",
+                "frame": "phone",
+                "caption": "Like this, but yours. This one is Nova Boxing, 25 Dec.",
+                "href": "https://www.youtube.com/@NovaBoxing1/videos"
+              }
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "Only have your phone?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Open the YouTube Studio app and tap **Content**. Pick a video, find its Analytics and tap **View more**. You'll get one video at a time, and some reports aren't on phones."
+            },
+            {
+              "type": "p",
+              "text": "Write the four numbers down for each video and type them into Claude. If you only see average view **duration**, that's fine. Add how long the video is and Claude works it out."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prompt",
+      "title": "Now *paste this*",
+      "nav": "The whole prompt",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Open a new chat in Claude and add both screenshots. Paste the prompt and **fill in the two lines in brackets**: what your channel's about, and who it's for.",
+          "size": "lead"
+        },
+        {
+          "type": "copy",
+          "label": "The whole prompt",
+          "text": "You're helping me find out why my YouTube videos get low views. I'm attaching two screenshots:\n1. From YouTube Studio: my last 10 long videos (fewer is fine), with impressions, impressions click-through rate, average percentage viewed and views.\n2. My channel's Videos page, so you can see the titles, thumbnails, lengths and how old each video is.\n\nMy channel is about: [for example: true stories of shipwrecks]\nThe person I make it for: [for example: men over 50 who like history]\n\nIf a screenshot is missing, or I left one of those two lines blank, ask me for it and stop. Use plain words. The first time you use a YouTube word, explain it in a few words. Don't promise me views or money.\n\nSTEP 1. READ THE NUMBERS\nCopy them into a table, one row per video. If you can't read a number, write \"can't read\". Never guess one. If I gave you average view duration instead of a percentage, divide it by the video's length and show me the percentage.\n\nSTEP 2. LEAVE OUT WHAT'S TOO NEW\nLeave out Shorts and any video that's been up for less than 7 days. If you can't tell how old one is, ask me.\nIf fewer than 3 videos are left, stop here and tell me it's too early to judge. If I've already posted 3, tell me how many days to wait. If I haven't, tell me how many more to post on the same topic.\n\nSTEP 3. FIND THE ONE THING THAT'S BROKEN\nCheck in this order and stop at the first one that fits.\n\nA. NOT SHOWN. Most of my videos have very few impressions. As a rough line, under about 500 after a week. With numbers that small, the click rate means very little, so don't blame my thumbnails yet. If most are between about 500 and 2,000, give me your best guess and say you're not sure.\n\nB. NOT CLICKED. YouTube is showing the videos, but few people click. YouTube says half of all channels and videos sit between 2% and 10%. If most of my well-shown videos are under about 2%, it's B, even if they're all the same. A video shown to a lot more people often has a lower click rate, so take that into account.\n\nC. NOT WATCHED. People click, then leave early. Compare videos of a similar length, but if they're all low, that is the problem. As a rough line for an 8 to 15 minute video, under about 25% watched is low. The number that confirms it: fewer than about 60% of people still watching at 0:30.\n\nIf none of them clearly fits, say so and tell me the one number that would settle it. Don't make up a problem.\n\nSTEP 4. TELL ME THE ANSWER\nPut this at the very top of your reply, above the table:\n- What's broken: A, B or C, in one plain sentence.\n- The proof: the 2 or 3 numbers that show it.\n- How sure you are: high, medium or low, and why.\n- What to leave alone for now.\n\nSTEP 5. FIX THAT ONE THING ONLY\nIf it's A, change the idea. Give me 5 video ideas for the person I make it for, and what to type into YouTube search to check each one. I should only make one if I can find 2 other channels where that idea got at least 3 times the views their other recent videos get. Don't tell me an idea is proven. You can't see that from my screenshots.\n\nIf it's B, change the title and thumbnail. Take my 5 videos with the most impressions and pick the 3 with the lowest click rates. For each one, tell me what's hard to understand at phone size. Then write 3 new titles and describe 1 simpler thumbnail with one main thing to look at. The title has to be true to the video. Tell me to write down today's date and click rate before I change anything.\n\nIf it's C, fix the first 30 seconds. Take the video with the lowest percentage watched. Ask me for the first 60 seconds of its script and a screenshot of its retention graph, then stop and wait. When I've sent them, show me where it stops being about what the title promised, and rewrite the first 30 seconds so it gets there straight away.\n\nSTEP 6. MY NEXT 3 VIDEOS\nFinish with 3 short lines on what to do in my next 3 videos. I change this one thing on purpose and keep my format, length and style the same. I wait until the third one has been up for 7 days, and I don't delete any. Tell me which number to check, so I can come back and send it to you."
+        },
+        {
+          "type": "p",
+          "text": "Check its table against your screenshot before you believe the answer. It can misread a number.",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "id": "answers",
+      "title": "The *three answers*",
+      "nav": "The three answers",
+      "lead": "You don't even need the prompt for this part. Look at your numbers in this order and stop at the first one that's you.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "icon": "users",
+              "title": "Nobody's being shown it",
+              "chips": [
+                "Look at: impressions",
+                "Fix: the idea"
+              ],
+              "rows": [
+                {
+                  "label": "What you see.",
+                  "text": "Hardly any impressions on most of your videos. An impression is YouTube showing someone your thumbnail."
+                },
+                {
+                  "label": "The fix.",
+                  "text": "**Change the idea.** Look for one that's already working on two other channels, then tell your own story with it."
+                },
+                {
+                  "label": "Leave alone.",
+                  "text": "Your thumbnails. Hardly anyone has seen them yet, so you can't blame them.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "Almost no impressions at all? Start here",
+                  "href": "/guide/view-jail?source=guide-repair",
+                  "icon": "arrow-right"
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "icon": "x",
+              "title": "They see it, but don't click",
+              "chips": [
+                "Look at: click-through rate",
+                "Fix: title and thumbnail"
+              ],
+              "img": {
+                "src": "/guide/why-no-views/img/yt-ctr.jpg",
+                "alt": "YouTube Help: half of all channels and videos on YouTube have an impressions click-through rate between 2% and 10%",
+                "frame": "phone",
+                "caption": "YouTube on click rates, 25 Dec. Tap to read it.",
+                "href": "https://support.google.com/youtube/answer/7628154"
+              },
+              "rows": [
+                {
+                  "label": "What you see.",
+                  "text": "Plenty of impressions, but a low click rate. YouTube says half of all channels and videos are between **2% and 10%**."
+                },
+                {
+                  "label": "The fix.",
+                  "text": "**Change the title and thumbnail.** One main thing in the picture. If you can't tell what it is at phone size, it's too busy. And the title has to be true."
+                },
+                {
+                  "label": "Don't panic if",
+                  "text": "a video that's shown to loads of people has a lower rate. YouTube says that's natural.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "icon": "clock",
+              "title": "They click, then leave",
+              "chips": [
+                "Look at: average percentage viewed",
+                "Fix: the first 30 seconds"
+              ],
+              "img": {
+                "src": "/guide/why-no-views/img/yt-intro.jpg",
+                "alt": "YouTube Help, Intros: consider changing your thumbnail and title to better reflect your video, and modify the first 30 seconds",
+                "frame": "phone",
+                "caption": "YouTube on the first 30 seconds, 25 Dec. Tap to read it.",
+                "href": "https://support.google.com/youtube/answer/9314415"
+              },
+              "rows": [
+                {
+                  "label": "What you see.",
+                  "text": "People click, but the percentage watched is low. Compare videos of about the same length, because people watch less of a long one. Then open one video's retention graph. **If fewer than about 60% are still there at 0:30, it's your opening.**"
+                },
+                {
+                  "label": "The fix.",
+                  "text": "**Fix the first 30 seconds.** Get to what the title promised straight away. Cut the hello, the \"in this video\", all of it."
+                },
+                {
+                  "label": "Check this too.",
+                  "text": "Does the video really give them what the title said? If it doesn't, a better opening won't save it.",
+                  "accent": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "title": "The *two rules*",
+      "nav": "The two rules",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "cards",
+          "numbered": true,
+          "items": [
+            {
+              "title": "Wait",
+              "text": "At least 3 videos, and each one up for 7 days. One bad day tells you nothing."
+            },
+            {
+              "title": "Change one thing",
+              "text": "If you change the idea, the thumbnail and the opening all at once, you'll never know which one worked."
+            }
+          ]
+        },
+        {
+          "type": "kit",
+          "title": "My next three videos",
+          "note": "Fill it in once Claude has told you what's broken. The grey text is an example.",
+          "fields": [
+            {
+              "key": "broken",
+              "label": "What's broken",
+              "placeholder": "people see it but don't click"
+            },
+            {
+              "key": "change",
+              "label": "The one thing I'm changing",
+              "placeholder": "simpler thumbnails, one main thing"
+            },
+            {
+              "key": "number",
+              "label": "The number I'll check",
+              "placeholder": "click-through rate"
+            },
+            {
+              "key": "now",
+              "label": "What it is today",
+              "placeholder": "my number"
+            }
+          ],
+          "items": [
+            {
+              "title": "My note",
+              "where": "Your notes app",
+              "copyLabel": "Copy the note",
+              "text": "WHAT I'M FIXING\nBroken: {broken}\nI'm only changing: {change}\nNumber to check: {number}\nToday it's: {now}\n\nVideo 1 | posted:        after 7 days:\nVideo 2 | posted:        after 7 days:\nVideo 3 | posted:        after 7 days:\n\nI don't change anything else, and I don't delete any of them."
+            },
+            {
+              "title": "When all three have been up for 7 days",
+              "where": "Same Claude chat",
+              "text": "I've posted three more videos since we talked. I only changed this: {change}.\n\nHere's a new screenshot of my numbers. My {number} was {now} before.\n\nDid it get better? Compare only videos that have been up for at least 7 days. Three videos is a small number, so tell me how sure you are.\n\nThen tell me: keep going, or look at the next problem?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What the prompt can't do",
+          "tone": "sand",
+          "paras": [
+            "**It can tell you where people drop off. It can't promise you views.**",
+            "**Some numbers in the prompt are our own rough lines, not YouTube's rules:** under 500 impressions, under 25% watched, and 3 times the usual views. The 60% at 30 seconds is mine. The 2% to 10% is YouTube's.",
+            "**It's for long videos.** Leave your Shorts out.",
+            "**YouTube moves its buttons around.** The steps are from its help page on 25 December 2026. If yours looks different, look for the four numbers."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "What it looks like *when people watch*",
+    "lead": "They're examples, not promises.",
+    "ids": [
+      "leandro",
+      "mike"
+    ]
+  },
+  "vsl": {
+    "title": "Found what's broken? *Here's how we choose the idea.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Finding the numbers: support.google.com/youtube/answer/9717005 and /9002587, read 25 December 2026. We followed YouTube's help pages; we haven't checked every button in a live account.",
+    "Half of channels and videos between 2% and 10%, and why a lower rate can be natural: support.google.com/youtube/answer/7628154, read 25 December 2026.",
+    "The first 30 seconds: support.google.com/youtube/answer/9314415, read 25 December 2026.",
+    "Shown, clicked, watched, and waiting a week with at least three videos: Kevis's own teaching, and so is the 60% at 30 seconds. YouTube doesn't give a fix for low impressions; changing the idea is Kevis's.",
+    "Nova Boxing: its own YouTube page, 25 December 2026. Only there to show what the screenshot should look like."
+  ]
+}
