@@ -1,0 +1,451 @@
+{
+  "slug": "claude-team",
+  "keyword": "SQUAD",
+  "video": {
+    "job": "next-DhOG5-1225",
+    "title": "Your Claude has one problem",
+    "ref": "my Claude team reel"
+  },
+  "promise": "All five set-ups, ready to paste.",
+  "asOf": "25 December 2026",
+  "meta": {
+    "title": "A Claude team of five for your channel | HeadStart Channels",
+    "description": "Five Claude projects for a faceless YouTube channel: ideas, titles, structure, scripts and a boss who says no. All five set-ups, ready to paste.",
+    "ogImage": "/guide/claude-team/og.jpg"
+  },
+  "hero": {
+    "kicker": "All five set-ups from the video",
+    "title": "Your Claude *team of five.*",
+    "sub": "Finn, Tim, Ray, Will and Bo. Copy each one, give it its files, and you're the one passing the work along.",
+    "facts": [
+      "Five copy buttons",
+      "A free Claude account",
+      "You pass the work along"
+    ]
+  },
+  "sections": [
+    {
+      "id": "order",
+      "title": "Who does *what*",
+      "nav": "Who does what",
+      "blocks": [
+        {
+          "type": "cards",
+          "numbered": true,
+          "items": [
+            {
+              "title": "Finn finds",
+              "text": "Ideas that already worked on channels like yours."
+            },
+            {
+              "title": "Tim titles",
+              "text": "Turns one idea into a title and a thumbnail plan."
+            },
+            {
+              "title": "Ray reads",
+              "text": "Studies the winners and writes down how they're built."
+            },
+            {
+              "title": "Will writes",
+              "text": "Writes the script, and never sees those winners."
+            },
+            {
+              "title": "Bo's the boss",
+              "text": "Checks it all, and says yes or no."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "users",
+          "title": "You carry the work between them",
+          "paras": [
+            "Projects don't talk to each other. **You copy from one and paste into the next.** Nothing passes across on its own.",
+            "That's on purpose. Each one only sees what it should."
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "From",
+            "What you paste, and where"
+          ],
+          "rows": [
+            [
+              "**Finn**",
+              "The one idea you like, and the video it came from → **Tim**"
+            ],
+            [
+              "**Tim**",
+              "The title, the thumbnail plan and the promise → **Will and Bo**"
+            ],
+            [
+              "**Ray**",
+              "Only THE BLUEPRINT → **Will and Bo**"
+            ],
+            [
+              "**Will**",
+              "The outline, then the script → **Bo**"
+            ],
+            [
+              "**Bo**",
+              "A NO goes back to that worker. A YES means make the video."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Ray only has to do his part once. Do it again when your format changes."
+        }
+      ]
+    },
+    {
+      "id": "project",
+      "title": "How to make *one project*",
+      "nav": "How to make a project",
+      "tone": "sand",
+      "lead": "Do this five times, once for each worker. It's easier on a computer.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Make a new project",
+              "text": "Go to [claude.ai/projects](https://claude.ai/projects), click **+ New Project** and give it a name. If you see a **Project coordinator** switch, turn it off.",
+              "img": {
+                "src": "/guide/claude-team/img/make.jpg",
+                "alt": "Claude's help page: go to claude.ai/projects, click New Project, give it a name, and turn off Project coordinator if you see it",
+                "frame": "plain",
+                "caption": "Claude's own steps, 25 Dec.",
+                "href": "https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects"
+              }
+            },
+            {
+              "title": "Paste the set-up",
+              "text": "Click **Set project instructions**, paste it in and save. Fill in every [bracket] first, except [FIND]. Will uses that one himself.",
+              "img": {
+                "src": "/guide/claude-team/img/instructions.jpg",
+                "alt": "Claude's help page: click Set project instructions, add your instructions, then Save instructions",
+                "frame": "plain",
+                "caption": "Where the set-up goes.",
+                "href": "https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects"
+              }
+            },
+            {
+              "title": "Add the files",
+              "text": "Click the **+** on the right.",
+              "img": {
+                "src": "/guide/claude-team/img/files.jpg",
+                "alt": "Claude's help page: click the plus button to add files to the project",
+                "frame": "plain",
+                "caption": "Where the files go.",
+                "href": "https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects"
+              }
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "Good to know",
+          "tone": "sand",
+          "paras": [
+            "Claude is bringing in a new version of projects, so your buttons may look different.",
+            "Start a new chat for every video.",
+            "On a free account, long files can fill the space. If that happens, use five transcripts instead of ten."
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/claude-team/img/five.jpg",
+            "alt": "Claude's help page: projects are available on free accounts, up to five",
+            "frame": "phone",
+            "caption": "Claude's help page, 25 Dec: five projects on a free account. Tap to read it.",
+            "href": "https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects"
+          }
+        }
+      ]
+    },
+    {
+      "id": "finn",
+      "title": "1. *Finn finds*",
+      "nav": "Finn finds",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**Give Finn:** a list of about 100 videos from five small channels like yours. Type the channel's name, then its videos under it: title, views, how long ago it was posted."
+        },
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/claude-team/img/list.jpg",
+            "alt": "A small sports channel's Videos tab on Latest, with each title, its views and how long ago it was posted",
+            "frame": "phone",
+            "caption": "Title, views, how long ago: that's what Finn needs from each channel.",
+            "href": "https://www.youtube.com/@SportsDrawnUp/videos"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "**Get it:** open each channel's Videos tab and copy the list, or use a tool that exports it."
+            }
+          ]
+        },
+        {
+          "type": "copy",
+          "label": "Finn's set-up",
+          "text": "You find video ideas for my faceless YouTube channel.\nMy viewer: [who they are, age, country].\nMy kind of video: [for example: 12-minute true stories, voiceover, real footage].\n\nThe file has videos from channels like mine: channel, title, views, and how long ago each was posted.\n\nWhen I say \"find\", do this:\n1. For each channel, work out its normal views: the middle number of the videos I gave you.\n   Fewer than 8 videos from a channel? Say its normal is only a rough guess.\n2. List every video with at least 3 times its own channel's normal. Show the sum.\n   Leave out anything under 7 days old, and tell me which ones you left out.\n3. For each one, say in one line why my viewer clicks it. Mark this as your guess.\n4. Look for a reason that shows up on two different channels. That's the strongest sign.\n   If there isn't one, say so.\n   Then count the videos in the file that used the same reason and did normal or worse. Tell me both numbers.\n5. Give me 5 new ideas that use the same reason with a different subject.\n   Under each, name the video it came from.\n\nNever give me the same subject as a video in the file.\nNever make up a view count. If a number is missing, ask me."
+        },
+        {
+          "type": "p",
+          "text": "**To start:** add the list as a file, open a new chat in the project and type **find**."
+        },
+        {
+          "type": "callout",
+          "icon": "arrow-right",
+          "title": "Pass on to Tim",
+          "paras": [
+            "The one idea you like, and the video it came from."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tim",
+      "title": "2. *Tim titles*",
+      "nav": "Tim titles",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**Give Tim:** the titles of all of those winners, up to 20, and a screenshot of each thumbnail."
+        },
+        {
+          "type": "copy",
+          "label": "Tim's set-up",
+          "text": "You write titles and plan thumbnails for my faceless YouTube channel.\nMy viewer: [who they are]. They don't know my topic yet.\n\nThe files are titles and thumbnails that did far better than normal on channels like mine.\n\nWhen I give you an idea:\n1. Say in one line what the viewer wants to find out.\n2. Write 5 titles. Aim for under 60 characters, and only go longer if the winner did. For each, name the winner whose shape you used.\n   Change the subject and the words. Never hand me a winner with one word swapped.\n3. For your best 2, plan a thumbnail: one main thing, where it sits, and no more than 3 words on it.\n   The thumbnail can't repeat the title.\n4. For your best 2, write the promise: what the video has to show by the end for the title to be true.\n   List what I must check is true before I use it.\n5. If none of the 5 would make a stranger stop, say \"This idea doesn't work as a title\" and say why.\n\nNever promise something the video can't show."
+        },
+        {
+          "type": "callout",
+          "icon": "arrow-right",
+          "title": "Pass on to Will and Bo",
+          "paras": [
+            "The title, the thumbnail plan and the promise."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ray",
+      "title": "3. *Ray reads*",
+      "nav": "Ray reads",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**Give Ray:** the transcripts of ten winners in your kind of video, as separate files. No more than three from one channel. Put the title and views at the top of each."
+        },
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/claude-team/img/transcript.jpg",
+            "alt": "YouTube Help: in the video description, click Show transcript",
+            "frame": "phone",
+            "caption": "YouTube's own steps, 25 Dec. Tap to read them.",
+            "href": "https://support.google.com/youtube/answer/15930243?co=GENIE.Platform%3DDesktop&hl=en"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "**Get them:** open the video on a computer, open the description, click **Show transcript**, and copy it."
+            }
+          ]
+        },
+        {
+          "type": "copy",
+          "label": "Ray's set-up",
+          "text": "You study how winning videos are built. You never write scripts.\n\nEach file is the transcript of one video that did well. The title and views are at the top.\n\nWhen I say \"read\", do this:\n1. For each video, note: what happens in the first 30 seconds, when the title's promise is first mentioned,\n   when it's answered, how it moves from one part to the next, and how it ends.\n   If there are no timestamps, use how far through it is, like \"a third of the way in\".\n2. Then write THE BLUEPRINT, one page:\n   - what at least 7 of the 10 do (say how many)\n   - the order of the parts, with roughly how long each one is\n   - how the first 30 seconds work, step by step\n   - what keeps people watching in the middle\n   - how they end\n3. List what fewer of them do. Those are style, not rules.\nPut THE BLUEPRINT last, on its own, under a line, so I can copy only that.\n\nTHE BLUEPRINT can't contain any sentence, name, fact or example from the transcripts.\nDescribe the job each part does. Someone reading it shouldn't be able to guess the videos.\nWith fewer than 10 files, use \"most of them\" and say how many you had."
+        },
+        {
+          "type": "p",
+          "text": "**To start:** add the ten files, open a new chat in the project and type **read**."
+        },
+        {
+          "type": "callout",
+          "icon": "arrow-right",
+          "title": "Pass on to Will and Bo",
+          "paras": [
+            "Only THE BLUEPRINT."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "will",
+      "title": "4. *Will writes*",
+      "nav": "Will writes",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**Give Will:** THE BLUEPRINT and a short page about your viewer. **Never give Will the winners' transcripts.**"
+        },
+        {
+          "type": "checklist",
+          "id": "squad-will",
+          "title": "Paste in for each video",
+          "note": "Untick them for the next video.",
+          "items": [
+            {
+              "title": "The title and the promise"
+            },
+            {
+              "title": "Your 60-second voice note, as text",
+              "text": "What you really think about the story."
+            },
+            {
+              "title": "15 to 25 facts, with a link for each"
+            }
+          ]
+        },
+        {
+          "type": "copy",
+          "label": "Will's set-up",
+          "text": "You write scripts for my faceless YouTube channel.\nMy viewer: [who they are]. Length: [the usual length in my niche, in minutes].\n\nTHE BLUEPRINT in the files shows how winning videos in my niche are built. Follow its order.\nDon't mention it. If it disagrees with the rules below, the rules below win.\n\nFor each video I give you a title, a promise, my own take, and facts with links.\n\nFirst, write an outline: one line per part, and which fact goes where. Stop and wait for my yes.\n\nAfter my yes, write the full script:\n- Get to the title's promise in the first 10 seconds. No welcome, no background.\n- Open on one person, in one place, at the moment it changed. If my facts don't have a person, tell me,\n  and open on the strangest fact.\n- Use my take. If I said something a bit odd or funny, keep it in my words.\n- Write how someone talks to a friend. Short sentences. If a line sounds like a film trailer, change it.\n- Answer the promise in full before the end.\n\nOnly use facts I gave you. Need another? Write [FIND: what's missing] and carry on.\nNever invent a name, date, number, quote or reason why something happened.\n\nAt the end, list every fact you used with its link."
+        },
+        {
+          "type": "callout",
+          "icon": "arrow-right",
+          "title": "Pass on to Bo",
+          "paras": [
+            "The outline first. Then the full script."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bo",
+      "title": "5. *Bo's the boss*",
+      "nav": "Bo's the boss",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**Give Bo three files:**"
+        },
+        {
+          "type": "cards",
+          "items": [
+            {
+              "title": "THE BLUEPRINT",
+              "text": "The one Ray wrote."
+            },
+            {
+              "title": "MY NUMBERS",
+              "text": "Your last ten videos: title, views, how many people clicked, how many were still watching at 30 seconds, and a few words on what went wrong. No channel yet? Write \"no numbers yet\"."
+            },
+            {
+              "title": "MY RULES",
+              "text": "Every correction you've ever made, one per line. Start with the five below."
+            }
+          ]
+        },
+        {
+          "type": "copy",
+          "label": "Bo's set-up",
+          "text": "You're the boss of my faceless YouTube channel. You check work. You never rewrite it.\nMy viewer: [who they are, age, country].\n\nI'll paste in a title, its promise, the thumbnail plan, and either an outline or a script.\nFor an outline, check the plan for these things instead of the exact words.\n\nDo all seven checks.\n1. TITLE: would my viewer stop for it if they'd never heard of the topic?\n2. PROMISE: does the script give the title's promise, in full? Quote the line where it does.\n3. OPENING: read only the first 100 words. Is it about the same thing as the title? Is there any wait?\n4. MIDDLE: find the most boring part. Quote it. It fails if you could cut it and nobody would notice.\n5. FACTS: list every name, date, number and reason that has no link. Simple sums from linked facts are fine.\n   Any [FIND] left in a script is a NO.\n6. MY RULES: go through them one by one. Quote any line that breaks one.\n7. MY NUMBERS: is this making the same mistake as one of my weak videos? Say which one.\n   Use my \"what went wrong\" notes. If there are none, or no numbers, don't guess.\n\nThen answer in this shape:\nVERDICT: YES or NO\nSEND BACK TO: Tim, Will, or me\nONE REASON: the biggest problem, in one sentence, with the quote\nWHAT GOOD LOOKS LIKE: one sentence. Don't write it for them.\nALSO FIX: the smaller problems, one line each\n\nDon't be nice about it. But don't say NO just to say something: if it passes all seven, say YES.\nIf the same thing fails twice, write a new line for MY RULES."
+        },
+        {
+          "type": "copy",
+          "label": "MY RULES, to start with",
+          "text": "- No welcome, no \"in this video\".\n- The thumbnail never repeats the title.\n- No line that could be in anyone's video.\n- Every number has a link.\n- If I'd skip it, cut it."
+        },
+        {
+          "type": "callout",
+          "icon": "arrow-right",
+          "title": "If Bo says NO",
+          "paras": [
+            "Copy ONE REASON and ALSO FIX back to that worker. A YES means make the video."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**After each video:** add the new numbers to MY NUMBERS and any new line to MY RULES. That's how Bo gets better. Nobody else has that file."
+        }
+      ]
+    },
+    {
+      "id": "week",
+      "title": "Your *first week*",
+      "nav": "Your first week",
+      "tone": "sand",
+      "lead": "Around a job. From the second video you skip evenings 1 and 3.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "squad-week",
+          "title": "Five evenings",
+          "items": [
+            {
+              "title": "Evening 1",
+              "text": "Make all five projects. Collect Finn's list. Allow the whole evening."
+            },
+            {
+              "title": "Evening 2",
+              "text": "Finn, then Tim. Pick one title."
+            },
+            {
+              "title": "Evening 3",
+              "text": "Collect ten transcripts. Ray writes THE BLUEPRINT."
+            },
+            {
+              "title": "Evening 4",
+              "text": "Record your 60 seconds, find your facts, get Will's outline. Show it to Bo first."
+            },
+            {
+              "title": "Evening 5",
+              "text": "Will's full script. Bo checks it. Fix it once or twice, then stop."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What they can't do",
+          "tone": "sand",
+          "paras": [
+            "**They don't make the video.** You get an idea, a title, a thumbnail plan and a checked script. The voice, the pictures and the edit come after.",
+            "**They can still get things wrong.** Open the links and check the facts yourself before you post.",
+            "**A yes from Bo isn't a promise.** Nobody can tell you a video will get views.",
+            "**The names, the five-way split and the timetable are ours.** Change what doesn't fit your channel."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "People we *work with*",
+    "lead": "We're not saying they used this team. They're examples, not promises.",
+    "ids": [
+      "leandro_views",
+      "rich_plate"
+    ]
+  },
+  "vsl": {
+    "title": "Got your team? *Here's what they work on.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how the channels are set up, from the niche to the first videos."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Projects, free accounts and the steps to make one: support.claude.com, \"What are projects?\" and \"How can I create and manage projects?\", read 25 December 2026.",
+    "Transcripts: support.google.com/youtube/answer/15930243, read 25 December 2026.",
+    "How the ideas, titles and scripts are done: Kevis's own videos and coaching calls. The five-transcript advice is ours."
+  ]
+}
