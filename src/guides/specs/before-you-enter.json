@@ -1,0 +1,550 @@
+{
+  "slug": "before-you-enter",
+  "keyword": "FILTER",
+  "video": {
+    "job": "niche-checks-1225",
+    "title": "Never enter another niche until you check these",
+    "ref": "my niche checks reel"
+  },
+  "promise": "My full checklist, every red flag I look for, and three niches that got through it.",
+  "asOf": "25 December 2026",
+  "meta": {
+    "title": "Every red flag I check before a niche | HeadStart Channels",
+    "description": "Three checks on your phone, the full red-flag list, a prompt that runs it for you, and three niches with their honest warnings.",
+    "ogImage": "/guide/before-you-enter/og.jpg"
+  },
+  "hero": {
+    "kicker": "My full checklist",
+    "title": "Never enter a niche *until you've checked this*",
+    "sub": "Three checks you can do on your phone tonight, then every red flag I look for. At the end there are three niches that got through, and what to do with one this week.",
+    "fan": [
+      {
+        "src": "/guide/before-you-enter/img/pallid-latest.jpg",
+        "alt": "Pallid Pope's Videos tab, newest first: 7.42K subscribers, 19 videos; 21K views after 2 days, 38K after 9 days, 87K after 2 weeks",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@pallidpope/videos"
+      },
+      {
+        "src": "/guide/before-you-enter/img/nova-latest.jpg",
+        "alt": "Nova Boxing's Videos tab, newest first: 2.78K subscribers, 17 videos; 3.4K views after 9 hours, 181K after 3 days, 63K after 6 days",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@NovaBoxing1/videos"
+      },
+      {
+        "src": "/guide/before-you-enter/img/mining-latest.jpg",
+        "alt": "Mining Debrief's Videos tab, newest first, with the video pictures blurred: 4.21K subscribers, 18 videos; 19K views after 3 days, 98K after 6 days",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@miningdebrief/videos"
+      }
+    ],
+    "facts": [
+      "3 quick checks",
+      "Every red flag",
+      "3 niches to start from"
+    ]
+  },
+  "sections": [
+    {
+      "id": "three",
+      "title": "The *three checks*",
+      "nav": "The three checks",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Pick one channel you'd like to learn from. Open it on your phone and do these in order. **If it fails one, stop there.**",
+          "size": "lead"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Look at the last six videos",
+              "text": "Open Videos and stay on **Latest**. Skip anything from the last few days, it's too early. Are the next six all doing well for that channel? Good. If one's on 200,000 and the next one's on 10,000, that's one lucky video."
+            },
+            {
+              "title": "Search the title and see who's copied it",
+              "text": "Type the channel's best title into YouTube. Open the small channels that made the same thing. **Is at least one of them doing well?** If they're all stuck on a few hundred views, leave it."
+            },
+            {
+              "title": "Check if people are already teaching it",
+              "text": "Search **how to make** + the niche + **AI videos**. If someone's teaching that exact kind of video, you're late.",
+              "img": {
+                "src": "/guide/before-you-enter/img/ww2-search.jpg",
+                "alt": "YouTube search for how to make ww2 AI videos: How I Create These VIRAL WW2 Videos Using ONLY AI, 36K views, and How To Make VIRAL WW2 Videos Using AI Tools (Easiest Strategy), 4.8K views",
+                "frame": "phone",
+                "caption": "The top of the search, 25 Dec. Pictures blurred by me.",
+                "href": "https://www.youtube.com/results?search_query=how+to+make+ww2+ai+videos"
+              }
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "That's World War Two. **Two tutorials before you've even scrolled.**"
+        }
+      ]
+    },
+    {
+      "id": "storm",
+      "title": "What a *no* looks like",
+      "nav": "A dead one",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "\"Every type of storm, explained.\" It sounds like a great idea, and one video like it had passed a million views."
+        },
+        {
+          "type": "p",
+          "text": "On 18 December we looked at 25 channels making it. **20 of them were dead.** Almost all of them had started in the last two months."
+        },
+        {
+          "type": "callout",
+          "icon": "alert-triangle",
+          "title": "This is why check two matters",
+          "paras": [
+            "If you'd only seen the big video, you'd have started. It takes ten minutes to look at the copies, and it can save you months."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flags",
+      "title": "Every red flag, *part one*",
+      "nav": "8 that end it",
+      "lead": "These eight end it. If just one is true, I forget about the niche.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "filter-knockout",
+          "title": "The 8 that end it",
+          "note": "Tick one when you've looked and it's NOT a problem. You want all eight. Your ticks are saved in this browser only.",
+          "items": [
+            {
+              "title": "No small channel is winning",
+              "text": "I want a winner under 100,000 subscribers that doesn't show a face. If they're all over 200,000, leave it."
+            },
+            {
+              "title": "No format that keeps working",
+              "text": "It goes good, good, flop, flop, flop. Or there's one big video and nothing else, and you don't know why it blew up."
+            },
+            {
+              "title": "It isn't recent",
+              "text": "Nothing posted in the last month, or a video only every month or two. You can't tell what's working now."
+            },
+            {
+              "title": "It's over two weeks old and nobody else is winning with it",
+              "text": "If you can't find one good channel making it by then, they probably tried and failed. Dead, badly made copies don't count as good ones."
+            },
+            {
+              "title": "Good copies are failing",
+              "text": "Their videos are as good as the big channel's and still nobody watches."
+            },
+            {
+              "title": "Tutorials teach it",
+              "text": "Someone's showing people how to make this exact kind of video. Thousands of beginners are about to do the same."
+            },
+            {
+              "title": "YouTube probably won't pay for it",
+              "text": "One-click videos, the same template every time, or other people's videos reused."
+            },
+            {
+              "title": "You can't say why people watch",
+              "text": "Say it in one sentence. If you can't, you won't know what to make next."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "serious",
+      "title": "Every red flag, *part two*",
+      "nav": "10 serious ones",
+      "tone": "sand",
+      "lead": "One of these might be OK. A few together, and I'd walk away.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "filter-serious",
+          "title": "The 10 serious ones",
+          "note": "Same as before: tick it when it's NOT a problem.",
+          "items": [
+            {
+              "title": "Everyone's piling in",
+              "text": "More copies every week, or views dropping while the videos stay the same."
+            },
+            {
+              "title": "The big channel's done it for years",
+              "text": "People already trust it. It's hard to be the new one."
+            },
+            {
+              "title": "Only three or four of the last six did well"
+            },
+            {
+              "title": "Channels post it every day",
+              "text": "That tells you how easy it is to make."
+            },
+            {
+              "title": "One prompt could make it",
+              "text": "If it's that easy for you, it's that easy for everyone."
+            },
+            {
+              "title": "The viewers are very young, or only there for gaming",
+              "text": "I look for something an American over 30 would watch in their spare time."
+            },
+            {
+              "title": "It's about one news story",
+              "text": "People will have moved on by the time you're good at it."
+            },
+            {
+              "title": "Tutorials teach something close to it",
+              "text": "Not your exact kind of video, but the bigger topic."
+            },
+            {
+              "title": "It only posts twice a month or less",
+              "text": "There's too little to judge."
+            },
+            {
+              "title": "One good copy is failing",
+              "text": "If most of them are, that's one of the eight, and it's over."
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "6 small ones to know about",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "The small flag",
+                "Why it matters"
+              ],
+              "rows": [
+                [
+                  "Only one channel proves it",
+                  "It could be them, not the niche."
+                ],
+                [
+                  "Views are OK, not great",
+                  "Most new videos get under 30,000."
+                ],
+                [
+                  "Some copies do well, some don't",
+                  "Look at what the good ones do differently."
+                ],
+                [
+                  "It needs film, TV, sport or game footage",
+                  "That belongs to someone else."
+                ],
+                [
+                  "The viewers are mainly British",
+                  "It can work. It's just a smaller audience than the US."
+                ],
+                [
+                  "The topic often gets limited ads",
+                  "Deaths and drugs, for example."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Not a red flag:** nobody's copied it yet, and it's only a few days old. You might just be early."
+        }
+      ]
+    },
+    {
+      "id": "prompt",
+      "title": "Let Claude *run the list*",
+      "nav": "The prompt",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Take a screenshot of the channel's Videos tab on **Latest**, and scroll so you get about ten videos. If you can, add one of the search from check two. Then paste this with them."
+        },
+        {
+          "type": "copy",
+          "label": "Paste this with your screenshots",
+          "text": "I'm thinking about starting a YouTube channel in this niche. The screenshots show a channel's latest videos and, if I had them, the channels that copied it.\n\nFirst, list every video you can read: title, views, how long ago. If you can't read something, write \"can't read\". Don't guess.\n\nLeave out anything posted in the last 3 days. Then check these. For each one write PASS, FAIL or CAN'T TELL, with the reason in one line.\n\nONE FAIL ENDS IT:\n1. A small channel is winning (under 100,000 subscribers, no face on camera).\n2. The last six videos nearly all did well for this channel, not one big hit.\n3. It posted in the last month, and more than once every month or two.\n4. If the format is over two weeks old, at least one other good channel is winning with it.\n5. Good copies aren't failing.\n6. Nobody is teaching this exact kind of video in tutorials.\n7. It isn't one-click, templated or reused videos that YouTube might refuse to pay for.\n8. You can say in one sentence why people watch it.\n\nTHESE COUNT AGAINST IT:\n9. Lots of new copies, or falling views.\n10. The leader has made these for years.\n11. Only 3 or 4 of the last six did well.\n12. Channels post it every day.\n13. One prompt could make the whole video.\n14. The viewers are very young, or only there for gaming.\n15. It depends on one news story.\n16. Tutorials teach the wider topic.\n17. Two or fewer videos a month.\n18. One good copy is failing.\n\nAlso warn me if it needs footage I don't own, or if it's a topic that often gets limited ads.\n\nYou can't see everything from screenshots. For every CAN'T TELL, give me the exact words to type into YouTube so I can check it myself.\n\nFinish with one line: LEAVE IT, CHECK MORE, or WORTH A TRY. Don't be nice about it."
+        },
+        {
+          "type": "p",
+          "text": "It can misread a number, so **check the views yourself** before you believe it.",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "id": "niches",
+      "title": "Three that *got through*",
+      "nav": "Three niches",
+      "tone": "sand",
+      "lead": "We looked at all three again on 25 December. Each one comes with a warning, so read that part too.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "icon": "users",
+              "title": "Boxing stories",
+              "chips": [
+                "2.78K subscribers",
+                "12 long videos",
+                "Best: 1.4M views"
+              ],
+              "img": {
+                "src": "/guide/before-you-enter/img/nova-latest.jpg",
+                "alt": "Nova Boxing's Videos tab, newest first: 2.78K subscribers, 17 videos; 3.4K views after 9 hours, 181K after 3 days, 63K after 6 days",
+                "frame": "phone",
+                "caption": "Nova Boxing, newest first, 25 Dec. Tap to open.",
+                "href": "https://www.youtube.com/@NovaBoxing1/videos"
+              },
+              "rows": [
+                {
+                  "label": "What it makes.",
+                  "text": "One fight, one opponent nobody expected: \"When A Club Brawler Confronted Muhammad Ali\". 10 to 16 minutes each."
+                },
+                {
+                  "label": "Last six.",
+                  "text": "Leaving out the one from today: 181K, 63K, 188K, 128K, 85K, 157K. **No flops.**"
+                },
+                {
+                  "label": "Who else is winning.",
+                  "text": "Boxing Empire has 17.6K subscribers. Seven of its last eight have 244K or more."
+                },
+                {
+                  "label": "The warning.",
+                  "text": "**Fight footage belongs to someone.** Tell it with pictures you're allowed to use and your own narration. And more small copies are starting, so your story has to be better.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "Nova Boxing",
+                  "href": "https://www.youtube.com/@NovaBoxing1/videos",
+                  "icon": "play"
+                },
+                {
+                  "label": "Boxing Empire",
+                  "href": "https://www.youtube.com/@BoxingEmpireLong/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "icon": "lightbulb",
+              "title": "Cosmic horror",
+              "chips": [
+                "7.42K subscribers",
+                "Last ten: 18K or more",
+                "Best: 298K views"
+              ],
+              "img": {
+                "src": "/guide/before-you-enter/img/pallid-latest.jpg",
+                "alt": "Pallid Pope's Videos tab, newest first: 7.42K subscribers, 19 videos; 21K views after 2 days, 38K after 9 days, 87K after 2 weeks",
+                "frame": "phone",
+                "caption": "Pallid Pope, newest first, 25 Dec. Tap to open.",
+                "href": "https://www.youtube.com/@pallidpope/videos"
+              },
+              "rows": [
+                {
+                  "label": "What it makes.",
+                  "text": "Long, calm essays about strange old horror books and the people who wrote them. 17 to 48 minutes."
+                },
+                {
+                  "label": "Last six.",
+                  "text": "Leaving out the newest: 38K, 87K, 18K, 21K, 35K, 44K. Smaller numbers than the other two, but **steady**."
+                },
+                {
+                  "label": "Who else is winning.",
+                  "text": "Volrusk has 74.5K subscribers and does it mostly with games. Its last six are between 149K and 1.5M."
+                },
+                {
+                  "label": "The warning.",
+                  "text": "**There's already a tutorial for horror and mystery channels in general.** We didn't find one for this exact kind. And you have to really read the books, because these viewers will know if you didn't.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "Pallid Pope",
+                  "href": "https://www.youtube.com/@pallidpope/videos",
+                  "icon": "play"
+                },
+                {
+                  "label": "Volrusk",
+                  "href": "https://www.youtube.com/@Volrusk/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "icon": "alert-triangle",
+              "title": "Mining accidents, from the official report",
+              "chips": [
+                "4.21K subscribers",
+                "Started 14 November",
+                "Best: 451K views"
+              ],
+              "img": {
+                "src": "/guide/before-you-enter/img/mining-latest.jpg",
+                "alt": "Mining Debrief's Videos tab, newest first, with the video pictures blurred: 4.21K subscribers, 18 videos; 19K views after 3 days, 98K after 6 days",
+                "frame": "phone",
+                "caption": "Mining Debrief, newest first, 25 Dec. I blurred the video pictures. Tap to open.",
+                "href": "https://www.youtube.com/@miningdebrief/videos"
+              },
+              "rows": [
+                {
+                  "label": "What it makes.",
+                  "text": "It takes the official investigation and explains what went wrong and how it could have been stopped. 10 to 23 minutes."
+                },
+                {
+                  "label": "Last six.",
+                  "text": "Leaving out the newest: 98K, 121K, 62K, 451K, 57K, 45K. **No flops.**"
+                },
+                {
+                  "label": "Who else is winning.",
+                  "text": "Tailgate Talk has 676 subscribers and one video on 274K. Its others are much lower, from 5K to 77K, so it's less steady."
+                },
+                {
+                  "label": "The warning.",
+                  "text": "**Videos about deaths often get limited ads.** These were real people with families. Leave out their photos and names, and stick to the report. The man behind Mining Debrief says he's worked in mines for years, so you'd have to do your homework.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "Mining Debrief",
+                  "href": "https://www.youtube.com/@miningdebrief/videos",
+                  "icon": "play"
+                },
+                {
+                  "label": "Tailgate Talk",
+                  "href": "https://www.youtube.com/@TailgateTalkMining/videos",
+                  "icon": "play"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "week",
+      "title": "What to do *this week*",
+      "nav": "This week",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Tonight: pick one",
+              "text": "The one you could talk about for a year. Do the three checks again yourself, because things change fast."
+            },
+            {
+              "title": "Tomorrow: find its three best titles",
+              "text": "Tap **Popular** and write them down. Next to each one, write why someone would click it."
+            },
+            {
+              "title": "Then: keep the idea, tell a different story",
+              "text": "Not their video in your words. A new story with the same reason to click.",
+              "copy": {
+                "label": "Stuck? Paste this into Claude",
+                "text": "These are the three best titles from a YouTube channel I'm learning from:\n1. [TITLE]\n2. [TITLE]\n3. [TITLE]\n\nFor each one, tell me in one sentence why someone would click it. Don't just repeat the topic.\n\nThen give me 10 different true stories with the same reason to click. None of them can be a story this channel has already told. For each one, tell me where I'd check that it's true. If you're not sure it really happened, leave it out."
+              }
+            },
+            {
+              "title": "By the weekend: one page of facts",
+              "text": "Pick one story and open every source yourself. Then write your first 30 seconds."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "Their idea",
+            "A different story you could tell"
+          ],
+          "rows": [
+            [
+              "**Boxing:** nobody gave him a chance",
+              "James J. Braddock, who worked on the docks, against the champion Max Baer in 1935."
+            ],
+            [
+              "**Horror:** a book that gets under your skin",
+              "\"The Willows\" by Algernon Blackwood, from 1907. Two men camp on an island in the Danube, and something's there."
+            ],
+            [
+              "**Mining:** it could have been stopped",
+              "Open the US mine safety agency's own reports and find one where a simple rule was skipped."
+            ]
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "The official US mining reports",
+              "href": "https://www.msha.gov/data-and-reports/fatality-reports/search",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "Turn one good idea into five",
+              "href": "/guide/five-from-one?source=guide-filter",
+              "icon": "arrow-right"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Those are starting points. Check the facts, and check that the channel hasn't already told it.",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What a checklist can't do",
+          "tone": "sand",
+          "paras": [
+            "**Getting through means it's worth a try. It doesn't mean it'll work for you.**",
+            "**This list is mine, not YouTube's.** It comes from what I look at before I start anything.",
+            "**None of these channels are clients of mine.** They're public, and the numbers will have moved by the time you look. If one starts failing the list, believe the list."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "What happens *when the niche is right*",
+    "lead": "They're examples, not promises.",
+    "ids": [
+      "leandro",
+      "mike"
+    ]
+  },
+  "vsl": {
+    "title": "You've got the checklist. *Here's what comes next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we go from a niche to a format, and what to make first."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The red flags: Kevis's own two-hour guide video, put into plain words.",
+    "Nova Boxing, Boxing Empire, Pallid Pope, Volrusk, Mining Debrief and Tailgate Talk: their own YouTube pages, read 25 December 2026. YouTube rounds the views.",
+    "The storm channels: 25 channels we looked at on 18 December 2026. Not named, because they're small.",
+    "World War Two: YouTube search on a phone, 25 December 2026.",
+    "Whether anyone teaches the three niches: our own YouTube searches, up to 25 December 2026. We could have missed one."
+  ]
+}
