@@ -1,0 +1,378 @@
+{
+  "slug": "3-3-3-plan",
+  "keyword": "THREE",
+  "video": {
+    "job": "important-DhR85-1225",
+    "title": "The 3-3-3 plan",
+    "ref": "my 3-3-3 plan reel"
+  },
+  "promise": "The whole board, with how to find your first three videos.",
+  "asOf": "25 December 2026",
+  "meta": {
+    "title": "The 3-3-3 plan: the whole board | HeadStart Channels",
+    "description": "Three videos a week around a full-time job: the board to save, how to find your first three, a tracker for all nine and what to do after week three.",
+    "ogImage": "/guide/3-3-3-plan/og.jpg"
+  },
+  "hero": {
+    "kicker": "The whole board from the video",
+    "title": "Your first nine videos, *on one board.*",
+    "sub": "Save the board, then find your first three tonight. You'll finish with three real titles written down.",
+    "fan": [
+      {
+        "src": "/guide/3-3-3-plan/img/popular.jpg",
+        "alt": "Boxing Empire's Videos tab on Popular: 17.6K subscribers, and videos from two and three months ago with 5M, 2.5M and 2.4M views",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@BoxingEmpireLong/videos"
+      },
+      {
+        "src": "/guide/3-3-3-plan/img/board.jpg",
+        "alt": "The 3-3-3 plan on one board: 3 a week on Monday, Wednesday and Friday; first 3 are remix, now and next; 3 weeks with the same viewer and format, fixing one thing each time; then sort by views; every video is title and thumbnail, script, render overnight",
+        "frame": "phone",
+        "href": "/guide/3-3-3-plan/img/board.jpg"
+      },
+      {
+        "src": "/guide/3-3-3-plan/img/latest.jpg",
+        "alt": "Boxing Empire's Videos tab on Latest: the top video is 9 days old with 244K views, the one below it is 3 weeks old with 12K",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@BoxingEmpireLong/videos"
+      }
+    ],
+    "facts": [
+      "3 a week",
+      "First 3",
+      "3 weeks"
+    ]
+  },
+  "sections": [
+    {
+      "id": "board",
+      "title": "*The board*",
+      "nav": "The board",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/3-3-3-plan/img/board.jpg",
+            "alt": "The 3-3-3 plan on one board: 3 a week on Monday, Wednesday and Friday; first 3 are remix, now and next; 3 weeks with the same viewer and format, fixing one thing each time; then sort by views; every video is title and thumbnail, script, render overnight",
+            "frame": "plain",
+            "caption": "Tap it to open it full size.",
+            "href": "/guide/3-3-3-plan/img/board.jpg"
+          }
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Open the picture, then hold it to save",
+              "href": "/guide/3-3-3-plan/img/board.jpg",
+              "icon": "image"
+            },
+            {
+              "label": "Print it (A4, one page)",
+              "href": "/guide/3-3-3-plan/board-print.pdf",
+              "icon": "printer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "first",
+      "title": "Find your *first three*",
+      "nav": "Find your first three",
+      "tone": "sand",
+      "lead": "Do this tonight. First, pick one small channel in your niche, under 100,000 subscribers, that's getting big views. Work from that one.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Haven't got a niche yet? [Check it here first](/guide/before-you-enter?source=guide-three)."
+        },
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "Remix",
+              "chips": [
+                "It worked months ago"
+              ],
+              "img": {
+                "src": "/guide/3-3-3-plan/img/popular.jpg",
+                "alt": "Boxing Empire's Videos tab on Popular: 17.6K subscribers, and videos from two and three months ago with 5M, 2.5M and 2.4M views",
+                "frame": "phone",
+                "caption": "Boxing Empire on Popular, 25 Dec. 17.6K subscribers, and its biggest videos are 2 to 3 months old.",
+                "href": "https://www.youtube.com/@BoxingEmpireLong/videos"
+              },
+              "rows": [
+                {
+                  "label": "Look.",
+                  "text": "Open the channel's Videos tab and tap **Popular**."
+                },
+                {
+                  "label": "Pick.",
+                  "text": "Find a video from a few months ago, up to a year, with far more views than the channel's others."
+                },
+                {
+                  "label": "Check.",
+                  "text": "Type its idea into YouTube search. If lots of new videos already copy it, take the next one."
+                },
+                {
+                  "label": "Make it yours.",
+                  "text": "Write down what it left out. That's your version. Never use its sentences or its footage.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "title": "Now",
+              "chips": [
+                "It's working this week"
+              ],
+              "img": {
+                "src": "/guide/3-3-3-plan/img/latest.jpg",
+                "alt": "Boxing Empire's Videos tab on Latest: the top video is 9 days old with 244K views, the one below it is 3 weeks old with 12K",
+                "frame": "phone",
+                "caption": "The same channel on Latest. The top one has 244K views in 9 days. The one under it has 12K in 3 weeks.",
+                "href": "https://www.youtube.com/@BoxingEmpireLong/videos"
+              },
+              "rows": [
+                {
+                  "label": "Look.",
+                  "text": "Same channel, tap **Latest**. Then do the same on two or three similar channels."
+                },
+                {
+                  "label": "Pick.",
+                  "text": "Find a video from the last week or two that's already far above the others."
+                },
+                {
+                  "label": "Check.",
+                  "text": "Same viewer as video 1? Keep it. Different viewer? Leave it.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "title": "Next",
+              "chips": [
+                "What they'll want after that"
+              ],
+              "rows": [
+                {
+                  "label": "Look.",
+                  "text": "Open the comments on both videos you picked."
+                },
+                {
+                  "label": "Pick.",
+                  "text": "Find the question people keep asking. That's video 3."
+                },
+                {
+                  "label": "Why.",
+                  "text": "It's for the people videos 1 and 2 bring in.",
+                  "accent": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prompt",
+      "title": "Turn them into *your titles*",
+      "nav": "The Claude prompt",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Paste this into Claude, with the two titles, both transcripts and the top comments under it. Fill in who your viewer is."
+        },
+        {
+          "type": "copy",
+          "label": "Prompt: my first three titles",
+          "text": "I run a faceless YouTube channel for this viewer: [who they are].\n\nVideo 1 is a remix of an idea that did well a few months ago.\nVideo 2 is about something people are watching this week.\nVideo 3 is the follow-up, for people who watched 1 or 2.\n\nI've pasted two titles, their transcripts and the top comments below.\n\n1. For each of the two videos, tell me in one line why someone clicks it.\n2. List what each video leaves out or gets wrong, and which comments show people wanted it.\n   Quote the comment. If nothing shows it, say so.\n3. Give me 3 title options for each of my 3 videos, under 60 characters. Same reason to click, new story.\n   Don't reuse a sentence from the transcripts.\n4. For each title, tell me what I'd have to look up, and what would make the title untrue.\n\nDon't guess view numbers and don't promise results."
+        },
+        {
+          "type": "details",
+          "summary": "Where do I get a transcript?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "On a computer, open the video, open its description and look for **Show transcript**. Select the text and copy it. Not every video has one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nine",
+      "title": "The *nine boxes*",
+      "nav": "The nine boxes",
+      "tone": "sand",
+      "lead": "Same viewer and same kind of video in all nine. Make one thing better each time.",
+      "blocks": [
+        {
+          "type": "tracker",
+          "id": "three",
+          "title": "My nine videos",
+          "videos": 9,
+          "perWeek": 3,
+          "better": [
+            "Title",
+            "Thumbnail",
+            "First 30 seconds",
+            "Pace",
+            "Sound"
+          ],
+          "end": "End of week three",
+          "note": "Saved on this phone, in this browser. If you clear your browser, it's gone, so copy it into your notes too."
+        },
+        {
+          "type": "callout",
+          "icon": "clock",
+          "title": "While you wait",
+          "paras": [
+            "Almost nothing may happen on the first day. **Leave each video alone for at least a week.** Don't delete it and don't rewrite the title."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**If you came from PLANT (\"give it five\"):** at five, check your ideas and whether people click. At nine, decide about the format."
+        }
+      ]
+    },
+    {
+      "id": "after",
+      "title": "The end of *week three*",
+      "nav": "The end of week three",
+      "lead": "Sort all nine by views. One of these three is you.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "icon": "check",
+              "title": "One is far ahead of the rest",
+              "chips": [
+                "Winner, winner, wild card"
+              ],
+              "rows": [
+                {
+                  "label": "Do this.",
+                  "text": "Write three new versions of it. Same promise, new subject. One can be longer, and one can be the story right next to it."
+                },
+                {
+                  "label": "Your weeks now.",
+                  "text": "**Winner, winner, wild card.** Each week, post two of those versions and one completely new idea.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "icon": "x",
+              "title": "Nothing ahead, but people were shown it",
+              "chips": [
+                "Change the format"
+              ],
+              "rows": [
+                {
+                  "label": "Do this.",
+                  "text": "Change the kind of video and keep the viewer. Then start nine new boxes."
+                }
+              ]
+            },
+            {
+              "icon": "users",
+              "title": "Nobody was shown any of it",
+              "chips": [
+                "Change the idea"
+              ],
+              "rows": [
+                {
+                  "label": "Do this.",
+                  "text": "The idea is the problem. Find a better one before you make anything else."
+                }
+              ],
+              "links": [
+                {
+                  "label": "Not sure which one is you? Check your numbers",
+                  "href": "/guide/why-no-views?source=guide-three",
+                  "icon": "arrow-right"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "job",
+      "title": "Around *a job*",
+      "nav": "Around a job",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "When",
+            "What"
+          ],
+          "rows": [
+            [
+              "**Sunday**",
+              "Pick the week's three ideas, titles and thumbnails."
+            ],
+            [
+              "**The evening before each video**",
+              "Check the script. Start the render before bed."
+            ],
+            [
+              "**Mon, Wed, Fri morning**",
+              "Watch it all the way through, then post."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The first video always takes longest, so start it on a free weekend. **Three too many? Do two.** Keep the order the same."
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "It's a plan, not a promise",
+          "tone": "sand",
+          "paras": [
+            "**Nine videos can all do badly.** Then you've learned what to change, and you go again.",
+            "**The timetable and the prompt are ours.** We haven't tested the prompt on a real channel yet, so check what it gives you.",
+            "**Boxing Empire is only an example** of where to look. We don't work with them, and copying their videos won't work."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "People who *kept posting*",
+    "lead": "They're examples, not promises.",
+    "ids": [
+      "leandro",
+      "rich_plate"
+    ]
+  },
+  "vsl": {
+    "title": "Got your three? *Here's how we pick the niche.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The first three videos, three weeks, one viewer and one format: Kevis's own videos and coaching calls. The name, the three days, the weekly timetable and the prompt are ours.",
+    "Boxing Empire: its own YouTube page, read 25 December 2026. Views and subscribers change every day."
+  ]
+}
