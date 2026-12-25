@@ -1,0 +1,408 @@
+{
+  "slug": "first-hour",
+  "keyword": "FACTORY",
+  "video": {
+    "job": "raw-talk-1224-1",
+    "title": "I don't care how hard you work",
+    "ref": "my factory reel"
+  },
+  "promise": "What I'd do with the first hour a day on a YouTube channel, next to a full-time job.",
+  "asOf": "24 December 2026",
+  "meta": {
+    "title": "Got a job and one hour a day? Here's what I'd do first | HeadStart Channels",
+    "description": "The first hour on a YouTube channel, minute by minute: find three small channels, check them, pick one. Then what I'd do with the next six hours.",
+    "ogImage": "/guide/first-hour/og.jpg"
+  },
+  "hero": {
+    "kicker": "The first hour, minute by minute",
+    "title": "Keep the job. *Here's what I'd do with your first hour.*",
+    "sub": "I wouldn't make a video in it. I'd find three small channels that are already getting views, check them, and pick one. Then I'd stop for the night.",
+    "fan": [
+      {
+        "src": "/guide/first-hour/img/origins-docus.jpg",
+        "alt": "OriginsDocus's Videos tab sorted by Popular: 6.25K subscribers, 12 videos; 2.1M, 448K, then 8.4K views",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@Originsdocus/videos"
+      },
+      {
+        "src": "/guide/first-hour/img/language-map.jpg",
+        "alt": "TheLanguageMap's Videos tab sorted by Popular: 7.38K subscribers, 15 videos; 1M, 235K and 231K views",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@TheLanguageMap/videos"
+      },
+      {
+        "src": "/guide/first-hour/img/odd-atlas.jpg",
+        "alt": "Odd Atlas Files' Videos tab sorted by Latest: 10.2K subscribers, 35 videos; the newest three have 134, 898 and 376 views",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@OddAtlasFiles/videos"
+      }
+    ],
+    "facts": [
+      "60 minutes",
+      "A sheet to fill in",
+      "Three real channels, checked"
+    ]
+  },
+  "sections": [
+    {
+      "id": "hour",
+      "title": "Your first hour, *minute by minute*",
+      "nav": "The first hour",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "When I worked 12-hour factory shifts, I didn't need more effort. I needed the effort to go into **the right thing**. In your first hour, that's choosing what to make.",
+          "size": "lead"
+        },
+        {
+          "type": "checklist",
+          "id": "first-hour-plan",
+          "title": "The 60 minutes",
+          "note": "Set a timer. Your ticks are saved in this browser only.",
+          "items": [
+            {
+              "title": "0 to 5: write down three topics",
+              "text": "Things you'd happily watch on your day off. You'll be looking at this topic for months."
+            },
+            {
+              "title": "5 to 25: find three small channels",
+              "text": "Search a topic on YouTube, open Filters, pick This month, then Popularity. Look for channels with under about 25K subscribers and a video with far more views than that."
+            },
+            {
+              "title": "25 to 45: check all three",
+              "text": "Tap Popular first, then Latest. The four checks are in the next section."
+            },
+            {
+              "title": "45 to 55: pick one",
+              "text": "Write down what it makes in one sentence. If you can't, pick another."
+            },
+            {
+              "title": "55 to 60: write down tomorrow's one task",
+              "text": "So when you're tired tomorrow, you don't have to think about where to start."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What to leave out of this hour",
+          "paras": [
+            "No logo, no banner, no channel name, no new microphone, no editing course. **None of it tells you if anyone wants the video.** It can all wait a week."
+          ],
+          "tone": "sand"
+        }
+      ]
+    },
+    {
+      "id": "check",
+      "title": "Three real channels. *Only one passes.*",
+      "nav": "Three real channels",
+      "tone": "sand",
+      "lead": "We ran the check on these on 24 December. All three have a video far bigger than the channel.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "icon": "check",
+              "title": "TheLanguageMap: passes",
+              "chips": [
+                "7.38K subscribers",
+                "15 videos",
+                "Lowest on the page: 31K"
+              ],
+              "img": {
+                "src": "/guide/first-hour/img/language-map.jpg",
+                "alt": "TheLanguageMap's Videos tab sorted by Popular: 7.38K subscribers, 15 videos; 1M, 235K and 231K views",
+                "frame": "phone",
+                "caption": "7.38K subscribers, 24 Dec. Tap to open.",
+                "href": "https://www.youtube.com/@TheLanguageMap/videos"
+              },
+              "rows": [
+                {
+                  "label": "What it shows.",
+                  "text": "One video at 1M. But look past it: the other 13 on its page are all between 31K and 235K."
+                },
+                {
+                  "label": "In one sentence.",
+                  "text": "Why a country speaks the language it speaks, told with maps."
+                },
+                {
+                  "label": "What it means.",
+                  "text": "People want the format, not just one lucky video. **This is the one I'd study.** I'd still check it's posting again: the newest one is three weeks old.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See TheLanguageMap",
+                  "href": "https://www.youtube.com/@TheLanguageMap/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "icon": "x",
+              "title": "OriginsDocus: two hits",
+              "chips": [
+                "6.25K subscribers",
+                "12 videos",
+                "2.1M and 448K"
+              ],
+              "img": {
+                "src": "/guide/first-hour/img/origins-docus.jpg",
+                "alt": "OriginsDocus's Videos tab sorted by Popular: 6.25K subscribers, 12 videos; 2.1M, 448K, then 8.4K views",
+                "frame": "phone",
+                "caption": "6.25K subscribers, 24 Dec. Tap to open.",
+                "href": "https://www.youtube.com/@Originsdocus/videos"
+              },
+              "rows": [
+                {
+                  "label": "What it shows.",
+                  "text": "A 2.1M video and a 448K video. The other ten are all under 9K."
+                },
+                {
+                  "label": "What it means.",
+                  "text": "Two ideas worked, the format didn't. Write those two ideas down, but **don't build a channel on this one**.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See OriginsDocus",
+                  "href": "https://www.youtube.com/@Originsdocus/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "icon": "trending-down",
+              "title": "Odd Atlas Files: slowing down",
+              "chips": [
+                "10.2K subscribers",
+                "35 videos",
+                "Last four: under 1K each"
+              ],
+              "img": {
+                "src": "/guide/first-hour/img/odd-atlas.jpg",
+                "alt": "Odd Atlas Files' Videos tab sorted by Latest: 10.2K subscribers, 35 videos; the newest three have 134, 898 and 376 views",
+                "frame": "phone",
+                "caption": "10.2K subscribers, 24 Dec. Tap to open.",
+                "href": "https://www.youtube.com/@OddAtlasFiles/videos"
+              },
+              "rows": [
+                {
+                  "label": "What it shows.",
+                  "text": "Tap Popular and it looks great: 393K, 378K, 262K. Tap **Latest** and the last four videos have 134, 898, 376 and 652 views."
+                },
+                {
+                  "label": "What it means.",
+                  "text": "It was working a few weeks ago. **Always tap Latest before you decide.** Popular only shows you the past.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Odd Atlas Files",
+                  "href": "https://www.youtube.com/@OddAtlasFiles/videos",
+                  "icon": "play"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "numbered": true,
+          "items": [
+            {
+              "title": "Are most videos working?",
+              "text": "I look for about seven good ones to every flop."
+            },
+            {
+              "title": "Are the newest ones working?",
+              "text": "Tap Latest. Give a video a few days before you count it."
+            },
+            {
+              "title": "Is somebody else doing well too?",
+              "text": "Two other channels making the same kind of video, also getting views."
+            },
+            {
+              "title": "Can you say why people click?",
+              "text": "One sentence. If you need three, you don't know yet."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/nine-steps/img/niche-checklist-slide.jpg",
+            "alt": "My niche checklist slide: consistent views, recent videos at 7 to 1 banger to flop, competitors doing well, none failing, a clear format",
+            "frame": "browser",
+            "caption": "My checklist, from my free course. Tap to watch that part.",
+            "href": "https://www.youtube.com/watch?v=S1XsTgwZzos&t=1860s"
+          }
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "The full checklist, to tick as you go",
+              "href": "/guide/niche-checklist?source=guide-factory",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sheet",
+      "title": "Fill this in *during the hour*",
+      "nav": "Your sheet",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "My first hour",
+          "note": "Type your answers and the texts fill themselves in. Copy the sheet into your phone's notes.",
+          "fields": [
+            {
+              "key": "topic",
+              "label": "My topic",
+              "placeholder": "why countries speak the language they do"
+            },
+            {
+              "key": "a",
+              "label": "Channel 1",
+              "placeholder": "name, subscribers, biggest video"
+            },
+            {
+              "key": "b",
+              "label": "Channel 2",
+              "placeholder": "name, subscribers, biggest video"
+            },
+            {
+              "key": "c",
+              "label": "Channel 3",
+              "placeholder": "name, subscribers, biggest video"
+            },
+            {
+              "key": "pick",
+              "label": "The one I pick",
+              "placeholder": "the channel that passed"
+            }
+          ],
+          "items": [
+            {
+              "title": "Your sheet",
+              "where": "Your notes app",
+              "copyLabel": "Copy the sheet",
+              "text": "MY FIRST HOUR\nTopic: {topic}\n\n1. {a}\n2. {b}\n3. {c}\n\nThe one I pick: {pick}\nWhat it makes, in one sentence:\nWhy people click:\n\nTomorrow's one task: write 10 video ideas for the same viewer."
+            },
+            {
+              "title": "Let Claude argue with you",
+              "where": "Claude, new chat",
+              "text": "I have a full-time job and one hour a day for a YouTube channel. My topic is {topic}. The channel I want to learn from is {pick}.\n\nBelow are the titles, views and dates of its last 12 videos. I copied them from YouTube.\n\n1. How many are clearly working and how many aren't? Show me the count.\n2. Are the newest ones doing worse than the older ones?\n3. In one sentence, what does this channel make and why do people click?\n4. Give me the strongest reason NOT to pick it.\n\nOnly use what I pasted. If something isn't in there, say so.\n\n[PASTE THE 12 TITLES, VIEWS AND DATES]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "title": "The *next six hours*",
+      "nav": "The next six hours",
+      "tone": "sand",
+      "lead": "One a day. Same time every day, if your shifts allow it.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Hour 2: ten ideas, then one.",
+              "text": "Same viewer as the channel you picked, but your own subject. Never remake their video."
+            },
+            {
+              "title": "Hour 3: the title and a rough thumbnail.",
+              "text": "Before the script. If you can't make the idea sound worth clicking, pick another idea."
+            },
+            {
+              "title": "Hour 4: the script.",
+              "text": "Collect your facts first, then let Claude help you write it. Check every fact yourself."
+            },
+            {
+              "title": "Hour 5: the voice.",
+              "text": "Record it on your phone or use an AI voice. Listen to the whole thing once."
+            },
+            {
+              "title": "Hour 6: the pictures and clips.",
+              "text": "Find one for every line, so nobody looks at the same thing for long."
+            },
+            {
+              "title": "Hour 7: put it together.",
+              "text": "This is the hour most people start with. It's the last one for a reason."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Your first video will probably take more than seven hours.** That's fine. When the hour's up, stop, and carry on from there tomorrow."
+        },
+        {
+          "type": "p",
+          "text": "The editing is what usually eats the week. That's why, for our clients, we install the Claude Code system that does it with them."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "When it's up: how to start from zero, step by step",
+              "href": "/guide/from-zero-plan?source=guide-factory",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "Before you start",
+          "tone": "sand",
+          "paras": [
+            "**An hour a day isn't a promise of money.** Many channels never earn anything. Mine didn't happen overnight either.",
+            "**Don't quit your job for this page.** Keep it while you find out if this works for you.",
+            "**The channels above are examples to learn from.** They aren't clients of mine, and their numbers will have changed by the time you read this."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Two people we work with, *on their own screens*",
+    "lead": "They're examples, not promises.",
+    "ids": [
+      "pamela_june",
+      "leandro"
+    ]
+  },
+  "vsl": {
+    "title": "That's hour one. *The training shows you the rest.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick a niche and a format before making a single video, and how to keep it going next to a job."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The three channels: their own YouTube pages, subscribers, titles, views and dates read 24 December 2026.",
+    "The checks and the seven-to-one ratio: Kevis's niche checklist, youtube.com/watch?v=S1XsTgwZzos at 31:00.",
+    "The factory shifts and leaving the job: Kevis's own story.",
+    "Pamela and Leandro: their own YouTube screens."
+  ]
+}

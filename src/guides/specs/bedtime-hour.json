@@ -1,0 +1,327 @@
+{
+  "slug": "bedtime-hour",
+  "keyword": "BEDTIME",
+  "video": {
+    "job": "raw-talk-1224-2",
+    "title": "You don't need to quit anything to start a YouTube channel",
+    "ref": "my reel about Pamela"
+  },
+  "promise": "The one-hour plan for after the kids are in bed: pick the idea first, the edit comes last.",
+  "asOf": "24 December 2026",
+  "meta": {
+    "title": "One hour after bedtime: the YouTube plan | HeadStart Channels",
+    "description": "Seven evenings, one hour each. Tonight you only find one small channel and write down its three biggest videos. The editing comes last.",
+    "ogImage": "/guide/bedtime-hour/og.jpg"
+  },
+  "hero": {
+    "kicker": "The one-hour plan",
+    "title": "Kids in bed? *You only need one hour tonight.*",
+    "sub": "Tonight you don't make anything. You find one small channel that's growing and write down its three biggest videos. That's day one done.",
+    "fan": [
+      {
+        "src": "/guide/bedtime-hour/img/specimen-latest.jpg",
+        "alt": "Specimen's Videos tab sorted by Latest: 7.8K views after one day, 190K after four days, 19K after six days",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@SpecimenHD/videos"
+      },
+      {
+        "src": "/guide/bedtime-hour/img/specimen-popular.jpg",
+        "alt": "Specimen's Videos tab sorted by Popular: 6.36K subscribers, 24 videos; 1.1M, 286K and 272K views",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@SpecimenHD/videos"
+      },
+      {
+        "src": "/guide/first-hour/img/language-map.jpg",
+        "alt": "TheLanguageMap's Videos tab sorted by Popular: 7.38K subscribers and videos at 1M, 235K and 231K views",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "One hour an evening",
+      "Seven evenings",
+      "The edit comes last"
+    ]
+  },
+  "sections": [
+    {
+      "id": "tonight",
+      "title": "Tonight: *one channel, three videos*",
+      "nav": "Tonight",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Search something you already like.",
+              "text": "Animals, history, sewing, old cars. Anything you can talk about.",
+              "img": {
+                "src": "/guide/view-jail/img/search-filters.jpg",
+                "alt": "YouTube's search filters: type, duration, upload date with This week and This month, and Prioritize with Relevance and Popularity",
+                "frame": "browser",
+                "caption": "YouTube's search filters. Pick This month, then Popularity.",
+                "href": "https://www.youtube.com/"
+              }
+            },
+            {
+              "title": "Open Filters. Pick **This month**, then **Popularity**.",
+              "text": "You want what people are watching now, not five years ago."
+            },
+            {
+              "title": "Find a small channel with a big video.",
+              "text": "Under about 25K subscribers, with one video far above that number."
+            },
+            {
+              "title": "Open its Videos tab and tap **Popular**.",
+              "text": "Write down the first three titles and their views."
+            },
+            {
+              "title": "Close the laptop.",
+              "text": "Really. Day one is done."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "example",
+      "title": "Here's *day one, done*",
+      "nav": "A real example",
+      "tone": "sand",
+      "lead": "This is Specimen, a channel that cuts animals open in 3D. We did day one with it on 24 December.",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/bedtime-hour/img/specimen-popular.jpg",
+            "alt": "Specimen's Videos tab sorted by Popular: 6.36K subscribers, 24 videos; 1.1M, 286K and 272K views",
+            "frame": "phone",
+            "caption": "6.36K subscribers, 24 Dec. Tap to open.",
+            "href": "https://www.youtube.com/@SpecimenHD/videos"
+          },
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Its three biggest",
+                "Views"
+              ],
+              "rows": [
+                [
+                  "How the Daddy Long Legs Kills Widow Spiders",
+                  "**1.1M**"
+                ],
+                [
+                  "What's Inside a Sperm Whale?",
+                  "**286K**"
+                ],
+                [
+                  "What's Inside a Spider?",
+                  "**272K**"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "It has 6.36K subscribers. So these views didn't come from its subscribers. **They came from the idea.**"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Now ask what the three have in common. Two of them are about **spiders**. Two of them promise to show you **what's inside**."
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/bedtime-hour/img/specimen-latest.jpg",
+            "alt": "Specimen's Videos tab sorted by Latest: 7.8K views after one day, 190K after four days, 19K after six days",
+            "frame": "phone",
+            "caption": "The same channel, newest first. Tap to open.",
+            "href": "https://www.youtube.com/@SpecimenHD/videos"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Then tap Latest. Four days before we looked, it posted another spider video, a wasp that kills black widows. **190K views.** Most of its other videos are between 4K and 60K."
+        },
+        {
+          "type": "callout",
+          "icon": "lightbulb",
+          "title": "What that tells you",
+          "paras": [
+            "On this channel, spiders beat hippos and crocodiles. I wouldn't copy the spider videos. I'd ask **what else people would love to see the inside of**."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "week",
+      "title": "Your *seven evenings*",
+      "nav": "Seven evenings",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "bedtime-seven",
+          "title": "One hour each",
+          "note": "Missed one? Just do it the next evening. Your ticks are saved in this browser only.",
+          "items": [
+            {
+              "title": "Evening 1: one channel, three videos",
+              "text": "What you just read."
+            },
+            {
+              "title": "Evening 2: do it twice more, then pick",
+              "text": "Two more small channels. Keep the one where most videos do well, not just one."
+            },
+            {
+              "title": "Evening 3: choose ONE idea",
+              "text": "Write ten, sleep on it if you can, and keep the one you'd click yourself."
+            },
+            {
+              "title": "Evening 4: the title and the thumbnail",
+              "text": "A rough drawing is enough. A few big things, in the middle, and nothing the title already says."
+            },
+            {
+              "title": "Evening 5: the script",
+              "text": "Give Claude your facts and let it help. Read it out loud and cut what bores you."
+            },
+            {
+              "title": "Evening 6: the voice and the clips",
+              "text": "Pamela told me it's really just been finding the clips."
+            },
+            {
+              "title": "Evening 7: the edit, then upload",
+              "text": "Clean cuts, clear sound, done. It doesn't have to be perfect."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**The first one will take longer than seven evenings if it's a long video.** Keep going from where you stopped. The second one is faster, because the first two evenings are already done."
+        }
+      ]
+    },
+    {
+      "id": "sheet",
+      "title": "Your sheet *for tonight*",
+      "nav": "Tonight's sheet",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "Day one",
+          "note": "Type what you found. Copy the sheet tonight, and use the prompt on evening 3.",
+          "fields": [
+            {
+              "key": "ch",
+              "label": "The channel",
+              "placeholder": "Specimen, 6.36K subscribers"
+            },
+            {
+              "key": "v1",
+              "label": "Biggest video, and its views",
+              "placeholder": "How the Daddy Long Legs Kills Widow Spiders, 1.1M"
+            },
+            {
+              "key": "v2",
+              "label": "Second biggest",
+              "placeholder": "What's Inside a Sperm Whale?, 286K"
+            },
+            {
+              "key": "v3",
+              "label": "Third biggest",
+              "placeholder": "What's Inside a Spider?, 272K"
+            }
+          ],
+          "items": [
+            {
+              "title": "Tonight's sheet",
+              "where": "Your notes app",
+              "copyLabel": "Copy the sheet",
+              "text": "DAY ONE\nChannel: {ch}\n\n1. {v1}\n2. {v2}\n3. {v3}\n\nWhat the three have in common:\nWhat I'd want to see next:"
+            },
+            {
+              "title": "Evening 3: ten ideas",
+              "where": "Claude, new chat",
+              "text": "I want to start a YouTube channel in the evenings. I'm learning from this channel: {ch}.\n\nIts three biggest videos are:\n1. {v1}\n2. {v2}\n3. {v3}\n\nFirst tell me what these three have in common, in plain words. Then give me 10 ideas for the same viewer on DIFFERENT subjects. For each one, write a title and one line on why that viewer would click.\n\nDon't reuse their titles or remake their videos. Mark the ones where I'd need to check the facts carefully."
+            },
+            {
+              "title": "Evening 5: the script",
+              "where": "Same chat",
+              "text": "I picked this idea: [YOUR IDEA].\n\nBelow are my facts, with where I found them. Write a simple script a friend would understand. Start with the most surprising fact, keep the sentences short, and don't add any fact I didn't give you.\n\n[PASTE YOUR FACTS]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "title": "Why the edit is *last*",
+      "nav": "Why the edit is last",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Pamela started the way most of us do: in CapCut, trying to make everything perfect. She'd post, and get no views.",
+          "size": "lead"
+        },
+        {
+          "type": "p",
+          "text": "A perfect edit can't save an idea nobody wants. A good idea can survive a simple edit. **So give the idea your best hour, and the edit whatever's left.**"
+        },
+        {
+          "type": "p",
+          "text": "For our clients, we now install the Claude Code system to help with the editing. You don't need it to do this week."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "How I check a niche before I enter it",
+              "href": "/guide/niche-checklist?source=guide-bedtime",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What to expect",
+          "tone": "sand",
+          "paras": [
+            "**Pamela's month isn't normal, and it's not a promise.** Many channels never earn anything.",
+            "**She said about an hour for one of her videos, and it was 30 seconds long.** Longer videos take longer.",
+            "**Specimen isn't a client of mine.** It's a public channel I picked as an example, and its numbers will have changed by the time you read this."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Pamela's screen, *and one still on the way*",
+    "lead": "They're examples, not promises.",
+    "ids": [
+      "pamela_june",
+      "vikash"
+    ]
+  },
+  "vsl": {
+    "title": "Tonight, one channel. *Then watch how we pick them.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we choose a niche and a format before making a video, so your one hour goes into something people already want."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Specimen: youtube.com/@SpecimenHD, subscribers, titles, views and dates read 24 December 2026.",
+    "TheLanguageMap: youtube.com/@TheLanguageMap, read 24 December 2026.",
+    "Pamela: her own words on our calls, and her YouTube Studio for 23 May to 19 June 2026.",
+    "Vikash: his YouTube Studio, 23 December 2026.",
+    "Idea first, few things in a thumbnail, a title that adds something new: Kevis's own teaching."
+  ]
+}
