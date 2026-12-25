@@ -1,0 +1,243 @@
+{
+  "slug": "video-eight",
+  "keyword": "CHAIR",
+  "video": {
+    "job": "start-DhKHz-1225",
+    "title": "Day 1 of starting YouTube automation",
+    "ref": "my two chairs reel"
+  },
+  "promise": "What the other one changed on video eight.",
+  "asOf": "25 December 2026",
+  "meta": {
+    "title": "What changed on video eight | HeadStart Channels",
+    "description": "One real channel's first seven videos had 201 to 1.2K views. Video eight has 739K. What changed, and how to find your own video eight.",
+    "ogImage": "/guide/video-eight/og.jpg"
+  },
+  "hero": {
+    "kicker": "What the reel left out",
+    "title": "What changed *on video eight.*",
+    "sub": "Seven videos. The best has 1.2K views. Then one with **739K**. It wasn't only \"keep going\".",
+    "facts": [
+      "One real channel",
+      "Not ours",
+      "Five steps for yours"
+    ]
+  },
+  "sections": [
+    {
+      "id": "happened",
+      "title": "What *happened*",
+      "nav": "What happened",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/video-eight/img/first-eight.jpg",
+            "alt": "The channel's videos on Oldest: 586, 401, 279, 1.2K, 259, 201 and 336 views, then 739K on video eight",
+            "frame": "plain",
+            "caption": "Its first eight videos, oldest first, 25 Dec. Tap to look for yourself.",
+            "href": "https://www.youtube.com/@HowitSimplyWorks/videos"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Six of the first seven were about machines, history and politics. **One was about the body**: what happens inside you when your blood pressure rises."
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/video-eight/img/four.jpg",
+            "alt": "What Really Happens Inside You When Your Blood Pressure Rises: 1.2K views",
+            "frame": "plain",
+            "caption": "Video four."
+          }
+        },
+        {
+          "type": "p",
+          "text": "It has 1.2K views. That sounds like nothing. But it's **the best of the seven**, with 2 to 6 times as many as each of the others."
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/video-eight/img/eight.jpg",
+            "alt": "How You Grew in 9 Months, From One Cell to Birth: 739K views",
+            "frame": "plain",
+            "caption": "Video eight.",
+            "href": "https://www.youtube.com/@HowitSimplyWorks/videos"
+          }
+        },
+        {
+          "type": "callout",
+          "icon": "lightbulb",
+          "title": "Video eight was about the body too",
+          "paras": [
+            "\"How You Grew in 9 Months, From One Cell to Birth\". It has 739K views."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stayed",
+      "title": "Then *they stayed there*",
+      "nav": "Then they stayed there",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/video-eight/img/popular.jpg",
+            "alt": "The same channel on Popular: 739K, 245K, 211K, 123K, 93K and 51K, all about how bodies grow",
+            "frame": "plain",
+            "caption": "Its most-watched videos, 25 Dec.",
+            "href": "https://www.youtube.com/@HowitSimplyWorks/videos"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Twins, 245K. The first 24 hours of your life, 211K. Birth, 123K. A chicken egg, 51K."
+        },
+        {
+          "type": "p",
+          "text": "**Not all of them worked.** A baby kangaroo has 1K after four days. The newest one had 58 a few hours after it went up."
+        }
+      ]
+    },
+    {
+      "id": "yours",
+      "title": "Find *your video eight*",
+      "nav": "Find your video eight",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "List your videos by views",
+              "text": "Open your own channel, tap **Videos**, then **Popular**."
+            },
+            {
+              "title": "Find the one that did best",
+              "text": "Even if it's small. You're comparing it with your own videos, not with anyone else's."
+            },
+            {
+              "title": "Ask what's different about it",
+              "text": "The subject? The title? Who it's for? Pick one thing."
+            },
+            {
+              "title": "Make the next one bigger, on that same subject",
+              "text": "Bigger means more people care about it. \"Your blood pressure\" became \"how you grew before you were born\". Everybody was born."
+            },
+            {
+              "title": "If it hits, stay there",
+              "text": "Don't go back to submarines."
+            }
+          ]
+        },
+        {
+          "type": "copy",
+          "label": "Prompt, for ChatGPT or Claude",
+          "text": "These are the videos on my faceless YouTube channel: title, views, and when I posted each one.\n\n[paste your list]\n\n1. Put them in order of views. Which one did best, even if the number is small? How many times more than my middle video did it get?\n2. What's different about it? Look at the subject, the title and who it's for. Give me the one difference you think matters most, and say why it could just be luck.\n3. Give me 5 ideas for my next video: the same subject, but bigger. Bigger means more people care about it, not a longer video.\n4. For each idea, tell me what to search on YouTube to check that people already watch videos like it.\n\nIf fewer than 5 of my videos have views, tell me it's too early to say.\nDon't guess view numbers, and don't promise results."
+        },
+        {
+          "type": "checklist",
+          "id": "video-eight",
+          "title": "Before you make it",
+          "note": "If you can't tick the second one, change the idea, not the subject.",
+          "items": [
+            {
+              "title": "It's on the subject that did best for me"
+            },
+            {
+              "title": "More people would care about it than the last one"
+            },
+            {
+              "title": "I searched it, and small channels are getting views with it"
+            },
+            {
+              "title": "I could make three more like it if it works"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "early",
+      "title": "Haven't got *seven videos yet?*",
+      "nav": "Haven't got seven yet?",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Then you've got nothing to compare. Keep the kind of video the same and try a different subject each time, so you can see which one people want."
+        },
+        {
+          "type": "table",
+          "head": [
+            "What you see",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "**One did at least twice the others**",
+              "Make the next one on that subject."
+            ],
+            [
+              "**They're all about the same**",
+              "Try new subjects. Don't pick a winner that isn't there."
+            ],
+            [
+              "**They're all close to zero**",
+              "Look at the title and thumbnail first."
+            ]
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "No views at all? Start here",
+              "href": "/guide/why-no-views?source=guide-chair",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What we don't know",
+          "tone": "sand",
+          "paras": [
+            "**These are the views today, 25 December 2026.** They aren't the views each video had when the next one went up.",
+            "**We don't know what the owner was thinking.** Maybe they saw the 1.2K and followed it. Maybe they didn't. We can only see what they posted.",
+            "**It's one channel.** Plenty of people post eight videos and none of them takes off. This gives you a better guess at the next one, not a promise.",
+            "**It isn't our channel, or a client's.** Take the idea, not their videos."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "People we *do work with*",
+    "lead": "The channel above isn't ours. These two are clients. They're examples, not promises.",
+    "ids": [
+      "leandro_views",
+      "rich_plate"
+    ]
+  },
+  "vsl": {
+    "title": "Still in the chair? *Here's the whole plan.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how the channels are set up, from the niche to the first videos."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Every view count: How it Simply Works, its own YouTube page, read 25 December 2026. Views change every day.",
+    "The five steps are ours, from what that channel's page shows. We haven't tested the prompt."
+  ]
+}
