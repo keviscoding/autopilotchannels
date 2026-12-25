@@ -231,6 +231,94 @@ function Checklist({ b }: { b: Extract<Block, { type: 'checklist' }> }) {
   );
 }
 
+type GradeSide = { name?: string; s?: Record<number, number> };
+
+/** A grading sheet for two niches: tap an answer for each question, and it adds up the points and names the grade. */
+function Grader({ b }: { b: Extract<Block, { type: 'grader' }> }) {
+  const key = `gd-grade-${b.id}`;
+  const [sides, setSides] = useState<GradeSide[]>([{}, {}]);
+  const [cur, setCur] = useState(0);
+  useEffect(() => {
+    try {
+      const raw = JSON.parse(window.localStorage.getItem(key) || 'null');
+      if (Array.isArray(raw) && raw.length === 2) setSides(raw.map((x) => x || {}));
+    } catch {
+      /* private mode or blocked storage: it just isn't saved */
+    }
+  }, [key]);
+  const save = (next: GradeSide) => {
+    const all = sides.map((x, i) => (i === cur ? next : x));
+    setSides(all);
+    try {
+      window.localStorage.setItem(key, JSON.stringify(all));
+    } catch {
+      /* ignore */
+    }
+  };
+  const n = b.items.length;
+  const max = n * 2;
+  const read = (x: GradeSide, i: number) => {
+    const picks = b.items.map((_, k) => x.s?.[k]).filter((v): v is number => typeof v === 'number');
+    const total = picks.reduce((a, v) => a + v, 0);
+    return { name: x.name?.trim() || `Niche ${i + 1}`, answered: picks.length, total, full: picks.length === n, band: b.bands.find((z) => total >= z.min) };
+  };
+  const all = sides.map(read);
+  const me = all[cur];
+  const side = sides[cur];
+  const [p, q] = all;
+  return (
+    <div className="gd-check gd-grade">
+      <div className="gd-check__top"><b>{b.title}</b></div>
+      <div className="gd-grade__tabs">
+        {all.map((x, i) => (
+          <button key={i} type="button" aria-pressed={cur === i} className={cur === i ? 'is-on' : ''} onClick={() => setCur(i)}>
+            <span>{x.name}</span>
+            <small>{x.answered ? `${x.total} of ${max}` : 'Not graded'}</small>
+          </button>
+        ))}
+      </div>
+      <input
+        className="gd-grade__name"
+        type="text"
+        maxLength={40}
+        aria-label={`Name of niche ${cur + 1}`}
+        placeholder={cur ? 'Name the second niche' : 'Name your niche'}
+        value={side.name || ''}
+        onChange={(e) => save({ ...side, name: e.target.value })}
+      />
+      {b.items.map((it, i) => (
+        <div key={i} className="gd-grade__q" role="group" aria-label={it.q}>
+          <b>{it.q}</b>
+          {it.how && <p><Rich text={it.how} /></p>}
+          {it.options.map((o, v) => (
+            <button key={v} type="button" aria-pressed={side.s?.[i] === v} className={side.s?.[i] === v ? 'is-on' : ''} onClick={() => save({ ...side, s: { ...side.s, [i]: v } })}>
+              <i>{v}</i><span>{o}</span>
+            </button>
+          ))}
+        </div>
+      ))}
+      <div className="gd-grade__out" aria-live="polite">
+        {me.full && me.band ? (
+          <>
+            <b>{me.name}: {me.total} of {max}. {me.band.label}.</b>
+            <span><Rich text={me.band.text} /></span>
+          </>
+        ) : (
+          <>
+            <b>{me.total} of {max} so far</b>
+            <span>{n - me.answered} {n - me.answered === 1 ? 'question' : 'questions'} left.</span>
+          </>
+        )}
+        {p.full && q.full && (
+          <span>{p.total === q.total ? `Both got ${p.total}. Pick the one you could make ten videos about.` : `${p.total > q.total ? p.name : q.name} grades higher, ${Math.max(p.total, q.total)} to ${Math.min(p.total, q.total)}.`}</span>
+        )}
+      </div>
+      <button type="button" className="gd-grade__clear" onClick={() => save({})}>Clear {me.name}</button>
+      {b.note && <p className="gd-check__note"><Rich text={b.note} /></p>}
+    </div>
+  );
+}
+
 type TrackRow = { date?: string; title?: string; better?: string; week?: string; end?: string };
 const views = (s?: string) => {
   const m = (s || '').replace(/[,\s]/g, '').match(/^(\d+(?:\.\d+)?)([km]?)$/i);
@@ -675,6 +763,8 @@ function BlockView({ b }: { b: Block }) {
       return <Kit b={b} />;
     case 'checklist':
       return <Checklist b={b} />;
+    case 'grader':
+      return <Grader b={b} />;
     case 'tracker':
       return <Tracker b={b} />;
     case 'calc':

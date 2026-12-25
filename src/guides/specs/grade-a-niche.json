@@ -1,0 +1,359 @@
+{
+  "slug": "grade-a-niche",
+  "keyword": "GRADE",
+  "video": {
+    "job": "niches-DhMzv-1225",
+    "title": "This is a bad niche. This is a good one. And this one's excellent.",
+    "ref": "my bad, good, excellent niche reel"
+  },
+  "promise": "The sheet I'd use to grade any niche, in ten minutes.",
+  "asOf": "25 December 2026",
+  "meta": {
+    "title": "Grade any niche in ten minutes | HeadStart Channels",
+    "description": "Tap through six questions and get a grade out of 12 for any YouTube niche. Compare two, and see how to turn a good one into an excellent one.",
+    "ogImage": "/guide/grade-a-niche/og.jpg"
+  },
+  "hero": {
+    "kicker": "The sheet from the video",
+    "title": "Grade any niche *in ten minutes.*",
+    "sub": "Six questions, a score out of 12, and what to do next. **Grade two and it compares them.**",
+    "facts": [
+      "Tap to score",
+      "Two niches side by side",
+      "Three real examples"
+    ]
+  },
+  "sections": [
+    {
+      "id": "bad",
+      "title": "First, *is it bad?*",
+      "nav": "First, is it bad?",
+      "lead": "Two minutes. Open one small channel in the niche, under 100,000 subscribers, and tap **Latest**.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "grade-bad",
+          "title": "Tick any that are true",
+          "note": "One tick and it's bad. Stop there and try another niche.",
+          "items": [
+            {
+              "title": "One huge video, and the rest are tiny"
+            },
+            {
+              "title": "Nothing posted in the last month"
+            },
+            {
+              "title": "I can't find a second channel doing well with the same kind of video"
+            },
+            {
+              "title": "I can't say in one line why people click"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "The full list of red flags",
+              "href": "/guide/before-you-enter?source=guide-grade",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grade",
+      "title": "Good or *excellent?*",
+      "nav": "The grading sheet",
+      "tone": "sand",
+      "lead": "Eight minutes. No ticks above? Tap one answer for each question.",
+      "blocks": [
+        {
+          "type": "grader",
+          "id": "niche",
+          "title": "Your grading sheet",
+          "note": "Your answers stay in this browser. The points and the cut-offs are ours.",
+          "items": [
+            {
+              "q": "How steady is it?",
+              "how": "Look at the last ten videos, but skip any from the last week: they haven't had time yet. Doing well means at least three times the channel's subscribers, or over 30,000 views.",
+              "options": [
+                "Half are tiny",
+                "7 or 8 do well",
+                "Nearly all do well"
+              ]
+            },
+            {
+              "q": "Who else is winning?",
+              "how": "Look for small channels doing the same kind of video.",
+              "options": [
+                "Only one more",
+                "Two more",
+                "Three or more"
+              ]
+            },
+            {
+              "q": "How crowded is it?",
+              "how": "Search the title of its biggest video.",
+              "options": [
+                "Lots of copies, posting daily",
+                "Some copies",
+                "Hardly any"
+              ]
+            },
+            {
+              "q": "Who's teaching it?",
+              "how": "Search \"how to make\" and the niche.",
+              "options": [
+                "Tutorials on exactly this",
+                "Tutorials on something close",
+                "None you can find"
+              ]
+            },
+            {
+              "q": "Who's it for?",
+              "options": [
+                "Kids and teens",
+                "A mix",
+                "Adults over 30, in the US, UK, Canada or Australia"
+              ]
+            },
+            {
+              "q": "Could one prompt make it?",
+              "options": [
+                "Yes, the whole video",
+                "Most of it",
+                "No: it needs real research, real footage you're allowed to use, or a skill"
+              ]
+            }
+          ],
+          "bands": [
+            {
+              "min": 9,
+              "label": "Excellent",
+              "text": "Look at it again tomorrow. If it still looks good, make the first video."
+            },
+            {
+              "min": 5,
+              "label": "Good",
+              "text": "It works, but so will everybody else's. [Make it excellent](#better) first."
+            },
+            {
+              "min": 0,
+              "label": "Leave it",
+              "text": "Try another niche. It only cost you ten minutes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "better",
+      "title": "Got a good one? *Make it excellent*",
+      "nav": "Make a good one excellent",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Pick one of these. Don't change everything."
+        },
+        {
+          "type": "cards",
+          "numbered": true,
+          "items": [
+            {
+              "title": "Change who it's for",
+              "text": "Keep the kind of video and aim it at an older viewer who'd click for the same reason."
+            },
+            {
+              "title": "Make it harder to copy",
+              "text": "Add something one prompt can't give: a real document, your own map or drawing, an answer nobody's worked out."
+            },
+            {
+              "title": "Go narrower",
+              "text": "Take the one kind of video in the niche that does best, and only make that."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Need ideas?** Screenshot the channel's ten best videos and paste them into Claude with this:"
+        },
+        {
+          "type": "copy",
+          "label": "Prompt",
+          "text": "These screenshots show the best videos from a faceless YouTube channel. The kind of video works,\nbut the niche is crowded and the viewers are young.\n\n1. In one line, say why people click these. Look at the titles, not the subject.\n2. Give me 5 other groups of viewers who'd click for the same reason. Adults over 30, mostly in the US.\n   For each, say why the reason still works for them. If you're guessing, say so.\n3. For the best 2 groups, write 5 video titles each. Same reason to click, new subject.\n4. For each title, tell me what to type into YouTube to check that small channels are already getting views\n   with something like it.\n5. Tell me what I'd have to find out or make myself that one prompt couldn't.\n\nDon't guess view numbers and don't promise results."
+        },
+        {
+          "type": "p",
+          "text": "Then grade the new niche with [the same sheet](#grade) before you make anything."
+        }
+      ]
+    },
+    {
+      "id": "ours",
+      "title": "Our three, *graded*",
+      "nav": "Our three, graded",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "icon": "x",
+              "title": "Bad: AI news",
+              "chips": [
+                "Stopped at the first check"
+              ],
+              "img": {
+                "src": "/guide/grade-a-niche/img/bad.jpg",
+                "alt": "A blurred channel's last videos: 30 to 7.1K views each, and one on 164K",
+                "frame": "plain",
+                "caption": "Real channel, blurred on purpose. View counts from 25 Dec."
+              },
+              "rows": [
+                {
+                  "label": "Steady?",
+                  "text": "No. One video on 164K, and none of the other 22 is over 7.1K."
+                },
+                {
+                  "label": "So",
+                  "text": "It doesn't get graded. One lucky video isn't a niche."
+                }
+              ]
+            },
+            {
+              "icon": "check",
+              "title": "Good: \"what if\" cartoons",
+              "chips": [
+                "5 of 12"
+              ],
+              "img": {
+                "src": "/guide/grade-a-niche/img/good.jpg",
+                "alt": "Ten what-if animations about animals, planets and superpowers, with 16K, 91K, 350K, 346K, 139K, 866K, 229K, 47K, 17K and 1.1M views",
+                "frame": "plain",
+                "caption": "IF Animations, 25 Dec. Tap to look for yourself.",
+                "href": "https://www.youtube.com/@IFAnimationVerse/videos"
+              },
+              "rows": [
+                {
+                  "label": "Steady? 2",
+                  "text": "Seven of its 11 videos have over 90,000 views, and the best has 1.1M. Leave out the three from the last week, and seven of the other eight do well."
+                },
+                {
+                  "label": "Others winning? 2",
+                  "text": "Several more channels."
+                },
+                {
+                  "label": "Crowded? 0",
+                  "text": "We looked at 56 channels on 17 December, and 30 posted every day."
+                },
+                {
+                  "label": "Tutorials? 0",
+                  "text": "About 12 on exactly this, on 17 December. A search on 25 December still finds some."
+                },
+                {
+                  "label": "Who for? 0",
+                  "text": "Teens, going by the subjects and titles. That's our guess."
+                },
+                {
+                  "label": "One prompt? 1",
+                  "text": "Most of it."
+                }
+              ]
+            },
+            {
+              "icon": "check",
+              "title": "Excellent: American football, explained",
+              "chips": [
+                "10 of 12"
+              ],
+              "img": {
+                "src": "/guide/grade-a-niche/img/excellent.jpg",
+                "alt": "Ten sports videos: the newest has 44K views after 14 hours, the other nine have between 97K and 277K",
+                "frame": "plain",
+                "caption": "Drawn Up Sports, 25 Dec. Tap to look for yourself.",
+                "href": "https://www.youtube.com/@SportsDrawnUp/videos"
+              },
+              "rows": [
+                {
+                  "label": "Steady? 2",
+                  "text": "Ten of its 12 videos have over 100,000 views, on a channel with 9.15K subscribers. The newest has 44K after 14 hours."
+                },
+                {
+                  "label": "Others winning? 2",
+                  "text": "Four more small channels each have one over 140,000."
+                },
+                {
+                  "label": "Crowded? 1",
+                  "text": "We found a few copies."
+                },
+                {
+                  "label": "Tutorials? 1",
+                  "text": "There are some for faceless soccer channels. We didn't find one for this."
+                },
+                {
+                  "label": "Who for? 2",
+                  "text": "Grown men in the US. That's our guess from the subjects."
+                },
+                {
+                  "label": "One prompt? 2",
+                  "text": "The drawings, yes. The answers, no. Somebody had to go and find those."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "alert-triangle",
+          "title": "Before you copy the football idea",
+          "paras": [
+            "Draw your own pictures. Don't use match footage, and don't lean on team logos.",
+            "Check every rule and date."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What a grade can't tell you",
+          "tone": "sand",
+          "paras": [
+            "**It isn't a promise.** A 12 can still flop, and nobody can tell you how many views you'll get.",
+            "**We made up the points.** They help you compare two niches the same way. They aren't YouTube's rules.",
+            "**We can't see who watches.** Only the channel's owner can. \"Who's it for\" is a guess from the subjects and titles.",
+            "**Good doesn't mean bad.** The \"what if\" channel is doing well. It's just a harder place to start now.",
+            "**We haven't tested the prompt.** Views were read on 25 December 2026, and they change every day."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "People who found *their niche*",
+    "lead": "We didn't grade theirs with this sheet. They're examples, not promises.",
+    "ids": [
+      "leandro",
+      "rich_plate"
+    ]
+  },
+  "vsl": {
+    "title": "Got a high score? *Here's what's next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Views, subscribers and dates: each channel's own YouTube page, read 25 December 2026. The bad example is blurred because it's a small channel, and we don't want to single it out.",
+    "The 56 what-if channels and the 12 tutorials: our own count on 17 December 2026.",
+    "The four other football channels: Ike G Sports, Past Interference, Tapes & Numbers and Dynasty Documentaries, read 25 December 2026.",
+    "The checks: Kevis's own videos and red-flag checklist. The grades, points and cut-offs are ours."
+  ]
+}
