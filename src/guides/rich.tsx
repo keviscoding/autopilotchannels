@@ -1,4 +1,4 @@
-import { Fragment, type ReactNode } from 'react';
+import { Fragment, type MouseEvent, type ReactNode } from 'react';
 
 /** Inline markup for guide specs, rendered without innerHTML:
  *  **bold**   *green emphasis*   `code`   [label](https://link or /path or #anchor) */
@@ -6,6 +6,12 @@ const TOKEN = /(\*\*[^*]+\*\*|\*[^*]+\*|`[^`]+`|\[[^\]]+\]\([^)\s]+\))/g;
 
 function isExternal(href: string) {
   return /^https?:\/\//.test(href);
+}
+
+/** Hash routing owns location.hash, so a #anchor link scrolls by hand instead of leaving the page. */
+function jump(e: MouseEvent<HTMLAnchorElement>, id: string) {
+  e.preventDefault();
+  document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
 
 export function Rich({ text }: { text: string }) {
@@ -22,7 +28,12 @@ export function Rich({ text }: { text: string }) {
           if (m) {
             const ext = isExternal(m[2]);
             node = (
-              <a href={m[2]} target={ext ? '_blank' : undefined} rel={ext ? 'noreferrer' : undefined}>
+              <a
+                href={m[2]}
+                target={ext ? '_blank' : undefined}
+                rel={ext ? 'noreferrer' : undefined}
+                onClick={m[2].startsWith('#') ? (e) => jump(e, m[2].slice(1)) : undefined}
+              >
                 {m[1]}
               </a>
             );

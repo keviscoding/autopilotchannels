@@ -1,0 +1,428 @@
+{
+  "slug": "niche-radar",
+  "keyword": "RADAR",
+  "video": {
+    "job": "custom-feed-1225",
+    "title": "I literally feel like I'm cheating",
+    "ref": "my custom feed reel"
+  },
+  "promise": "The full guide to finding niches with YouTube's custom feed, and what to do if you haven't got it yet.",
+  "asOf": "25 December 2026",
+  "meta": {
+    "title": "Find niches with YouTube's custom feed | HeadStart Channels",
+    "description": "Who has YouTube's custom feed, what to type, what to open and skip, a 45-minute session with a log, and what to do if you don't have it yet.",
+    "ogImage": "/guide/niche-radar/og.jpg"
+  },
+  "hero": {
+    "kicker": "The full guide from the video",
+    "title": "Let YouTube *show you niches.*",
+    "sub": "**Custom feeds are US only for now, in English.** Haven't got it? [Go straight to the way that works anywhere](#train). You run the same checks either way.",
+    "fan": [
+      {
+        "src": "/guide/niche-radar/img/yt-need.jpg",
+        "alt": "YouTube Help: custom feeds are currently available in English; sign in, turn on watch and search history, set your YouTube language to English; not on tablets",
+        "frame": "phone",
+        "href": "https://support.google.com/youtube/answer/17081258"
+      },
+      {
+        "src": "/guide/niche-radar/img/millennial-history.jpg",
+        "alt": "Millennial History's Videos tab on Latest: 65.6K subscribers, with 120K views in 2 days, 277K in 8 days and 628K in 12 days",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@millennialhistoryofficial/videos"
+      },
+      {
+        "src": "/guide/niche-radar/img/yt-steps.jpg",
+        "alt": "YouTube Help: go to Home, tap the plus sign at the top left, enter a prompt, then select Enter to create your feed",
+        "frame": "phone",
+        "href": "https://support.google.com/youtube/answer/17081258"
+      }
+    ],
+    "facts": [
+      "45 minutes",
+      "Up to 3 channels saved",
+      "Works without it too"
+    ]
+  },
+  "sections": [
+    {
+      "id": "have",
+      "title": "Have you *got it?*",
+      "nav": "Have you got it?",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "map",
+          "title": "US only for now",
+          "paras": [
+            "YouTube announced it for people in the US, and it only works in English. If you're somewhere else, or it isn't showing, [use this way instead](#train)."
+          ]
+        },
+        {
+          "type": "checklist",
+          "id": "radar-have",
+          "title": "Check these first",
+          "items": [
+            {
+              "title": "I'm signed in to YouTube",
+              "text": ""
+            },
+            {
+              "title": "YouTube is set to English",
+              "text": "In YouTube's own settings."
+            },
+            {
+              "title": "Watch history and search history are on",
+              "text": ""
+            },
+            {
+              "title": "I'm on a phone or a computer",
+              "text": "It isn't on tablets yet."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/niche-radar/img/yt-need.jpg",
+            "alt": "YouTube Help: custom feeds are currently available in English; sign in, turn on watch and search history, set your YouTube language to English; not on tablets",
+            "frame": "phone",
+            "caption": "YouTube's own list, 25 Dec. Tap to read it.",
+            "href": "https://support.google.com/youtube/answer/17081258"
+          }
+        },
+        {
+          "type": "p",
+          "text": "All ticked and still nothing? You may not have it yet. Don't wait for it."
+        }
+      ]
+    },
+    {
+      "id": "make",
+      "title": "Make *the feed*",
+      "nav": "Make the feed",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Open it",
+              "text": "**Phone:** on Home, tap the **+** at the top left. **Computer:** on Home, click **Custom feed** at the top left.",
+              "img": {
+                "src": "/guide/niche-radar/img/yt-steps.jpg",
+                "alt": "YouTube Help: go to Home, tap the plus sign at the top left, enter a prompt, then select Enter to create your feed",
+                "frame": "phone",
+                "caption": "YouTube's steps for a phone, 25 Dec. Tap to read them.",
+                "href": "https://support.google.com/youtube/answer/17081258"
+              }
+            },
+            {
+              "title": "Type a prompt and press Enter",
+              "text": "Take one from the next part."
+            },
+            {
+              "title": "Only look at new videos",
+              "text": "If there's an \"Uploaded in the last month\" button, tap it. If not, check the dates yourself."
+            },
+            {
+              "title": "Wrong kind of videos?",
+              "text": "Tap the text box at the top of the feed and change the words."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "Good to know",
+          "tone": "sand",
+          "paras": [
+            "You can keep **3 feeds**, or 8 with Premium. A feed goes away after **30 days** without use, so copy your prompts somewhere.",
+            "What you watch in it can change your normal Home page too."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "type",
+      "title": "What *to type*",
+      "nav": "What to type",
+      "lead": "Describe a person, not a niche. Type \"niches\" and you get videos about making money on YouTube.",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "Build your prompt",
+          "note": "The grey text is an example. Change one thing at a time, so you know what made the difference.",
+          "fields": [
+            {
+              "key": "who",
+              "label": "Who are they?",
+              "placeholder": "Americans over 30"
+            },
+            {
+              "key": "when",
+              "label": "When do they watch?",
+              "placeholder": "in their spare time"
+            },
+            {
+              "key": "about",
+              "label": "What do they love?",
+              "placeholder": "old cars"
+            }
+          ],
+          "items": [
+            {
+              "title": "Start here",
+              "where": "The custom feed box",
+              "text": "Entertainment videos {who} watch {when}, about {about}"
+            },
+            {
+              "title": "Then narrow it",
+              "where": "Same feed, new words",
+              "text": "Entertainment videos {who} watch {when}, about {about}, longer than 20 minutes, without a person on camera, from smaller channels"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/custom-feed-niches/img/entertainment.jpg",
+            "alt": "A custom feed on a computer, with a prompt asking for entertainment videos Americans over 30 would watch in their spare time, and the first results under it",
+            "frame": "browser",
+            "caption": "My feed in the course, from a longer version of this prompt. Tap to watch.",
+            "href": "https://youtu.be/S1XsTgwZzos?t=2385"
+          }
+        },
+        {
+          "type": "details",
+          "summary": "Six more to try",
+          "blocks": [
+            {
+              "type": "copy",
+              "label": "Prompts",
+              "text": "Entertainment videos Americans over 30 watch in their spare time\n\nEntertainment videos Americans over 60 watch in the evening, about old cars\n\nLong videos people play while they fall asleep, about history\n\nStories people who love knitting watch while they knit\n\nVideos retired Americans watch about towns that changed\n\nDocumentaries people who love engineering watch at the weekend"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Look at the buttons YouTube suggests, too.** If it keeps offering something like \"without AI voiceovers\", it's a hint about what viewers are tired of. Don't make that."
+        }
+      ]
+    },
+    {
+      "id": "check",
+      "title": "What to open, *what to skip*",
+      "nav": "What to open, what to skip",
+      "tone": "sand",
+      "lead": "Open each good one in a new tab and give it 30 seconds. One no, and you move on.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "radar-check",
+          "title": "The 30-second check",
+          "items": [
+            {
+              "title": "Under 100,000 subscribers",
+              "text": "Skip anything over 200,000. In between, only if everything else is a yes."
+            },
+            {
+              "title": "Posted in the last month",
+              "text": "Skip it if the big video is months old."
+            },
+            {
+              "title": "Most of the last six did well",
+              "text": "Skip it if there's one hit and the rest are flat."
+            },
+            {
+              "title": "A second small channel like it",
+              "text": "Skip it if this is the only one doing it."
+            },
+            {
+              "title": "You can say why people click",
+              "text": "In one line. If you can't, skip it."
+            },
+            {
+              "title": "You could make ten",
+              "text": "Around your job. If you couldn't, skip it."
+            }
+          ],
+          "note": "Untick them all for the next channel."
+        },
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/niche-radar/img/millennial-history.jpg",
+            "alt": "Millennial History's Videos tab on Latest: 65.6K subscribers, with 120K views in 2 days, 277K in 8 days and 628K in 12 days",
+            "frame": "phone",
+            "caption": "Millennial History, 25 Dec: 65.6K subscribers. Tap to look for yourself.",
+            "href": "https://www.youtube.com/@millennialhistoryofficial/videos"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": "**A channel worth a closer look.** 65.6K subscribers. Its last six videos had between 120K and 628K views each, and the oldest was about two weeks old."
+            },
+            {
+              "type": "p",
+              "text": "That's the first three checks done. You'd still have to find a second channel like it, and be able to make ten."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Every niche check, with the red flags",
+              "href": "/guide/before-you-enter?source=guide-radar",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "session",
+      "title": "Your *45 minutes*",
+      "nav": "Your 45 minutes",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Time",
+            "What you do"
+          ],
+          "rows": [
+            [
+              "**10 minutes**",
+              "Try two prompts. Open ten small channels."
+            ],
+            [
+              "**20 minutes**",
+              "Run the check on all ten. Most will fail. That's the point."
+            ],
+            [
+              "**15 minutes**",
+              "For the ones left, find a second channel doing the same thing. Save up to three."
+            ],
+            [
+              "**Tomorrow**",
+              "Look again with a clear head before you pick one."
+            ]
+          ]
+        },
+        {
+          "type": "copy",
+          "label": "Your log, for your notes",
+          "text": "CHANNEL 1\nName and link:\nSubscribers:\nLast six videos (how many did well):\nSecond small channel like it:\nPeople click because:\nCould I make ten? \nKeep or skip:\n\nCHANNEL 2\nName and link:\nSubscribers:\nLast six videos (how many did well):\nSecond small channel like it:\nPeople click because:\nCould I make ten? \nKeep or skip:\n\nCHANNEL 3\nName and link:\nSubscribers:\nLast six videos (how many did well):\nSecond small channel like it:\nPeople click because:\nCould I make ten? \nKeep or skip:"
+        }
+      ]
+    },
+    {
+      "id": "train",
+      "title": "Haven't got it? *Train your Home page*",
+      "nav": "Haven't got it? Do this",
+      "tone": "sand",
+      "lead": "This works in any country, on the YouTube you've already got.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Get 20 subjects",
+              "text": "Paste this into ChatGPT or Claude. Change the person to fit yours.",
+              "copy": {
+                "label": "Prompt",
+                "text": "Give me 20 subjects that a 65-year-old American would happily leave running on their TV on a Saturday afternoon. No news, no politics."
+              }
+            },
+            {
+              "title": "Search them one at a time",
+              "text": "Paste each subject into YouTube search."
+            },
+            {
+              "title": "Click only faceless channels",
+              "text": "Ignore everything else. You're teaching YouTube what to show you."
+            },
+            {
+              "title": "Go back to Home",
+              "text": "It starts filling up with more channels like them."
+            },
+            {
+              "title": "Run the same check",
+              "text": "[The 30-second check](#check) works the same here, and so does the log."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "It takes longer than a custom feed, and it gets better the more you do it. A separate YouTube account keeps it apart from what you normally watch."
+        }
+      ]
+    },
+    {
+      "id": "stuck",
+      "title": "Already got a channel that's *stuck?*",
+      "nav": "A channel that’s stuck",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Look up your audience in YouTube Studio. Then type them into the feed, see what else they'd be shown, and make your version."
+        },
+        {
+          "type": "copy",
+          "label": "Prompt",
+          "text": "Entertainment videos [your audience's age and country] watch, about [your subject]"
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "The longer guide to this part",
+              "href": "/guide/custom-feed-niches?source=guide-radar",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What the feed can't tell you",
+          "tone": "sand",
+          "paras": [
+            "**It isn't a chart of what Americans watch.** It's what YouTube picks for your account, so two people can type the same words and see different videos.",
+            "**It finds channels, not niches that will work.** You still have to do the checks, and nobody can promise views.",
+            "**We haven't tried every prompt here.** The \"Americans over 30\" one is mine. The others are ours, so change the words if a feed comes back weak.",
+            "**YouTube may change who gets it.** This was read on 25 December 2026."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "People who found *their niche*",
+    "lead": "They didn't use this feature. They're examples, not promises.",
+    "ids": [
+      "leandro",
+      "rich_plate"
+    ]
+  },
+  "vsl": {
+    "title": "Saved your three? *Here's how we pick one.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Custom feeds, for computer, Android and iPhone: support.google.com/youtube/answer/17081258, read 25 December 2026. It says English, and doesn't name a country.",
+    "US only: YouTube's own announcement, blog.youtube/news-and-events/made-on-youtube-viewer-custom-feeds-shopping-tools, read 25 December 2026.",
+    "What to type and what to check: Kevis's full course, youtube.com/watch?v=S1XsTgwZzos, and coaching calls. The 45-minute plan and most of the prompts are ours.",
+    "Millennial History: its own YouTube page, read 25 December 2026. Views change every day."
+  ]
+}
