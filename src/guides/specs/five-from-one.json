@@ -1,0 +1,381 @@
+{
+  "slug": "five-from-one",
+  "keyword": "REPEAT",
+  "video": {
+    "job": "batch-1225-8",
+    "title": "You don't need new ideas. Look at your last ten videos.",
+    "ref": "my reel about the one that worked"
+  },
+  "promise": "The sheet I'd fill in: your best video, why people clicked, and five new stories.",
+  "asOf": "25 December 2026",
+  "meta": {
+    "title": "Turn your best video into five new ones | HeadStart Channels",
+    "description": "The sheet to fill in: your best video, why people clicked, and five new stories with the same reason. Three channels that did it.",
+    "ogImage": "/guide/five-from-one/og.jpg"
+  },
+  "hero": {
+    "kicker": "The sheet I'd fill in",
+    "title": "One video worked. *Here are your next five.*",
+    "sub": "Write down your best video and why people clicked. Then find five new stories with the same reason. The sheet's below, with three channels that did it.",
+    "fan": [
+      {
+        "src": "/guide/five-from-one/img/history-popular.jpg",
+        "alt": "History Suitcase's Videos tab sorted by Popular: Every Major War and How It Ended 445K, Every Major Empire and How It Fell 236K",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@HistorySuitcase/videos"
+      },
+      {
+        "src": "/guide/five-from-one/img/small-print-popular.jpg",
+        "alt": "Small Print's Videos tab sorted by Popular: 11.6K subscribers, 10 videos; Why Does Russia Want the Donbas So Badly 696K, Why Does America Want Cuba So Badly 427K, Why Does Russia Want Crimea So Badly 158K",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@SmallPrint-g2h/videos"
+      },
+      {
+        "src": "/guide/five-from-one/img/food-globe-popular.jpg",
+        "alt": "The Food Globe's Videos tab sorted by Popular: How People Really Eat in Sweden 209K, Ireland 190K, Puerto Rico 128K",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@TheFoodGlobe1/videos"
+      }
+    ],
+    "facts": [
+      "One sheet",
+      "Five new stories",
+      "Three real channels"
+    ]
+  },
+  "sections": [
+    {
+      "id": "sheet",
+      "title": "Your *sheet*",
+      "nav": "The sheet",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Open your last ten videos. Find the best one. **Haven't posted yet?** Use a small channel you like instead.",
+          "size": "lead"
+        },
+        {
+          "type": "kit",
+          "title": "Five from one",
+          "note": "The grey text is an example. Type over it and the sheet fills itself in.",
+          "fields": [
+            {
+              "key": "best",
+              "label": "My best video, and its views",
+              "placeholder": "The shipwreck nobody's allowed to touch, 20,000"
+            },
+            {
+              "key": "normal",
+              "label": "What my videos normally get",
+              "placeholder": "3,000"
+            },
+            {
+              "key": "why",
+              "label": "Why someone clicked (not the topic)",
+              "placeholder": "it's a place you're not allowed to go"
+            },
+            {
+              "key": "one",
+              "label": "New story 1",
+              "placeholder": "an island nobody's allowed on"
+            },
+            {
+              "key": "two",
+              "label": "New story 2",
+              "placeholder": "a cave they sealed shut"
+            },
+            {
+              "key": "three",
+              "label": "New story 3",
+              "placeholder": "a town they closed"
+            },
+            {
+              "key": "four",
+              "label": "New story 4",
+              "placeholder": "still looking"
+            },
+            {
+              "key": "five",
+              "label": "New story 5",
+              "placeholder": "still looking"
+            }
+          ],
+          "items": [
+            {
+              "title": "Your sheet",
+              "where": "Your notes app",
+              "copyLabel": "Copy the sheet",
+              "text": "FIVE FROM ONE\nBest video: {best}\nNormal for me: {normal}\n\nWhy they clicked: {why}\n\nThe next five:\n1. {one}\n2. {two}\n3. {three}\n4. {four}\n5. {five}\n\nRule: new story every time, same reason to click.\nI don't try anything different until all five are up."
+            },
+            {
+              "title": "Can't put the reason into words?",
+              "where": "Claude, new chat",
+              "text": "My YouTube videos normally get about {normal} views. This one did much better: {best}.\n\nGive me five possible reasons someone clicked it. Don't just name the topic. Think about what the viewer was curious about.\n\nThen ask me two questions that would help you find the right one."
+            },
+            {
+              "title": "Stuck on stories 4 and 5?",
+              "where": "Same chat",
+              "text": "I think people clicked because {why}.\n\nI already have: {one}, {two}, {three}.\n\nGive me 10 more true stories with exactly the same reason to click, on different subjects. For each one, tell me what I'd need to check before I say it's true. Leave out anything you're not sure really happened."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "title": "The hard part: *the reason*",
+      "nav": "Finding the reason",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Most people write down the topic. \"It was about a shipwreck.\" So they make another shipwreck, and nobody comes. **The topic is what it's about. The reason is what made them curious.**"
+        },
+        {
+          "type": "table",
+          "head": [
+            "The topic",
+            "The reason"
+          ],
+          "rows": [
+            [
+              "A shipwreck",
+              "**A place you're not allowed to go**"
+            ],
+            [
+              "The Donbas",
+              "**Why would anyone want this place so badly?**"
+            ],
+            [
+              "Every major war",
+              "**How did it end?**"
+            ],
+            [
+              "Food in Sweden",
+              "**What do they really do when tourists aren't looking?**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "lightbulb",
+          "title": "A quick way to check it",
+          "paras": [
+            "Say your reason without naming the topic. If you can think of three other stories straight away, you've found it. If you can't, you've written the topic again."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "channels",
+      "title": "Three channels that *did it again*",
+      "nav": "Three real channels",
+      "lead": "All read on their own pages, 25 December.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "icon": "map",
+              "title": "Small Print: \"Why does X want Y so badly?\"",
+              "chips": [
+                "10 videos",
+                "11.6K subscribers"
+              ],
+              "img": {
+                "src": "/guide/five-from-one/img/small-print-popular.jpg",
+                "alt": "Small Print's Videos tab sorted by Popular: 11.6K subscribers, 10 videos; Why Does Russia Want the Donbas So Badly 696K, Why Does America Want Cuba So Badly 427K, Why Does Russia Want Crimea So Badly 158K",
+                "frame": "phone",
+                "caption": "Small Print, 25 Dec. Tap to open.",
+                "href": "https://www.youtube.com/@SmallPrint-g2h/videos"
+              },
+              "rows": [
+                {
+                  "label": "Same reason, new story.",
+                  "text": "Crimea **158K**, then the Donbas **696K**, then Cuba **427K**. Three different places, one question."
+                },
+                {
+                  "label": "When it asked something else.",
+                  "text": "Its other seven videos are between 3.5K and 97K. A few of those are still new.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "icon": "clock",
+              "title": "History Suitcase: \"Every... and how it ended\"",
+              "chips": [
+                "16 videos",
+                "6.03K subscribers"
+              ],
+              "img": {
+                "src": "/guide/five-from-one/img/history-popular.jpg",
+                "alt": "History Suitcase's Videos tab sorted by Popular: Every Major War and How It Ended 445K, Every Major Empire and How It Fell 236K",
+                "frame": "phone",
+                "caption": "History Suitcase, 25 Dec. Tap to open.",
+                "href": "https://www.youtube.com/@HistorySuitcase/videos"
+              },
+              "rows": [
+                {
+                  "label": "Same reason, new story.",
+                  "text": "Every major war **445K**, every major empire **236K**, every infamous dictator **100K**."
+                },
+                {
+                  "label": "What to notice.",
+                  "text": "The later ones have fewer views, partly because they are newer. All three still beat most of the channel, so **the reason carried over**.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "icon": "users",
+              "title": "The Food Globe: \"How people really eat in...\"",
+              "chips": [
+                "17 videos",
+                "2.38K subscribers"
+              ],
+              "img": {
+                "src": "/guide/five-from-one/img/food-globe-popular.jpg",
+                "alt": "The Food Globe's Videos tab sorted by Popular: How People Really Eat in Sweden 209K, Ireland 190K, Puerto Rico 128K",
+                "frame": "phone",
+                "caption": "The Food Globe, 25 Dec. Tap to open.",
+                "href": "https://www.youtube.com/@TheFoodGlobe1/videos"
+              },
+              "rows": [
+                {
+                  "label": "Same reason, new story.",
+                  "text": "Sweden **209K**, Puerto Rico **128K**, Ireland **190K**."
+                },
+                {
+                  "label": "What to notice.",
+                  "text": "The same title on Malaysia got 11K. So give it five before you decide, not one.",
+                  "accent": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "five",
+      "title": "Five real stories *for the shipwreck one*",
+      "nav": "A finished example",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Here's the sheet filled in with real places. The reason stays the same: **you're not allowed to go**."
+        },
+        {
+          "type": "cards",
+          "numbered": true,
+          "items": [
+            {
+              "title": "North Sentinel Island",
+              "text": "India keeps everyone away from it, to protect the people who live there."
+            },
+            {
+              "title": "The Lascaux cave",
+              "text": "Closed to visitors since 1963, because their breath was damaging the paintings."
+            },
+            {
+              "title": "Varosha, Cyprus",
+              "text": "A beach resort fenced off in 1974. Parts of it have opened again since 2020."
+            },
+            {
+              "title": "Surtsey, Iceland",
+              "text": "An island that came out of the sea in the 1960s. Mostly only scientists may land."
+            },
+            {
+              "title": "The seed vault on Svalbard",
+              "text": "The world's backup seeds, inside a mountain. No tours inside."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Check each one yourself before you make it. Rules like these change.",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "title": "The *three rules*",
+      "nav": "The rules",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "repeat-rules",
+          "title": "Before you start number one",
+          "items": [
+            {
+              "title": "New story every time",
+              "text": "Same reason to click, never the same video. If yours is the same as theirs, why would anyone watch yours?"
+            },
+            {
+              "title": "Take the pattern, not the title",
+              "text": "Especially when you're learning from somebody else's channel. We saw a small channel use The Food Globe's title country by country, and none of its videos had passed 2,000 views yet."
+            },
+            {
+              "title": "Do all five before you change anything",
+              "text": "One flop in the middle doesn't mean it's over."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Is it still working? How to count good ones and flops",
+              "href": "/guide/banger-flop-ratio?source=guide-repeat",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "When this won't work",
+          "tone": "sand",
+          "paras": [
+            "**Sometimes a hit is just a lucky day.** If five new stories with the same reason all do nothing, the reason was wrong. Go back to your ten.",
+            "**The 3,000 and 20,000 are an example.** Use your own numbers, even if they're 30 and 200.",
+            "**The three channels aren't clients of mine.** They're public, and their numbers will have changed by the time you look."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Two people who *kept going*",
+    "lead": "They're examples, not promises.",
+    "ids": [
+      "mike",
+      "rich_plate"
+    ]
+  },
+  "vsl": {
+    "title": "Five ideas done. *Here's where the first one comes from.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we find a format worth repeating in the first place."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Small Print, History Suitcase and The Food Globe: their own YouTube pages, titles, views and subscribers read 25 December 2026.",
+    "The smaller channel: read on YouTube on 25 December 2026. Not named, because it's just getting started.",
+    "Viewers come back for more of what they liked, and new stories on a proven pattern: Kevis's own teaching.",
+    "The five places are well-known public facts, offered as examples to check."
+  ]
+}

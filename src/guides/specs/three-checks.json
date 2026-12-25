@@ -1,0 +1,355 @@
+{
+  "slug": "three-checks",
+  "keyword": "FRESH",
+  "video": {
+    "job": "batch-1225-7",
+    "title": "Never pick a niche from the Popular tab",
+    "ref": "my reel about the Popular tab"
+  },
+  "promise": "The three niche checks on one page, and the one question to ask at the end.",
+  "asOf": "25 December 2026",
+  "meta": {
+    "title": "Three checks before you pick a niche | HeadStart Channels",
+    "description": "Tap Latest, not Popular. Three checks, 20 minutes, with real channels that pass and one that doesn't.",
+    "ogImage": "/guide/three-checks/og.jpg"
+  },
+  "hero": {
+    "kicker": "20 minutes, tonight",
+    "title": "Tap Latest. *Then do these three checks.*",
+    "sub": "Popular shows you what worked once. Latest shows you what works now. Here are the checks on one page, with real channels to compare yours to.",
+    "fan": [
+      {
+        "src": "/guide/three-checks/img/iconic-rewinds-latest.jpg",
+        "alt": "Just Iconic Rewinds' Videos tab, newest first: 22.9K subscribers, 137 videos; 5.6K after 6 hours, 2K after 3 days, 16K after 5 days",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@justiconicrewinds/videos"
+      },
+      {
+        "src": "/guide/three-checks/img/strange-facts-latest.jpg",
+        "alt": "StrangeFacts' Videos tab, newest first: 5.31K subscribers, 11 videos; 86K, 108K and 250K views",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@StrangeFactsY/videos"
+      },
+      {
+        "src": "/guide/three-checks/img/food-globe-latest.jpg",
+        "alt": "The Food Globe's Videos tab, newest first: 2.38K subscribers, 17 videos; 9.9K after 3 days, 46K and 43K views",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@TheFoodGlobe1/videos"
+      }
+    ],
+    "facts": [
+      "3 checks",
+      "20 minutes",
+      "1 question at the end"
+    ]
+  },
+  "sections": [
+    {
+      "id": "checks",
+      "title": "The three checks, *on one page*",
+      "nav": "The one page",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Find a channel you like. Open its Videos tab and tap **Latest**. Then go down this list."
+        },
+        {
+          "type": "checklist",
+          "id": "fresh-three",
+          "title": "Tick them off",
+          "note": "Your ticks are saved in this browser only. Screenshot this part if you like.",
+          "items": [
+            {
+              "title": "1. Under 50 videos",
+              "text": "Forget subscribers. Few videos and lots of views means the idea is doing the work, not years of posting."
+            },
+            {
+              "title": "2. Most of the last ten still get views",
+              "text": "Skip anything from the last few days, it's too early. One big one and nothing else is a no."
+            },
+            {
+              "title": "3. A second small channel doing the same kind of video",
+              "text": "If it works for both of them, it isn't luck."
+            },
+            {
+              "title": "And then: could I make 60 of these?",
+              "text": "With my job, and my money. Not \"do I love it\"."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Four yeses? Stop looking.** Make the first one this week."
+        }
+      ]
+    },
+    {
+      "id": "real",
+      "title": "The checks, *on real channels*",
+      "nav": "Four real channels",
+      "tone": "sand",
+      "lead": "We ran them on 24 and 25 December. Tap the first three screens to look for yourself.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "icon": "check",
+              "title": "StrangeFacts: passes two",
+              "chips": [
+                "11 videos",
+                "5.31K subscribers",
+                "7 of the last 10 over 80K"
+              ],
+              "img": {
+                "src": "/guide/three-checks/img/strange-facts-latest.jpg",
+                "alt": "StrangeFacts' Videos tab, newest first: 5.31K subscribers, 11 videos; 86K, 108K and 250K views",
+                "frame": "phone",
+                "caption": "StrangeFacts, newest first, 25 Dec. Tap to open.",
+                "href": "https://www.youtube.com/@StrangeFactsY/videos"
+              },
+              "rows": [
+                {
+                  "label": "What it makes.",
+                  "text": "Scenes that were cut from famous films, and why."
+                },
+                {
+                  "label": "Check 1.",
+                  "text": "11 videos. **Yes.**"
+                },
+                {
+                  "label": "Check 2.",
+                  "text": "Seven of its last ten are between 86K and 780K. The other three are under 3K. **Yes.**"
+                },
+                {
+                  "label": "Check 3.",
+                  "text": "Somebody else has to be doing it too. That's the next one."
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "icon": "users",
+              "title": "Just Iconic Rewinds: the second channel",
+              "chips": [
+                "137 videos",
+                "22.9K subscribers",
+                "6 of the last 10 over 60K"
+              ],
+              "img": {
+                "src": "/guide/three-checks/img/iconic-rewinds-latest.jpg",
+                "alt": "Just Iconic Rewinds' Videos tab, newest first: 22.9K subscribers, 137 videos; 5.6K after 6 hours, 2K after 3 days, 16K after 5 days",
+                "frame": "phone",
+                "caption": "Just Iconic Rewinds, newest first, 25 Dec. Tap to open.",
+                "href": "https://www.youtube.com/@justiconicrewinds/videos"
+              },
+              "rows": [
+                {
+                  "label": "What it shows.",
+                  "text": "Same kind of video, also working: 417K, 150K, 112K. The newest three are only a few days old."
+                },
+                {
+                  "label": "The catch.",
+                  "text": "With 137 videos it isn't small by check 1. So the idea works for more than one channel, but **I'd still look for a smaller one before I said yes**.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "icon": "info",
+              "title": "The Food Globe: stuck on check 3",
+              "chips": [
+                "17 videos",
+                "2.38K subscribers",
+                "7 of the last 10 over 40K"
+              ],
+              "img": {
+                "src": "/guide/three-checks/img/food-globe-latest.jpg",
+                "alt": "The Food Globe's Videos tab, newest first: 2.38K subscribers, 17 videos; 9.9K after 3 days, 46K and 43K views",
+                "frame": "phone",
+                "caption": "The Food Globe, newest first, 25 Dec. Tap to open.",
+                "href": "https://www.youtube.com/@TheFoodGlobe1/videos"
+              },
+              "rows": [
+                {
+                  "label": "Checks 1 and 2.",
+                  "text": "17 videos, and \"How People Really Eat in...\" keeps getting views. **Yes and yes.**"
+                },
+                {
+                  "label": "Check 3.",
+                  "text": "The one other small channel we found with that title hadn't passed 2K on any video. It's only two weeks old, so **not yet**.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 4,
+              "icon": "x",
+              "title": "A channel we looked at: why you tap Latest",
+              "chips": [
+                "35 videos",
+                "10.2K subscribers",
+                "Four in a row under 3K"
+              ],
+              "img": {
+                "src": "/guide/three-checks/img/slowing-channel-latest.jpg",
+                "alt": "A channel's Videos tab, newest first, with its name, pictures and titles blurred: 10.2K subscribers, 35 videos; the newest three have 134, 898 and 376 views",
+                "frame": "phone",
+                "caption": "Newest first, 24 Dec. Name and titles blurred."
+              },
+              "rows": [
+                {
+                  "label": "On Popular.",
+                  "text": "It looks great: 393K, 378K, 262K."
+                },
+                {
+                  "label": "On Latest.",
+                  "text": "Skip the newest, they're only days old. The four before that, from 7 to 17 December, have 902, 376, 652 and about 2,900 views. **Popular would have told you yes. Latest says wait.**",
+                  "accent": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sixty",
+      "title": "The question at the end: *60 of them*",
+      "nav": "Could I make 60?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Take StrangeFacts. Could you find 60 films with a scene that was cut? Probably. Could you tell each one **with your own pictures and your own words**, without ripping the film? That's the honest version of the question."
+        },
+        {
+          "type": "kit",
+          "title": "My three checks",
+          "note": "Fill it in while you look. Copy it when you're done.",
+          "fields": [
+            {
+              "key": "a",
+              "label": "The channel",
+              "placeholder": "StrangeFacts"
+            },
+            {
+              "key": "n",
+              "label": "How many videos",
+              "placeholder": "11"
+            },
+            {
+              "key": "ten",
+              "label": "Good ones in the last ten",
+              "placeholder": "7"
+            },
+            {
+              "key": "b",
+              "label": "The second channel",
+              "placeholder": "name and number of videos"
+            },
+            {
+              "key": "hrs",
+              "label": "Hours one video would take me",
+              "placeholder": "10"
+            }
+          ],
+          "items": [
+            {
+              "title": "Your page",
+              "where": "Your notes app",
+              "copyLabel": "Copy the page",
+              "text": "MY NICHE CHECK\nChannel: {a}\n1. Videos: {n} (under 50?)\n2. Good ones in the last ten: {ten}\n3. Second channel: {b}\n\nCould I make 60? One takes me about {hrs} hours.\n\nWhat I'd have to make every time:\nMy first three ideas:\n1.\n2.\n3.\n\nYes or no:"
+            },
+            {
+              "title": "Let Claude argue with you",
+              "where": "Claude, new chat",
+              "text": "I'm thinking about making videos like {a}. It has {n} videos, and {ten} of its last ten did well. The second channel I found is {b}. One video would take me about {hrs} hours, next to a full-time job.\n\nGive me the three strongest reasons NOT to pick this niche. Then tell me what I should check to find out if you're right.\n\nIf you don't know something about these channels, say so. Don't guess."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "title": "Got a no? *That's normal.*",
+      "nav": "If you get a no",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Which one failed",
+            "What I'd do"
+          ],
+          "rows": [
+            [
+              "Over 50 videos",
+              "Look at who's in its comments and next to it in search. You want the smaller version of it."
+            ],
+            [
+              "One hit, then nothing",
+              "Write down that one idea and move on. An idea isn't a niche."
+            ],
+            [
+              "Can't find a second channel",
+              "Wait two weeks and look again. Or be the second one, and know that it's a risk."
+            ],
+            [
+              "Couldn't make 60",
+              "Keep the audience, make it simpler. Fewer pictures, shorter videos, one place instead of ten."
+            ]
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "My longer niche checklist",
+              "href": "/guide/niche-checklist?source=guide-fresh",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What three checks can't tell you",
+          "tone": "sand",
+          "paras": [
+            "**They tell you people are watching. They don't promise anyone will watch you.**",
+            "**50 videos and 60 videos are my numbers, not YouTube's.** They keep you from picking something too big, or something you'll hate.",
+            "**None of these channels are clients of mine.** They're public examples, and their numbers will have moved by the time you look."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "What happens *when the niche is right*",
+    "lead": "They're examples, not promises.",
+    "ids": [
+      "leandro",
+      "mike"
+    ]
+  },
+  "vsl": {
+    "title": "Niche picked. *Now what goes in it?*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we go from a niche to a format, and what to make first."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "StrangeFacts, Just Iconic Rewinds and The Food Globe: their own YouTube pages, read 25 December 2026.",
+    "The channel we don't name: its own YouTube page. Screenshot 24 December 2026, the four videos from 7 to 17 December read 25 December 2026.",
+    "Latest instead of Popular, under 50 videos, a second channel, and 60 videos: Kevis's own teaching."
+  ]
+}
