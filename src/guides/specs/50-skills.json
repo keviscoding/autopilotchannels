@@ -1,0 +1,514 @@
+{
+  "slug": "50-skills",
+  "keyword": "CHEAT",
+  "video": {
+    "job": "paste-DhTEn-1225",
+    "title": "Learn these skills",
+    "ref": "my 50 skills reel"
+  },
+  "promise": "The cheat sheet for all 50 skills, with how to do each one, and how to fit them around a full-time job.",
+  "asOf": "25 December 2026",
+  "meta": {
+    "title": "50 skills for a faceless channel | HeadStart Channels",
+    "description": "All 50 skills from the video, with how to do each one: picking a niche, getting clicks, writing scripts, editing with Claude and getting monetized.",
+    "ogImage": "/guide/50-skills/og.jpg"
+  },
+  "hero": {
+    "kicker": "The cheat sheet from the video",
+    "title": "50 skills, *and how to do them.*",
+    "sub": "All five lists from the reel, with how to do every line. Tick them off as you go, and this phone remembers where you got to.",
+    "fan": [
+      {
+        "src": "/guide/50-skills/img/yt-ctr.jpg",
+        "alt": "YouTube Help: half of all channels and videos have an impressions click-through rate between 2% and 10%",
+        "frame": "phone",
+        "href": "https://support.google.com/youtube/answer/7628154"
+      },
+      {
+        "src": "/guide/50-skills/img/latest.jpg",
+        "alt": "A channel's Videos page on a phone with Latest selected, showing each video's views and age",
+        "frame": "phone",
+        "href": "https://www.youtube.com/@NovaBoxing1/videos"
+      },
+      {
+        "src": "/guide/50-skills/img/yt-ai-use.jpg",
+        "alt": "YouTube Help: creators must disclose AI content that makes a real person appear to say or do something they didn't, alters footage of a real event or place, or generates a realistic scene that didn't happen",
+        "frame": "phone",
+        "href": "https://support.google.com/youtube/answer/14328491"
+      }
+    ],
+    "facts": [
+      "5 lists",
+      "10 skills each",
+      "One list a week"
+    ]
+  },
+  "sections": [
+    {
+      "id": "job",
+      "title": "Around a *full-time job*",
+      "nav": "Around a full-time job",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Don't try to learn 50 things at once. **Take one list a week, in this order.** Pick the three lines you're worst at and do those.",
+          "size": "lead"
+        },
+        {
+          "type": "table",
+          "head": [
+            "A normal week",
+            "What you do"
+          ],
+          "rows": [
+            [
+              "**One evening**",
+              "Pick the idea, title and thumbnail."
+            ],
+            [
+              "**One evening**",
+              "Record your 60-second take, then check the outline and the script."
+            ],
+            [
+              "**Before bed**",
+              "Start the render."
+            ],
+            [
+              "**Next morning**",
+              "Watch it and write your notes. Post it when it's right."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "That's for one video. Every other day is the most you'd ever need to post, and with a job it's fine to do less.",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "id": "niche",
+      "title": "Picking *a niche*",
+      "nav": "Picking a niche",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "cheat-niche",
+          "title": "Picking a niche",
+          "items": [
+            {
+              "title": "1. Finding channels under 100K",
+              "text": "Look for channels under 100,000 subscribers getting big views. A huge channel already has fans, so its views don't tell you much."
+            },
+            {
+              "title": "2. Checking the last 6 videos",
+              "text": "Tap Latest, not Popular. Most of the last six should be doing well, not one."
+            },
+            {
+              "title": "3. Ignoring one-hit channels",
+              "text": "One huge video could be news or luck. Save the channel and look again in ten days."
+            },
+            {
+              "title": "4. Finding 2 winners, not 1",
+              "text": "Find a second small channel making the same kind of video and doing well. One channel alone proves very little."
+            },
+            {
+              "title": "5. Skipping niches with tutorials",
+              "text": "Search the niche with \"AI tutorial\". If people already teach it, you're late."
+            },
+            {
+              "title": "6. Checking the upload dates",
+              "text": "Only count videos from the last month. Three months ago tells you nothing about today."
+            },
+            {
+              "title": "7. Knowing why people watch",
+              "text": "Watch three videos and finish this line: \"People click this because…\". If you can't, leave it."
+            },
+            {
+              "title": "8. Costing one video first",
+              "text": "Work out the hours and money for one video, then times it by ten. If you can't keep that up next to your job, pick a simpler format."
+            },
+            {
+              "title": "9. Picking hard-to-copy ideas",
+              "text": "If one prompt can make the whole video, thousands of people will. Pick something that takes a bit of real research."
+            },
+            {
+              "title": "10. Starting only one channel",
+              "text": "One niche, one channel. Add a second only when the first one works."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/50-skills/img/latest.jpg",
+            "alt": "A channel's Videos page on a phone with Latest selected, showing each video's views and age",
+            "frame": "phone",
+            "caption": "Tap Latest, then read down. This is Nova Boxing, 25 Dec.",
+            "href": "https://www.youtube.com/@NovaBoxing1/videos"
+          }
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Every niche check, with the red flags",
+              "href": "/guide/before-you-enter?source=guide-cheat",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clicks",
+      "title": "Getting *clicks*",
+      "nav": "Getting clicks",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "cheat-clicks",
+          "title": "Getting clicks",
+          "items": [
+            {
+              "title": "1. Title before script",
+              "text": "Write the title and plan the thumbnail before a word of the script. If you can't make the idea sound good in one line, change the idea."
+            },
+            {
+              "title": "2. Searching your title first",
+              "text": "Type your exact title into YouTube. Already there? Skip it. Similar videos doing well but not that one? Make it."
+            },
+            {
+              "title": "3. One thing per thumbnail",
+              "text": "One main thing to look at, near the middle. Shrink it to phone size. If you have to search for the point, take something out."
+            },
+            {
+              "title": "4. Not repeating the title",
+              "text": "Don't write the title on the thumbnail. The picture stops them, the title finishes the thought."
+            },
+            {
+              "title": "5. Titles that add something",
+              "text": "The title should tell them one thing the picture can't."
+            },
+            {
+              "title": "6. Writing for strangers",
+              "text": "Show the title and thumbnail to someone who doesn't know your topic. If they don't get it in two seconds, make it simpler."
+            },
+            {
+              "title": "7. Borrowing from other niches",
+              "text": "Find a title style that works for the same kind of viewer in another niche. Bring the style over, with your own story."
+            },
+            {
+              "title": "8. Reading top comments",
+              "text": "Open the three biggest videos in your niche and read the top comments. People ask for the next video there."
+            },
+            {
+              "title": "9. Fixing a dead thumbnail",
+              "text": "If people who click do stay, but few click, wait until the views go flat. Then change only the title and thumbnail."
+            },
+            {
+              "title": "10. Checking impressions first",
+              "text": "Before you blame a thumbnail, check YouTube has shown it to people. Barely any impressions? It's too early to judge the thumbnail."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/50-skills/img/yt-ctr.jpg",
+            "alt": "YouTube Help: half of all channels and videos have an impressions click-through rate between 2% and 10%",
+            "frame": "phone",
+            "caption": "What a normal click rate looks like. Tap to read it.",
+            "href": "https://support.google.com/youtube/answer/7628154"
+          }
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Low views? Find out which part is broken",
+              "href": "/guide/why-no-views?source=guide-cheat",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scripts",
+      "title": "Writing *scripts*",
+      "nav": "Writing scripts",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "cheat-scripts",
+          "title": "Writing scripts",
+          "items": [
+            {
+              "title": "1. Recording your take first",
+              "text": "Before Claude writes anything, talk for 60 seconds about why the story is crazy. Give Claude that recording as text."
+            },
+            {
+              "title": "2. Starting with one person",
+              "text": "Open on one person, in one place, at the moment it went wrong. Not \"throughout history…\"."
+            },
+            {
+              "title": "3. No slow intros",
+              "text": "Get to the point before 10 seconds. Cut the welcome and the background."
+            },
+            {
+              "title": "4. Keeping the title's promise",
+              "text": "Read the title, then your first 30 seconds. If they're about different things, rewrite the opening."
+            },
+            {
+              "title": "5. Studying what already works",
+              "text": "Give Claude the transcript of a winning video. Ask how it's built: the opening, the order, the pace. Use the structure, never the sentences."
+            },
+            {
+              "title": "6. Adding small real details",
+              "text": "Look for what people remember: the smell, the sound, what their parents said. Put one in the first 45 seconds."
+            },
+            {
+              "title": "7. Adding what others missed",
+              "text": "Watch the best video on the topic and write down one question it didn't answer. Answer it in yours."
+            },
+            {
+              "title": "8. Sounding like a person",
+              "text": "Write it the way you'd tell a friend. If a line sounds like a movie trailer, change it."
+            },
+            {
+              "title": "9. Checking the outline first",
+              "text": "Ask Claude for a scene-by-scene outline before the full script. It's much quicker to fix there."
+            },
+            {
+              "title": "10. Checking every fact",
+              "text": "Find a real source for every name, date and number. If you can't find one, cut the line."
+            }
+          ]
+        },
+        {
+          "type": "copy",
+          "label": "Prompt: your take, then the outline",
+          "text": "I'm making a YouTube video about: [your topic]\nThe title is: [your title]\n\nBelow is me talking for 60 seconds about why this story is crazy. Use my opinion and the way I talk.\n\nDon't write the script yet. Give me a scene-by-scene outline first:\n- Open on one person, in one place, at the moment it went wrong. No welcome and no background.\n- The first 30 seconds must be about what the title promises.\n- Put one small real detail in the first 45 seconds.\n- Mark every name, date and number I need to check, and never make one up.\n\nThen ask me what to change.\n\nMY TAKE:\n[paste it here]"
+        },
+        {
+          "type": "p",
+          "text": "On your phone, record yourself in the notes or voice app and copy the text it gives you.",
+          "size": "small"
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Test if your script is too much like the last one",
+              "href": "/guide/swap-test?source=guide-cheat",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "editing",
+      "title": "Editing *with Claude*",
+      "nav": "Editing with Claude",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "cheat-editing",
+          "title": "Editing with Claude",
+          "items": [
+            {
+              "title": "1. Showing it 3 channels",
+              "text": "Give Claude three channels to learn from, not one. With one, you end up with a copy."
+            },
+            {
+              "title": "2. Saving your style",
+              "text": "Have Claude write your fonts, colours and pace into one file (CLAUDE.md). It reads that file on every video."
+            },
+            {
+              "title": "3. Testing 15 seconds first",
+              "text": "Make a 15-second test with sound before a 20-minute video. Fix the look there."
+            },
+            {
+              "title": "4. Giving notes like a boss",
+              "text": "Say what's wrong in plain words: \"slow this down\", \"show the map here\". Then ask it to save the note for next time."
+            },
+            {
+              "title": "5. Using real footage",
+              "text": "When you name a real person or event, show it. Check you're allowed to use each clip, and keep the link."
+            },
+            {
+              "title": "6. Removing extra animation",
+              "text": "Claude's first try usually moves too much. If a movement doesn't explain something, take it out."
+            },
+            {
+              "title": "7. Cutting dead silence",
+              "text": "Ask Claude to cut the silences and mistakes, starting with the first 30 seconds."
+            },
+            {
+              "title": "8. A strong first frame",
+              "text": "Show the most interesting thing straight away. No logo, no slow fade."
+            },
+            {
+              "title": "9. Rendering while you sleep",
+              "text": "Check the outline after work, start the render before bed, watch it in the morning."
+            },
+            {
+              "title": "10. Watching it before posting",
+              "text": "Look for broken pictures, sound glitches and wrong words. One bad glitch makes the whole channel look like spam."
+            }
+          ]
+        },
+        {
+          "type": "copy",
+          "label": "Prompt: save your style, then test 15 seconds",
+          "text": "Learn how I want my videos to look from these three channels. Don't copy any one of them:\n1. [channel link]\n2. [channel link]\n3. [channel link]\n\nTell me what you noticed about their fonts, colours and pace. If you can't open something, say so and ask me for screenshots.\n\nWhen I agree, save my style in CLAUDE.md so you read it on every video.\n\nThen make one 15-second test with sound. Only move something if it helps explain the story. Don't make the full video until I say the test is right.\n\nWhen I give you a note, fix it and add it to CLAUDE.md."
+        },
+        {
+          "type": "p",
+          "text": "Use this one in Claude Code, in your video's folder. It needs to save files, so a normal Claude chat won't do.",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "title": "Getting *monetized*",
+      "nav": "Getting monetized",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "cheat-money",
+          "title": "Getting monetized",
+          "items": [
+            {
+              "title": "1. Posting every other day",
+              "text": "You don't need a video a day. Spam channels post daily, so spend the extra day making it better."
+            },
+            {
+              "title": "2. Making 10-20 minute videos",
+              "text": "Keep the length about the same each time. Longer watching gets you to the hours faster."
+            },
+            {
+              "title": "3. One format for 10 videos",
+              "text": "Same kind of video, same viewer, ten times. Improve one thing each time."
+            },
+            {
+              "title": "4. Counting watch hours",
+              "text": "4,000 hours is 240,000 minutes. If people watch 6 minutes each, that's about 40,000 views. If you're not in YouTube's Partner Program by 1 February 2027, you'll need 8,000."
+            },
+            {
+              "title": "5. Comparing your last 5",
+              "text": "Put your last five videos side by side before you apply. If they look like the same video five times, fix that first."
+            },
+            {
+              "title": "6. The same-prompt test",
+              "text": "Ask: could someone else get this exact video from one simple prompt? If yes, add your own story, footage or opinion."
+            },
+            {
+              "title": "7. Ticking the AI box right",
+              "text": "YouTube asks if a video has realistic altered or AI content. Read the question on every upload and answer it honestly. It's called **AI use**, and saying yes doesn't stop you earning on its own."
+            },
+            {
+              "title": "8. Saving your project files",
+              "text": "Keep your scripts, voice notes and edit for every video. That's your proof if YouTube asks how you made it."
+            },
+            {
+              "title": "9. Appealing within 21 days",
+              "text": "If you're rejected, you've got 21 days to appeal. Show how you make the videos, not only the finished ones."
+            },
+            {
+              "title": "10. Keeping low videos up",
+              "text": "Don't delete a video because it's quiet after two days. Work out what's wrong, then fix the next one."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/50-skills/img/yt-ai-use.jpg",
+            "alt": "YouTube Help: creators must disclose AI content that makes a real person appear to say or do something they didn't, alters footage of a real event or place, or generates a realistic scene that didn't happen",
+            "frame": "phone",
+            "caption": "When YouTube wants a yes, 25 Dec. Tap to read it.",
+            "href": "https://support.google.com/youtube/answer/14328491"
+          }
+        },
+        {
+          "type": "p",
+          "text": "YouTube says you don't need to say yes for obvious cartoons, small touch-ups, help with your script, or a copy of your own voice."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Rejected? The appeal checklist",
+              "href": "/guide/appeal-checklist?source=guide-cheat",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "save",
+      "title": "Save *the whole list*",
+      "nav": "Save the whole list",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Paste it into your notes and tick them off there."
+        },
+        {
+          "type": "copy",
+          "label": "All 50 skills",
+          "text": "50 SKILLS FOR A FACELESS CHANNEL\n\nPICKING A NICHE\n[ ] 1. Finding channels under 100K\n[ ] 2. Checking the last 6 videos\n[ ] 3. Ignoring one-hit channels\n[ ] 4. Finding 2 winners, not 1\n[ ] 5. Skipping niches with tutorials\n[ ] 6. Checking the upload dates\n[ ] 7. Knowing why people watch\n[ ] 8. Costing one video first\n[ ] 9. Picking hard-to-copy ideas\n[ ] 10. Starting only one channel\n\nGETTING CLICKS\n[ ] 1. Title before script\n[ ] 2. Searching your title first\n[ ] 3. One thing per thumbnail\n[ ] 4. Not repeating the title\n[ ] 5. Titles that add something\n[ ] 6. Writing for strangers\n[ ] 7. Borrowing from other niches\n[ ] 8. Reading top comments\n[ ] 9. Fixing a dead thumbnail\n[ ] 10. Checking impressions first\n\nWRITING SCRIPTS\n[ ] 1. Recording your take first\n[ ] 2. Starting with one person\n[ ] 3. No slow intros\n[ ] 4. Keeping the title's promise\n[ ] 5. Studying what already works\n[ ] 6. Adding small real details\n[ ] 7. Adding what others missed\n[ ] 8. Sounding like a person\n[ ] 9. Checking the outline first\n[ ] 10. Checking every fact\n\nEDITING WITH CLAUDE\n[ ] 1. Showing it 3 channels\n[ ] 2. Saving your style\n[ ] 3. Testing 15 seconds first\n[ ] 4. Giving notes like a boss\n[ ] 5. Using real footage\n[ ] 6. Removing extra animation\n[ ] 7. Cutting dead silence\n[ ] 8. A strong first frame\n[ ] 9. Rendering while you sleep\n[ ] 10. Watching it before posting\n\nGETTING MONETIZED\n[ ] 1. Posting every other day\n[ ] 2. Making 10-20 minute videos\n[ ] 3. One format for 10 videos\n[ ] 4. Counting watch hours\n[ ] 5. Comparing your last 5\n[ ] 6. The same-prompt test\n[ ] 7. Ticking the AI box right\n[ ] 8. Saving your project files\n[ ] 9. Appealing within 21 days\n[ ] 10. Keeping low videos up"
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "Nobody's good at all 50",
+          "tone": "sand",
+          "paras": [
+            "**You don't need them all to post your first video.** Pick three, get a bit better, and pick three more.",
+            "**The weekly plan is ours.** Your job and your evenings might need a slower one.",
+            "**Following every line doesn't promise views or money.** YouTube looks at each channel itself before it says yes.",
+            "**YouTube changes its rules.** The ones here were read on 25 December 2026."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "People who *kept at it*",
+    "lead": "They're examples, not promises.",
+    "ids": [
+      "leandro",
+      "rich_plate"
+    ]
+  },
+  "vsl": {
+    "title": "Want to see it *all put together?*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The 50 skills: Kevis's own videos and coaching calls. The two-second test, checking your rights to a clip, the weekly plan and the two prompts are ours.",
+    "Click rates and impressions: support.google.com/youtube/answer/7628154, read 25 December 2026.",
+    "Watch hours today and from 1 February 2027: support.google.com/youtube/answer/72851 and /12843009, read 25 December 2026. You also need 1,000 subscribers.",
+    "The AI use question: support.google.com/youtube/answer/14328491, read 25 December 2026.",
+    "Appeals: support.google.com/youtube/answer/9235730 and /9564590, read 25 December 2026.",
+    "Nova Boxing: its own YouTube page, 25 December 2026. Only there to show where Latest is."
+  ]
+}
