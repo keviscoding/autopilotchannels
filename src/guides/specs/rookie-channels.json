@@ -1,0 +1,457 @@
+{
+  "slug": "rookie-channels",
+  "keyword": "ROOKIE",
+  "video": {
+    "job": "niches-DfhMB-1226",
+    "title": "I just found seven new YouTube niches",
+    "ref": "my seven new channels reel"
+  },
+  "promise": "All seven channels, and the prompt I'd use to make your own version.",
+  "asOf": "26 December 2026",
+  "meta": {
+    "title": "Seven new channels, and how to make your own version | HeadStart Channels",
+    "description": "Seven faceless YouTube channels that posted their first video since 24 November: why people click, what to watch out for, and a prompt to make your own version.",
+    "ogImage": "/guide/rookie-channels/og.jpg"
+  },
+  "hero": {
+    "kicker": "All seven from the video",
+    "title": "Seven new channels. *Now make your own version.*",
+    "sub": "Pick one of the seven, turn it into your own idea, and check that idea **before you make anything.**",
+    "fan": [
+      {
+        "src": "/guide/rookie-channels/img/fan-verdane.jpg",
+        "alt": "Verdane's Videos page: How 100 Assassins Held Off 5,000 Mongols on 1.3M and How Did Rome Stop 50,000 Persians With a Ditch? on 2.3M",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/rookie-channels/img/fan-inked.jpg",
+        "alt": "Inked Engineering's Videos page: How Did They Drill a Hole Two Feet Long and Keep It Straight? on 843K and You Can't Clamp a Ball. So How Did They Make It Perfectly Round? on 1M",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/rookie-channels/img/fan-zippi.jpg",
+        "alt": "Zippi's Videos page: I Gave 3 AI's a Store on 569K and I Told 3 AI's to End Crime on 1.2M",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "7 real channels",
+      "1 prompt to paste",
+      "3 quick checks"
+    ]
+  },
+  "sections": [
+    {
+      "id": "seven",
+      "title": "The *seven*",
+      "nav": "The seven channels",
+      "lead": "They all posted their first video between 24 November and 19 December. I read the numbers on YouTube on 26 December, so they'll have moved by now.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "icon": "bot",
+              "title": "Three AIs get one order",
+              "chips": [
+                "First video 8 Dec",
+                "3 videos",
+                "2.0M views in total"
+              ],
+              "img": {
+                "src": "/guide/rookie-channels/img/zippi.jpg",
+                "alt": "Zippi's Videos page: I Gave 3 AI's a Store on 569K and I Told 3 AI's to End Crime on 1.2M",
+                "frame": "phone",
+                "caption": "Zippi, 26 Dec. Two of its 3 videos. Tap to open it.",
+                "href": "https://www.youtube.com/@ZippiHere/videos"
+              },
+              "rows": [
+                {
+                  "label": "Why people click.",
+                  "text": "One simple order goes too far, and you want to see how it ends."
+                },
+                {
+                  "label": "Watch out for.",
+                  "text": "Only three videos so far. Of 45 similar channels we looked at, 21 are failing."
+                },
+                {
+                  "label": "A version of your own.",
+                  "text": "Three AIs run a hospital, an airport or a farm. *An idea, not proven.*",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Zippi",
+                  "href": "https://www.youtube.com/@ZippiHere/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "icon": "flag",
+              "title": "World War Two, as a cartoon",
+              "chips": [
+                "First video 19 Dec",
+                "4 videos",
+                "1.0M views in total"
+              ],
+              "img": {
+                "src": "/guide/rookie-channels/img/dumbstruck.jpg",
+                "alt": "Dumbstruck History's Videos page: 7 American Habits That Drove German Soldiers Crazy on 685K and 7 Ways Americans Terrified German Soldiers on 249K",
+                "frame": "phone",
+                "caption": "Dumbstruck History, 26 Dec. Two of its 4 videos. Tap to open it.",
+                "href": "https://www.youtube.com/@DumbstruckHistory/videos"
+              },
+              "rows": [
+                {
+                  "label": "Why people click.",
+                  "text": "Seeing yourself through the enemy's eyes."
+                },
+                {
+                  "label": "Watch out for.",
+                  "text": "Of 43 similar channels, 29 are failing, mostly the ones using old photos. Copies of these titles are already up."
+                },
+                {
+                  "label": "A version of your own.",
+                  "text": "The same view in another war, told as a cartoon. *An idea, not proven.*",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Dumbstruck History",
+                  "href": "https://www.youtube.com/@DumbstruckHistory/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "icon": "swords",
+              "title": "Ancient battles, in 2D",
+              "chips": [
+                "First video 24 Nov",
+                "14 videos",
+                "8.1M views in total"
+              ],
+              "img": {
+                "src": "/guide/rookie-channels/img/verdane.jpg",
+                "alt": "Verdane's Videos page: How 100 Assassins Held Off 5,000 Mongols on 1.3M and How Did Rome Stop 50,000 Persians With a Ditch? on 2.3M",
+                "frame": "phone",
+                "caption": "Verdane, 26 Dec. Two of its 14 videos. Tap to open it.",
+                "href": "https://www.youtube.com/@VerdaneYT/videos"
+              },
+              "rows": [
+                {
+                  "label": "Why people click.",
+                  "text": "A tiny army, one clever trick, and a number you don't believe."
+                },
+                {
+                  "label": "Watch out for.",
+                  "text": "The most crowded of the seven: 30 of 47 are failing."
+                },
+                {
+                  "label": "A version of your own.",
+                  "text": "Sieges only, or sea battles only. One trick per video. *An idea, not proven.*",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Verdane",
+                  "href": "https://www.youtube.com/@VerdaneYT/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 4,
+              "icon": "languages",
+              "title": "Languages, on a map",
+              "chips": [
+                "First video 24 Nov",
+                "5 videos",
+                "0.9M views in total"
+              ],
+              "img": {
+                "src": "/guide/rookie-channels/img/languages.jpg",
+                "alt": "Just Just Money Explain's Videos page: Why the World Will Never Speak Chinese on 396K and Is English Quietly Replacing Europe's Languages? on 256K",
+                "frame": "phone",
+                "caption": "Just Just Money Explain, 26 Dec. Two of its 5 videos. Tap to open it.",
+                "href": "https://www.youtube.com/@JustJustmoneyexplain/videos"
+              },
+              "rows": [
+                {
+                  "label": "Why people click.",
+                  "text": "A question about your own language that you've never thought to ask."
+                },
+                {
+                  "label": "Watch out for.",
+                  "text": "Its language videos win. One about Europe's money got 5,000."
+                },
+                {
+                  "label": "A version of your own.",
+                  "text": "Why some accents, alphabets or place names survived. *An idea, not proven.*",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Just Just Money Explain",
+                  "href": "https://www.youtube.com/@JustJustmoneyexplain/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 5,
+              "icon": "crown",
+              "title": "The dark side of royal families",
+              "chips": [
+                "First video 30 Nov",
+                "9 videos",
+                "0.36M views in total"
+              ],
+              "img": {
+                "src": "/guide/rookie-channels/img/whitney.jpg",
+                "alt": "Harry Whitney's Videos page: two documentaries of about an hour, on Louis XIV's mother (59K) and Marie Antoinette's mother (74K)",
+                "frame": "phone",
+                "caption": "Harry Whitney, 26 Dec. Two of its 9 videos. Tap to open it.",
+                "href": "https://www.youtube.com/@harry.whitney/videos"
+              },
+              "rows": [
+                {
+                  "label": "Why people click.",
+                  "text": "What really happened behind a famous family's doors."
+                },
+                {
+                  "label": "Watch out for.",
+                  "text": "The videos are about an hour long. Three of the nine got under 7,000 after more than a week."
+                },
+                {
+                  "label": "A version of your own.",
+                  "text": "The same kind of story for another royal court. *An idea, not proven.*",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Harry Whitney",
+                  "href": "https://www.youtube.com/@harry.whitney/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 6,
+              "icon": "sprout",
+              "title": "Plants that turn into monsters",
+              "chips": [
+                "First video 18 Dec",
+                "4 videos",
+                "0.39M views in total"
+              ],
+              "img": {
+                "src": "/guide/rookie-channels/img/overgrowth.jpg",
+                "alt": "Overgrowth Lab's Videos page: a sunflower on 108K and a Venus flytrap on 132K, each getting stranger year by year",
+                "frame": "phone",
+                "caption": "Overgrowth Lab, 26 Dec. Two of its 4 videos. Tap to open it.",
+                "href": "https://www.youtube.com/@OvergrowthLab/videos"
+              },
+              "rows": [
+                {
+                  "label": "Why people click.",
+                  "text": "You can see it get worse, year by year, in one picture."
+                },
+                {
+                  "label": "Watch out for.",
+                  "text": "The viewers look young, so it may pay less. 5 of 8 similar channels are failing."
+                },
+                {
+                  "label": "A version of your own.",
+                  "text": "Things adults own: a house, a car or a garden, year by year. *An idea, not proven.*",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Overgrowth Lab",
+                  "href": "https://www.youtube.com/@OvergrowthLab/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 7,
+              "icon": "cog",
+              "title": "How did they make this, before modern machines?",
+              "chips": [
+                "The one I'd start with",
+                "First video 25 Nov",
+                "9 long videos",
+                "3.9M views in total"
+              ],
+              "img": {
+                "src": "/guide/rookie-channels/img/inked.jpg",
+                "alt": "Inked Engineering's Videos page: How Did They Drill a Hole Two Feet Long and Keep It Straight? on 843K and You Can't Clamp a Ball. So How Did They Make It Perfectly Round? on 1M",
+                "frame": "phone",
+                "caption": "Inked Engineering, 26 Dec. Two of its 9 long videos. Tap to open it.",
+                "href": "https://www.youtube.com/@InkedEngineering/videos"
+              },
+              "rows": [
+                {
+                  "label": "Why people click.",
+                  "text": "A question that sounds impossible, with a real answer."
+                },
+                {
+                  "label": "Watch out for.",
+                  "text": "You have to find the true answer. 12 of 16 similar channels are failing."
+                },
+                {
+                  "label": "A version of your own.",
+                  "text": "The same question about food, clothes, music or medicine. *An idea, not proven.*",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Inked Engineering",
+                  "href": "https://www.youtube.com/@InkedEngineering/videos",
+                  "icon": "play"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**\"Failing\"** means small views or no new videos. It's from our own look at each group on 23 and 24 December.",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "id": "own",
+      "title": "Make *your own version*",
+      "nav": "Make your own version",
+      "tone": "sand",
+      "lead": "Copy the kind of question, not the video. Don't reuse their titles, pictures or scripts.",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "lightbulb",
+          "title": "What I mean, with number seven",
+          "tone": "green",
+          "paras": [
+            "Two of its titles: \"To cut an accurate **screw**, you need an accurate **screw**. So how?\" (640K views) and \"To cut an accurate **gear**, you need an accurate **gear**. So how?\" (181K).",
+            "Same question, new subject. The pattern is \"To make a ___, you need a ___. So how?\" Your job is to find a subject they haven't touched, with a true answer."
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Open one of the seven and tap **Videos**.",
+              "text": "Screenshot the page, so the titles and the views are both in the picture. Get the worst ones too."
+            },
+            {
+              "title": "Put the screenshots into a new Claude chat."
+            },
+            {
+              "title": "Paste this under them and send it."
+            }
+          ]
+        },
+        {
+          "type": "copy",
+          "label": "Prompt",
+          "text": "These screenshots show a new faceless YouTube channel that is getting a lot of views.\nI don't want to copy it. I want my own channel that people click for the same reason.\n\n1. In one line, tell me why people click. Look at the titles that did best and the ones that did worst.\n2. Write the title as a pattern with blanks in it.\n3. Give me 5 new subjects that fit the pattern. Choose ones adults over 30 already care about.\n   Say which part you're sure of and which part is a guess.\n4. For the best 2 subjects, write 10 titles each. Every title needs a true answer I can look up.\n5. For each title, tell me what to type into YouTube to see if small channels already get views with it.\n6. Tell me what I'd have to find out or make myself that one prompt couldn't.\n\nDon't make up view numbers or facts, and don't promise results."
+        },
+        {
+          "type": "p",
+          "text": "The prompt is ours and hasn't been tested.",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "id": "check",
+      "title": "Check it *before you make anything*",
+      "nav": "Three quick checks",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "rookie-check",
+          "title": "Tick each one that's a yes",
+          "note": "Two or three yeses: make the first video. Fewer: change the subject and run the prompt again.",
+          "items": [
+            {
+              "title": "Small channels get views with it",
+              "text": "Search two of your titles. Is a channel under 100,000 subscribers getting views with something close?"
+            },
+            {
+              "title": "There's more than one",
+              "text": "One lucky channel isn't enough."
+            },
+            {
+              "title": "I can write ten titles",
+              "text": "Without repeating yourself."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Get the full score out of 12",
+              "href": "/guide/grade-a-niche?source=guide-rookie",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What seven good starts can't tell you",
+          "tone": "sand",
+          "paras": [
+            "**They're a few weeks old.** Any of them could slow down next month.",
+            "**Most channels like these don't take off.** That's why some cards say how many are failing.",
+            "**None of these channels are ours.** They're public examples, and we don't know what they earn.",
+            "**The versions of your own are ideas.** Nobody has proved them yet, so do the three checks first."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "People we *do work with*",
+    "lead": "The seven channels above aren't ours. These two are clients. They're examples, not promises.",
+    "ids": [
+      "noah",
+      "leandro"
+    ]
+  },
+  "vsl": {
+    "title": "Got your idea? *Here's what's next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Views, video counts and first videos: each channel's own Videos page on YouTube, read 26 December 2026. Totals are its long videos added up; Inked Engineering's page says 22 because it counts Shorts. \"First video\" is the oldest long video still on the channel.",
+    "The pictures are those same pages, cut down to the top of the page and two of the videos.",
+    "How many similar channels are failing: our own look at each group, 23 and 24 December 2026.",
+    "The ideas, the prompt and the three checks are ours."
+  ]
+}
