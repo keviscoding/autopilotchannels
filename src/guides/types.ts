@@ -102,6 +102,15 @@ export type Block =
       /** Shown when the reader types more videos than one plan covers. */
       cap?: { videos: number; text: string };
     }
+  /** A big set of prompts in groups: a tab per group, a search over all of them, and the reader's own words filled into
+   *  every {key}. Numbers restart in each group, as on the reel. */
+  | {
+      type: 'prompts';
+      title: string;
+      note?: string;
+      fields: { key: string; label: string; placeholder: string }[];
+      groups: { name: string; note?: string; items: { title: string; text: string; star?: boolean }[] }[];
+    }
   /** The reel's tier board: a row per tier, tap a card to read about it. */
   | {
       type: 'tiers';

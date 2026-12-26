@@ -1,0 +1,458 @@
+{
+  "slug": "50-prompts",
+  "keyword": "PASTE",
+  "video": {
+    "job": "paste2-DhTEn-1226",
+    "title": "Copy these Claude prompts",
+    "ref": "my Claude prompts reel"
+  },
+  "promise": "All 50 in full, so you can paste them straight into Claude.",
+  "asOf": "26 December 2026",
+  "meta": {
+    "title": "50 Claude prompts for a faceless YouTube channel | HeadStart Channels",
+    "description": "All 50 prompts in full: niche, titles, scripts, editing and fixing a dead video. Type your channel once and copy any of them.",
+    "ogImage": "/guide/50-prompts/og.jpg"
+  },
+  "hero": {
+    "kicker": "All 50, in full",
+    "title": "50 Claude prompts, *ready to paste.*",
+    "sub": "**Same lists and same numbers as the reel.** Type what your channel's about once, and it goes into all 50.",
+    "fan": [
+      {
+        "src": "/guide/50-prompts/img/retention.jpg",
+        "alt": "YouTube Help: Measure key moments for audience retention",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/50-prompts/img/fan-popular.jpg",
+        "alt": "A channel's Videos page on YouTube, sorted by Popular: titles with their views and dates",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/50-prompts/img/code-tab.jpg",
+        "alt": "Claude's setup page: click the Code tab at the top of the sidebar",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "5 lists of ten",
+      "Search all 50",
+      "One tap to copy"
+    ]
+  },
+  "sections": [
+    {
+      "id": "prompts",
+      "title": "Pick your list, *then your number*",
+      "nav": "All the prompts",
+      "lead": "**Not sure where to start?** Tap Start here for the three to run tonight.",
+      "blocks": [
+        {
+          "type": "prompts",
+          "title": "Your channel, once",
+          "fields": [
+            {
+              "key": "about",
+              "label": "My channel is about",
+              "placeholder": "your topic"
+            },
+            {
+              "key": "who",
+              "label": "It's for",
+              "placeholder": "who watches"
+            }
+          ],
+          "note": "Anything still in [brackets] is for you to fill in or paste.",
+          "groups": [
+            {
+              "name": "Finding a niche",
+              "note": "Claude can't be trusted to read live view counts, so these ask you to paste what you see. For number 9, copy the text from [YouTube's own policy page](https://support.google.com/youtube/answer/1311392).",
+              "items": [
+                {
+                  "title": "Here are 10 channels. What do they share?",
+                  "text": "Below are 10 YouTube channels about {about}. For each one I've pasted its name, subscriber count, and its most popular videos with their views. Tell me what the ones doing well have in common: the kind of topic, how the titles are written, video length, and how the videos look. Then tell me what the weaker ones do differently. Use only what I've pasted, and say so if there isn't enough to be sure. Finish with three things I could try for {who}.\n\n[paste your 10 channels, or add screenshots]",
+                  "star": true
+                },
+                {
+                  "title": "Which one grew with the fewest videos?",
+                  "text": "I'm comparing channels about {about}. For each one I've pasted the subscriber count, number of videos, date of the first video, and views on the last ten videos. Put them in a table and work out subscribers per video. Then tell me which grew with the fewest videos, and whether its recent videos still do well or it was one big hit. Don't guess any missing number. Leave it blank. End with the one channel I should study first if I'm making videos for {who}, and why.\n\n[paste the channel numbers]"
+                },
+                {
+                  "title": "Who watches this, and why do they stay?",
+                  "text": "I want to understand who watches videos about {about}, and why they stay. I think it's {who}. Below are some video titles, comments, and the opening of one script from channels like this. Describe the person watching: what kind of day they've had, when they'd put this on, and what they want to feel. Then tell me what keeps them there after the first minute. Point to the exact comment or line behind each answer, and mark anything that's only a guess. Finish with three things that would make this person leave.\n\n[paste titles, comments and the opening]"
+                },
+                {
+                  "title": "Split this topic into 20 smaller ones",
+                  "text": "Split this topic into 20 smaller ones: {about}. The videos are for {who}. Each smaller topic should be narrow enough that a stranger would get the channel in one sentence, but big enough for at least 30 videos. Put them in a table with the smaller topic, one example video title, and what you'd need to make it. Leave out anything that needs my face, or footage I couldn't legally use. Then pick the three you'd check first on YouTube, and tell me what to search for each one."
+                },
+                {
+                  "title": "Give me 30 video ideas, no repeats",
+                  "text": "Give me 30 video ideas for a channel about {about}, made for {who}. Every idea needs its own subject and its own question, so two ideas can't be the same video with a word changed. For each one, write a working title and one line on why someone would click. Here's what I've already made or seen too often, so skip these: [paste titles to avoid]. When you've finished, read your list again, replace any two that feel alike, and mark the five I could make fastest."
+                },
+                {
+                  "title": "What could a beginner copy here?",
+                  "text": "Below are the titles, lengths and descriptions of the best videos from a channel I like. It's about {about}. I'm a beginner with [hours a week you have] hours a week, making videos for {who}. Sort what this channel does into three lists: things I could do this week, things I could do after some practice, and things I shouldn't try yet. I want to learn from how they build a video, so don't tell me to reuse their words, pictures or topics. Then describe one simple first video.\n\n[paste what you know about the channel]"
+                },
+                {
+                  "title": "Trend, or still here in 2 years?",
+                  "text": "Help me decide if {about} is a short trend or something people will still watch in two years. The videos are for {who}. Below are titles, views and upload dates from three channels, with old and new videos mixed in. Look at whether the old videos still got good views and whether the new ones are going up or down. Give me the case for a trend, then the case for it lasting, then your answer with how sure you are. Tell me what I should check on YouTube myself.\n\n[paste titles, views and dates]"
+                },
+                {
+                  "title": "What would this cost me per video?",
+                  "text": "Work out what one video about {about} would cost me. It's for {who}, about [length] minutes long, and I'd make [number] a month. Ask me up to five questions first: how I'd do the voice, pictures, editing, and what I already pay for. Then give me a table with each part, the cheapest way, the cost per video and my hours. If you don't know a current price, write \"check this\" instead of guessing. End with the total for one video, for ten, and the first thing I could cut."
+                },
+                {
+                  "title": "What could get this demonetized?",
+                  "text": "I'm planning videos about {about} for {who}. Below is my idea, how I'd make it, and the text of YouTube's channel monetization policies, copied from YouTube's own page. Go through the rules one at a time and tell me which could be a problem for my channel, quoting the line you mean. Look hard at reused content, videos that all look the same, and music or clips I don't own. For each problem, tell me what I'd change. You can't promise YouTube will say yes, so don't.\n\n[paste your plan and YouTube's rules]"
+                },
+                {
+                  "title": "Pick one, then argue against it",
+                  "text": "Here are my last few niche ideas: [paste 3 to 5 ideas]. I also like {about}, and I'd be making videos for {who}. Pick the one you'd start with and give me your three best reasons. Then switch sides and argue against your own pick as hard as you can: why it might fail, who's already doing it better, and what would make me quit by video five. Finish by telling me if you'd still pick it, and what I should check this week before I make anything."
+                }
+              ]
+            },
+            {
+              "name": "Titles people click",
+              "note": "Do number 1 first. Number 2 uses the pattern it finds.",
+              "items": [
+                {
+                  "title": "Here are 20 winners. Find the pattern",
+                  "text": "Below are 20 titles that did well on channels about {about}, with their views. Find the pattern. Group them by how they're built, not by topic: the kind of opening, whether there's a number, a person or a question, and what they leave out. For each group, write the pattern as a fill-in-the-blank line and tell me which titles used it. Then say which pattern shows up most in the biggest ones, and which would suit {who}. Use only the titles I've pasted.\n\n[paste 20 titles with views]",
+                  "star": true
+                },
+                {
+                  "title": "Give me 20 titles in that pattern",
+                  "text": "Write 20 titles for my next video using this pattern: [paste the pattern]. My channel is about {about}, for {who}. The video is about [your video idea]. Keep how the pattern is built, but use my topic and my own words, and don't copy a title that already exists. Every title has to be true for this video. Make all 20 feel different, so no swapping one word. Then mark your best five and give me one short reason for each."
+                },
+                {
+                  "title": "Which 3 would a stranger click?",
+                  "text": "Below are my titles for a video about {about}. Imagine {who} scrolling on their phone, and they've never heard of me. Which three would they click? For each one, tell me the exact words that did it and what they'd expect to see. Then pick the three weakest and tell me what's putting people off. Be honest, even if the one I like is bad. If none of them are good enough, say that and tell me what's missing.\n\n[paste your titles]"
+                },
+                {
+                  "title": "Cut them all under 50 characters",
+                  "text": "Cut every title below to under 50 characters, counting spaces. They're for videos about {about}, watched by {who}. Keep the word that makes people curious, and put it near the start so it doesn't get cut off on a phone. Don't make it vague just to make it short. Show me a table with the old title, the new one and its character count. Check each count twice. If a title gets worse when it's shorter, tell me and leave it as it was.\n\n[paste your titles]"
+                },
+                {
+                  "title": "What question does this leave open?",
+                  "text": "Here's my title: [paste your title]. The video is about {about}, and it's for {who}. Tell me the exact question it leaves in someone's head. If there's no question, or the title already gives away the answer, say so. Then write five new versions that each leave a different question open. Under each one, write the question and the moment in the video that answers it. Skip any question my video doesn't answer. Here's what happens in the video: [two or three lines]."
+                },
+                {
+                  "title": "Make it about one person",
+                  "text": "Rewrite this title so it's about one person instead of a topic: [paste your title]. My channel is about {about}, for {who}. Give me ten versions. Try the person's job, their age, what they wanted, what they got wrong, or what it cost them. Only use details that are really in my video, and don't invent anybody. These are the real people in it: [who's in the video]. Tell me which version makes you care fastest and why. If my video has no person in it, suggest who I could look for."
+                },
+                {
+                  "title": "Same title, different niche",
+                  "text": "This title did well in another niche: [paste the title]. Work out why someone would click it, in two short lines. Then give me ten titles that use the same idea for videos about {about}, made for {who}. Change the subject and the wording completely, so nobody would recognise the first one. For each title, add one line on what the video would have to show to be fair to it. Leave out any I couldn't back up with real facts. Finish with the one you'd make first."
+                },
+                {
+                  "title": "Does my video really deliver this?",
+                  "text": "Here's my title and my full script for a video about {about}, made for {who}. Check if the video really gives people what the title says. Write down what a stranger would expect after reading it. Then find the exact line in the script where they get it, and tell me how far in that is. If they never get it, or have to wait too long, tell me plainly. Give me two fixes: one that changes the title, and one that changes the script.\n\nTitle: [paste it]\nScript: [paste it]"
+                },
+                {
+                  "title": "Give me 5 thumbnails to match",
+                  "text": "Give me five thumbnail ideas for this title: [paste your title]. The video is about {about}, for {who}. For each one, describe the main picture, where it sits, the background, the colours, and up to three words of text, or none. Each idea should be a different picture, not the same one moved around. It has to be clear on a phone, and it has to show something that's really in the video. Tell me which one you'd make first, and write the picture prompt for it."
+                },
+                {
+                  "title": "Thumbnail text that isn't the title",
+                  "text": "My title is: [paste your title]. My thumbnail shows: [describe the picture]. The video is about {about}, for {who}. Give me ten options for the text on the thumbnail. Four words at most, and don't repeat any word from the title. The text should add something new, like a reaction, a number or the bit the title left out. Every one has to be true. Then show me your best two next to the title, and tell me what somebody would think after reading both. If the picture works better with no text, say so."
+                }
+              ]
+            },
+            {
+              "name": "Scripts people finish",
+              "note": "These learn how good scripts are built. They never copy the words.",
+              "items": [
+                {
+                  "title": "Break down these 3 winning scripts",
+                  "text": "Below are three scripts from videos that did well, about {about}. Break down how they're built so I can learn from them. For each one, split it into parts, with roughly how long each part is and what job it does. Then show me what all three do the same: how they open, when they give the first answer, and how they keep you watching. Turn that into a plain outline for a video for {who}. Use the structure only. Don't reuse their sentences, jokes or examples.\n\n[paste the 3 scripts]"
+                },
+                {
+                  "title": "Write my first 15 seconds 5 ways",
+                  "text": "Write the first 15 seconds of my video five different ways. It's about [your video idea], on a channel about {about}, for {who}. The title is [your title]. Each version should be about 40 words and start in a different way: a moment in the story, a surprising fact, a question, a mistake, and the ending first. Get straight in, with no welcome and no \"in this video\". Only use facts from my notes below. Then tell me which one matches the title best and why.\n\n[paste your notes]",
+                  "star": true
+                },
+                {
+                  "title": "Where would you click off?",
+                  "text": "Read this script like you're {who} and you've got your thumb over the screen. It's for a channel about {about}. Go through it in order and tell me every spot where you'd click off. Quote the line, then tell me why: bored, confused, already knew it, or it was taking too long. Rank them from worst to least bad. Don't rewrite the whole thing. For the worst three, give me one small fix each. If the opening is the problem, say that first.\n\n[paste your script]"
+                },
+                {
+                  "title": "Cut every line that repeats",
+                  "text": "Go through this script and find every line that says something I've already said. It's about {about}, for {who}. Look for the same idea in new words, a sentence that only introduces the next one, and a summary of what they just heard. Show me each one next to the line it repeats. Then give me the script with those lines taken out, and leave everything else exactly as I wrote it. If a repeat is there on purpose, like a callback, keep it and tell me.\n\n[paste your script]"
+                },
+                {
+                  "title": "Give them a reason to stay",
+                  "text": "My script about {about} needs more reasons to keep watching. It's for {who}. First, list every question the script opens and where it gets answered. Then show me any part longer than about 45 seconds with nothing left to wait for. For each of those, give me one line to add or one thing to move, so there's always something people still want to know. Use what's really in the script. Don't add fake drama or promise something the video doesn't show.\n\n[paste your script]"
+                },
+                {
+                  "title": "Swap vague words for real details",
+                  "text": "Find the vague words in this script and help me swap them for real details. It's about {about}, for {who}. Look for words like \"many\", \"huge\", \"a long time ago\", \"some people\" and \"amazing\". Make a table with my line, what's vague, and the kind of detail that would fix it: a name, a number, a place, a date or something you can see. Only fill in details that are in my notes. If it isn't there, write \"look this up\". Don't make anything up.\n\nScript: [paste it]\nNotes: [paste them]"
+                },
+                {
+                  "title": "List every fact I need to check",
+                  "text": "List every fact in this script that I need to check before I post it. The channel is about {about}, for {who}. Include names, dates, numbers, quotes, and anything that says one thing caused another. Make a table with the line, the fact, how bad it would be if it was wrong, and where I should look it up. Put the riskiest first. Don't tell me a fact is right just because it sounds familiar. If a line could hurt a real person or give bad health or money advice, mark it clearly.\n\n[paste your script]"
+                },
+                {
+                  "title": "Rewrite it how I actually talk",
+                  "text": "Rewrite this script so it sounds like me talking. It's about {about}, for {who}. Below is me explaining something in my own words, so copy how I speak: how long my sentences are, the words I use, and how I join things up. Keep every fact and keep the order. Take out anything I'd never say out loud. Don't add slang I didn't use. When you're done, show me the five lines you changed most, so I can check them.\n\nHow I talk: [paste a voice note as text]\nScript: [paste your script]"
+                },
+                {
+                  "title": "What did the other videos miss?",
+                  "text": "I'm making a video about [your video idea]. My channel is about {about}, for {who}. Below are the scripts and top comments from other videos on this. Tell me what they all cover, so I don't just repeat it. Then find what they missed: questions in the comments nobody answered, a side of the story they skipped, or something they said without showing it. Give me the five best gaps, with the comment or line that shows each one. Then tell me which could be my main angle.\n\n[paste scripts and comments]"
+                },
+                {
+                  "title": "End on a line, not a summary",
+                  "text": "Write five endings for this script. It's about {about}, for {who}. I don't want a summary, a \"so there you have it\", or a list of what we learned. Each ending should be one or two lines that leave people with a picture, a last fact, or a callback to the opening. Stop there. Use only what's in the script. Then give me one short line that sends them to my next video, which is about [your next video]. Tell me which ending you'd pick and why.\n\n[paste your script]"
+                }
+              ]
+            },
+            {
+              "name": "Editing without an editor",
+              "note": "These ten are for **Claude Code**, which comes with Claude's paid plans. Put your files in one folder and open that folder in Claude. [Here's how to set it up](https://code.claude.com/docs/en/desktop-quickstart).",
+              "items": [
+                {
+                  "title": "Pull a frame a second. What's the style?",
+                  "text": "There's a video in this folder called [file name]. I like how it's edited, and I want to learn from it for my channel about {about}, for {who}. Pull one frame for every second and look at them in order. Tell me how often the picture changes, how the text looks and moves, the colours, and what kind of shots it uses. Write it as a short style guide I can reuse, and save it as style.md. Describe the style only. Don't reuse any of its pictures, clips or music in my video."
+                },
+                {
+                  "title": "Turn my script into a shot list",
+                  "text": "Turn the script in [file name] into a shot list. My channel is about {about}, for {who}. Go line by line. For each line, write what's on screen, where I'd get it, how long it stays up, and any words on screen. Change the picture whenever the idea changes, and make each one show what's being said, not something loosely close. Mark anything I need to make, find or check I'm allowed to use. Save it as shots.csv, then show me the first ten rows before you do anything else."
+                },
+                {
+                  "title": "Cut every silence over half a second",
+                  "text": "Take [your recording] and cut out every silence longer than half a second. It's the voice for a video about {about}, for {who}. Leave a tiny gap at each cut so it still sounds like a person breathing, and never cut into a word. Keep any pause that's there for effect, and list those so I can decide. Save it as a new file and don't touch the original. Then tell me the old length, the new length and how many cuts you made. Listen for clicks at the joins and fix them."
+                },
+                {
+                  "title": "Put each shot on the exact word",
+                  "text": "Match my pictures to my voice. The voice file is [file name], and the pictures and clips are in [folder name]. The video is about {about}, for {who}. Get the time of every spoken word, then make each picture come in on the exact word it belongs to, not before and not after. Use shots.csv if it's there. If a line has no picture, leave a plain gap and tell me. Don't use the same picture twice. Then give me a list of each picture, its word and its time."
+                },
+                {
+                  "title": "Captions, 3 words at a time",
+                  "text": "Add captions to [your video file]. It's about {about}, for {who}, and most people will watch on a phone. Show up to three words at a time, right when they're said. Use one clear font with a dark edge, keep it in the same place, and don't cover faces or anything important. Fix names and spelling using my script in [script file]. Don't break a name across two captions. Save it as a new file, then check ten random moments and tell me if any caption is early, late or wrong."
+                },
+                {
+                  "title": "Show me 15 seconds first",
+                  "text": "Before you make the whole video, make just the first 15 seconds and open it for me. It's about {about}, for {who}. Use my script in [file name], my voice, and the style in style.md if it's there. Make it look finished, with pictures, captions and sound, so I can judge it properly. Then stop and wait. Don't carry on until I say yes. When I give you notes, change only what I asked for, and write each note down so the rest of the video follows it too."
+                },
+                {
+                  "title": "Take out animation it doesn't need",
+                  "text": "Watch [your video file] and take out any movement it doesn't need. It's about {about}, for {who}. Go through every zoom, slide, shake, pop and transition. Keep it if it points at what's being said or helps someone follow. Take it out if it's only there to look busy. Never have two things moving at once unless they need to. Give me a list of what you kept and what you removed, with times. Save it as a new file, so I can put the two side by side."
+                },
+                {
+                  "title": "Drop the music under the voice",
+                  "text": "Fix the music in [your video file] so the voice is always easy to hear. It's about {about}, for {who}, and lots of them will be on phone speakers. Turn the music down whenever someone's talking and bring it back up gently in the gaps. No sudden jumps. Keep the voice at the same level all the way through. Save a new file and give me the loudness of the voice and the music, before and after. If the music has singing in it, tell me, because it may fight with the voice."
+                },
+                {
+                  "title": "Check your own edit for mistakes",
+                  "text": "Check your own edit before you show it to me. The file is [your video file], about {about}, for {who}. Pull a frame every second and read the captions against my script. Look for wrong words, pictures that don't fit the line, the same picture twice, text off the edge, black frames, frozen bits, clicks in the sound, and an ending that's cut off. Make a list with the time of each problem. Fix them, check again, and tell me what you fixed and anything you're still not sure about."
+                },
+                {
+                  "title": "Save these rules for next time",
+                  "text": "We've finished this video. Before we stop, save what you learned so the next one starts better. My channel is about {about}, for {who}. Go back through this chat and find every change I asked for. Turn each one into a short, clear rule, like \"captions stay under three words\". Leave out anything that was only about this video. Add the rules to CLAUDE.md in this folder, without deleting what's already there, and show me the list. If two rules disagree, ask me which one to keep."
+                }
+              ]
+            },
+            {
+              "name": "Fixing a dead video",
+              "note": "You'll find these numbers in YouTube Studio. Wait a day or two after posting, because the graph takes time to show up.",
+              "items": [
+                {
+                  "title": "Low clicks or low watch time?",
+                  "text": "Help me work out why this video didn't do well. My channel is about {about}, for {who}. Below are the views, impressions, click rate, average time watched and video length, plus the same numbers for my usual videos. Tell me which one is the problem: YouTube didn't show it to many people, people saw it and didn't click, or people clicked and left. Show me which numbers tell you that. If it's too early or there isn't enough to know, say so. Then tell me the one thing to look at first.\n\n[paste your numbers or a screenshot]"
+                },
+                {
+                  "title": "Here's my graph. Where did they leave?",
+                  "text": "I've added a screenshot of the retention graph from my video, and my script with times. The channel is about {about}, for {who}. Find the biggest drops and give me the time of each one as closely as you can read it. Match each drop to what was being said right then. Tell me what probably made people leave, and how sure you are. Also show me where the line stays flat or goes up, so I know what worked. If you can't read part of the graph, ask me instead of guessing.\n\n[add the screenshot and your script with times]"
+                },
+                {
+                  "title": "What was on screen when they left?",
+                  "text": "People left my video at [time]. It's about {about}, for {who}. I've added screenshots from about ten seconds before to five seconds after, in order, and the lines I was saying. Tell me what was on screen when they left. Did the picture stay too long, stop matching the words, or make it feel finished? Did I start something slow? Give me the most likely reason and a second one. Then tell me exactly what I'd show and say at that moment next time.\n\n[add the screenshots and your lines]"
+                },
+                {
+                  "title": "Compare it to my best video",
+                  "text": "Compare these two videos from my channel. One's my best and one did badly. The channel is about {about}, for {who}. For both, I've pasted the title, what the thumbnail shows, the first minute of the script, the length, click rate, average time watched and views. Put them side by side in a table. Then tell me the three differences that probably mattered most, and which ones could just be luck. Finish with what I should copy from my best video next time.\n\nBest: [paste it]\nWorst: [paste it]"
+                },
+                {
+                  "title": "Give me 3 new titles",
+                  "text": "This video isn't getting clicks, so I want to try a new title. The old one is: [paste your title]. It's about {about}, for {who}. Here's what really happens in the video: [three lines]. Write three new titles, each with a different reason to click, and make sure all three are true. Under each one, tell me what it does that the old one didn't, and whether it still fits my thumbnail, which shows [describe it]. Tell me which to try first, and to write down today's numbers before I change it."
+                },
+                {
+                  "title": "What did my thumbnail promise?",
+                  "text": "I've added my thumbnail and the first minute of my script. The title is [paste your title], the channel is about {about}, and it's for {who}. Look at the thumbnail as if you've never seen it. What does it promise? What would someone expect to see in the first 30 seconds? Then read my opening and tell me if they get that. If they don't, tell me if it's easier to change the thumbnail or do the opening better next time. Then describe one new thumbnail that promises only what the video gives.\n\n[add the thumbnail and your script]"
+                },
+                {
+                  "title": "Bad idea, or bad video?",
+                  "text": "Was this a bad idea, or a good idea I made badly? The video is [your title], on a channel about {about}, for {who}. Below are my numbers, my script, and the views on other channels' videos about the same thing. If others did well with it, look for what I did differently. If nobody did, tell me the idea may be the problem. Give me both sides, then your answer and how sure you are. End with one of these: make it again better, try it from a new angle, or leave it.\n\n[paste everything here]"
+                },
+                {
+                  "title": "Read my comments. What did they want?",
+                  "text": "Here are the comments from my video about {about}. It's for {who}. Read them all and group them by what people wanted: questions they asked, things they disagreed with, bits they loved, and things they wished I'd covered. Quote one real comment for each group, and tell me how many said something similar. Don't let one loud comment count as everybody. If there are too few to tell, say so. Then give me three video ideas that come straight from what they asked for.\n\n[paste your comments]"
+                },
+                {
+                  "title": "Fix it, or move on?",
+                  "text": "Help me decide if I should fix this video or move on. It's about {about}, for {who}. It's been up for [number] days. Below are its numbers, my usual numbers, and what I think went wrong. Tell me what I could still change, like the title and thumbnail, and what I can't. Then tell me if that's worth an hour of my time, or if the hour's better spent on the next video. Pick one and give me the reason in two lines. If it's too soon to know, tell me when to look again.\n\n[paste the numbers]"
+                },
+                {
+                  "title": "Turn this into my next video",
+                  "text": "Use what went wrong with my last video to plan my next one. My channel is about {about}, for {who}. Here's what I found out: [paste what you learned, with the numbers]. Turn it into no more than three rules I'll follow this time. Then give me three video ideas that fit those rules, each with a title, what the thumbnail shows, and the first line I'd say. Pick the best one and write a short outline. Finish with the one number I should check a week after I post it."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "find",
+      "title": "Where to find *what they ask for*",
+      "nav": "Where to find what they ask for",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "It asks for",
+            "Where it is"
+          ],
+          "rows": [
+            [
+              "**Titles and views**",
+              "Open a channel, tap **Videos**, then **Popular** or **Latest**. A screenshot works too"
+            ],
+            [
+              "**A script**",
+              "Under a video, open the description and tap **Show transcript**, if it has one"
+            ],
+            [
+              "**Your click rate and watch time**",
+              "YouTube Studio, then the video, then Analytics"
+            ],
+            [
+              "**Your retention graph**",
+              "The same place. Screenshot the whole graph with the times showing"
+            ],
+            [
+              "**Comments**",
+              "Copy and paste them. Leave out the names"
+            ]
+          ]
+        },
+        {
+          "type": "gallery",
+          "items": [
+            {
+              "src": "/guide/50-prompts/img/popular.jpg",
+              "alt": "A channel's Videos page on YouTube, sorted by Popular: titles with their views and dates",
+              "frame": "phone",
+              "caption": "Titles, views and dates in one screenshot.",
+              "href": "https://www.youtube.com/@LooksSimple/videos"
+            },
+            {
+              "src": "/guide/50-prompts/img/retention.jpg",
+              "alt": "YouTube Help: Measure key moments for audience retention",
+              "frame": "phone",
+              "caption": "How to read your graph, from YouTube.",
+              "href": "https://support.google.com/youtube/answer/9314415"
+            },
+            {
+              "src": "/guide/50-prompts/img/policy.jpg",
+              "alt": "YouTube Help: YouTube channel monetization policies",
+              "frame": "phone",
+              "caption": "The rules to paste into niche number 9.",
+              "href": "https://support.google.com/youtube/answer/1311392"
+            },
+            {
+              "src": "/guide/50-prompts/img/code-tab.jpg",
+              "alt": "Claude's setup page: click the Code tab at the top of the sidebar",
+              "frame": "phone",
+              "caption": "Where Claude Code is, for the editing ten.",
+              "href": "https://code.claude.com/docs/en/desktop-quickstart"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "better",
+      "title": "Get *a better answer*",
+      "nav": "Get a better answer",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Give it real examples.",
+              "text": "Twenty real titles will help more than any clever wording."
+            },
+            {
+              "title": "Stay in one chat for one video.",
+              "text": "It remembers the title and script you've already picked. Start a new chat for the next video."
+            },
+            {
+              "title": "Say what's wrong.",
+              "text": "\"Make it better\" gives you more of the same. Try: **\"Number 4 sounds like an advert. Say it how a friend would.\"**"
+            },
+            {
+              "title": "Check before you post.",
+              "text": "It can get facts wrong and sound sure about it. Script number 7 lists what to look up."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "50 skills, and how to do them",
+              "href": "/guide/50-skills?source=guide-paste",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "Score your niche out of 12",
+              "href": "/guide/grade-a-niche?source=guide-paste",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What a prompt can't do",
+          "tone": "sand",
+          "paras": [
+            "**It won't make a bad idea work.** If nobody's searching for it or clicking on it, better wording won't change that.",
+            "**Claude doesn't know why a video did well.** It's making a good guess from what you paste, so treat it like advice from a friend.",
+            "**You'll get a different answer each time.** If the first one's dull, tell it why and ask again.",
+            "**None of this promises views or money.** You still pick the idea, check the facts and make the video."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Two people who *kept going*",
+    "lead": "These are clients. They're examples, not promises, and most channels take longer.",
+    "ids": [
+      "bara",
+      "leandro_views"
+    ]
+  },
+  "vsl": {
+    "title": "Got your prompts? *Now pick your niche.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The 50 short names and their order: our script for the reel, 26 December 2026. The full prompts are ours, written for this page.",
+    "Claude Code on paid plans, and opening a folder: code.claude.com/docs/en/desktop-quickstart, read 26 December 2026.",
+    "Retention graph takes 1 to 2 days: YouTube Help, Measure key moments for audience retention, read 26 December 2026.",
+    "YouTube channel monetization policies: support.google.com/youtube/answer/1311392, read 26 December 2026.",
+    "Example channel page: Looks Simple on YouTube, sorted by Popular, 26 December 2026."
+  ]
+}

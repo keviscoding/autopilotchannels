@@ -122,6 +122,63 @@ function Board({ b }: { b: Extract<Block, { type: 'board' }> }) {
   );
 }
 
+/** All the prompts from a reel: pick a group or search, open one, copy it with your own words filled in. */
+function Prompts({ b }: { b: Extract<Block, { type: 'prompts' }> }) {
+  const [vals, setVals] = useState<Record<string, string>>({});
+  const [tab, setTab] = useState(0); // the last tab is the starred ones
+  const [q, setQ] = useState('');
+  const fill = (t: string) =>
+    t.replace(/\{(\w+)\}/g, (m, k: string) => {
+      const f = b.fields.find((x) => x.key === k);
+      return f ? (vals[k] || '').trim() || `[${f.placeholder}]` : m;
+    });
+  const all = b.groups.flatMap((g) => g.items.map((it, i) => ({ ...it, n: i + 1, group: g.name })));
+  const find = q.trim().toLowerCase();
+  const starred = tab === b.groups.length;
+  const list = find
+    ? all.filter((x) => (x.title + ' ' + x.text).toLowerCase().includes(find))
+    : starred ? all.filter((x) => x.star) : all.filter((x) => x.group === b.groups[tab].name);
+  const note = !find && !starred ? b.groups[tab].note : undefined;
+  return (
+    <div className="gd-kit gd-prompts">
+      <div className="gd-board__top"><span>{b.title}</span></div>
+      <div className="gd-kit__fields">
+        {b.fields.map((f) => (
+          <label className="gd-kit__field" key={f.key}>
+            <span>{f.label}</span>
+            <input type="text" placeholder={f.placeholder} value={vals[f.key] || ''} onChange={(e) => setVals((v) => ({ ...v, [f.key]: e.target.value }))} />
+          </label>
+        ))}
+      </div>
+      {b.note && <p className="gd-board__note"><Rich text={b.note} /></p>}
+      <label className="gd-kit__field gd-prompts__find">
+        <span>Search all {all.length}</span>
+        <input type="search" placeholder="thumbnail" value={q} onChange={(e) => setQ(e.target.value)} />
+      </label>
+      <div className="gd-calc__presets" role="group" aria-label="Groups">
+        {[...b.groups.map((g) => g.name), '★ Start here'].map((name, i) => (
+          <button type="button" key={name} aria-pressed={!find && i === tab} className={!find && i === tab ? 'is-on' : ''} onClick={() => { setQ(''); setTab(i); }}>{name}</button>
+        ))}
+      </div>
+      {note && <p className="gd-prompts__note"><Rich text={note} /></p>}
+      <p className="gd-prompts__count" aria-live="polite">{find ? `${list.length} found` : 'Tap one to open it'}</p>
+      <ol className="gd-prompts__list">
+        {list.map((x) => (
+          <li key={x.group + x.n}>
+            <details>
+              <summary>
+                <span className="gd-kit__n">{x.n}</span>
+                <span>{x.title}{x.star && <i aria-label="start here"> ★</i>}{(find || starred) && <small>{x.group}</small>}</span>
+              </summary>
+              <CopyBox label="Copy the prompt" text={fill(x.text)} />
+            </details>
+          </li>
+        ))}
+      </ol>
+    </div>
+  );
+}
+
 /** A tier board (S to D): every card opens its own notes under the board. */
 function Tiers({ b }: { b: Extract<Block, { type: 'tiers' }> }) {
   const [sel, setSel] = useState(0);
@@ -799,6 +856,8 @@ function BlockView({ b }: { b: Block }) {
       );
     case 'board':
       return <Board b={b} />;
+    case 'prompts':
+      return <Prompts b={b} />;
     case 'tiers':
       return <Tiers b={b} />;
     case 'kit':
