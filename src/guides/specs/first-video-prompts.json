@@ -1,0 +1,309 @@
+{
+  "slug": "first-video-prompts",
+  "keyword": "SISTER",
+  "video": {
+    "job": "sister-in-law-1224",
+    "title": "I taught my sister-in-law to make a faceless YouTube video",
+    "ref": "the reel with my sister-in-law"
+  },
+  "promise": "These exact prompts, so you can start today.",
+  "asOf": "26 December 2026",
+  "meta": {
+    "title": "Five messages for your first faceless video | HeadStart Channels",
+    "description": "The five messages my sister-in-law pasted into Claude to make a faceless YouTube video, each with a copy button, plus what to set up first.",
+    "ogImage": "/guide/first-video-prompts/og.jpg"
+  },
+  "hero": {
+    "kicker": "The exact messages",
+    "title": "Your first faceless video, *in five messages.*",
+    "sub": "My sister-in-law had never made a video. **These are the five messages from the reel, in order.**",
+    "fan": [
+      {
+        "src": "/guide/first-video-prompts/img/fan-mid.jpg",
+        "alt": "Same page: Every Watch Type Explained in 15 minutes on 174K and Every Type of Heel Explained in 10 Minutes on 155K",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/first-video-prompts/img/fan-top.jpg",
+        "alt": "Looks Simple's Videos page, Popular: Every Type of Coat Explained in 10 Minutes on 190K and Every Type of Cowboy Hat on 189K",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/first-video-prompts/img/fan-more.jpg",
+        "alt": "Same page: Every Style Mistake That Makes You Look STUPID on 104K and Every Leather Type Explained in 17 Minutes on 57K",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "5 messages to copy",
+      "1 Claude chat",
+      "No face, no camera"
+    ]
+  },
+  "sections": [
+    {
+      "id": "setup",
+      "title": "Before *message 1*",
+      "nav": "Before message 1",
+      "lead": "You need a computer for this. On your phone now? Send yourself this link. **You also need a paid Claude plan,** because the free one doesn't include Code.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Open the Claude app and click Code.",
+              "text": "It's at the top of the sidebar. No app yet? [Get it from Claude](https://claude.com/download)."
+            },
+            {
+              "title": "Pick a new, empty folder.",
+              "text": "Make one on your desktop and call it \"my first video\". In Claude, choose it with **Open folder**. Everything Claude makes goes in there."
+            },
+            {
+              "title": "Take a screenshot of the channel.",
+              "text": "Open [youtube.com/@lookssimple](https://www.youtube.com/@LooksSimple/videos), tap **Videos**, then **Popular**. Get the biggest videos in the picture."
+            },
+            {
+              "title": "Add the screenshot to your first message.",
+              "text": "Drag it into the chat box, or use the **+** button beside it."
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "items": [
+            {
+              "src": "/guide/first-video-prompts/img/top.jpg",
+              "alt": "Looks Simple's Videos page, Popular: Every Type of Coat Explained in 10 Minutes on 190K and Every Type of Cowboy Hat on 189K",
+              "frame": "phone",
+              "caption": "What to screenshot: Videos, then Popular.",
+              "href": "https://www.youtube.com/@LooksSimple/videos"
+            },
+            {
+              "src": "/guide/first-video-prompts/img/code-tab.jpg",
+              "alt": "Claude's setup page: click the Code tab at the top of the sidebar",
+              "frame": "phone",
+              "caption": "Where Code is. Tap for the full steps.",
+              "href": "https://code.claude.com/docs/en/desktop-quickstart"
+            },
+            {
+              "src": "/guide/first-video-prompts/img/folder.jpg",
+              "alt": "Claude's setup page: click the project folder control, then Open folder, and choose your folder",
+              "frame": "phone",
+              "caption": "How to pick the folder. Tap for the full steps.",
+              "href": "https://code.claude.com/docs/en/desktop-quickstart"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "When Claude asks permission",
+          "tone": "sand",
+          "paras": [
+            "Claude may ask before it makes a file or installs a free tool. Read what it says, and only allow it if it makes sense to you. If you're not sure, ask: **\"What does this do, in plain words?\"**"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "message-1",
+      "title": "1. Study *the channel*",
+      "nav": "Study the channel",
+      "lead": "Add your screenshot, then paste this.",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "Message 1",
+          "text": "Here's a YouTube channel I like: youtube.com/@lookssimple. I've added a screenshot of its biggest videos. In five short lines, tell me why people watch it and what those videos have in common."
+        },
+        {
+          "type": "p",
+          "text": "Read the five lines. They're what your own video has to do too."
+        }
+      ],
+      "tone": "sand"
+    },
+    {
+      "id": "message-2",
+      "title": "2. Get *the titles*",
+      "nav": "Get the titles",
+      "lead": "Stay in the same chat for all five.",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "Message 2",
+          "text": "Give me ten titles for my own channel in that style. New topics, nothing they've already made. Put a star on the one you'd make first."
+        },
+        {
+          "type": "p",
+          "text": "Message 3 uses the boots title, so you can follow along. Want one from your list instead? Check the channel hasn't made it, then swap it in and change the word \"boot\" as you go."
+        }
+      ]
+    },
+    {
+      "id": "message-3",
+      "title": "3. Make *the thumbnail*",
+      "nav": "Make the thumbnail",
+      "lead": "This comes before the video, because nobody watches if they don't click.",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "Message 3",
+          "text": "Let's make this one: Every Type of Boot Explained in 10 Minutes. Make me the thumbnail. Ten different boots in neat rows on a plain background, with the name under each one, and one big line: How many can you name? Use photos that are free to use."
+        },
+        {
+          "type": "p",
+          "text": "Look at it small, like on a phone. Can you still read it? Check every name matches its boot, and ask Claude where each photo came from."
+        }
+      ],
+      "tone": "sand"
+    },
+    {
+      "id": "message-4",
+      "title": "4. Write *the first minute*",
+      "nav": "Write the first minute",
+      "lead": "The first minute decides if people stay.",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "Message 4",
+          "text": "Write the first minute of the video. Make it sound like a friend talking, and start with the most surprising boot."
+        },
+        {
+          "type": "p",
+          "text": "Read it out loud. Change anything you'd never say, and look up any fact you're not sure about."
+        }
+      ]
+    },
+    {
+      "id": "message-5",
+      "title": "5. Make *the video*",
+      "nav": "Make the video",
+      "lead": "This one takes the longest. Leave the app open while it works.",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "Message 5",
+          "text": "Now turn that first minute into a video in the same style as the channel: white background, one boot at a time, its name next to it, and a calm voice reading the script. Use a free voice. Don't use their pictures or their words. Open the video when it's done."
+        },
+        {
+          "type": "p",
+          "text": "Watch it all the way through with the sound on. If something's wrong, say exactly what: **\"At 20 seconds, the name covers the boot. Move it.\"**"
+        }
+      ],
+      "tone": "sand"
+    },
+    {
+      "id": "swap",
+      "title": "Use *your own channel*",
+      "nav": "Use your own channel",
+      "lead": "Made the boots one? Now do it with a channel and topic you like. Only change these words.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Message",
+            "What to change"
+          ],
+          "rows": [
+            [
+              "**Message 1**",
+              "The channel link, and your screenshot"
+            ],
+            [
+              "**Message 2**",
+              "Nothing"
+            ],
+            [
+              "**Message 3**",
+              "The title, \"ten different boots\" and the big line"
+            ],
+            [
+              "**Message 4**",
+              "\"Boot\""
+            ],
+            [
+              "**Message 5**",
+              "\"Boot\", and \"white background\" if your channel looks different"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Pick a small channel where several videos did well, not just one. And start a new chat in a new folder each time."
+        },
+        {
+          "type": "checklist",
+          "id": "sister-check",
+          "title": "Before you post it",
+          "note": "Your ticks stay in this browser.",
+          "items": [
+            {
+              "title": "I watched it to the end"
+            },
+            {
+              "title": "The names and facts are right"
+            },
+            {
+              "title": "The photos are free to use, and I know where they came from"
+            },
+            {
+              "title": "None of it is the other channel's pictures or words"
+            },
+            {
+              "title": "It sounds like something I would say"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Score your niche out of 12",
+              "href": "/guide/grade-a-niche?source=guide-sister",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What to expect the first time",
+          "tone": "sand",
+          "paras": [
+            "**It might not come out right first time.** Claude can give two people different results from the same message. Tell it what's wrong and let it fix it.",
+            "**Message 5 makes the first minute, not the whole video.** When you like it, ask Claude to carry on in the same style.",
+            "**One video isn't a channel.** Most channels take a while, and plenty never take off.",
+            "**Looks Simple isn't ours.** It's a public example, and we don't know how they make their videos."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Two people who *kept going*",
+    "lead": "These are clients. They're examples, not promises, and most channels take longer.",
+    "ids": [
+      "bara",
+      "leandro"
+    ]
+  },
+  "vsl": {
+    "title": "Made your first one? *Here's what's next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The five messages: word for word from our script for the reel, 26 December 2026.",
+    "Looks Simple's views: its own page on YouTube, sorted by Popular, read 26 December 2026. The pictures are that page, cut down to the top and two videos each.",
+    "Opening Code, picking a folder and needing a paid plan: Claude's own setup page, code.claude.com/docs/en/desktop-quickstart, read 26 December 2026. Adding pictures: code.claude.com/docs/en/desktop."
+  ]
+}
