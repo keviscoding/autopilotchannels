@@ -1,0 +1,395 @@
+{
+  "slug": "trust-score",
+  "keyword": "BADGE",
+  "video": {
+    "job": "trust-1226",
+    "title": "Your YouTube trust score, on a drawn board",
+    "ref": "my trust score reel"
+  },
+  "promise": "The full trust score checklist, for free.",
+  "asOf": "26 December 2026",
+  "meta": {
+    "title": "The YouTube trust score checklist | HeadStart Channels",
+    "description": "What people mean by a YouTube trust score, and the four things you control: verify yourself, keep a clean record, stick to one topic, and post fifteen before you judge it.",
+    "ogImage": "/guide/trust-score/og.jpg"
+  },
+  "hero": {
+    "kicker": "The full checklist from the video",
+    "title": "New channel? *Do these four things.*",
+    "sub": "YouTube has **never confirmed a \"trust score\"**. It's what people call it when a new channel gets shown to very few people. These four things are in your hands, and they're all free.",
+    "fan": [
+      {
+        "src": "/guide/trust-score/img/yt-strike.jpg",
+        "alt": "YouTube Help: What happens when you get a strike: you get an email saying what was removed and which policy it broke",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/trust-score/img/yt-phone.jpg",
+        "alt": "YouTube Help: Complete phone verification: YouTube Studio, Settings, Channel, Feature eligibility, Intermediate features, Verify phone number",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/trust-score/img/yt-id.jpg",
+        "alt": "YouTube Help: Complete ID verification: Feature eligibility, Advanced features, Access features, then use your ID",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "4 steps",
+      "Nothing to buy",
+      "YouTube's own pages"
+    ]
+  },
+  "sections": [
+    {
+      "id": "board",
+      "title": "The board *from the video*",
+      "nav": "The board",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/trust-score/img/board.jpg",
+            "alt": "The drawing from the video: a new channel shown to a handful of people, a channel with history shown to more and more, and the four things to do in red",
+            "frame": "plain",
+            "caption": "The drawing from the reel."
+          }
+        }
+      ]
+    },
+    {
+      "id": "verify",
+      "title": "1. Verify *yourself*",
+      "nav": "Verify yourself",
+      "tone": "sand",
+      "lead": "About 10 minutes, on a computer. Start with your phone number.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Open YouTube Studio and click Settings.",
+              "text": "Go to [studio.youtube.com](https://studio.youtube.com). **Settings** is at the bottom of the left menu.",
+              "img": {
+                "src": "/guide/trust-score/img/studio-settings.jpg",
+                "alt": "YouTube's own picture of the Studio dashboard, with the cursor on Settings at the bottom of the left menu",
+                "frame": "browser"
+              }
+            },
+            {
+              "title": "Click Channel, then Feature eligibility.",
+              "img": {
+                "src": "/guide/trust-score/img/studio-channel.jpg",
+                "alt": "YouTube's own picture of the Settings box: Channel selected, with the tabs Basic info, Advanced settings and Feature eligibility",
+                "frame": "browser"
+              }
+            },
+            {
+              "title": "Open Intermediate features and verify your phone number.",
+              "text": "YouTube sends you a code by text or voice call.",
+              "img": {
+                "src": "/guide/trust-score/img/studio-feature-eligibility.jpg",
+                "alt": "YouTube's own picture of the Feature eligibility tab: Standard features enabled, Intermediate and Advanced features eligible",
+                "frame": "browser",
+                "caption": "These three pictures are YouTube's own."
+              }
+            },
+            {
+              "title": "Then open Advanced features and click Access features.",
+              "text": "Choose your ID or a quick video. You finish it on your phone, and YouTube says the check usually takes 24 hours."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "Don't see the ID or video option?",
+          "tone": "green",
+          "paras": [
+            "YouTube doesn't offer it to everyone. Keep posting with no strikes: enough channel history unlocks the same things."
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "What you verify",
+            "What it unlocks"
+          ],
+          "rows": [
+            [
+              "Phone number",
+              "Your own thumbnails, videos over 15 minutes and live streaming."
+            ],
+            [
+              "ID or a quick video, or enough channel history",
+              "Applying for monetization (you still have to meet the requirements), clickable links, pinned comments, chapters and testing thumbnails."
+            ]
+          ]
+        },
+        {
+          "type": "gallery",
+          "items": [
+            {
+              "src": "/guide/trust-score/img/yt-phone.jpg",
+              "alt": "YouTube Help: Complete phone verification: YouTube Studio, Settings, Channel, Feature eligibility, Intermediate features, Verify phone number",
+              "frame": "phone",
+              "caption": "YouTube Help, 26 Dec. Tap to open it.",
+              "href": "https://support.google.com/youtube/answer/9891124"
+            },
+            {
+              "src": "/guide/trust-score/img/yt-id.jpg",
+              "alt": "YouTube Help: Complete ID verification: Feature eligibility, Advanced features, Access features, then use your ID",
+              "frame": "phone",
+              "caption": "YouTube Help, 26 Dec. Tap to open it.",
+              "href": "https://support.google.com/youtube/answer/9891124"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "id": "badge-verify",
+          "title": "Tick them off",
+          "note": "Your ticks stay in this browser.",
+          "items": [
+            {
+              "title": "My phone number is verified"
+            },
+            {
+              "title": "My ID or video is verified",
+              "text": "Or the option isn't there yet."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clean",
+      "title": "2. Keep the *record clean*",
+      "nav": "Keep it clean",
+      "lead": "YouTube says a strike can take features away. So can posting the same content again and again.",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/trust-score/img/yt-restricted.jpg",
+            "alt": "YouTube Help: what can delay or restrict features, starting with a Community Guidelines strike and posting the same content repeatedly",
+            "frame": "phone",
+            "caption": "YouTube Help, 26 Dec. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/9891124"
+          },
+          "blocks": [
+            {
+              "type": "checklist",
+              "id": "badge-clean",
+              "title": "Check these today",
+              "items": [
+                {
+                  "title": "No strikes",
+                  "text": "Look at the Dashboard in YouTube Studio."
+                },
+                {
+                  "title": "I'm allowed to use all my footage and music"
+                },
+                {
+                  "title": "I never post the same file twice"
+                }
+              ]
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "label": "YouTube's page on strikes",
+                  "href": "https://support.google.com/youtube/answer/2802032",
+                  "icon": "arrow-right"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "topic",
+      "title": "3. Stick to *one topic*",
+      "nav": "One topic",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "Fill in your line",
+          "note": "If a video doesn't fit the line, it goes on another channel.",
+          "fields": [
+            {
+              "key": "topic",
+              "label": "My channel is about",
+              "placeholder": "how old machines were made"
+            },
+            {
+              "key": "viewer",
+              "label": "For",
+              "placeholder": "people who like engineering"
+            }
+          ],
+          "items": [
+            {
+              "title": "Your line",
+              "where": "Top of your notes",
+              "text": "My channel is about {topic}, for {viewer}.",
+              "copyLabel": "Copy it into your notes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fifteen",
+      "title": "4. Post fifteen *before you judge it*",
+      "nav": "Post fifteen",
+      "lead": "Three videos can't tell you much. Tick one off each time you post, and stop to check at 5, 10 and 15.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "badge-fifteen",
+          "title": "Your first fifteen",
+          "note": "Your ticks stay in this browser.",
+          "items": [
+            {
+              "title": "Video 1"
+            },
+            {
+              "title": "Video 2"
+            },
+            {
+              "title": "Video 3"
+            },
+            {
+              "title": "Video 4"
+            },
+            {
+              "title": "Video 5",
+              "text": "Stop and check: are all five about the same thing?"
+            },
+            {
+              "title": "Video 6"
+            },
+            {
+              "title": "Video 7"
+            },
+            {
+              "title": "Video 8"
+            },
+            {
+              "title": "Video 9"
+            },
+            {
+              "title": "Video 10",
+              "text": "Stop and check: which title got the most clicks? Make two more like it."
+            },
+            {
+              "title": "Video 11"
+            },
+            {
+              "title": "Video 12"
+            },
+            {
+              "title": "Video 13"
+            },
+            {
+              "title": "Video 14"
+            },
+            {
+              "title": "Video 15",
+              "text": "Still nothing? Look at the topic and the titles, not the \"trust score\"."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Still stuck after fifteen? Check this",
+              "href": "/guide/view-jail?source=guide-badge",
+              "icon": "arrow-right"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Fifteen is my number from coaching, not YouTube's.",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "id": "skip",
+      "title": "What you can *skip*",
+      "nav": "What you can skip",
+      "tone": "sand",
+      "lead": "People say these raise your trust score. We couldn't find YouTube saying that anywhere.",
+      "blocks": [
+        {
+          "type": "cards",
+          "items": [
+            {
+              "title": "An old account",
+              "text": "You don't need one to do anything on this page.",
+              "icon": "clock"
+            },
+            {
+              "title": "Matching Instagram and TikTok pages",
+              "text": "Make them if you want to post there.",
+              "icon": "smartphone"
+            },
+            {
+              "title": "A hidden face trailer",
+              "text": "You can leave it out.",
+              "icon": "video"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "They're not harmful, just not proven."
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this checklist can't do",
+          "tone": "sand",
+          "paras": [
+            "**There's no score to look up.** You won't find one anywhere in YouTube, and nobody can sell you a higher one.",
+            "**Verifying opens features.** YouTube doesn't say it gets you more views.",
+            "**A clean, verified channel can still get no views.** Then it's the topic, the title or the video."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Two people who *kept posting*",
+    "lead": "They're examples, not promises.",
+    "ids": [
+      "ryan",
+      "leandro_ypp"
+    ]
+  },
+  "vsl": {
+    "title": "Verified? *Now give people a reason to click.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "What each level unlocks: YouTube Help, answer 9890437. Phone, ID and video checks, and what can restrict features: answer 9891124. Strikes: answer 2802032. All read 26 December 2026.",
+    "The three Studio pictures are stills from the animation on YouTube's own help page.",
+    "Few people see a new channel's first videos, one topic, and fifteen before you judge: Kevis's own teaching, not YouTube's."
+  ]
+}
