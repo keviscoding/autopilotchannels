@@ -1,0 +1,392 @@
+{
+  "slug": "easy-mode",
+  "keyword": "PLAYER",
+  "video": {
+    "job": "easy-1226",
+    "title": "YouTube on easy mode",
+    "ref": "my easy mode reel"
+  },
+  "promise": "All five channels, and the prompt that finds more.",
+  "asOf": "26 December 2026",
+  "meta": {
+    "title": "YouTube on easy mode: five small channels | HeadStart Channels",
+    "description": "Five faceless YouTube channels under 10,000 subscribers with big videos, why people click each one, and a prompt to help you find more.",
+    "ogImage": "/guide/easy-mode/og.jpg"
+  },
+  "hero": {
+    "kicker": "All five from the video",
+    "title": "YouTube *on easy mode.*",
+    "sub": "Find a small channel with big views. Work out why. **Make your own.**",
+    "fan": [
+      {
+        "src": "/guide/easy-mode/img/fan-haircuts.jpg",
+        "alt": "Viridion's Videos page: Every Men's Haircut Explained on 675K and Every Fashion Style Explained on 580K",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/easy-mode/img/fan-tanks.jpg",
+        "alt": "Steel Cutaway's Videos page: Inside the Super Pershing on 321K and Inside the StuG III on 80K",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/easy-mode/img/fan-pompeii.jpg",
+        "alt": "Antevum Documentary's Videos page: The Ice Age on 146K and The Destruction of Pompeii on 719K",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "5 small channels",
+      "1 prompt to paste",
+      "5 quick checks"
+    ]
+  },
+  "sections": [
+    {
+      "id": "five",
+      "title": "The *five channels*",
+      "nav": "The five channels",
+      "lead": "All five are under 10,000 subscribers. I read these numbers on YouTube on 26 December 2026.",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "One big video doesn't prove a niche",
+          "tone": "sand",
+          "paras": [
+            "Look for two or more. That's why each picture shows the channel's **two** biggest videos."
+          ]
+        },
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "icon": "cog",
+              "title": "Tanks, cut open",
+              "chips": [
+                "1.32K subscribers",
+                "5 long videos",
+                "Best: 321K"
+              ],
+              "img": {
+                "src": "/guide/easy-mode/img/tanks.jpg",
+                "alt": "Steel Cutaway's Videos page: Inside the Super Pershing on 321K and Inside the StuG III on 80K",
+                "frame": "phone",
+                "caption": "Steel Cutaway, 26 Dec. Its two biggest videos. Tap to open it.",
+                "href": "https://www.youtube.com/@SteelCutaway-o6z/videos"
+              },
+              "rows": [
+                {
+                  "label": "Why people click.",
+                  "text": "You see inside a machine you only know from the outside."
+                },
+                {
+                  "label": "The second video.",
+                  "text": "80K. Its other three got 11K to 59K."
+                },
+                {
+                  "label": "Your own version.",
+                  "text": "Submarines, bank vaults or lighthouses. *Ideas, not proven.*",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Steel Cutaway",
+                  "href": "https://www.youtube.com/@SteelCutaway-o6z/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "icon": "users",
+              "title": "Men's haircuts",
+              "chips": [
+                "2.37K subscribers",
+                "7 long videos",
+                "Best: 675K"
+              ],
+              "img": {
+                "src": "/guide/easy-mode/img/haircuts.jpg",
+                "alt": "Viridion's Videos page: Every Men's Haircut Explained on 675K and Every Fashion Style Explained on 580K",
+                "frame": "phone",
+                "caption": "Viridion, 26 Dec. Its two biggest videos. Tap to open it.",
+                "href": "https://www.youtube.com/@RealViridion/videos"
+              },
+              "rows": [
+                {
+                  "label": "Why people click.",
+                  "text": "Every man has had a haircut go wrong."
+                },
+                {
+                  "label": "The second video.",
+                  "text": "580K. Four more passed 100K, and the newest got 6.5K."
+                },
+                {
+                  "label": "Your own version.",
+                  "text": "Beards, glasses or suits. *Ideas, not proven.*",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Viridion",
+                  "href": "https://www.youtube.com/@RealViridion/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "icon": "flame",
+              "title": "Pompeii",
+              "chips": [
+                "2.01K subscribers",
+                "4 long videos",
+                "Best: 719K"
+              ],
+              "img": {
+                "src": "/guide/easy-mode/img/pompeii.jpg",
+                "alt": "Antevum Documentary's Videos page: The Ice Age on 146K and The Destruction of Pompeii on 719K",
+                "frame": "phone",
+                "caption": "Antevum Documentary, 26 Dec. Its two biggest videos. Tap to open it.",
+                "href": "https://www.youtube.com/@AntevumDocumentary/videos"
+              },
+              "rows": [
+                {
+                  "label": "Why people click.",
+                  "text": "You know how it ends. They don't."
+                },
+                {
+                  "label": "The second video.",
+                  "text": "146K. Its Chernobyl video got 1.3K in two weeks."
+                },
+                {
+                  "label": "Your own version.",
+                  "text": "The last day of another lost city. *Ideas, not proven.*",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Antevum Documentary",
+                  "href": "https://www.youtube.com/@AntevumDocumentary/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 4,
+              "icon": "store",
+              "title": "Dollar General",
+              "chips": [
+                "4.67K subscribers",
+                "5 long videos",
+                "Best: 593K"
+              ],
+              "img": {
+                "src": "/guide/easy-mode/img/shops.jpg",
+                "alt": "Broker's Videos page: one video on Arby's at 107K and one on Dollar General at 593K",
+                "frame": "phone",
+                "caption": "Broker, 26 Dec. Its two biggest videos. Tap to open it.",
+                "href": "https://www.youtube.com/@GetBroker/videos"
+              },
+              "rows": [
+                {
+                  "label": "Why people click.",
+                  "text": "\"How is that shop still open?\""
+                },
+                {
+                  "label": "The second video.",
+                  "text": "107K, and it asks the same question about Arby's."
+                },
+                {
+                  "label": "Your own version.",
+                  "text": "Another shop everyone walks past. *Ideas, not proven.*",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Broker",
+                  "href": "https://www.youtube.com/@GetBroker/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 5,
+              "icon": "trees",
+              "title": "Scary forests",
+              "chips": [
+                "9.21K subscribers",
+                "6 long videos",
+                "Best: 2M"
+              ],
+              "img": {
+                "src": "/guide/easy-mode/img/forest.jpg",
+                "alt": "SB docs's Videos page: Never Go Camping Alone in Zion National Park on 306K and Most Disturbing United States Forest Incidents on 2M",
+                "frame": "phone",
+                "caption": "SB docs, 26 Dec. Its two biggest videos. Tap to open it.",
+                "href": "https://www.youtube.com/@theSBdocs/videos"
+              },
+              "rows": [
+                {
+                  "label": "Why people click.",
+                  "text": "A real place, with a story that doesn't add up."
+                },
+                {
+                  "label": "The second video.",
+                  "text": "306K. All six got at least 43K."
+                },
+                {
+                  "label": "Your own version.",
+                  "text": "Lakes, caves or mountain roads. *Ideas, not proven.*",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See SB docs",
+                  "href": "https://www.youtube.com/@theSBdocs/videos",
+                  "icon": "play"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modes",
+      "title": "The *four modes*",
+      "nav": "The four modes",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "cards",
+          "items": [
+            {
+              "title": "A random niche: hard",
+              "text": "You don't know if anybody wants it.",
+              "icon": "x"
+            },
+            {
+              "title": "A huge channel's niche: still hard",
+              "text": "People click because they already know that channel.",
+              "icon": "x"
+            },
+            {
+              "title": "Copying a small one: still hard",
+              "text": "They already made that video.",
+              "icon": "x"
+            },
+            {
+              "title": "Your own version: easy mode",
+              "text": "Find a small channel, work out why people click, then make your own. It's still work. You're just not guessing any more.",
+              "icon": "check"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "find",
+      "title": "Find *five more*",
+      "nav": "The prompt",
+      "lead": "Paste this into Claude with web search on. Put your topic in the brackets.",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "Prompt",
+          "text": "I want to start a faceless YouTube channel about [topic I like]. Search YouTube and find 10 channels under 10,000 subscribers that posted a long video with over 100,000 views in the last 60 days. For each one give me the link, subscribers, number of videos, and the views of its last six videos. Leave out channels where only one video did well. If you can't open a page or read a number, say so. Don't guess. Then, for the best three, tell me in one plain sentence why someone would click, and give me five video ideas of my own that use the same reason on a different subject."
+        },
+        {
+          "type": "p",
+          "text": "Try it, then check every channel yourself. The prompt is ours, and Claude can get YouTube numbers wrong.",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "id": "check",
+      "title": "Check it *yourself*",
+      "nav": "Five quick checks",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "player-check",
+          "title": "Before you make anything",
+          "note": "Five ticks: make the first video. Your ticks stay in this browser.",
+          "items": [
+            {
+              "title": "I opened the channel and the numbers are real"
+            },
+            {
+              "title": "At least two of its last six videos did well"
+            },
+            {
+              "title": "I can say why people click in one sentence"
+            },
+            {
+              "title": "My video is about something different"
+            },
+            {
+              "title": "I'd still like this topic after 30 videos"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Score your niche out of 12",
+              "href": "/guide/grade-a-niche?source=guide-player",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What \"easy mode\" doesn't mean",
+          "tone": "sand",
+          "paras": [
+            "**It doesn't mean easy money.** You still have to make good videos, and most channels take a while.",
+            "**These channels are small and new to us.** Any of them could slow down next month.",
+            "**We don't know what they earn.** They're public examples, and none of them are ours.",
+            "**YouTube doesn't promise small channels anything.** They're useful to study because their name isn't doing the work."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Two people we *do work with*",
+    "lead": "The five channels above aren't ours. These two are clients. They're examples, not promises.",
+    "ids": [
+      "ryan",
+      "bara"
+    ]
+  },
+  "vsl": {
+    "title": "Found your channel? *Here's what's next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Subscribers, video counts and views: each channel's own Videos page on YouTube, read 26 December 2026. We counted long videos only; Viridion's page says 12 which seems to include its Shorts.",
+    "The pictures are those same pages, cut down to the top and the two biggest videos.",
+    "The four modes, the ideas, the prompt and the checks are ours."
+  ]
+}
