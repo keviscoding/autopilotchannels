@@ -1,0 +1,401 @@
+{
+  "slug": "quiet-niches",
+  "keyword": "WHISPER",
+  "video": {
+    "job": "quiet-DgXux-1226",
+    "title": "Five quiet YouTube niches",
+    "ref": "my five quiet niches reel"
+  },
+  "promise": "All five, and how to start your own.",
+  "asOf": "26 December 2026",
+  "meta": {
+    "title": "Five quiet YouTube niches, and how to start one | HeadStart Channels",
+    "description": "Five quiet YouTube niches with a real channel for each: why people click, what to watch out for, first titles to try, and how to start one evening.",
+    "ogImage": "/guide/quiet-niches/og.jpg"
+  },
+  "hero": {
+    "kicker": "All five from the video",
+    "title": "Five quiet niches. *Start one tonight.*",
+    "sub": "A real channel for each one, first titles to try, and **what to do in one evening.**",
+    "fan": [
+      {
+        "src": "/guide/quiet-niches/img/fan-monsters.jpg",
+        "alt": "Lore on Record's Videos page: The 1973 Illinois MONSTER Encounter on 172K and The 1988 South Carolina Lizard Man Encounter on 132K",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/quiet-niches/img/fan-remote.jpg",
+        "alt": "EdgeOfEarth's Videos page: The Horrors of Appalachia on 622K and The Horrors of Antarctica on 2.2M",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/quiet-niches/img/fan-fantasy.jpg",
+        "alt": "Probably True Tales's Videos page: Mordor Shouldn't Work on 552K and Why Old Valyria Shouldn't Have Worked on 583K",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "5 real channels",
+      "1 prompt to paste",
+      "One evening"
+    ]
+  },
+  "sections": [
+    {
+      "id": "five",
+      "title": "The *five*",
+      "nav": "The five niches",
+      "lead": "I read these numbers on YouTube on 26 December 2026. \"Channels found\" is our own search on 23 and 24 December, **so there may be more.**",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "icon": "compass",
+              "title": "The dark side of remote places",
+              "chips": [
+                "28.4K subscribers",
+                "2.2M on one video",
+                "3 channels found"
+              ],
+              "img": {
+                "src": "/guide/quiet-niches/img/remote.jpg",
+                "alt": "EdgeOfEarth's Videos page: The Horrors of Appalachia on 622K and The Horrors of Antarctica on 2.2M",
+                "frame": "phone",
+                "caption": "EdgeOfEarth, 26 Dec. Two of its videos. Tap to open it.",
+                "href": "https://www.youtube.com/@OfficialEdgeOfEarth/videos"
+              },
+              "rows": [
+                {
+                  "label": "Why people click.",
+                  "text": "A place you'll never go, and what it does to people."
+                },
+                {
+                  "label": "Watch out for.",
+                  "text": "The place matters. Its video \"The Fear of Death\" isn't about a place, and it got 13K. Use real facts, not made-up horror."
+                },
+                {
+                  "label": "What we found.",
+                  "text": "3 channels. 2 winning, 1 failing."
+                },
+                {
+                  "label": "Titles to try.",
+                  "text": "The Horrors of the Sahara. Ghost Towns of Siberia. The Horrors of the Atacama. *Ideas, not proven.*",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See EdgeOfEarth",
+                  "href": "https://www.youtube.com/@OfficialEdgeOfEarth/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "icon": "eye",
+              "title": "Monster sightings",
+              "chips": [
+                "2.79K subscribers",
+                "172K on one video",
+                "11 channels found"
+              ],
+              "img": {
+                "src": "/guide/quiet-niches/img/monsters.jpg",
+                "alt": "Lore on Record's Videos page: The 1973 Illinois MONSTER Encounter on 172K and The 1988 South Carolina Lizard Man Encounter on 132K",
+                "frame": "phone",
+                "caption": "Lore on Record, 26 Dec. Two of its videos. Tap to open it.",
+                "href": "https://www.youtube.com/@LoreonRecord/videos"
+              },
+              "rows": [
+                {
+                  "label": "Why people click.",
+                  "text": "A year, a state and a creature, told seriously."
+                },
+                {
+                  "label": "Watch out for.",
+                  "text": "The videos are long: about 16 to 53 minutes. Say \"reported\", never \"real\"."
+                },
+                {
+                  "label": "What we found.",
+                  "text": "11 channels. 5 winning, 4 failing."
+                },
+                {
+                  "label": "Titles to try.",
+                  "text": "Pick your state, find its old newspaper reports, then use the year, the state and the creature. *Ideas, not proven.*",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Lore on Record",
+                  "href": "https://www.youtube.com/@LoreonRecord/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "icon": "map",
+              "title": "Fantasy places that make no sense",
+              "chips": [
+                "21.7K subscribers",
+                "552K on one video",
+                "8 channels found"
+              ],
+              "img": {
+                "src": "/guide/quiet-niches/img/fantasy.jpg",
+                "alt": "Probably True Tales's Videos page: Mordor Shouldn't Work on 552K and Why Old Valyria Shouldn't Have Worked on 583K",
+                "frame": "phone",
+                "caption": "Probably True Tales, 26 Dec. Two of its videos. Tap to open it.",
+                "href": "https://www.youtube.com/@ProbablyTrueTales/videos"
+              },
+              "rows": [
+                {
+                  "label": "Why people click.",
+                  "text": "Something you love, checked with real-world logic."
+                },
+                {
+                  "label": "Watch out for.",
+                  "text": "Draw your own pictures and never use film clips. These worlds belong to someone."
+                },
+                {
+                  "label": "What we found.",
+                  "text": "8 channels. 3 winning, 5 failing."
+                },
+                {
+                  "label": "Titles to try.",
+                  "text": "How Would Gondor Feed Itself? Why the Night's Watch Couldn't Work. Who Pays for Hogwarts? *Ideas, not proven.*",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Probably True Tales",
+                  "href": "https://www.youtube.com/@ProbablyTrueTales/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 4,
+              "icon": "lightbulb",
+              "title": "The weird decisions Nintendo made",
+              "chips": [
+                "15.9K subscribers",
+                "1.1M on one video",
+                "12 channels found"
+              ],
+              "img": {
+                "src": "/guide/quiet-niches/img/nintendo.jpg",
+                "alt": "Bistendo's Videos page: Nintendo's Most Over-Engineered Console on 1.1M and Why Smash 6 Is Almost Impossible on 1.2M",
+                "frame": "phone",
+                "caption": "Bistendo, 26 Dec. Two of its videos. Tap to open it.",
+                "href": "https://www.youtube.com/@Bistendo1997/videos"
+              },
+              "rows": [
+                {
+                  "label": "Why people click.",
+                  "text": "Smart people did something strange, and there's a reason."
+                },
+                {
+                  "label": "Watch out for.",
+                  "text": "It needs real research. Go easy on game footage."
+                },
+                {
+                  "label": "What we found.",
+                  "text": "12 channels. 4 winning, 6 failing."
+                },
+                {
+                  "label": "Titles to try.",
+                  "text": "Ask the same question about Sega, Sony, LEGO or Kodak. *Ideas, not proven.*",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Bistendo",
+                  "href": "https://www.youtube.com/@Bistendo1997/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 5,
+              "icon": "layers",
+              "title": "How cities get built",
+              "chips": [
+                "62.8K subscribers",
+                "1.2M on one video",
+                "12 channels found"
+              ],
+              "img": {
+                "src": "/guide/quiet-niches/img/cities.jpg",
+                "alt": "Urban Planner Explained's Videos page: Every Level of City Size Explained on 1.2M and Every City Layout Explained on 230K",
+                "frame": "phone",
+                "caption": "Urban Planner Explained, 26 Dec. Two of its videos. Tap to open it.",
+                "href": "https://www.youtube.com/@UrbanPlannerExplained/videos"
+              },
+              "rows": [
+                {
+                  "label": "Why people click.",
+                  "text": "You live in one, and nobody's explained it to you."
+                },
+                {
+                  "label": "Watch out for.",
+                  "text": "It's the biggest channel of the five, and \"Every X explained\" is a common title now."
+                },
+                {
+                  "label": "What we found.",
+                  "text": "12 channels. 4 winning, 5 failing."
+                },
+                {
+                  "label": "Titles to try.",
+                  "text": "Every Type of Bridge. Every Type of Airport. Every Level of Traffic. *Ideas, not proven.*",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Urban Planner Explained",
+                  "href": "https://www.youtube.com/@UrbanPlannerExplained/videos",
+                  "icon": "play"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**\"Failing\"** means small views or no new videos when we looked.",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "id": "start",
+      "title": "How to start yours *in one evening*",
+      "nav": "Start in one evening",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Pick the one you'd watch anyway."
+            },
+            {
+              "title": "Open its best three and worst three videos.",
+              "text": "Write one line on what's different."
+            },
+            {
+              "title": "Search your first title on YouTube.",
+              "text": "More than a few small channels already doing it this month? Go narrower."
+            },
+            {
+              "title": "Screenshot the channel's Videos page.",
+              "text": "Put it into a new Claude chat, then paste this under it."
+            }
+          ]
+        },
+        {
+          "type": "copy",
+          "label": "Prompt",
+          "text": "This is a small YouTube niche with very few channels in it.\n1. In one line, why do people click the best ones and skip the worst ones?\n2. Give me 15 titles in the same spirit, about subjects this channel hasn't covered.\n3. For each one, tell me what I'd need to look up, and where a trustworthy source would be.\n4. Mark the 3 you'd make first, and say why. If you're guessing, say so.\nDon't make up facts or view numbers."
+        },
+        {
+          "type": "p",
+          "text": "The prompt is ours and hasn't been tested.",
+          "size": "small"
+        },
+        {
+          "type": "callout",
+          "icon": "play",
+          "title": "Then make the first one",
+          "tone": "green",
+          "paras": [
+            "Don't judge it until you've made ten to fifteen."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "check",
+      "title": "Before you *make anything*",
+      "nav": "Check your idea",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "whisper-check",
+          "title": "Ready to start?",
+          "note": "Your ticks stay in this browser.",
+          "items": [
+            {
+              "title": "I'd watch this myself"
+            },
+            {
+              "title": "I know why its best videos beat its worst"
+            },
+            {
+              "title": "I searched my first title",
+              "text": "Only a few small channels are doing it this month."
+            },
+            {
+              "title": "I know where my facts will come from"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Score your niche out of 12",
+              "href": "/guide/grade-a-niche?source=guide-whisper",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What \"quiet\" doesn't mean",
+          "tone": "sand",
+          "paras": [
+            "**It doesn't mean empty.** We found 3 to 12 channels in each one, and we may have missed some.",
+            "**It doesn't mean easy.** Some channels in every one of these are failing.",
+            "**We don't know what these channels earn.** They're public examples, and none of them are ours.",
+            "**The titles are ideas.** Nobody has proved them yet."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "People we *do work with*",
+    "lead": "The five channels above aren't ours. These two are clients. They're examples, not promises.",
+    "ids": [
+      "rich_plate",
+      "leandro_ypp"
+    ]
+  },
+  "vsl": {
+    "title": "Picked one? *Here's what's next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Views and subscribers: each channel's own Videos page on YouTube, read 26 December 2026. The pictures are those same pages, cut down to the top and two of the videos.",
+    "Channels found, winning and failing: our own search, 23 and 24 December 2026.",
+    "The titles, the steps and the prompt are ours."
+  ]
+}
