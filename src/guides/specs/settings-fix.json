@@ -1,0 +1,373 @@
+{
+  "slug": "settings-fix",
+  "keyword": "HAMMER",
+  "video": {
+    "job": "settings-DfpFi-1226",
+    "title": "Settings to fix your YouTube channel",
+    "ref": "my settings reel"
+  },
+  "promise": "Every setting, and where it is.",
+  "asOf": "26 December 2026",
+  "meta": {
+    "title": "Six YouTube settings to fix today | HeadStart Channels",
+    "description": "Six free YouTube settings, where to click for each one, what it does, and what to be careful with. About 20 minutes on a computer.",
+    "ogImage": "/guide/settings-fix/og.jpg"
+  },
+  "hero": {
+    "kicker": "Every setting from the video",
+    "title": "Six settings. *Done in 20 minutes.*",
+    "sub": "Open YouTube Studio on a computer and go down the list. These help, but **no setting fixes a bad video.**",
+    "fan": [
+      {
+        "src": "/guide/settings-fix/img/yt-dub.jpg",
+        "alt": "YouTube Help: Settings, Channel, Advanced settings, and the Allow automatic dubbing box must be checked",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/settings-fix/img/yt-audience.jpg",
+        "alt": "YouTube Help: Set your channel's audience: Settings, Channel, Advanced settings, then choose under Audience",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/settings-fix/img/yt-ab.jpg",
+        "alt": "YouTube Help: Run an A/B test: open the video, then click A/B Testing in the Title box or under Thumbnail",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "6 settings",
+      "All free",
+      "On a computer"
+    ]
+  },
+  "sections": [
+    {
+      "id": "list",
+      "title": "Tick them off *as you go*",
+      "nav": "The checklist",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "hammer",
+          "title": "Your six settings",
+          "note": "Your ticks stay in this browser. Where to click is below.",
+          "items": [
+            {
+              "title": "Not made for kids",
+              "text": "Only if it's true."
+            },
+            {
+              "title": "Automatic dubbing is on"
+            },
+            {
+              "title": "An end screen on my videos"
+            },
+            {
+              "title": "Phone number and ID verified",
+              "text": "Do this before the thumbnail test."
+            },
+            {
+              "title": "Three thumbnails testing",
+              "text": "On one long video."
+            },
+            {
+              "title": "Upload defaults filled in"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "open",
+      "title": "First, *open Settings*",
+      "nav": "Open Settings",
+      "tone": "sand",
+      "lead": "Four of the six are in here.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Go to YouTube Studio and click Settings.",
+              "text": "[studio.youtube.com](https://studio.youtube.com), bottom of the left menu.",
+              "img": {
+                "src": "/guide/settings-fix/img/studio-settings.jpg",
+                "alt": "YouTube's own picture of the Studio dashboard, with the cursor on Settings at the bottom of the left menu",
+                "frame": "browser"
+              }
+            },
+            {
+              "title": "Click Channel.",
+              "text": "**Advanced settings** has numbers 1 and 2. **Feature eligibility** has number 5.",
+              "img": {
+                "src": "/guide/settings-fix/img/studio-channel.jpg",
+                "alt": "YouTube's own picture of the Settings box: Channel selected, with the tabs Basic info, Advanced settings and Feature eligibility",
+                "frame": "browser",
+                "caption": "Both pictures are YouTube's own."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "six",
+      "title": "The six, *and where they are*",
+      "nav": "The six settings",
+      "lead": "Each picture is YouTube's own page. Tap it if your screen looks different.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "icon": "users",
+              "title": "Not made for kids",
+              "chips": [
+                "Only if it's true"
+              ],
+              "img": {
+                "src": "/guide/settings-fix/img/yt-audience.jpg",
+                "alt": "YouTube Help: Set your channel's audience: Settings, Channel, Advanced settings, then choose under Audience",
+                "frame": "phone",
+                "caption": "YouTube Help, 26 Dec. Tap to open it.",
+                "href": "https://support.google.com/youtube/answer/9527654"
+              },
+              "rows": [
+                {
+                  "label": "Where.",
+                  "text": "Settings > Channel > Advanced settings > Audience > **No**."
+                },
+                {
+                  "label": "What it does.",
+                  "text": "Keeps your comments, the notification bell, end screens and personalized ads. YouTube turns those off on videos made for kids."
+                },
+                {
+                  "label": "Careful.",
+                  "text": "It's a legal rule. If you make videos for children, pick **Yes**.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "icon": "languages",
+              "title": "Automatic dubbing",
+              "chips": [
+                "Same page as number 1"
+              ],
+              "img": {
+                "src": "/guide/settings-fix/img/yt-dub.jpg",
+                "alt": "YouTube Help: Settings, Channel, Advanced settings, and the Allow automatic dubbing box must be checked",
+                "frame": "phone",
+                "caption": "YouTube Help, 26 Dec. Tap to open it.",
+                "href": "https://support.google.com/youtube/answer/15569972"
+              },
+              "rows": [
+                {
+                  "label": "Where.",
+                  "text": "Settings > Channel > Advanced settings > tick **Allow automatic dubbing**."
+                },
+                {
+                  "label": "What it does.",
+                  "text": "Adds translated voices to your new videos, so people can watch in other languages."
+                },
+                {
+                  "label": "Careful.",
+                  "text": "It's already on for most channels that can have it. Set your video's language correctly first, because you can't edit the dubs.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "icon": "monitor-play",
+              "title": "An end screen",
+              "chips": [
+                "Last 5 to 20 seconds"
+              ],
+              "img": {
+                "src": "/guide/settings-fix/img/yt-end.jpg",
+                "alt": "YouTube Help: Add an end screen: Content, your video, Editor, End screen",
+                "frame": "phone",
+                "caption": "YouTube Help, 26 Dec. Tap to open it.",
+                "href": "https://support.google.com/youtube/answer/6388789"
+              },
+              "rows": [
+                {
+                  "label": "Where.",
+                  "text": "Content > your video > Editor > **End screen**. Add a video."
+                },
+                {
+                  "label": "What it does.",
+                  "text": "Gives people your next video to click."
+                },
+                {
+                  "label": "Careful.",
+                  "text": "The video has to be 25 seconds or longer.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 4,
+              "icon": "image",
+              "title": "Test three thumbnails",
+              "chips": [
+                "Long videos only",
+                "On a computer"
+              ],
+              "img": {
+                "src": "/guide/settings-fix/img/yt-ab.jpg",
+                "alt": "YouTube Help: Run an A/B test: open the video, then click A/B Testing in the Title box or under Thumbnail",
+                "frame": "phone",
+                "caption": "YouTube Help, 26 Dec. Tap to open it.",
+                "href": "https://support.google.com/youtube/answer/13861714"
+              },
+              "rows": [
+                {
+                  "label": "Where.",
+                  "text": "Content > your video > under Thumbnail, click **A/B Testing** > Thumbnail only."
+                },
+                {
+                  "label": "What it does.",
+                  "text": "YouTube shows all three to different people, then keeps the one with the most watch time. If there's no clear winner, it keeps the first one you uploaded."
+                },
+                {
+                  "label": "Careful.",
+                  "text": "You need number 5 first. Don't change the title or thumbnail while it's running, or the test stops.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 5,
+              "icon": "shield-check",
+              "title": "Your phone number and ID",
+              "chips": [
+                "Unlocks number 4"
+              ],
+              "img": {
+                "src": "/guide/settings-fix/img/studio-feature-eligibility.jpg",
+                "alt": "YouTube's own picture of the Feature eligibility tab: Standard features enabled, Intermediate and Advanced features eligible",
+                "frame": "browser",
+                "caption": "YouTube's own picture of the page."
+              },
+              "rows": [
+                {
+                  "label": "Where.",
+                  "text": "Settings > Channel > **Feature eligibility**."
+                },
+                {
+                  "label": "What it does.",
+                  "text": "Unlocks testing thumbnails, and more. A quick video or enough channel history works instead of ID."
+                }
+              ],
+              "links": [
+                {
+                  "label": "Do this one step by step",
+                  "href": "/guide/trust-score?source=guide-hammer",
+                  "icon": "arrow-right"
+                }
+              ]
+            },
+            {
+              "n": 6,
+              "icon": "file-text",
+              "title": "Upload defaults",
+              "chips": [
+                "Set it once"
+              ],
+              "img": {
+                "src": "/guide/settings-fix/img/yt-defsteps.jpg",
+                "alt": "YouTube Help: Choose default upload settings: Settings, Upload defaults, then the Basic info and Advanced settings tabs",
+                "frame": "phone",
+                "caption": "YouTube Help, 26 Dec. Tap to open it.",
+                "href": "https://support.google.com/youtube/answer/2660027"
+              },
+              "rows": [
+                {
+                  "label": "Where.",
+                  "text": "Settings > **Upload defaults**."
+                },
+                {
+                  "label": "What it does.",
+                  "text": "Fills in your description and language every time you upload from a computer. You can still change them on each video."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "title": "Which page *do you need?*",
+      "nav": "New channel or running?",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "cards",
+          "items": [
+            {
+              "title": "Already posting?",
+              "text": "You're on the right page.",
+              "icon": "check"
+            },
+            {
+              "title": "Haven't posted yet?",
+              "text": "Start with the settings to check before your first post.",
+              "icon": "play"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Before your first post",
+              "href": "/guide/youtube-settings?source=guide-hammer",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What settings can't do",
+          "tone": "sand",
+          "paras": [
+            "**They won't make people watch.** The idea, the title and the video do that.",
+            "**A test doesn't always find a winner.** YouTube says that's normal. One reason is that not enough people saw the video.",
+            "**We left two tips off.** Unblocking alcohol and gambling ads, and posting before your busiest hour. We couldn't confirm either with YouTube."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Two people who *kept making videos*",
+    "lead": "No setting did this for them. They're examples, not promises.",
+    "ids": [
+      "rich_plate",
+      "leandro_views"
+    ]
+  },
+  "vsl": {
+    "title": "Settings done? *Now the part that matters.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "YouTube Help, read 26 December 2026. Audience: answer 9527654. Automatic dubbing: 15569972. End screens: 6388789. A/B testing: 13861714. What each check unlocks: 9890437. Upload defaults: 2660027.",
+    "The Studio pictures are stills from the animation on YouTube's own help page (answer 9891124)."
+  ]
+}

@@ -532,6 +532,16 @@
             "**No setting makes a video go viral.** A Short that did well makes a follow-up a better bet, never a sure thing.",
             "**HistoryMarche isn't ours.** It's a public example, checked on 22 Dec."
           ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Already posting? Six more settings",
+              "href": "/guide/settings-fix?source=guide-button",
+              "icon": "arrow-right"
+            }
+          ]
         }
       ]
     }
