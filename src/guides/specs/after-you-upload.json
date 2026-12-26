@@ -1,0 +1,428 @@
+{
+  "slug": "after-you-upload",
+  "keyword": "COFFEE",
+  "video": {
+    "job": "after-DfmR5-1226",
+    "title": "Never do these after you upload",
+    "ref": "my after you upload reel"
+  },
+  "promise": "What to do at every step after you upload.",
+  "asOf": "26 December 2026",
+  "meta": {
+    "title": "What to do after you upload a YouTube video | HeadStart Channels",
+    "description": "What to do after you upload a YouTube video: the first hour, the first day, day 3 and day 7, and what to do if it flops or takes off.",
+    "ogImage": "/guide/after-you-upload/og.jpg"
+  },
+  "hero": {
+    "kicker": "The other half of the video",
+    "title": "You posted it. *Now do this.*",
+    "sub": "The video was the don'ts. **This page is the do's**, in order, for one video.",
+    "fan": [
+      {
+        "src": "/guide/after-you-upload/img/yt-under.jpg",
+        "alt": "YouTube Help: if one of your videos under-performs, what matters is how viewers respond to each video",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/after-you-upload/img/yt-title.jpg",
+        "alt": "YouTube Help: changing your title and thumbnail can be an effective way to get more views, but don't change what's working",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/after-you-upload/img/yt-ret.jpg",
+        "alt": "YouTube Help: Measure key moments for audience retention, which typically takes 1 to 2 days to process",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "7 steps",
+      "For one video",
+      "Free"
+    ]
+  },
+  "sections": [
+    {
+      "id": "tick",
+      "title": "Tick it off *for one video*",
+      "nav": "The checklist",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "coffee",
+          "title": "This upload",
+          "note": "Your ticks stay in this browser. Untick them for your next video.",
+          "items": [
+            {
+              "title": "Before: watched it once, checked the settings"
+            },
+            {
+              "title": "First hour: pinned a question, closed the tab",
+              "text": "Coffee."
+            },
+            {
+              "title": "First day: started the next video"
+            },
+            {
+              "title": "Day 2 to 3: looked once, wrote one line"
+            },
+            {
+              "title": "Day 7: compared it with my others at day 7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "title": "What to do, *and when*",
+      "nav": "Every step",
+      "lead": "I've marked which parts are my advice and which are YouTube's. The pictures are YouTube's own pages.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "icon": "check",
+              "title": "Before you post",
+              "chips": [
+                "10 minutes"
+              ],
+              "rows": [
+                {
+                  "label": "Do this.",
+                  "text": "Upload it as **unlisted** and watch it through once. Check the title, the thumbnail, the end screen and \"not made for kids\" (only if that's true). Then make it public.",
+                  "accent": true
+                },
+                {
+                  "label": "Not this.",
+                  "text": "Fixing it once people are watching."
+                },
+                {
+                  "label": "Who says so.",
+                  "text": "Watching it first is my advice. YouTube says starting unlisted doesn't hurt the video."
+                }
+              ],
+              "img": {
+                "src": "/guide/after-you-upload/img/yt-priv.jpg",
+                "alt": "YouTube Help: Change video privacy settings: Content, then Visibility, then Public, Private or Unlisted",
+                "frame": "phone",
+                "caption": "YouTube Help, 26 Dec. Tap to open it.",
+                "href": "https://support.google.com/youtube/answer/157177"
+              },
+              "links": [
+                {
+                  "label": "Where those settings are",
+                  "href": "/guide/settings-fix?source=guide-coffee",
+                  "icon": "arrow-right"
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "icon": "clock",
+              "title": "The first hour",
+              "chips": [
+                "Close the tab"
+              ],
+              "rows": [
+                {
+                  "label": "Do this.",
+                  "text": "Pin a comment with a question in it. Then close the tab and make a coffee.",
+                  "accent": true
+                },
+                {
+                  "label": "Not this.",
+                  "text": "Watching your own video, sending it to your family, or refreshing the views. And never buy views or swap subs."
+                },
+                {
+                  "label": "Who says so.",
+                  "text": "The family and refreshing part is my advice. The bought views and sub swaps are YouTube's rule."
+                }
+              ],
+              "img": {
+                "src": "/guide/after-you-upload/img/yt-fake.jpg",
+                "alt": "YouTube Help: no bought views, and no subscribing to people only if they subscribe back",
+                "frame": "phone",
+                "caption": "YouTube Help, 26 Dec. Tap to open it.",
+                "href": "https://support.google.com/youtube/answer/3399767"
+              },
+              "links": [
+                {
+                  "label": "No pin button? You need advanced features",
+                  "href": "/guide/trust-score?source=guide-coffee",
+                  "icon": "arrow-right"
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "icon": "play",
+              "title": "The first day",
+              "chips": [
+                "Next video"
+              ],
+              "rows": [
+                {
+                  "label": "Do this.",
+                  "text": "Start the next video. Reply to real comments.",
+                  "accent": true
+                },
+                {
+                  "label": "Not this.",
+                  "text": "Deleting it, making it private, or swapping the title in a panic."
+                },
+                {
+                  "label": "Who says so.",
+                  "text": "My advice. YouTube also says not to check your click rate straight after uploading."
+                }
+              ],
+              "img": {
+                "src": "/guide/after-you-upload/img/yt-ctr.jpg",
+                "alt": "YouTube Help: Impressions and click-through-rate FAQs",
+                "frame": "phone",
+                "caption": "YouTube Help, 26 Dec. Tap to open it.",
+                "href": "https://support.google.com/youtube/answer/7628154"
+              }
+            },
+            {
+              "n": 4,
+              "icon": "eye",
+              "title": "Day 2 to 3",
+              "chips": [
+                "Look once"
+              ],
+              "rows": [
+                {
+                  "label": "Do this.",
+                  "text": "Look at two things: how many people clicked, and how many were still there after 30 seconds. Write one line about it.",
+                  "accent": true
+                },
+                {
+                  "label": "Not this.",
+                  "text": "Changing five things at once."
+                },
+                {
+                  "label": "Who says so.",
+                  "text": "The one line is my advice. YouTube says the \"where they left\" graph usually takes 1 to 2 days to show up."
+                }
+              ],
+              "img": {
+                "src": "/guide/after-you-upload/img/yt-ret.jpg",
+                "alt": "YouTube Help: Measure key moments for audience retention, which typically takes 1 to 2 days to process",
+                "frame": "phone",
+                "caption": "YouTube Help, 26 Dec. Tap to open it.",
+                "href": "https://support.google.com/youtube/answer/9314415"
+              }
+            },
+            {
+              "n": 5,
+              "icon": "calendar",
+              "title": "Day 7",
+              "chips": [
+                "Compare fairly"
+              ],
+              "rows": [
+                {
+                  "label": "Do this.",
+                  "text": "Compare it with your other videos at day 7.",
+                  "accent": true
+                },
+                {
+                  "label": "Not this.",
+                  "text": "Comparing it with your best one ever, or changing your niche."
+                },
+                {
+                  "label": "Who says so.",
+                  "text": "My advice. Day 7 is our number, not YouTube's."
+                }
+              ]
+            },
+            {
+              "n": 6,
+              "icon": "info",
+              "title": "If it flopped",
+              "chips": [
+                "Change one thing"
+              ],
+              "rows": [
+                {
+                  "label": "Do this.",
+                  "text": "Leave it up. Keep the topic, and change **one** thing next time: the title idea, or the first 30 seconds.",
+                  "accent": true
+                },
+                {
+                  "label": "Not this.",
+                  "text": "Posting the same file again."
+                },
+                {
+                  "label": "Who says so.",
+                  "text": "My advice. YouTube says what matters is how people respond to each video."
+                }
+              ],
+              "img": {
+                "src": "/guide/after-you-upload/img/yt-under.jpg",
+                "alt": "YouTube Help: if one of your videos under-performs, what matters is how viewers respond to each video",
+                "frame": "phone",
+                "caption": "YouTube Help, 26 Dec. Tap to open it.",
+                "href": "https://support.google.com/youtube/answer/141805"
+              }
+            },
+            {
+              "n": 7,
+              "icon": "rocket",
+              "title": "If it blew up",
+              "chips": [
+                "Make the next one"
+              ],
+              "rows": [
+                {
+                  "label": "Do this.",
+                  "text": "Leave its title alone. Add an end screen if it hasn't got one. Make the next video for the same viewer this week.",
+                  "accent": true
+                },
+                {
+                  "label": "Not this.",
+                  "text": "Changing the topic or the style."
+                },
+                {
+                  "label": "Who says so.",
+                  "text": "The next video is my advice. \"Don't change what's working\" is YouTube's."
+                }
+              ],
+              "img": {
+                "src": "/guide/after-you-upload/img/yt-title.jpg",
+                "alt": "YouTube Help: changing your title and thumbnail can be an effective way to get more views, but don't change what's working",
+                "frame": "phone",
+                "caption": "YouTube Help, 26 Dec. Tap to open it.",
+                "href": "https://support.google.com/youtube/answer/141805"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "log",
+      "title": "Your *one line*",
+      "nav": "The one-line log",
+      "tone": "sand",
+      "lead": "Do this on day 2 or 3. In YouTube Studio, go to Content, pick the video, then Analytics.",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "My one-line log",
+          "note": "Type your answers, then copy the line into your notes.",
+          "fields": [
+            {
+              "key": "video",
+              "label": "Video",
+              "placeholder": "the title"
+            },
+            {
+              "key": "clicked",
+              "label": "Clicked %",
+              "placeholder": "the click-through rate"
+            },
+            {
+              "key": "left",
+              "label": "Where they left",
+              "placeholder": "the first big drop on the graph"
+            },
+            {
+              "key": "change",
+              "label": "One thing to change",
+              "placeholder": "the first 30 seconds"
+            }
+          ],
+          "items": [
+            {
+              "title": "The line",
+              "where": "Your notes, one line for each video",
+              "copyLabel": "Copy the line",
+              "text": "{video} / clicked: {clicked} / they left at: {left} / next time I change: {change}"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "After five videos, read the lines together. If the same thing keeps coming up, fix that first."
+        }
+      ]
+    },
+    {
+      "id": "change",
+      "title": "Want to *change it, or take it down?*",
+      "nav": "Changing or removing it",
+      "blocks": [
+        {
+          "type": "cards",
+          "items": [
+            {
+              "title": "Changing the title or thumbnail",
+              "text": "Wait at least two or three days. If few people click, try **one** new thumbnail. YouTube says a change can help, but don't change what's working.",
+              "icon": "image"
+            },
+            {
+              "title": "Testing thumbnails",
+              "text": "This is the best way. YouTube can show up to three to different people and keep the winner.",
+              "icon": "users"
+            },
+            {
+              "title": "Taking it down",
+              "text": "Make it unlisted. It leaves your channel page, but you can bring it back. **Deleting is forever.**",
+              "icon": "shield-check"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "How to test three thumbnails",
+              "href": "/guide/settings-fix?source=guide-coffee",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this list can't do",
+          "tone": "sand",
+          "paras": [
+            "**It won't save a video nobody wants.** The idea, the title and the first 30 seconds do most of the work.",
+            "**Does watching your own video kill it?** YouTube doesn't say so, so I won't either. I just want you on the next one.",
+            "**The upload hour isn't the reason.** YouTube says it isn't known to affect a video's long-term views.",
+            "**\"Two or three days\" and \"day 7\" are ours.** They're there to stop you panicking. YouTube doesn't set them."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Two people who *kept uploading*",
+    "lead": "They're examples, not promises. Most channels take longer, and some never take off.",
+    "ids": [
+      "vikash",
+      "ryan"
+    ]
+  },
+  "vsl": {
+    "title": "Coffee made? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The advice marked as mine comes from how I coach people on their channels.",
+    "YouTube Help, read 26 December 2026. Changing titles, videos that under-perform, upload time and unlisted videos: answer 141805. Bought views and sub swaps: 3399767. Where people leave: 9314415. Click rate: 7628154. Public, private and unlisted: 157177. Deleting: 55770. Pinning a comment: 6000964. Testing thumbnails: 13861714."
+  ]
+}
