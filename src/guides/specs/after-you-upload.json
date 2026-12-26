@@ -91,7 +91,7 @@
               "rows": [
                 {
                   "label": "Do this.",
-                  "text": "Upload it as **unlisted** and watch it through once. Check the title, the thumbnail, the end screen and \"not made for kids\". Then make it public.",
+                  "text": "Upload it as **unlisted** and watch it through once. Check the title, the thumbnail, the end screen and \"not made for kids\" (only if that's true). Then make it public.",
                   "accent": true
                 },
                 {
@@ -322,7 +322,7 @@
             {
               "key": "clicked",
               "label": "Clicked %",
-              "placeholder": "click-through rate, on the Reach tab"
+              "placeholder": "the click-through rate"
             },
             {
               "key": "left",
@@ -398,7 +398,7 @@
           "tone": "sand",
           "paras": [
             "**It won't save a video nobody wants.** The idea, the title and the first 30 seconds do most of the work.",
-            "**Watching your own video won't kill it.** YouTube doesn't say that, so I don't either. I just want you on the next one.",
+            "**Does watching your own video kill it?** YouTube doesn't say so, so I won't either. I just want you on the next one.",
             "**The upload hour isn't the reason.** YouTube says it isn't known to affect a video's long-term views.",
             "**\"Two or three days\" and \"day 7\" are ours.** They're there to stop you panicking. YouTube doesn't set them."
           ]
