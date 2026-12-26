@@ -1,0 +1,358 @@
+{
+  "slug": "seven-videos",
+  "keyword": "PLANET",
+  "video": {
+    "job": "case2-1226",
+    "title": "Seven videos, nearly 21 million views",
+    "ref": "my seven videos reel"
+  },
+  "promise": "The whole breakdown and the prompt.",
+  "asOf": "26 December 2026",
+  "meta": {
+    "title": "Seven videos. Nearly 21 million views. | HeadStart Channels",
+    "description": "One science channel, seven videos, nearly 21 million views: the maths with our own estimate, why people click, and a prompt for your own ideas.",
+    "ogImage": "/guide/seven-videos/og.jpg"
+  },
+  "hero": {
+    "kicker": "The whole breakdown",
+    "title": "Seven videos. *Nearly 21 million views.*",
+    "sub": "The maths, why people click, and **how to use the idea yourself.**",
+    "fan": [
+      {
+        "src": "/guide/seven-videos/img/fan-wave.jpg",
+        "alt": "Same channel: Why The Deadliest Tsunami Was 10x Bigger Than Predicted on 4.7M and The Most INSANE Waves in Earth's History on 498K",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/seven-videos/img/fan-top.jpg",
+        "alt": "Deep Science with Mark Watts, Videos page: The Moment the Atlantic Filled a Desert on 5M and Africa Is Splitting Into Two Continents Right Now on 6M",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/seven-videos/img/fan-rest.jpg",
+        "alt": "Same channel: LA Earthquake on 1.5M and What's Underneath Sand and Desert Sand? on 1.9M",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "1 real channel",
+      "The maths",
+      "1 prompt to paste"
+    ]
+  },
+  "sections": [
+    {
+      "id": "channel",
+      "title": "The *channel*",
+      "nav": "The channel",
+      "lead": "**Deep Science with Mark Watts.** 50.8K subscribers, and seven videos between August 2025 and November 2026. I read these numbers on YouTube on 26 December 2026.",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/seven-videos/img/top.jpg",
+            "alt": "Deep Science with Mark Watts, Videos page: The Moment the Atlantic Filled a Desert on 5M and Africa Is Splitting Into Two Continents Right Now on 6M",
+            "frame": "phone",
+            "caption": "Its two biggest videos, 26 Dec. Tap to open the channel.",
+            "href": "https://www.youtube.com/@DeepScienceChannel/videos"
+          },
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Video",
+                "Views"
+              ],
+              "rows": [
+                [
+                  "Africa Is Splitting Into Two Continents Right Now",
+                  "**6M**"
+                ],
+                [
+                  "The Moment the Atlantic Filled a Desert",
+                  "**5M**"
+                ],
+                [
+                  "Why The Deadliest Tsunami Was 10× Bigger Than Predicted",
+                  "**4.7M**"
+                ],
+                [
+                  "What's Underneath Sand and Desert Sand?",
+                  "1.9M"
+                ],
+                [
+                  "LA Earthquake: A Bigger One Is Coming But Not Where You Think",
+                  "1.5M"
+                ],
+                [
+                  "The Most Terrifying Ground on Earth",
+                  "1.1M"
+                ],
+                [
+                  "The Most INSANE Waves in Earth's History",
+                  "498K"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "Four of the seven were shared",
+          "tone": "sand",
+          "paras": [
+            "Africa, the Atlantic, the tsunami and the terrifying ground were posted together with another channel, **New Nature**. So the views and the money may be shared too."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maths",
+      "title": "The *maths*",
+      "nav": "The maths",
+      "tone": "sand",
+      "lead": "Views ÷ 1,000 × dollars for every 1,000 views. **This is our estimate. Only the owner can see the real number.**",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "If 1,000 views pay",
+            "Seven videos, 20.9M views"
+          ],
+          "rows": [
+            [
+              "**$3**",
+              "20,900,000 ÷ 1,000 × $3 = **$62,700**, our estimate"
+            ],
+            [
+              "**$5**",
+              "20,900,000 ÷ 1,000 × $5 = **$104,500**, our estimate"
+            ],
+            [
+              "**$8**",
+              "20,900,000 ÷ 1,000 × $8 = **$167,200**, our estimate"
+            ]
+          ]
+        },
+        {
+          "type": "calc",
+          "title": "Try it with your own number",
+          "views": 20900000,
+          "rpm": 5,
+          "presets": [
+            {
+              "label": "All seven",
+              "views": 20900000
+            },
+            {
+              "label": "The smallest one",
+              "views": 498000
+            },
+            {
+              "label": "100,000 views",
+              "views": 100000
+            }
+          ],
+          "note": "**An estimate, not anyone's real earnings.** The $5 is our guess for long science videos in English. A channel only earns after YouTube lets it in, and most never get these views."
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "title": "Why people *click*",
+      "nav": "Why people click",
+      "lead": "This is our reading, not a fact. Look at two titles from the same channel.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/seven-videos/img/wave.jpg",
+            "alt": "Same channel: Why The Deadliest Tsunami Was 10x Bigger Than Predicted on 4.7M and The Most INSANE Waves in Earth's History on 498K",
+            "frame": "phone",
+            "caption": "Two videos about giant waves: 4.7M and 498K.",
+            "href": "https://www.youtube.com/@DeepScienceChannel/videos"
+          }
+        },
+        {
+          "type": "cards",
+          "items": [
+            {
+              "title": "\"The most INSANE waves\": 498K",
+              "text": "It tells you to be amazed. It doesn't say what happened.",
+              "icon": "x"
+            },
+            {
+              "title": "\"10× bigger than predicted\": 4.7M",
+              "text": "It tells you what happened. Now you want to know why.",
+              "icon": "check"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "lightbulb",
+          "title": "The idea in one line",
+          "paras": [
+            "**Something huge everybody knows + what's happening to it.**",
+            "Africa is splitting. The Atlantic filled a desert."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "own",
+      "title": "Make it *your own*",
+      "nav": "Make it your own",
+      "tone": "sand",
+      "lead": "Five ideas of ours. They're true, and each has a source. Nobody has proven they'd get views.",
+      "blocks": [
+        {
+          "type": "cards",
+          "items": [
+            {
+              "title": "The Moon is leaving us",
+              "text": "It gets about an inch farther away every year.",
+              "icon": "moon"
+            },
+            {
+              "title": "The river that runs backwards",
+              "text": "Engineers turned the Chicago River around in 1900.",
+              "icon": "waves"
+            },
+            {
+              "title": "The city that keeps sinking",
+              "text": "Parts of Mexico City drop more than half an inch a month.",
+              "icon": "building-2"
+            },
+            {
+              "title": "The lake that vanished in a day",
+              "text": "Lake Peigneur, 1980. A drill went through into a salt mine.",
+              "icon": "droplets"
+            },
+            {
+              "title": "The island that's splitting in two",
+              "text": "Iceland sits right where two plates pull apart.",
+              "icon": "mountain"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Where each one comes from:**"
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "The Moon: NASA",
+              "href": "https://science.nasa.gov/moon/facts/"
+            },
+            {
+              "label": "The river: American Society of Civil Engineers",
+              "href": "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/reversal-of-the-chicago-river"
+            },
+            {
+              "label": "The city: NASA",
+              "href": "https://www.nasa.gov/missions/nisar/us-indian-space-mission-maps-extreme-subsidence-in-mexico-city/"
+            },
+            {
+              "label": "The lake: 64 Parishes, Louisiana",
+              "href": "https://64parishes.org/entry/lake-peigneur-drilling-accident"
+            },
+            {
+              "label": "The island: US Geological Survey",
+              "href": "https://pubs.usgs.gov/gip/dynamic/understanding.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prompt",
+      "title": "The *prompt*",
+      "nav": "The prompt",
+      "lead": "Paste this into Claude with web search on. Put your topic in the brackets.",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "Prompt",
+          "text": "Give me 20 long video ideas about [topic]. Each one must be: something huge that everybody already knows + what's really happening to it. Write each as a title under 60 characters. Don't use the words insane, crazy, terrifying or shocking. For each, say in one sentence what the viewer will need to know by the end, and give me one trustworthy source showing it's true. If you're not sure it's true, leave it out. Then pick the best three and tell me why."
+        },
+        {
+          "type": "p",
+          "text": "Open every source it gives you before you make the video. Claude can get facts wrong.",
+          "size": "small"
+        },
+        {
+          "type": "checklist",
+          "id": "planet-check",
+          "title": "Before you make it",
+          "note": "Your ticks stay in this browser.",
+          "items": [
+            {
+              "title": "Everybody already knows the thing"
+            },
+            {
+              "title": "The title says what's happening to it"
+            },
+            {
+              "title": "I opened the source and it's true"
+            },
+            {
+              "title": "I can show it with maps, photos or footage"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Score your niche out of 12",
+              "href": "/guide/grade-a-niche?source=guide-planet",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What seven videos can't tell you",
+          "tone": "sand",
+          "paras": [
+            "**The maps and 3D shots take real skill.** This channel posts about once every two months.",
+            "**Fewer, better videos is the plan, not a shortcut.** Each one is a lot of work.",
+            "**It's one channel.** Most channels never get these views.",
+            "**We don't know what it earns.** It isn't ours. It's a public example."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Two people we *do work with*",
+    "lead": "The channel above isn't ours. These two are clients. They're examples, not promises.",
+    "ids": [
+      "bara",
+      "leandro"
+    ]
+  },
+  "vsl": {
+    "title": "Got your idea? *Here's what's next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Views, subscribers and dates: Deep Science with Mark Watts' own page and videos on YouTube, read 26 December 2026. The seven add up to 20,887,136 views, which we round to 20.9 million.",
+    "The pictures are that same page, cut down to the top and two videos each.",
+    "The $3, $5 and $8 are our own assumptions. Why people click is our reading. The prompt and the checks are ours."
+  ]
+}
