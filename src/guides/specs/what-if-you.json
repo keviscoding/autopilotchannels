@@ -1,0 +1,300 @@
+{
+  "slug": "what-if-you",
+  "keyword": "GHOST",
+  "video": {
+    "job": "case-1226",
+    "title": "The what if you were channel",
+    "ref": "my what if you were reel"
+  },
+  "promise": "The full breakdown, and the prompt.",
+  "asOf": "26 December 2026",
+  "meta": {
+    "title": "The \"what if you were\" channel, taken apart | HeadStart Channels",
+    "description": "How one what-if channel got 8.6 million views on one video, the four reasons people stay, and a script prompt that uses real history instead.",
+    "ogImage": "/guide/what-if-you/og.jpg"
+  },
+  "hero": {
+    "kicker": "The full breakdown",
+    "title": "The \"what if YOU were...\" channel, *taken apart.*",
+    "sub": "What it did, why people stay, and **how to use the idea without copying it.**",
+    "fan": [
+      {
+        "src": "/guide/what-if-you/img/fan-new.jpg",
+        "alt": "Born in Lore's newest two videos, on 88K and 124K",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/what-if-you/img/fan-best.jpg",
+        "alt": "Born in Lore's Videos page: What If You Were Born as Ghost? on 8.6M and What If You Were Born as CJ? on 3.5M",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/what-if-you/img/fan-first.jpg",
+        "alt": "Born in Lore's first two videos: Geralt of Rivia on 83K and Kratos on 2M",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "1 real channel",
+      "4 reasons people stay",
+      "1 script prompt"
+    ]
+  },
+  "sections": [
+    {
+      "id": "what",
+      "title": "What *happened*",
+      "nav": "What happened",
+      "lead": "The channel is **Born in Lore**. I read these numbers on YouTube on 26 December 2026.",
+      "blocks": [
+        {
+          "type": "split",
+          "img": {
+            "src": "/guide/what-if-you/img/best.jpg",
+            "alt": "Born in Lore's Videos page: What If You Were Born as Ghost? on 8.6M and What If You Were Born as CJ? on 3.5M",
+            "frame": "phone",
+            "caption": "Born in Lore, 26 Dec. Its two biggest videos. Tap to open it.",
+            "href": "https://www.youtube.com/@Borninlore/videos"
+          },
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "What",
+                "Number"
+              ],
+              "rows": [
+                [
+                  "First video",
+                  "28 October 2026"
+                ],
+                [
+                  "Long videos",
+                  "16"
+                ],
+                [
+                  "Subscribers",
+                  "92.9K"
+                ],
+                [
+                  "Ghost (Call of Duty)",
+                  "8.6M"
+                ],
+                [
+                  "CJ (GTA San Andreas)",
+                  "3.5M"
+                ],
+                [
+                  "Kratos (God of War)",
+                  "2M"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "About the $74,600",
+          "tone": "sand",
+          "paras": [
+            "On 7 December the owner posted a screenshot: **$74.6K on 15.1M views in 28 days.** The owner also says Claude made every video.",
+            "**That's their screenshot. We haven't seen their account, and it's far from typical.**"
+          ]
+        },
+        {
+          "type": "gallery",
+          "items": [
+            {
+              "src": "/guide/what-if-you/img/first.jpg",
+              "alt": "Born in Lore's first two videos: Geralt of Rivia on 83K and Kratos on 2M",
+              "frame": "phone",
+              "caption": "Its first two videos: 83K, then 2M.",
+              "href": "https://www.youtube.com/@Borninlore/videos"
+            },
+            {
+              "src": "/guide/what-if-you/img/new.jpg",
+              "alt": "Born in Lore's newest two videos, on 88K and 124K",
+              "frame": "phone",
+              "caption": "Its newest two: 124K and 88K so far.",
+              "href": "https://www.youtube.com/@Borninlore/videos"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The biggest hits came early. Its last eight videos sit between 88K and 899K."
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "title": "Why people *stay*",
+      "nav": "Why people stay",
+      "tone": "sand",
+      "lead": "Four things, in this order.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "You're in it.",
+              "text": "\"What if you were born as...\" Then \"you\" and \"your\" all the way through."
+            },
+            {
+              "title": "It starts at zero.",
+              "text": "Most of its thumbnails say **Age 0**, right beside who you become."
+            },
+            {
+              "title": "You know the name.",
+              "text": "So you know a big moment is coming."
+            },
+            {
+              "title": "You need the ending.",
+              "text": "It's your life, so you wait to see how it ends."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "use",
+      "title": "Use the idea, *not the characters*",
+      "nav": "Use the idea",
+      "lead": "Game characters belong to the companies that made them. Real history doesn't.",
+      "blocks": [
+        {
+          "type": "cards",
+          "items": [
+            {
+              "title": "A Viking",
+              "text": "What if you were born as a Viking?",
+              "icon": "sword"
+            },
+            {
+              "title": "A Roman soldier",
+              "text": "What if you were born as a Roman soldier?",
+              "icon": "shield"
+            },
+            {
+              "title": "A pirate",
+              "text": "What if you were born as a pirate?",
+              "icon": "skull"
+            },
+            {
+              "title": "A plague doctor",
+              "text": "What if you were born as a plague doctor?",
+              "icon": "heart-pulse"
+            },
+            {
+              "title": "A deep-sea diver",
+              "text": "What if you were born as one of the first deep-sea divers?",
+              "icon": "anchor"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "These are ideas, not proven. Check your facts, because real people lived this.",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "id": "prompt",
+      "title": "The *script prompt*",
+      "nav": "The script prompt",
+      "tone": "sand",
+      "lead": "Swap the Viking for your own person, then paste it into Claude.",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "Prompt",
+          "text": "Write a 10-minute YouTube script called \"What if you were born as [a Viking]?\" Talk to me as \"you\" the whole way. Start at age 0 in one clear scene: where I am, what I hear, what could kill me. Then take me through six ages, each with one choice and one thing I lose. Build to the biggest moment of my life, then show me how it ends and what's left of me today. Short, plain sentences. Use only real history. After the script, list every fact with where it comes from, and mark anything historians aren't sure about. Don't use characters from games, films or books."
+        },
+        {
+          "type": "p",
+          "text": "It gives you a first draft. Read it out loud and fix it. Check every fact on its list yourself.",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "id": "check",
+      "title": "Before you make *ten of these*",
+      "nav": "Four quick checks",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "ghost-check",
+          "title": "Four ticks first",
+          "note": "Your ticks stay in this browser.",
+          "items": [
+            {
+              "title": "I searched my idea",
+              "text": "At least one small channel is winning with it."
+            },
+            {
+              "title": "I read the facts myself"
+            },
+            {
+              "title": "My drawings are my own style, not theirs"
+            },
+            {
+              "title": "The title says \"you\""
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Score your niche out of 12",
+              "href": "/guide/grade-a-niche?source=guide-ghost",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this one channel can't tell you",
+          "tone": "sand",
+          "paras": [
+            "**It's one channel.** Most channels never get near these views.",
+            "**The money is the owner's claim.** We can't check it from outside.",
+            "**The newer videos are smaller.** The idea could keep slowing down.",
+            "**It isn't ours.** It's a public example."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Two people we *do work with*",
+    "lead": "The channel above isn't ours. These two are clients. They're examples, not promises.",
+    "ids": [
+      "leandro",
+      "rich_plate"
+    ]
+  },
+  "vsl": {
+    "title": "Got your person? *Here's what's next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Views, subscribers and the first video's date: Born in Lore's own page on YouTube, read 26 December 2026. We counted long videos only.",
+    "The $74.6K, the 15.1M views and \"Claude made every video\": the owner's own post on X, 7 December 2026, seen in another creator's reel. We haven't seen the account.",
+    "The pictures are the channel's Videos page, cut down to the top and two videos each.",
+    "The four reasons, the history ideas and the prompt are ours."
+  ]
+}
