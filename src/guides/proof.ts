@@ -136,6 +136,22 @@ export const PROOF: Record<string, Proof> = {
     alt: "Ryan's YouTube Studio app: US$2.2k estimated revenue and 2.0M views from 23 November to 20 December 2026, December so far US$2,210.78",
     interview: 'https://www.youtube.com/watch?v=qgKsMsmUq5c',
   },
+  // Added 2026-12-26 (COACH page). The same 21 Dec chat as `ryan`, cut above his video titles, and with no interview link:
+  // that video's title says "Monetized in 13 Days", which we don't say on this page.
+  ryan_dash: {
+    id: 'ryan_dash',
+    who: 'Ryan, HeadStart mentoring',
+    line: "His YouTube Studio on 21 December: US$2,210.78 for December so far, by YouTube's estimate, and 2.0M views in 28 days.",
+    img: '/guide/_shared/proof/ryan-dash.jpg',
+    alt: "Ryan's YouTube Studio app, 23 November to 20 December 2026: US$2.2k estimated revenue, December so far US$2,210.78, and 2.0M views",
+  },
+  ryan_chat: {
+    id: 'ryan_chat',
+    who: 'Ryan, the same day',
+    line: 'I asked how the channel was doing. He was at work, so he sent it from his phone.',
+    img: '/guide/_shared/proof/ryan-chat.jpg',
+    alt: "Kevis asks Ryan for his analytics on 21 December 2026; Ryan says he's at work and can only send screenshots from his phone",
+  },
   // Added 2026-12-21. His Studio as shown in his interview (yt nMcltSa9_vw, ~7:30): best day Wed 3 Jun 2026 US$449.58,
   // 60.9M views in 2026. Never the interview title or thumbnail figures (packaging only, never said or shown).
   rich: {

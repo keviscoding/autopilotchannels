@@ -1,0 +1,362 @@
+{
+  "slug": "what-ryan-changed",
+  "keyword": "COACH",
+  "video": {
+    "job": "ryan-1226",
+    "title": "My student thought he got scammed",
+    "ref": "my reel about Ryan"
+  },
+  "promise": "Exactly what Ryan changed, and how we can fix yours.",
+  "asOf": "21 December 2026",
+  "meta": {
+    "title": "What Ryan changed | HeadStart Channels",
+    "description": "Ryan's first three videos got 92 impressions. The three things he changed, five title patterns to use tonight, and a check for your own channel.",
+    "ogImage": "/guide/what-ryan-changed/og.jpg"
+  },
+  "hero": {
+    "kicker": "Exactly what he changed",
+    "title": "What Ryan *changed.*",
+    "sub": "His first three videos got 92 impressions between them. **Here are the three changes, and how to use them on your channel.**",
+    "img": {
+      "src": "/guide/what-ryan-changed/img/chat.jpg",
+      "alt": "Kevis and Ryan's chat, 21 December 2026: Ryan is at work and sends two YouTube Studio screenshots, US$2.2k estimated revenue and 2.0M views",
+      "frame": "plain"
+    },
+    "facts": [
+      "3 changes",
+      "5 title patterns",
+      "A check for your channel"
+    ]
+  },
+  "sections": [
+    {
+      "id": "start",
+      "title": "Where he *started*",
+      "nav": "Where he started",
+      "lead": "Ryan was new to making videos, and he has a job. On 18 November he sent me his numbers: **92 impressions across three videos.**",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/what-ryan-changed/img/work.jpg",
+            "alt": "Ryan's messages, 21 December: which analytics were you after, and i'm at work atm so i can only send screenshots from my phone",
+            "frame": "plain",
+            "caption": "Ryan at work on 21 December, sending me his numbers."
+          }
+        },
+        {
+          "type": "p",
+          "text": "An impression is YouTube showing your thumbnail to someone. So that's 92 times shown, not 92 views."
+        },
+        {
+          "type": "p",
+          "text": "He told me later he'd wondered if he was doing something wrong, or if he'd been scammed. He kept posting anyway."
+        }
+      ]
+    },
+    {
+      "id": "idea",
+      "title": "Change one: *the idea*",
+      "nav": "Change one: the idea",
+      "tone": "sand",
+      "lead": "He was making essays: \"here's something to think about.\" He switched to **\"don't do this until...\"** titles.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Now the viewer has a reason to click today. They're about to do the thing, and they don't want to get it wrong."
+        },
+        {
+          "type": "kit",
+          "title": "Five title patterns for tonight",
+          "note": "Fill in the two boxes and all five titles change. Only use one if your video really answers it.",
+          "fields": [
+            {
+              "key": "do",
+              "label": "Something your viewer is about to do",
+              "placeholder": "Buy Your First Motorbike"
+            },
+            {
+              "key": "topic",
+              "label": "Your topic, in a word or two",
+              "placeholder": "Motorbikes"
+            }
+          ],
+          "items": [
+            {
+              "title": "The warning",
+              "where": "The one that worked for Ryan.",
+              "copyLabel": "Title",
+              "text": "Don't {do} Until You Know This"
+            },
+            {
+              "title": "The checklist",
+              "where": "For people who are nearly ready.",
+              "copyLabel": "Title",
+              "text": "Before You {do}, Check These 5 Things"
+            },
+            {
+              "title": "The mistakes",
+              "where": "For beginners.",
+              "copyLabel": "Title",
+              "text": "{topic}: 7 Mistakes Almost Everybody Makes First"
+            },
+            {
+              "title": "The secret",
+              "where": "For something people think they understand.",
+              "copyLabel": "Title",
+              "text": "What Nobody Tells You About {topic}"
+            },
+            {
+              "title": "The wrong order",
+              "where": "For anything with steps.",
+              "copyLabel": "Title",
+              "text": "{do}? Do This First"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Number one is Ryan's pattern. The other four are ours, and they're not proven on his channel.",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "id": "help",
+      "title": "Change two: *asking early*",
+      "nav": "Change two: asking early",
+      "lead": "Three videos in, he sent me his real numbers. He didn't wait until he'd made thirty.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Send this to somebody who knows YouTube. You can send it to me."
+        },
+        {
+          "type": "copy",
+          "label": "Message",
+          "text": "Hey, can you look at my channel?\n\nLink: [your channel]\nMy last three titles: [1] [2] [3]\nImpressions on each: [number] [number] [number]\nClick rate on each: [%] [%] [%]\nAverage view duration: [time] [time] [time]\n\nWhat I think is wrong: [one sentence]\nWhat would you change first?"
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "DM me HEADSTART",
+              "href": "https://ig.me/m/kevis.marr",
+              "icon": "message-circle"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Add a screenshot of your three thumbnails. The numbers are in YouTube Studio: open a video, then Analytics, then Reach and Engagement.",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "title": "Change three: *time per video*",
+      "nav": "Change three: the time",
+      "tone": "sand",
+      "lead": "One video used to take him seven to nine hours, plus the review. By 6 December it was **about three hours, plus the review.**",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "He asks for ideas.",
+              "text": "Claude suggests some from what's happened in the last 48 hours."
+            },
+            {
+              "title": "He picks one.",
+              "text": "He chooses, not Claude."
+            },
+            {
+              "title": "He checks YouTube.",
+              "text": "If too many people have already made it, he picks another."
+            },
+            {
+              "title": "He gets the script, then gives it to Claude.",
+              "text": "Then he reviews the video before it goes out."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "That's how he described it on our call on 6 December. Less time on each video meant he could keep going around his job."
+        }
+      ]
+    },
+    {
+      "id": "timeline",
+      "title": "What *happened next*",
+      "nav": "What happened next",
+      "lead": "These are Ryan's numbers, in order.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Date",
+            "What happened"
+          ],
+          "rows": [
+            [
+              "**18 November**",
+              "92 impressions across three videos"
+            ],
+            [
+              "**26 November**",
+              "He posts the big one. He says he'd made about 16 videos by then"
+            ],
+            [
+              "**29 November**",
+              "That video is on 335,000 views"
+            ],
+            [
+              "**3 December**",
+              "First day earning: 61 cents. The next day: about $200"
+            ],
+            [
+              "**21 December**",
+              "His dashboard says **$2,210.78** for December so far. That's YouTube's estimate"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/what-ryan-changed/img/dash.jpg",
+            "alt": "Ryan's YouTube Studio, 23 November to 20 December: US$2.2k estimated revenue, December so far US$2,210.78, November US$0.00, and 2.0M views",
+            "frame": "plain",
+            "caption": "Ryan's YouTube Studio, 23 November to 20 December."
+          }
+        },
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "This is Ryan's result",
+          "tone": "sand",
+          "paras": [
+            "**It isn't typical, and it isn't a promise.** Most channels take longer, and plenty never earn.",
+            "The dollar figure is an estimate, and YouTube can adjust it.",
+            "His topic helped too. He makes GTA 6 stories, and a lot of people want those right now."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "check",
+      "title": "Now check *your channel*",
+      "nav": "Check your channel",
+      "tone": "sand",
+      "lead": "Is it the idea, the click, or the video? Open your last three videos in YouTube Studio.",
+      "blocks": [
+        {
+          "type": "cards",
+          "items": [
+            {
+              "title": "Hardly any impressions: the idea",
+              "text": "YouTube isn't showing it to many people yet. Give it a few days, then try a different idea. This was Ryan.",
+              "icon": "lightbulb"
+            },
+            {
+              "title": "Lots of impressions, few clicks: the click",
+              "text": "People see it and scroll past. Change the title and the thumbnail.",
+              "icon": "mouse-pointer-click"
+            },
+            {
+              "title": "Clicks, but they leave early: the video",
+              "text": "Get to what the title promised in the first few seconds.",
+              "icon": "play"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "This is our rule of thumb. YouTube says to wait for plenty of impressions before you judge your click rate, so don't panic over a day-old video.",
+          "size": "small"
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/what-ryan-changed/img/ctr.jpg",
+            "alt": "YouTube Help: look at your click-through rate after a substantial number of impressions, not immediately after uploading",
+            "frame": "plain",
+            "caption": "YouTube's own help page. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/7628154"
+          }
+        },
+        {
+          "type": "checklist",
+          "id": "coach-check",
+          "title": "Before your next video",
+          "note": "Your ticks stay in this browser.",
+          "items": [
+            {
+              "title": "I know which of the three it is"
+            },
+            {
+              "title": "My next title gives a reason to click today"
+            },
+            {
+              "title": "I sent my numbers to somebody who can help"
+            },
+            {
+              "title": "I know what to cut so the next one is quicker"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yours",
+      "title": "Want us to *look at yours?*",
+      "nav": "Want us to look at yours?",
+      "lead": "Send me **HEADSTART** on Instagram, then paste the message from change two. If you already know you want help, apply.",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "DM me HEADSTART",
+              "href": "https://ig.me/m/kevis.marr",
+              "icon": "message-circle"
+            },
+            {
+              "label": "Apply to work with us",
+              "href": "/?source=ig-coach",
+              "icon": "arrow-right"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Apply opens our home page: tap **Apply** at the top. It covers whether we're a fit and what it costs, before anybody gets on a call.",
+          "size": "small"
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Ryan, *in his own screens*",
+    "lead": "He sent both of these on 21 December. His result, not a typical one.",
+    "ids": [
+      "ryan_dash",
+      "ryan_chat"
+    ]
+  },
+  "vsl": {
+    "title": "Not ready to talk? *Start here.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "92 impressions: Ryan's message, 18 November 2026. 335,000 views: Ryan on our call, 29 November. About 16 videos, the hours per video and how he works: Ryan on our call, 6 December. 61 cents, then about $200: his revenue page on that same call.",
+    "US$2,210.78 for December so far and 2.0M views: Ryan's YouTube Studio screenshots, 21 December 2026. It's YouTube's own estimate.",
+    "The pictures are our real chat with Ryan, cut to leave out his video titles. Shared as a client result.",
+    "When to judge click rate: YouTube Help, answer 7628154. Estimated and final earnings can differ: answer 9314488. Both read 26 December 2026.",
+    "Four of the five title patterns, the message and the channel check are ours."
+  ]
+}
