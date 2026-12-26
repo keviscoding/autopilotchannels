@@ -1,0 +1,359 @@
+{
+  "slug": "three-channels",
+  "keyword": "POTATO",
+  "video": {
+    "job": "case3-1226",
+    "title": "How is this real? Three channels",
+    "ref": "my how is this real reel"
+  },
+  "promise": "All three channels, the maths, and the prompt that finds more.",
+  "asOf": "26 December 2026",
+  "meta": {
+    "title": "Three channels that made me say \"how is this real?\" | HeadStart Channels",
+    "description": "Three faceless YouTube channels with millions of views: why people click, what they might make by our own estimate, and a prompt to find your own.",
+    "ogImage": "/guide/three-channels/og.jpg"
+  },
+  "hero": {
+    "kicker": "All three from the video",
+    "title": "Three channels that made me say *\"how is this real?\"*",
+    "sub": "What they do, what they **might** make, and how to find your own.",
+    "fan": [
+      {
+        "src": "/guide/three-channels/img/fan-hunger.jpg",
+        "alt": "Hungerwise's Videos page: Every Restaurant Chain That Completely Destroyed Itself on 1.2M and The Most Embarrassing Food Failures In History on 1.1M",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/three-channels/img/fan-ninth.jpg",
+        "alt": "Ninth Hour's Videos page: ABRAHAM on 1.5M and JESUS on 4.9M",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/three-channels/img/fan-ampulheta.jpg",
+        "alt": "Ampulheta's Videos page: The Black Death on 511K and The Middle Ages on 922K",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "3 real channels",
+      "The maths",
+      "1 prompt to paste"
+    ]
+  },
+  "sections": [
+    {
+      "id": "three",
+      "title": "The *three*",
+      "nav": "The three channels",
+      "lead": "I read these numbers on YouTube on 26 December 2026.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "icon": "clapperboard",
+              "title": "The Bible, as full-length films",
+              "chips": [
+                "44.1K subscribers",
+                "4 videos since 24 October",
+                "7.65M views in total"
+              ],
+              "img": {
+                "src": "/guide/three-channels/img/ninth.jpg",
+                "alt": "Ninth Hour's Videos page: ABRAHAM on 1.5M and JESUS on 4.9M",
+                "frame": "phone",
+                "caption": "Ninth Hour, 26 Dec. Its two biggest videos. Tap to open it.",
+                "href": "https://www.youtube.com/@ninthhourofficial/videos"
+              },
+              "rows": [
+                {
+                  "label": "Why people click.",
+                  "text": "A story they already love, in a way they've never seen it. The JESUS film is on 4.9M."
+                },
+                {
+                  "label": "Watch out for.",
+                  "text": "The three biggest run from two to nearly four hours. That's a lot of work, and it has to be respectful and accurate.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Ninth Hour",
+                  "href": "https://www.youtube.com/@ninthhourofficial/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "icon": "utensils",
+              "title": "Food, mostly what went wrong",
+              "chips": [
+                "11.3K subscribers",
+                "31 videos since March",
+                "7.33M views in total"
+              ],
+              "img": {
+                "src": "/guide/three-channels/img/hunger.jpg",
+                "alt": "Hungerwise's Videos page: Every Restaurant Chain That Completely Destroyed Itself on 1.2M and The Most Embarrassing Food Failures In History on 1.1M",
+                "frame": "phone",
+                "caption": "Hungerwise, 26 Dec. Its two biggest videos. Tap to open it.",
+                "href": "https://www.youtube.com/@hungerwise/videos"
+              },
+              "rows": [
+                {
+                  "label": "Why people click.",
+                  "text": "You used to eat there. Its video on restaurant chains that destroyed themselves is on 1.2M."
+                },
+                {
+                  "label": "Watch out for.",
+                  "text": "The angle matters most. Its gentler videos, on snacks from one part of the country, got 3K to 29K.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Hungerwise",
+                  "href": "https://www.youtube.com/@hungerwise/videos",
+                  "icon": "play"
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "icon": "landmark",
+              "title": "World history, in Portuguese",
+              "chips": [
+                "43.7K subscribers",
+                "17 videos since 19 October",
+                "About 5.3M views in total"
+              ],
+              "img": {
+                "src": "/guide/three-channels/img/ampulheta.jpg",
+                "alt": "Ampulheta's Videos page: The Black Death on 511K and The Middle Ages on 922K",
+                "frame": "phone",
+                "caption": "Ampulheta, 26 Dec. Two of its first four videos. YouTube shows the titles in English. Tap to open it.",
+                "href": "https://www.youtube.com/@ampulheta_ac/videos"
+              },
+              "rows": [
+                {
+                  "label": "Why people click.",
+                  "text": "Big history, told from the start, in their own language. Its World War II video is on 1.8M."
+                },
+                {
+                  "label": "Watch out for.",
+                  "text": "The early videos did best. The last six public ones are between 12K and 85K.",
+                  "accent": true
+                }
+              ],
+              "links": [
+                {
+                  "label": "See Ampulheta",
+                  "href": "https://www.youtube.com/@ampulheta_ac/videos",
+                  "icon": "play"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maths",
+      "title": "The *maths*",
+      "nav": "The maths",
+      "tone": "sand",
+      "lead": "Views ÷ 1,000 × dollars for every 1,000 views. **These are our estimates. Only the owners know the real number.**",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Channel",
+            "Our estimate"
+          ],
+          "rows": [
+            [
+              "**Ninth Hour at $5**",
+              "7,650,000 ÷ 1,000 × $5 = **$38,250**, our estimate"
+            ],
+            [
+              "**Ninth Hour at $3**",
+              "7,650,000 ÷ 1,000 × $3 = **$22,950**, our estimate"
+            ],
+            [
+              "**Hungerwise at $5**",
+              "7,330,000 ÷ 1,000 × $5 = **$36,650**, our estimate"
+            ],
+            [
+              "**Hungerwise at $3**",
+              "7,330,000 ÷ 1,000 × $3 = **$21,990**, our estimate"
+            ],
+            [
+              "**Ampulheta**",
+              "No number. Brazil pays differently, and we've nothing to base it on."
+            ]
+          ]
+        },
+        {
+          "type": "calc",
+          "title": "Try it with your own number",
+          "views": 7650000,
+          "rpm": 5,
+          "presets": [
+            {
+              "label": "Ninth Hour",
+              "views": 7650000
+            },
+            {
+              "label": "Hungerwise",
+              "views": 7330000
+            },
+            {
+              "label": "100,000 views",
+              "views": 100000
+            }
+          ],
+          "note": "**An estimate, not anyone's real earnings.** The $5 is our guess for long videos with mostly grown-up, English-speaking viewers. A channel only earns after YouTube lets it in."
+        }
+      ]
+    },
+    {
+      "id": "idea",
+      "title": "The idea *to use*",
+      "nav": "The idea to use",
+      "lead": "Take something people already love, and tell them the part they've never heard.",
+      "blocks": [
+        {
+          "type": "cards",
+          "items": [
+            {
+              "title": "Cars",
+              "text": "The cars that nearly killed the company that made them.",
+              "icon": "car"
+            },
+            {
+              "title": "Toys",
+              "text": "The toys that got banned, and what they did.",
+              "icon": "gift"
+            },
+            {
+              "title": "Theme parks",
+              "text": "The rides that closed after one summer.",
+              "icon": "ticket"
+            },
+            {
+              "title": "Sweets",
+              "text": "The sweets from your childhood that vanished, and why.",
+              "icon": "candy"
+            },
+            {
+              "title": "Board games",
+              "text": "The fight over who really invented a famous game.",
+              "icon": "dices"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "These are our own ideas, not proven. Look up the facts before you make one.",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "id": "prompt",
+      "title": "Find *your own*",
+      "nav": "The prompt",
+      "tone": "sand",
+      "lead": "Paste this into Claude with web search on. Put your topic in the brackets.",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "Prompt",
+          "text": "Find me 10 faceless YouTube channels under 50,000 subscribers whose last ten long videos include at least two over 500,000 views. Topic: [topic, or \"anything for adults\"]. For each: the link, subscribers, date of the first video, the views of the last ten videos, and one plain sentence on why people click. Include at least three that aren't in English. If you can't open a page or read a number, say so. Don't guess. Leave out anyone who shows their face, and anyone whose views come from one lucky video."
+        },
+        {
+          "type": "p",
+          "text": "Check every channel yourself. The prompt is ours, and Claude can get YouTube numbers wrong.",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "id": "check",
+      "title": "Before you *make anything*",
+      "nav": "Four quick checks",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "potato-check",
+          "title": "Four ticks first",
+          "note": "Your ticks stay in this browser.",
+          "items": [
+            {
+              "title": "I saw the real numbers myself"
+            },
+            {
+              "title": "It has at least two hits"
+            },
+            {
+              "title": "I can say why people click in one sentence"
+            },
+            {
+              "title": "My subject is my own"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Score your niche out of 12",
+              "href": "/guide/grade-a-niche?source=guide-potato",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What these three can't tell you",
+          "tone": "sand",
+          "paras": [
+            "**We don't know what they earn.** Nobody outside can see it, so treat every dollar on this page as a guess.",
+            "**Most channels never get these views.** We picked these three because they're unusual.",
+            "**We don't know how they're made.** Films this long are a lot of work, whatever tools they use.",
+            "**They aren't ours.** They're public examples."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Two people we *do work with*",
+    "lead": "The three channels above aren't ours. These two are clients. They're examples, not promises.",
+    "ids": [
+      "bara",
+      "leandro_ypp"
+    ]
+  },
+  "vsl": {
+    "title": "Found your own? *Here's what's next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Views, subscribers and dates: each channel's own page and videos on YouTube, read 26 December 2026. Totals are its videos added up. Ampulheta's 17 include two that members see first.",
+    "The pictures are those same pages, cut down to the top and two videos each.",
+    "The $5 and $3 are our own assumptions. The ideas, the prompt and the checks are ours."
+  ]
+}
