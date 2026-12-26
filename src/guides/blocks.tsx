@@ -122,6 +122,40 @@ function Board({ b }: { b: Extract<Block, { type: 'board' }> }) {
   );
 }
 
+/** A tier board (S to D): every card opens its own notes under the board. */
+function Tiers({ b }: { b: Extract<Block, { type: 'tiers' }> }) {
+  const [sel, setSel] = useState(0);
+  const cur = b.items[sel];
+  return (
+    <div className="gd-board gd-tiers">
+      <div className="gd-board__top"><span>{b.title}</span></div>
+      <div role="group" aria-label={b.title}>
+        {b.tiers.map((t) => (
+          <div className="gd-tiers__row" key={t}>
+            <span className={`gd-tiers__l gd-tiers__l--${t.toLowerCase()}`}>{t}</span>
+            <div className="gd-tiers__cards">
+              {b.items.map((x, i) => x.tier === t && (
+                <button type="button" key={x.name} aria-pressed={i === sel} className={i === sel ? 'is-on' : ''} onClick={() => setSel(i)}>
+                  <b>{x.name}</b>
+                  <small>{x.price}</small>
+                </button>
+              ))}
+            </div>
+          </div>
+        ))}
+      </div>
+      <div className="gd-board__out" aria-live="polite">
+        <b className="gd-tiers__name">{cur.name}: {cur.tier} tier</b>
+        {cur.rows.map((r) => (
+          <p key={r.label}><strong>{r.label}</strong> <Rich text={r.text} /></p>
+        ))}
+        {cur.link && <a className="gd-tiers__link" href={cur.link.href} target={cur.link.href.startsWith('/') ? undefined : '_blank'} rel="noreferrer">{cur.link.label}</a>}
+      </div>
+      {b.note && <p className="gd-board__note"><Rich text={b.note} /></p>}
+    </div>
+  );
+}
+
 /** The video's prompts, filled in with the reader's own channel link and idea as they type. */
 function Kit({ b }: { b: Extract<Block, { type: 'kit' }> }) {
   const [vals, setVals] = useState<Record<string, string>>({});
@@ -447,7 +481,8 @@ function Costs({ b }: { b: Extract<Block, { type: 'costs' }> }) {
   const [on, setOn] = useState(b.items.map((i) => i.on));
   const [videos, setVideos] = useState(String(b.videos));
   const [pay, setPay] = useState(String(b.pay ?? 0));
-  const [rpm, setRpm] = useState(String(b.rpm));
+  const [rpm, setRpm] = useState(String(b.rpm ?? 0));
+  const bill = b.rpm === undefined;
   const read = (x: string) => Math.max(0, Number(x.replace(/[^0-9.]/g, '')) || 0);
   const n = read(videos);
   const r = read(rpm);
@@ -467,7 +502,7 @@ function Costs({ b }: { b: Extract<Block, { type: 'costs' }> }) {
       <small>{small}</small>
       <ul>
         <li><span>Per video</span><em>{n > 0 ? money(total / n) : '-'}</em></li>
-        <li><span>Covered by</span><em>{cover(total)}</em></li>
+        {!bill && <li><span>Covered by</span><em>{cover(total)}</em></li>}
       </ul>
     </div>
   );
@@ -484,12 +519,17 @@ function Costs({ b }: { b: Extract<Block, { type: 'costs' }> }) {
       </div>
       <p className="gd-bar__q">Your numbers</p>
       <div className="gd-bar__fields">
-        {field('Videos a month', videos, setVideos)}
+        {bill ? (
+          <label className="gd-calc__one gd-bar__slide">
+            <span>Videos a month: <b>{videos}</b></span>
+            <input type="range" min="1" max="60" value={videos} onChange={(e) => setVideos(e.target.value)} />
+          </label>
+        ) : field('Videos a month', videos, setVideos)}
         {b.payTitle && field(b.payField ?? b.payTitle, pay, setPay)}
-        {field('Example rate, $ per 1,000 views', rpm, setRpm)}
+        {!bill && field('Example rate, $ per 1,000 views', rpm, setRpm)}
       </div>
       <div className="gd-bar__cols" aria-live="polite" style={b.payTitle ? undefined : { gridTemplateColumns: '1fr' }}>
-        {col('Yourself, with AI', self, 'a month in tools')}
+        {col(b.total ?? 'Yourself, with AI', self, bill ? 'a month' : 'a month in tools')}
         {b.payTitle && col(b.payTitle, paid, 'a month for the videos')}
       </div>
       {b.cap && n > b.cap.videos && <p className="gd-calc__vs"><Rich text={b.cap.text} /></p>}
@@ -759,6 +799,8 @@ function BlockView({ b }: { b: Block }) {
       );
     case 'board':
       return <Board b={b} />;
+    case 'tiers':
+      return <Tiers b={b} />;
     case 'kit':
       return <Kit b={b} />;
     case 'checklist':

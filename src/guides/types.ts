@@ -94,10 +94,21 @@ export type Block =
       /** What the per-video price buys: the column's title and the input's label. */
       payTitle?: string;
       payField?: string;
-      rpm: number;
+      /** Example rate for the "covered by" views. Leave it out for a bill only: no rate, no views, and a slider for the videos. */
+      rpm?: number;
+      /** The total's title (default "Yourself, with AI"). */
+      total?: string;
       items: { label: string; cost: number; per: 'month' | 'video'; on: boolean }[];
       /** Shown when the reader types more videos than one plan covers. */
       cap?: { videos: number; text: string };
+    }
+  /** The reel's tier board: a row per tier, tap a card to read about it. */
+  | {
+      type: 'tiers';
+      title: string;
+      note?: string;
+      tiers: string[];
+      items: { tier: string; name: string; price: string; rows: { label: string; text: string }[]; link?: Link }[];
     }
   /** Watch hours into views: minutes watched per view in, views needed for each hours bar out. */
   | {

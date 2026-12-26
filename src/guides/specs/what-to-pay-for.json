@@ -1,0 +1,497 @@
+{
+  "slug": "what-to-pay-for",
+  "keyword": "TOOLS",
+  "video": {
+    "job": "tools-Dha5y-1226",
+    "title": "Ranking YouTube automation costs",
+    "ref": "my costs ranking reel"
+  },
+  "promise": "The full list, and what to buy first.",
+  "asOf": "26 December 2026",
+  "meta": {
+    "title": "What to pay for first on a faceless YouTube channel | HeadStart Channels",
+    "description": "Every faceless channel cost ranked, a calculator for your own monthly bill, what to buy first and the free way to do each job.",
+    "ogImage": "/guide/what-to-pay-for/og.jpg"
+  },
+  "hero": {
+    "kicker": "The full list",
+    "title": "What to pay for, *and what to buy first.*",
+    "sub": "**About $45 a month covers it, and the best thing on the board is free.** Tap through the board, then work out your own bill.",
+    "fan": [
+      {
+        "src": "/guide/what-to-pay-for/img/vidiq.jpg",
+        "alt": "vidIQ plans page: one-channel US list prices, Boost $19 a month or $199 a year",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/what-to-pay-for/img/elevenlabs-creator.jpg",
+        "alt": "ElevenLabs pricing page: Creator plan, $11 first month, then $22 per month",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/what-to-pay-for/img/nano-banana-price.jpg",
+        "alt": "Google's price table for Nano Banana 3: equivalent to $0.0336 per 1K image, $0.0504 per 2K image",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Prices checked 26 Dec",
+      "US dollars, before tax",
+      "Bill calculator included"
+    ]
+  },
+  "sections": [
+    {
+      "id": "board",
+      "title": "The whole board, *card by card*",
+      "nav": "The whole board",
+      "blocks": [
+        {
+          "type": "tiers",
+          "title": "Tap a card",
+          "tiers": [
+            "S",
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "note": "My ranking, for someone starting out. Prices are in US dollars before tax.",
+          "items": [
+            {
+              "tier": "S",
+              "name": "Your niche",
+              "price": "$0",
+              "rows": [
+                {
+                  "label": "What it does.",
+                  "text": "Decides who watches. Everyone can buy the same tools, but not everyone picks something people already search for."
+                },
+                {
+                  "label": "When it's worth it.",
+                  "text": "Always. Do this before you pay for anything."
+                },
+                {
+                  "label": "The free way.",
+                  "text": "It's already free. It takes an evening on YouTube."
+                }
+              ],
+              "link": {
+                "label": "How to pick it",
+                "href": "#niche"
+              }
+            },
+            {
+              "tier": "S",
+              "name": "Claude",
+              "price": "$20 a month",
+              "rows": [
+                {
+                  "label": "What it does.",
+                  "text": "Writes your scripts. **Claude Code comes with it**, and that can edit your videos on your computer."
+                },
+                {
+                  "label": "When it's worth it.",
+                  "text": "From your first video."
+                },
+                {
+                  "label": "The free way.",
+                  "text": "Claude's free plan can help with ideas and scripts. It doesn't include Claude Code, so you'd edit by hand."
+                }
+              ],
+              "link": {
+                "label": "Claude's prices",
+                "href": "https://claude.com/pricing"
+              }
+            },
+            {
+              "tier": "A",
+              "name": "Nano Banana",
+              "price": "a few cents each",
+              "rows": [
+                {
+                  "label": "What it does.",
+                  "text": "Makes and changes pictures for your thumbnails."
+                },
+                {
+                  "label": "When it's worth it.",
+                  "text": "Once you've got a title you believe in. About 3 cents for a small picture and 5 cents for a bigger one."
+                },
+                {
+                  "label": "The free way.",
+                  "text": "The Gemini app makes some pictures on its free plan, up to a limit. Or build it in a free design tool."
+                }
+              ],
+              "link": {
+                "label": "Google's prices",
+                "href": "https://ai.google.dev/gemini-api/docs/pricing"
+              }
+            },
+            {
+              "tier": "A",
+              "name": "ElevenLabs",
+              "price": "$22 a month",
+              "rows": [
+                {
+                  "label": "What it does.",
+                  "text": "Reads your script out loud. The $22 plan is about 121 minutes a month."
+                },
+                {
+                  "label": "When it's worth it.",
+                  "text": "When you've made one video and you'll make more. Only a few short videos? The $6 plan is about 30 minutes."
+                },
+                {
+                  "label": "The free way.",
+                  "text": "Record your own voice on your phone. Their free plan is fine for trying voices, but the commercial license starts at the $6 plan."
+                }
+              ],
+              "link": {
+                "label": "ElevenLabs' prices",
+                "href": "https://elevenlabs.io/pricing"
+              }
+            },
+            {
+              "tier": "B",
+              "name": "vidIQ",
+              "price": "$19 a month",
+              "rows": [
+                {
+                  "label": "What it does.",
+                  "text": "Shows you channel numbers, trends and ideas in one place. It's good, and it saves time."
+                },
+                {
+                  "label": "When it's worth it.",
+                  "text": "When you're posting every week and research is what slows you down."
+                },
+                {
+                  "label": "The free way.",
+                  "text": "Open a channel, tap Videos, then Popular and Latest, and read the views yourself. vidIQ has a free plan too."
+                }
+              ],
+              "link": {
+                "label": "vidIQ's prices",
+                "href": "https://vidiq.com/plans/"
+              }
+            },
+            {
+              "tier": "C",
+              "name": "AI video credits",
+              "price": "$10 to $15 a video",
+              "rows": [
+                {
+                  "label": "What it does.",
+                  "text": "Makes moving shots from a prompt. The price here is what I've seen one full video use up."
+                },
+                {
+                  "label": "When it's worth it.",
+                  "text": "For one shot you can't get any other way."
+                },
+                {
+                  "label": "The free way.",
+                  "text": "Use still pictures with slow movement, screen recordings, or free stock clips."
+                }
+              ]
+            },
+            {
+              "tier": "D",
+              "name": "Video editor",
+              "price": "$20 a video",
+              "rows": [
+                {
+                  "label": "What it does.",
+                  "text": "A person cuts the video for you. $20 is a low price, and plenty charge more."
+                },
+                {
+                  "label": "When it's worth it.",
+                  "text": "Later, when a channel is already paying for itself and your time is what's missing."
+                },
+                {
+                  "label": "The free way.",
+                  "text": "Cut it yourself in a free editor, or let Claude Code do it if you've got the $20 plan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "items": [
+            {
+              "src": "/guide/what-to-pay-for/img/elevenlabs-creator.jpg",
+              "alt": "ElevenLabs pricing page: Creator plan, $11 first month, then $22 per month",
+              "frame": "phone",
+              "caption": "ElevenLabs on 23 Dec. Same price on 26 Dec.",
+              "href": "https://elevenlabs.io/pricing"
+            },
+            {
+              "src": "/guide/what-to-pay-for/img/nano-banana-price.jpg",
+              "alt": "Google's price table for Nano Banana 3: equivalent to $0.0336 per 1K image, $0.0504 per 2K image",
+              "frame": "phone",
+              "caption": "Google's price list on 24 Dec. Same price on 26 Dec.",
+              "href": "https://ai.google.dev/gemini-api/docs/pricing"
+            },
+            {
+              "src": "/guide/what-to-pay-for/img/vidiq.jpg",
+              "alt": "vidIQ plans page: one-channel US list prices, Boost $19 a month or $199 a year",
+              "frame": "phone",
+              "caption": "vidIQ: $19 is the small print, for one channel in the US.",
+              "href": "https://vidiq.com/plans/"
+            },
+            {
+              "src": "/guide/what-to-pay-for/img/claude-code.jpg",
+              "alt": "Claude Code's own docs: a coding tool that works in your terminal, IDE, desktop app and browser",
+              "frame": "phone",
+              "caption": "Claude Code comes with Claude's $20 plan.",
+              "href": "https://code.claude.com/docs/en/overview"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bill",
+      "title": "Work out *your bill*",
+      "nav": "Work out your bill",
+      "tone": "sand",
+      "lead": "Slide to how many videos you'd make, then tap what you'd pay for.",
+      "blocks": [
+        {
+          "type": "costs",
+          "title": "My monthly bill",
+          "total": "Your bill",
+          "videos": 30,
+          "items": [
+            {
+              "label": "Claude, $20",
+              "cost": 20,
+              "per": "month",
+              "on": true
+            },
+            {
+              "label": "ElevenLabs, $22",
+              "cost": 22,
+              "per": "month",
+              "on": true
+            },
+            {
+              "label": "Thumbnails, 7 cents a video",
+              "cost": 0.07,
+              "per": "video",
+              "on": true
+            },
+            {
+              "label": "vidIQ, $19",
+              "cost": 19,
+              "per": "month",
+              "on": false
+            },
+            {
+              "label": "AI video credits, $12 a video",
+              "cost": 12,
+              "per": "video",
+              "on": false
+            },
+            {
+              "label": "Video editor, $20 a video",
+              "cost": 20,
+              "per": "video",
+              "on": false
+            }
+          ],
+          "cap": {
+            "videos": 30,
+            "text": "That's more than one a day. You'd probably outgrow the voice plan, and maybe Claude's $20 one too."
+          },
+          "note": "**Now tap the editor and watch the total.** Thumbnails here are two tries at about 3 cents each. AI video is $12, the middle of my $10 to $15. The voice plan is about 121 minutes: 30 videos of four minutes, or 12 of ten."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Making it all yourself: every cost in detail",
+              "href": "/guide/solo-costs?source=guide-tools",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "What changes when you post every day",
+              "href": "/guide/channel-costs?source=guide-tools",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "title": "What to buy, *in order*",
+      "nav": "What to buy, in order",
+      "lead": "**Don't buy the next thing until the line under it is true.**",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "tools-order",
+          "title": "Tick these off as you go",
+          "note": "Your ticks stay in this browser.",
+          "items": [
+            {
+              "title": "First: your niche, $0",
+              "text": "Move on when you've found **two small channels** making the same kind of video, with good views in the last month."
+            },
+            {
+              "title": "Next: Claude, $20",
+              "text": "Make one video with it. Move on when **you've finished one** and you'd happily make another."
+            },
+            {
+              "title": "Then: the voice, $6 or $22",
+              "text": "Pay when **your script is ready** and you don't want to use your own voice. Start with the $6 plan if you're only making a few."
+            },
+            {
+              "title": "Then: thumbnails, a few cents",
+              "text": "Pay when **you've got a title** and the free ways can't make the picture in your head."
+            },
+            {
+              "title": "Later: a research tool, $19",
+              "text": "Only when **you post every week** and finding ideas is the slow part."
+            },
+            {
+              "title": "Last: an editor",
+              "text": "Only when **the channel already pays for it**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "free",
+      "title": "Start *with $0*",
+      "nav": "Start with nothing",
+      "tone": "sand",
+      "lead": "You can make your first video without paying for anything. It just takes longer.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "The job",
+            "The free way"
+          ],
+          "rows": [
+            [
+              "**Research**",
+              "YouTube itself: Videos, then Popular and Latest"
+            ],
+            [
+              "**Script**",
+              "Claude's free plan, then rewrite it in your own words"
+            ],
+            [
+              "**Voice**",
+              "Your own, recorded on your phone in a quiet room"
+            ],
+            [
+              "**Pictures**",
+              "Free stock photos and clips. Check the license on each one"
+            ],
+            [
+              "**Thumbnail**",
+              "The Gemini app's free plan, or a free design tool"
+            ],
+            [
+              "**Editing**",
+              "A free editor on your computer or phone"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "niche",
+      "title": "The free one *that beats them all*",
+      "nav": "The free one",
+      "lead": "Three people we work with are monetized with GTA 6 right now. People already search for it every day, before you've made a single video.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Search your topic on YouTube.",
+              "text": "Type the first word and look at what it suggests. Those are things people really search for."
+            },
+            {
+              "title": "Find two small channels doing well.",
+              "text": "Under 100,000 subscribers, with several good videos in the last month. One big hit could just be luck."
+            },
+            {
+              "title": "Find what they missed.",
+              "text": "Read the comments. What do people keep asking for? That's your angle."
+            },
+            {
+              "title": "Write ten titles.",
+              "text": "If you run out at four, the topic's too small for you."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "GTA 6 is crowded now, so don't pick it just because it worked for someone else. **It only helps if you've got your own angle.**"
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Score your niche out of 12",
+              "href": "/guide/grade-a-niche?source=guide-tools",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "Eight niches ranked, with GTA 6 on the list",
+              "href": "/guide/niche-tier-list?source=guide-tools",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this doesn't tell you",
+          "tone": "sand",
+          "paras": [
+            "**It's what a channel costs, not what it earns.** A new channel earns nothing from YouTube's ads until it's accepted into the Partner Program, and plenty never get there.",
+            "**Prices change.** Some of these pages have offers on right now, and you may see your own currency. I've used the normal monthly price in US dollars.",
+            "**Your time isn't on the bill.** Skipping the editor means you check every video yourself.",
+            "**The ranking is my opinion.** If a tool saves you hours, it might be higher on your board."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Two people who *kept going*",
+    "lead": "These are clients. They're examples, not promises, and most channels take longer.",
+    "ids": [
+      "bara",
+      "leandro_views"
+    ]
+  },
+  "vsl": {
+    "title": "Got your list? *Now pick your niche.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Claude: claude.com/pricing, read 26 December 2026 (Pro $20 billed monthly, Claude Code included, not on Free).",
+    "ElevenLabs: elevenlabs.io/pricing, read 26 December 2026 (Starter $6, Creator $22, commercial license from Starter; minutes from its comparison table).",
+    "vidIQ: vidiq.com/plans, read 26 December 2026 (one-channel US list price, Boost $19 a month; an offer of 25% off the first three months was showing).",
+    "Nano Banana 3: Google's Gemini API price list, read 26 December 2026 ($0.0336 per 1K image, $0.0504 per 2K). Free images in the Gemini app: gemini.google/subscriptions.",
+    "Editor and AI video prices: Kevis's own experience, from his videos.",
+    "Three people monetized with GTA 6: Kevis, 26 December 2026.",
+    "Pictures of the ElevenLabs, Google and Claude Code pages were taken 23 and 24 December 2026; the prices were the same on 26 December."
+  ]
+}
