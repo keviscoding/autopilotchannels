@@ -19,7 +19,7 @@
     "sub": "Good retention, long enough videos, and still stuck. Here's how to see if your niche is full, how to find an angle that isn't, and what we changed for Ryan.",
     "training": "Free, 22 minutes. The check and Ryan's story are right below.",
     "img": {
-      "src": "/guide/view-jail/img/ryan-dm.jpg",
+      "src": "/guide/view-jail/img/ryan-chat.jpg",
       "alt": "My chat with Ryan, 21 December: I ask for his analytics, he says he's at work and sends phone screenshots showing US$2.2k estimated revenue and 2.0M views from 23 November to 20 December",
       "frame": "phone",
       "caption": "Ryan's screenshots, sent from work on 21 Dec."
@@ -268,16 +268,6 @@
         {
           "type": "p",
           "text": "The timing helped too: millions of people had just started playing that game. That's the point of the check. He made what people were looking for that week."
-        },
-        {
-          "type": "links",
-          "items": [
-            {
-              "label": "Watch the raw calls (6:41)",
-              "href": "https://www.youtube.com/watch?v=qgKsMsmUq5c&t=401s",
-              "icon": "play"
-            }
-          ]
         }
       ]
     },
