@@ -3,20 +3,20 @@
   "keyword": "MOVIE",
   "video": {
     "job": "movie-1227",
-    "title": "Shorts are turning into movies",
+    "title": "Don't copy this niche, move it",
     "ref": "my Roblox movies reel"
   },
-  "promise": "The story map, the prompts and ten worlds to start with.",
+  "promise": "The page that finds you your own one, with the story map and the prompts.",
   "asOf": "27 December 2026",
   "meta": {
-    "title": "Turn an \"in this town\" idea into a 15 minute story | HeadStart Channels",
-    "description": "The eight-part story map with a whole story filled in, a checker for your idea, ten worlds to start with, and four short prompts.",
+    "title": "Don't copy a viral niche. Move it to yours | HeadStart Channels",
+    "description": "Turn a viral story into one for a niche you know. A title tool, a check for whether you're too late, a full story map, and four short prompts.",
     "ogImage": "/guide/shorts-to-movies/og.jpg"
   },
   "hero": {
     "kicker": "Free, all on this page",
-    "title": "Turn a Short into *a 15 minute movie.*",
-    "sub": "The **story map**, one whole story we wrote with it, and **ten worlds** to start with.",
+    "title": "Don't copy this niche. *Move it.*",
+    "sub": "Take the story that's working to **something you know about**, before everybody else gets there.",
     "fan": [
       {
         "src": "/guide/shorts-to-movies/img/ferd.jpg",
@@ -30,17 +30,17 @@
       }
     ],
     "facts": [
-      "One full example",
-      "Ten worlds",
+      "Find your own one",
+      "A full story map",
       "Four short prompts"
     ]
   },
   "sections": [
     {
-      "id": "now",
-      "title": "What's *happening*",
-      "nav": "What's happening",
-      "lead": "People loved \"in this town\" as Shorts. Now they're watching it **as long videos**.",
+      "id": "late",
+      "title": "Why copying it *is too late*",
+      "nav": "Why copying it is too late",
+      "lead": "These two channels blew up. **Then everybody copied them.**",
       "blocks": [
         {
           "type": "gallery",
@@ -49,53 +49,291 @@
               "src": "/guide/shorts-to-movies/img/ferd.jpg",
               "alt": "Ferd's World on YouTube, 27 December 2026: 3 videos. Escaping North Korea... But I Have Infinite IQ, 18:22 long, 3.7M views",
               "frame": "phone",
-              "caption": "3 videos. Tap to open it.",
+              "caption": "3 videos, 5.5M views. Tap to open it.",
               "href": "https://www.youtube.com/@Ferds_world/videos"
             },
             {
               "src": "/guide/shorts-to-movies/img/gantz.jpg",
               "alt": "GantzRBLX on YouTube, 27 December 2026: one long video, Your BLOOD Decides Your Rank (Roblox Movie), 16:02 long, 1.5M views",
               "frame": "phone",
-              "caption": "1 long video. Tap to open it.",
+              "caption": "1 long video, 1.5M views. Tap to open it.",
               "href": "https://www.youtube.com/@GantzRBLX/videos"
-            },
-            {
-              "src": "/guide/shorts-to-movies/img/koozo.jpg",
-              "alt": "Koozo on YouTube, 27 December 2026: 10 videos. In This Town, EVERYONE Has a RANK has 1.3M views, and In This Town, CATS Own PEOPLE has 19K",
-              "frame": "phone",
-              "caption": "10 videos. Tap to open it.",
-              "href": "https://www.youtube.com/@KoozoToon/videos"
             }
           ]
         },
         {
+          "type": "p",
+          "text": "So we searched for the obvious ones, with infinite IQ in the title. This is what we found on 27 December:"
+        },
+        {
           "type": "table",
           "head": [
-            "Channel",
-            "Best long video"
+            "Place",
+            "What we found"
           ],
           "rows": [
             [
-              "**Ferd's World**, 3 videos",
-              "[Escaping North Korea... But I Have Infinite IQ](https://www.youtube.com/watch?v=yM7va9G5_5Y). **3.7M views**, 18 minutes, posted 24 December"
+              "**The Titanic**",
+              "30 channels. **26 of them got under 1,000 views**"
             ],
             [
-              "**GantzRBLX**, 1 long video and 24 Shorts",
-              "[Your BLOOD Decides Your Rank](https://www.youtube.com/watch?v=kt3qhZoOkhU). **1.5M views**, 16 minutes, posted 19 December"
+              "**Alcatraz**",
+              "15 channels. **12 got under 1,000**"
             ],
             [
-              "**Koozo**, 10 videos",
-              "[In This Town, EVERYONE Has a RANK](https://www.youtube.com/watch?v=Rl4Epr6kbdY). **1.3M views**, 10 minutes, posted 9 December"
+              "**Area 51**",
+              "5 channels. **All 5 got under 1,000.** The best got 551"
             ]
           ]
         },
         {
           "type": "p",
-          "text": "**Look at Koozo's other nine.** Same characters, same style, and they got between 3,300 and 110,000 views. So the look isn't what did it. **The idea was.**"
+          "text": "**One Titanic video did get 404,926.** It went up on 13 November, before the crowd. And it had its own problem: nobody believes him."
         },
         {
           "type": "p",
-          "text": "Most channels never get these views. We read these numbers on 27 December, and they change every day."
+          "text": "Being early helps, and so does having your own idea. Being number 31 doesn't."
+        }
+      ]
+    },
+    {
+      "id": "under",
+      "title": "Copy *what's underneath*",
+      "nav": "Copy what's underneath",
+      "tone": "sand",
+      "lead": "Forget Roblox and forget the IQ. The story is **three things**.",
+      "blocks": [
+        {
+          "type": "cards",
+          "items": [
+            {
+              "icon": "map-pin",
+              "title": "Stuck somewhere terrible",
+              "text": "You know in one second why it's bad, and you want to see how they get out."
+            },
+            {
+              "icon": "zap",
+              "title": "One thing nobody else has",
+              "text": "Something small that only they can do. Everybody around them thinks it's useless."
+            },
+            {
+              "icon": "target",
+              "title": "Real facts get them out",
+              "text": "True things you could look up. You learn something, and it feels fair."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**See it in the North Korea one.** At 6:03 he starts stacking stones into a little arch, and the guards laugh. At 7:23 that arch saves his life. [Watch it](https://www.youtube.com/watch?v=yM7va9G5_5Y)."
+        },
+        {
+          "type": "p",
+          "text": "**It isn't the look.** Another channel, Koozo, got 1.3M views with one of these. Its other nine videos look the same, and got between 3,300 and 110,000."
+        }
+      ]
+    },
+    {
+      "id": "move",
+      "title": "Move it *to your niche*",
+      "nav": "Move it to your niche",
+      "lead": "Three boxes. Use **something you really know**, because that's the part other people can't copy.",
+      "blocks": [
+        {
+          "type": "mover",
+          "title": "Find your own one",
+          "note": "Fix the little words by hand if a title sounds odd. [Then check if you're too late](#check)."
+        },
+        {
+          "type": "p",
+          "text": "**There's no list of ideas here on purpose.** Everybody who reads this page would make the same ten."
+        }
+      ]
+    },
+    {
+      "id": "check",
+      "title": "Am I *too late?*",
+      "nav": "Am I too late?",
+      "tone": "sand",
+      "lead": "Search your title on YouTube. Look at the first 20 results, and count the channels that **already did your idea**.",
+      "blocks": [
+        {
+          "type": "toolate",
+          "title": "Go, twist it, or move on",
+          "example": {
+            "chans": "30",
+            "best": "404,926",
+            "age": "mid"
+          },
+          "note": "Ten channels is our own rule of thumb, not YouTube's. A \"go\" means there's room. It can't tell you how many people will watch."
+        }
+      ]
+    },
+    {
+      "id": "examples",
+      "title": "Three *worked examples*",
+      "nav": "Three worked examples",
+      "lead": "The three from the reel, with five real facts each. **They're taken.** Use them to see how it's done.",
+      "blocks": [
+        {
+          "type": "details",
+          "summary": "Cars: I Bought the Worst Car on the Lot... But I Can Hear What's Wrong with Any Engine",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "**Worst spot:** every dollar's gone, the car won't start, and the new job's on Monday."
+            },
+            {
+              "type": "p",
+              "text": "**What only they can do:** Dee can hear what's wrong with any engine, from years under grandad's bench."
+            },
+            {
+              "type": "table",
+              "head": [
+                "Real fact",
+                "How it saves them"
+              ],
+              "rows": [
+                [
+                  "Fast clicks when you turn the key usually mean the battery's low. [Read it](https://www.aaa.com/autorepair/articles/13-common-car-problems-explained)",
+                  "Everybody thinks the engine's dead. It needs a jump start."
+                ],
+                [
+                  "Squealing brakes are often just worn pads, and that's usually a cheap fix. [Read it](https://www.aaa.com/autorepair/articles/13-common-car-problems-explained)",
+                  "Dee hears it early, and changes them before the hill."
+                ],
+                [
+                  "Engine too hot and you can't stop yet? Turn the A/C off and the heat on. Then stop as soon as you can. [Read it](https://info.oregon.aaa.com/keep-your-cool-if-your-car-overheats/)",
+                  "It gets them across the bridge."
+                ],
+                [
+                  "When a car's recalled for a safety problem, the maker usually has to fix it for free. [Read it](https://www.law.cornell.edu/uscode/text/49/30120)",
+                  "The warning light's already sorted."
+                ],
+                [
+                  "A US dealer has to put a form on every used car. What it says beats the contract. [Read it](https://www.law.cornell.edu/cfr/text/16/455.3)",
+                  "Rick's own form makes him pay for the gearbox."
+                ]
+              ]
+            },
+            {
+              "type": "copy",
+              "label": "The first 45 seconds",
+              "text": "I just bought the worst car on the lot.\nIt cost every dollar I had.\n\nIt doesn't start. One window won't shut.\nThere's a mushroom growing on the back seat.\n\nRick, who sold it to me, is laughing so hard he has to sit down.\n\"No refunds,\" he says. \"If it's not on the paper, it doesn't count.\"\n\nHere's what Rick doesn't know.\nI can hear what's wrong with any engine.\nMy grandad fixed trucks. I used to sit under his bench and tell him what was broken.\n\nBy Sunday, this car's going to climb the biggest hill in town.\nAnd Rick's going to pay for it.\nWith his own piece of paper."
+            },
+            {
+              "type": "p",
+              "text": "The last two are US rules, read on 27 December. This isn't legal advice."
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "Money: I'm $80,000 in Debt... But I Know Every Trick the Bank Uses",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "**Worst spot:** at the kitchen table in the dark, with the phone ringing."
+            },
+            {
+              "type": "p",
+              "text": "**What only they can do:** they worked in the bank's call center for four years, so they know what's coming before it's said."
+            },
+            {
+              "type": "table",
+              "head": [
+                "Real fact",
+                "How it saves them"
+              ],
+              "rows": [
+                [
+                  "Debt collectors generally can't contact you before 8 a.m. or after 9 p.m. [Read it](https://www.consumerfinance.gov/ask-cfpb/what-laws-limit-what-debt-collectors-can-say-or-do-en-329/)",
+                  "The first call's already a mistake, and they write down the time."
+                ],
+                [
+                  "You get 30 days to dispute a debt in writing. If you do, they have to stop collecting that part until they answer. [Read it](https://www.consumerfinance.gov/ask-cfpb/what-information-does-a-debt-collector-have-to-give-me-about-the-debt-en-331/)",
+                  "One letter buys them time when they need it most."
+                ],
+                [
+                  "Paying a little bit of a very old debt can start the clock again. [Read it](https://www.consumerfinance.gov/ask-cfpb/can-debt-collectors-collect-a-debt-thats-several-years-old-en-1423/)",
+                  "\"Just send $20 today\" is the trap. They don't."
+                ],
+                [
+                  "A US bank can't charge you for going overdrawn at an ATM or with your debit card in a shop, unless you said yes to it. [Read it](https://www.consumerfinance.gov/archive/blog/whats-your-status-when-it-comes-to-overdraft-coverage/)",
+                  "They never said yes, so the fees have to come back."
+                ],
+                [
+                  "Card bills have to show what to pay each month to clear it in 36 months. [Read it](https://www.consumerfinance.gov/ask-cfpb/a-box-on-my-credit-card-bill-says-that-i-will-pay-off-the-balance-in-three-years-if-i-pay-a-certain-amount-what-does-that-mean-do-i-have-to-pay-that-much-if-i-pay-that-much-and-make-new-purchases-will-i-still-owe-nothing-after-three-years-en-36/)",
+                  "The way out was printed on the bill the whole time."
+                ]
+              ]
+            },
+            {
+              "type": "copy",
+              "label": "The first 45 seconds",
+              "text": "I owe eighty thousand dollars.\n\nIt's 9:15 at night. The lights are off, because I can't afford them.\nAnd my phone's ringing again.\n\nThey think I'll panic. Everybody panics.\n\nBut I used to sit on the other end of that phone. Four years in the call center.\nI wrote half the things they say.\n\nSo I know they're not supposed to ring this late.\nAnd I know what they're hoping I'll say.\n\nI let it ring three times.\nI get a pen. And I pick up.\n\n\"Hi,\" I say. \"Can you send me that in writing?\"\n\nIt goes very quiet."
+            },
+            {
+              "type": "p",
+              "text": "These are US rules, read on 27 December, and some change from state to state. This isn't money or legal advice."
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "Law: I Got Arrested for Something I Didn't Do... But I Know Every Law",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "**Worst spot:** two in the morning, in a room with no windows, and everybody thinks they did it."
+            },
+            {
+              "type": "p",
+              "text": "**What only they can do:** they grew up on the floor of a law office, and read every book in it."
+            },
+            {
+              "type": "table",
+              "head": [
+                "Real fact",
+                "How it saves them"
+              ],
+              "rows": [
+                [
+                  "Staying quiet isn't enough. You have to say you want to stay silent. [Read it](https://www.law.cornell.edu/supct/html/08-1470.ZS.html)",
+                  "They say it out loud, and the questions stop."
+                ],
+                [
+                  "Ask for a lawyer, and they have to stop until you have one, unless you start talking again. [Read it](https://www.law.cornell.edu/supremecourt/text/451/477)",
+                  "The nice one comes back with more coffee. They don't say a word."
+                ],
+                [
+                  "Police generally need a warrant to search your phone, even after they arrest you. [Read it](https://www.law.cornell.edu/supremecourt/text/13-132)",
+                  "\"Just unlock it for us\" doesn't work."
+                ],
+                [
+                  "The prosecution has to hand over evidence that helps you. [Read it](https://www.law.cornell.edu/wex/brady_rule)",
+                  "There's a video nobody mentioned. They ask for it."
+                ],
+                [
+                  "Every juror has to agree before you're found guilty of a serious crime. [Read it](https://www.oyez.org/cases/2019/18-5924)",
+                  "They only need one person to really listen."
+                ]
+              ]
+            },
+            {
+              "type": "copy",
+              "label": "The first 45 seconds",
+              "text": "It's two in the morning, and I'm in a room with no windows.\n\nThey say I robbed a jewelry store.\nI've never even been in one.\n\nThere are two of them. One's nice.\nThe nice one gives me a coffee and says, \"Just tell us your side. You'll be home in an hour.\"\n\nHere's what he doesn't know.\nMy mom cleaned a law office for twelve years. We couldn't afford a babysitter, so I sat on the floor and read.\nAll of it.\n\nSo I know what that coffee's for.\nAnd I know the ten words that end this.\n\nI put the cup down.\n\"I want to stay silent, and I want a lawyer.\""
+            },
+            {
+              "type": "p",
+              "text": "These are US rules, read on 27 December. Every case is different, and this isn't legal advice."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Where do you find facts like these?** Government sites, big car clubs, universities, museums. If you can't find it on one of those, leave it out."
         }
       ]
     },
@@ -104,145 +342,127 @@
       "title": "The *story map*",
       "nav": "The story map",
       "tone": "sand",
-      "lead": "Eight boxes. Under each one is the story we wrote with it: **In This Town, Nothing BROKEN Is Allowed**.",
+      "lead": "Eight boxes. Under each one is **the whole car story**, so you can see how it fits together.",
       "blocks": [
         {
           "type": "storymap",
+          "label": "The car story",
           "boxes": [
             {
               "at": "0:00",
-              "title": "The rule and the promise",
-              "job": "Say the rule in your first line. Then show a second of the biggest moment, and don't explain it.",
+              "title": "The problem and the promise",
+              "job": "Say how bad it is in your first line. Then promise something big, and don't explain it.",
               "ours": [
-                "\"In this town, nothing broken is allowed. If it breaks, it goes over the wall. **If you hide it, you go with it.**\"",
-                "Pip is 12, and there are 212 broken things hidden under his floor. Tonight the whole town finds out, and he's going to ask the Inspector one question."
+                "\"I just bought the worst car on the lot. It cost every dollar I had.\"",
+                "Dee is 19 and starts a new job on Monday, an hour away. **By Sunday, Rick, who sold the car, is going to pay for it. With his own piece of paper.**"
               ]
             },
             {
               "at": "0:45",
-              "title": "A normal day, from the bottom",
-              "job": "Show the rule working on an ordinary morning, with your person in the worst spot there is. Hide something small that matters later.",
+              "title": "The worst spot",
+              "job": "Show them stuck. Show the baddie, and let him say his rule out loud.",
               "ours": [
-                "Pip's job is throwing the broken things over the wall. People cross the road so they don't have to walk near him.",
-                "It rained all night, so his front door has swollen and he has to push it open with his shoulder. At the gate, the Inspector **looks at his watch, then asks Pip what time it is.**"
+                "The car won't start. One window won't shut. Everybody at Rick's lot is laughing.",
+                "A man comes back to complain, and Rick points at the contract. **\"If it's not on the paper, it doesn't count.\"**"
               ]
             },
             {
               "at": "2:00",
-              "title": "Someone kind",
-              "job": "One person is nice to him, and gives him something that doesn't look important.",
+              "title": "One small thing",
+              "job": "They're given something, or notice something. Make it look like nothing.",
               "ours": [
-                "Nell runs the bakery. She's the only one who says good morning. He watches her lift a huge sack of flour with **a rope and two wheels**.",
-                "She gives him **the end of a candle**. \"Rub it on your drawers. They'll slide.\""
+                "There's a form stuck in the car's window, with a box ticked on it. Nobody ever reads those. Dee does.",
+                "Then Dee **folds it up and jams it in the gap**, so the window stops rattling."
               ]
             },
             {
               "at": "3:30",
               "title": "The first clever win",
-              "job": "He's in trouble, and he gets out of it with the small thing from box 3. Nobody helps him.",
+              "job": "They get out of trouble with the thing only they can do. Nobody helps.",
               "ours": [
-                "The Inspector is searching every house. Pip rubs the candle under the legs of his big cupboard and **slides it over the hatch** without a sound.",
-                "They look right at it, and leave."
+                "Dee turns the key. Click-click-click-click. Everybody says the engine's dead. Dee says, \"No. **Fast clicks. It's just the battery.**\"",
+                "A pizza driver gives it a jump start, and it runs."
               ]
             },
             {
               "at": "5:00",
               "title": "The win makes it worse",
-              "job": "Something bad happens **because** he won. He loses someone, or something he can't get back.",
+              "job": "Something bad happens **because** they won.",
               "ours": [
-                "Now he feels brave, so he fixes Nell's cracked doorbell to say thank you. The Inspector hears it ring. He knows that bell was cracked on Monday.",
-                "Nell says she fixed it herself. **She's sent over the wall that night.** As the gate shuts, Pip sees the Inspector's watch. Ten past four. It said ten past four this morning, too."
+                "Now everybody who bought a car from Rick wants Dee to listen to theirs. Eight cars in one afternoon.",
+                "Rick's furious, so he makes a bet in front of all of them. **If Dee's car gets to the top of Miller Hill on Sunday, he'll fix every car for free. If it stops, Dee leaves town.**"
               ]
             },
             {
               "at": "7:00",
               "title": "A plan nobody understands",
-              "job": "He does three strange things and won't say why. Let people guess.",
+              "job": "They do three strange things and won't say why. Let people guess.",
               "ours": [
-                "Every night he throws water over the wooden door of the guardhouse. He rubs wax all the way down the barrel slide behind the bakery. He carries a rope and two wheels up the empty bell tower.",
-                "The neighbours think he's lost his mind."
+                "Dee types the car's number into a website, and smiles. Drives up and down next to a wall with the windows open. Then sits in the car in July **with the heater on full**.",
+                "The pizza driver thinks it's the heat."
               ]
             },
             {
               "at": "10:00",
-              "title": "The chase: three quick wins",
+              "title": "Three quick wins",
               "job": "Three problems, one after another. Each one is solved by something we've already seen.",
               "ours": [
-                "**One.** They find the hatch and the alarm goes. The guards can't get out, because their door has swollen shut.",
-                "**Two.** The Inspector runs after him himself. Pip sits on a baking tray and flies down the barrel slide.",
-                "**Three.** The town's old bell was the first thing he ever saved. It weighs as much as he does, but with Nell's rope and wheels he can lift it. It rings, and everybody comes out to look."
+                "**One.** There's a horrible squeal on the hill, and Rick cheers. It's Rick's own truck. Dee heard the squeal bounce off that wall, and put new brake pads in on Saturday.",
+                "**Two.** The needle goes into the red, on a bridge, with nowhere to stop. Dee turns the heater on full. It pulls enough heat out of the engine to get across, and then they stop and let it cool.",
+                "**Three.** Rick points at the warning light. \"That car's not safe.\" Dee holds up a receipt. The car had a recall, so the people who made it fixed it on Friday, for free."
               ]
             },
             {
               "at": "14:00",
               "title": "Beaten by his own rule",
-              "job": "The villain loses because of the rule he made. Then your last line answers your first one.",
+              "job": "The baddie loses because of his own rule. Then your last line answers your first one.",
               "ours": [
-                "The Inspector grabs him in front of the whole town. \"You hid that bell. Over the wall.\" Pip says, \"What time is it?\"",
-                "He looks at his watch, and he can't answer. **It's been broken for eleven years.** It was his dad's, and he couldn't throw it away. By his own rule, he has to go.",
-                "Pip holds out his hand, and fixes it. Then they open the gate and bring Nell home.",
-                "**\"In this town, if it's broken, we fix it.\"**"
+                "Ten feet from the top, the gearbox dies. Rick waves the contract. \"No warranty. If it's not on the paper, it doesn't count.\"",
+                "The window starts to rattle. **Dee pulls out the folded form.** Warranty: engine and gearbox, 90 days. In the US, what's on that form beats what's in the contract.",
+                "\"I heard that gearbox the first time you started it,\" says Dee. \"Then I read the window.\"",
+                "Eight people walk back to their cars and look at their windows. **\"It was never the worst car on the lot. It was the best piece of paper.\"**"
               ]
             }
           ]
         },
         {
-          "type": "details",
-          "summary": "Read our first 45 seconds, word for word",
-          "blocks": [
-            {
-              "type": "copy",
-              "label": "Box 1, written out",
-              "text": "In this town, nothing broken is allowed.\nIf it breaks, it goes over the wall.\nIf you hide it, you go with it.\n\nSo nobody here owns a cracked cup.\nNobody has an old bear with one eye.\n\nI'm Pip. I'm twelve. I'm the boy who\nthrows it all away.\nAt least, that's what they think I do.\n\nUnder my floor there are 212 broken things.\nI took every one of them home, and I\nfixed them.\n\nTonight, the whole town finds out.\nThey'll be standing in the square, and the\nInspector will have me by the collar.\n\nAnd I'm going to ask him the one question\nhe can't answer."
-            }
-          ]
-        },
-        {
           "type": "p",
-          "text": "**The times are a guide.** The big ones run from 10 to 18 minutes, so stretch it or squeeze it. If you've only got ten minutes of story, make ten."
+          "text": "**The times are a guide.** The big ones run from 10 to 18 minutes. If you've only got ten minutes of story, make ten."
         },
         {
           "type": "p",
           "text": "**How much to write?** We counted the words in three of the big ones. They talk at 175 to 222 words a minute, so 15 minutes is about 2,600 to 3,300 words."
-        },
-        {
-          "type": "p",
-          "text": "Our story is there to learn from. Please write your own, because everyone who reads this page has the same one."
         }
       ]
     },
     {
       "id": "plants",
-      "title": "What *saves him*",
-      "nav": "What saves him",
-      "lead": "Every time he gets out of trouble, it should be with something **we've already seen**.",
+      "title": "What *saves them*",
+      "nav": "What saves them",
+      "lead": "Every time they get out of trouble, it should be with something **we've already seen**.",
       "blocks": [
         {
           "type": "p",
-          "text": "If the answer comes out of nowhere, it feels like cheating. If people saw it five minutes ago and forgot about it, they feel clever. This is ours:"
+          "text": "If the answer comes out of nowhere, it feels like cheating. If people saw it five minutes ago and forgot, they feel clever."
         },
         {
           "type": "table",
           "head": [
-            "What saves Pip",
+            "What saves them",
             "Where you saw it first"
           ],
           "rows": [
             [
-              "The guards' door is stuck",
-              "His own door sticks in the rain (0:45)"
+              "**The stone arch** stops the blades (North Korea, 7:23)",
+              "He stacks stones and the guards laugh (6:12)"
             ],
             [
-              "The cupboard slides, and so does he",
-              "The end of a candle (2:00)"
+              "**The heater** gets Dee over the bridge (10:00)",
+              "Sitting in a hot car in July (7:00)"
             ],
             [
-              "He lifts the bell",
-              "Nell and her flour (2:00)"
-            ],
-            [
-              "The Inspector's broken watch",
-              "\"What time is it?\" (0:45)"
+              "**The folded form** beats Rick (14:00)",
+              "It stops the window rattling (2:00)"
             ]
           ]
         },
@@ -292,7 +512,7 @@
               "seen": "His mom always cooks with the lid next to the pan."
             }
           ],
-          "note": "All eight are true. Wood takes a long time to swell, so your person has to wet it days before."
+          "note": "All eight are true, and here to get you going. The best ones will come from your own niche."
         },
         {
           "type": "details",
@@ -348,113 +568,52 @@
       ]
     },
     {
-      "id": "check",
-      "title": "Check *your idea*",
-      "nav": "Check your idea",
+      "id": "outside",
+      "title": "It works *outside Roblox*",
+      "nav": "It works outside Roblox",
       "tone": "sand",
-      "lead": "Do this **before you write anything**. It takes a minute.",
+      "lead": "Here's another idea that moved: **your life at every rank**. One's about cars, and one's about money.",
       "blocks": [
         {
-          "type": "worldcheck",
-          "title": "Is it ready?",
-          "note": "A yes means the idea is clear. It can't tell you how many people will watch."
+          "type": "figure",
+          "img": {
+            "src": "/guide/shorts-to-movies/img/mechanic.jpg",
+            "alt": "YouTube, 27 December 2026: Your Life as Every Car Mechanic Rank, 14:26 long, 710K views, 7 months ago",
+            "frame": "plain",
+            "caption": "Cars. Tap to watch it.",
+            "href": "https://www.youtube.com/watch?v=hyl-PDzmYBg"
+          }
         },
         {
-          "type": "links",
-          "items": [
-            {
-              "label": "I haven't got an idea yet",
-              "href": "#worlds",
-              "icon": "arrow-right"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "worlds",
-      "title": "Ten worlds *to start with*",
-      "nav": "Ten worlds to start with",
-      "lead": "People already watch these rules as Shorts. **The people and the problems are ours**, so change them and make it your own.",
-      "blocks": [
+          "type": "figure",
+          "img": {
+            "src": "/guide/shorts-to-movies/img/credit.jpg",
+            "alt": "YouTube, 27 December 2026: Your Life at Every Level of Credit Score (300 to 850), 18:29 long, 260K views, 7 months ago",
+            "frame": "plain",
+            "caption": "Money. Tap to watch it.",
+            "href": "https://www.youtube.com/watch?v=R1YyfVI5pwM"
+          }
+        },
         {
-          "type": "worlds",
-          "items": [
-            {
-              "rule": "Every night, all the houses swap places",
-              "who": "A boy who went out at 11:58 to get his sister's medicine. She's in one of those houses, and he doesn't know which.",
-              "cost": "If you're in the street at midnight, you don't get your own house back.",
-              "pic": "A boy with one key, in front of a hundred doors that all look the same. \"WHICH ONE?\"",
-              "found": "Shorts: up to 1.8M views. Biggest long one we found: 399."
-            },
-            {
-              "rule": "You pay for everything in claps",
-              "who": "A boy with his arm in a cast.",
-              "cost": "If you can't pay, you don't eat.",
-              "pic": "One hand, an empty counter, and a shopkeeper with his arms folded. \"0 CLAPS\"",
-              "found": "Shorts: up to 1.9M views. We found no long one."
-            },
-            {
-              "rule": "Every promise ties a rope around you",
-              "who": "A boy with one rope he never made. It goes straight down into the ground.",
-              "cost": "Break a promise, and whoever is on the other end falls.",
-              "pic": "A boy pulling a rope out of a hole. \"WHO IS IT?\"",
-              "found": "Shorts: up to 143K views. We found no long one."
-            },
-            {
-              "rule": "You only get 100 words a day",
-              "who": "The only kid who saw who did it. It's 9 in the morning, and she's got three words left.",
-              "cost": "Say one too many and you never speak again.",
-              "pic": "A girl with her hand up in court, and a big number over her head. \"3 LEFT\"",
-              "found": "Shorts: up to 39K views. Biggest long one we found: 5.5K."
-            },
-            {
-              "rule": "Every step costs a coin",
-              "who": "The girl who delivers the post, on the longest street in town.",
-              "cost": "Run out, and you have to stay where you are.",
-              "pic": "A girl standing on one foot, holding one coin. \"LAST STEP\"",
-              "found": "Shorts: up to 30K views. We found no long one."
-            },
-            {
-              "rule": "Everyone is born with a key to one door",
-              "who": "A boy whose key fits the only door that's been bricked up.",
-              "cost": "Open somebody else's door and yours disappears.",
-              "pic": "A tiny key, and a wall where the door should be. \"WHO DID THIS?\"",
-              "found": "Shorts: up to 31K views. Biggest long one we found: 31."
-            },
-            {
-              "rule": "The youngest person is king",
-              "who": "The king. He's six, and his baby sister was born this morning.",
-              "cost": "The old king has to leave before dark.",
-              "pic": "A baby on the throne, and a six-year-old holding a suitcase. \"FIRED\"",
-              "found": "Shorts: up to 22K views. We found no long one."
-            },
-            {
-              "rule": "Everyone wears a price tag",
-              "who": "A girl whose price goes down every day, and nobody will tell her why.",
-              "cost": "Get to zero, and nobody's allowed to talk to you.",
-              "pic": "A girl holding her own tag. \"$1\"",
-              "found": "Shorts: up to 23K views. Biggest long one we found: 685."
-            },
-            {
-              "rule": "Every lie makes you taller",
-              "who": "The tallest boy in town. He says he's never told a lie.",
-              "cost": "Get too tall and you have to live outside the town.",
-              "pic": "A boy with his head through the roof. \"I NEVER LIED\"",
-              "found": "Shorts: up to 37K views. Biggest long one we found: 540."
-            },
-            {
-              "rule": "You pay with memories",
-              "who": "A boy buying medicine for his mom. The shop only wants the memories with her in them.",
-              "cost": "You never get one back.",
-              "pic": "A boy handing over a photo, and his mom fading out of it. \"COSTS: MOM\"",
-              "found": "Shorts: up to 98K views. Biggest long one we found: 352."
-            }
+          "type": "table",
+          "head": [
+            "Video",
+            "Views on 27 December"
+          ],
+          "rows": [
+            [
+              "Your Life as Every Car Mechanic Rank",
+              "**710,729**, posted in May"
+            ],
+            [
+              "Your Life at Every Level of Credit Score",
+              "**260,745**, posted in May"
+            ]
           ]
         },
         {
           "type": "p",
-          "text": "**What we looked at:** one YouTube search for each rule on 27 December, and only the first results. There could be bigger ones further down, and new ones go up every hour. Look yours up again before you start."
+          "text": "**Same shape, different niche.** But look up either title now and you'll find newer ones with a few hundred views or less. The same thing happened there."
         }
       ]
     },
@@ -462,32 +621,31 @@
       "id": "prompts",
       "title": "Four *short prompts*",
       "nav": "Four short prompts",
-      "tone": "sand",
       "lead": "Use them in order, in the same chat. The free plans of ChatGPT and Claude are fine for this.",
       "blocks": [
         {
           "type": "copy",
-          "label": "1. Find a rule",
-          "text": "Give me 10 rules for a made-up town,\none line each. A kid should get it in\nthree seconds. For each one, tell me\nwho has it worst, and what happens if\nyou break it. No guns and no killing."
+          "label": "1. Move it to my niche",
+          "text": "I know a lot about [YOUR THING].\nGive me 10 stories where somebody's\nstuck in the worst place in that\nworld, and has one small skill that\ngets them out. One line each. No\ninfinite IQ, no guns, no killing."
         },
         {
           "type": "copy",
-          "label": "2. Fill in the map",
-          "text": "My rule: [YOUR RULE]\nIt's about: [YOUR PERSON]\n\nFill in this map, two or three lines\na box. Whatever saves them has to be\nsomething we saw earlier.\n\n[PASTE THE BLANK MAP]"
+          "label": "2. Find me 15 true facts",
+          "text": "My story: [ONE LINE]\n\nFind 15 true facts that could get\nthem out of trouble. Give me a link\nfor each one, from a proper source.\nIf you can't find one, leave it out."
         },
         {
           "type": "copy",
-          "label": "3. Write one box",
-          "text": "Write box 1. They tell the story\nthemselves, in short sentences, the\nway a kid talks. Before each line, put\nwhat we see in brackets. Stop at the\nend of the box so I can read it."
+          "label": "3. Fill in the story map",
+          "text": "Fill in this map, two or three lines\na box. Only use facts from the list.\nWhatever saves them has to be\nsomething we saw earlier.\n\n[PASTE THE BLANK MAP]"
         },
         {
           "type": "copy",
           "label": "4. Find the boring part",
-          "text": "Read my whole script like a bored\n12-year-old. Tell me the three places\nyou'd stop watching, and why. Don't\nrewrite anything yet."
+          "text": "Read my whole script like somebody\nwho's bored and on their phone. Tell\nme the three places you'd stop\nwatching, and why. Don't rewrite it."
         },
         {
           "type": "p",
-          "text": "Then fix those three places **yourself**. The bits you change by hand are what make it sound like you."
+          "text": "**Open every link from prompt 2 yourself.** AI makes up facts, and it makes up links too. Then write the script in your own words, one box at a time."
         }
       ]
     },
@@ -495,88 +653,68 @@
       "id": "titles",
       "title": "Title and *thumbnail*",
       "nav": "Title and thumbnail",
-      "lead": "The big ones use one of these three. Put **two or three words** on the picture, no more.",
-      "blocks": [
-        {
-          "type": "cards",
-          "items": [
-            {
-              "icon": "map-pin",
-              "title": "The rule",
-              "text": "Theirs: \"Your BLOOD Decides Your Rank\". **Ours:** \"In This Town, Nothing BROKEN Is Allowed\"."
-            },
-            {
-              "icon": "zap",
-              "title": "A place, and a power",
-              "text": "Theirs: \"Escaping North Korea... But I Have Infinite IQ\". **Ours:** \"Escaping The Perfect Town... But I Can Fix Anything\"."
-            },
-            {
-              "icon": "target",
-              "title": "Tiny reason, huge punishment",
-              "text": "Theirs: \"My Little Sister Hired 100 Hitmen To Kill Me\". **Ours:** \"I Fixed A Doorbell And Now The Whole Town Wants Me Gone\"."
-            }
-          ]
-        },
-        {
-          "type": "p",
-          "text": "**Our thumbnail:** Pip hiding a cracked cup behind his back while the Inspector leans in. Two words: \"HIDE IT\"."
-        }
-      ]
-    },
-    {
-      "id": "picture",
-      "title": "How to *make the picture*",
-      "nav": "How to make the picture",
       "tone": "sand",
-      "lead": "We don't know how those three channels make theirs. These are the ways **you** can do it.",
+      "lead": "Say **where they're stuck** and **what they can do**. That's the whole title.",
       "blocks": [
         {
           "type": "table",
           "head": [
-            "Way",
-            "What to know"
+            "Title",
+            "Words on the picture"
           ],
           "rows": [
             [
-              "**Blender**",
-              "[Free](https://store.steampowered.com/app/365670/Blender/). You can build your own blocky people and own them. It's the hardest one to learn"
+              "I Bought the Worst Car on the Lot... But I Can Hear What's Wrong with Any Engine",
+              "\"LISTEN\""
             ],
             [
-              "**Roblox Studio**",
-              "[Free, on Windows and Mac](https://create.roblox.com/docs/studio/setup). It has [an animation tool built in](https://create.roblox.com/docs/animation/editor). Easier to start with, but read Roblox's rules below"
+              "I'm $80,000 in Debt... But I Know Every Trick the Bank Uses",
+              "\"PICK UP\""
             ],
             [
-              "**Moon Animator 2**",
-              "[An add-on for Roblox Studio](https://create.roblox.com/store/asset/4725618216/Moon-Animator-2). $19.99 on sale on 27 December"
-            ],
-            [
-              "**AI pictures and video**",
-              "Paid, and fastest to start. The hard part is keeping the same face and clothes in every shot. [What it costs](/guide/what-to-pay-for?source=guide-movie)"
+              "I Got Arrested for Something I Didn't Do... But I Know Every Law",
+              "\"10 WORDS\""
             ]
           ]
         },
         {
-          "type": "gallery",
-          "items": [
-            {
-              "src": "/guide/shorts-to-movies/img/studio.jpg",
-              "alt": "Roblox Studio setup page: a free application available on Windows and Mac",
-              "frame": "plain",
-              "caption": "Roblox Studio is free.",
-              "href": "https://create.roblox.com/docs/studio/setup"
-            },
-            {
-              "src": "/guide/shorts-to-movies/img/moon.jpg",
-              "alt": "Moon Animator 2 in the Roblox Creator Store, on sale for $19.99 on 27 December 2026",
-              "frame": "plain",
-              "caption": "Moon Animator 2, on sale.",
-              "href": "https://create.roblox.com/store/asset/4725618216/Moon-Animator-2"
-            }
-          ]
+          "type": "p",
+          "text": "**The picture shows the moment before they win.** Dee with one ear on the hood, and Rick laughing behind. One face, one problem, and three words at most."
         },
         {
-          "type": "p",
-          "text": "**Try it cheaply first.** Record the whole story as a voice, and put one simple picture on each box. Watch it back. If it's boring like that, animation won't save it. Keep this one to yourself, because YouTube won't pay for plain slideshows."
+          "type": "details",
+          "summary": "How do I make the video itself?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "We don't know how those channels make theirs. These are ways **you** can do it, and it doesn't have to look like Roblox."
+            },
+            {
+              "type": "table",
+              "head": [
+                "Way",
+                "What to know"
+              ],
+              "rows": [
+                [
+                  "**Blender**",
+                  "[Free](https://store.steampowered.com/app/365670/Blender/). You can build your own people and own them. It's the hardest to learn"
+                ],
+                [
+                  "**Roblox Studio**",
+                  "[Free, on Windows and Mac](https://create.roblox.com/docs/studio/setup). But Roblox says you can't use its name, logo or classic characters in commercial content without a license. [Its rules](https://en.help.roblox.com/hc/en-us/articles/115001708126-Roblox-Name-and-Logo-Guidelines)"
+                ],
+                [
+                  "**AI pictures and video**",
+                  "Paid, and quicker to start. The hard part is keeping the same face in every shot. [What it costs](/guide/what-to-pay-for?source=guide-movie)"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "**Try it cheaply first.** Record the story as a voice, put one simple picture on each box, and watch it back. If it's boring like that, animation won't save it. Keep that one to yourself, because YouTube won't pay for plain slideshows."
+            }
+          ]
         }
       ]
     },
@@ -584,39 +722,28 @@
       "id": "before",
       "title": "Before you *upload*",
       "nav": "Before you upload",
-      "lead": "Four rules that matter a lot for this kind of video.",
+      "lead": "Three of YouTube's own rules that matter for this kind of video.",
       "blocks": [
         {
           "type": "steps",
           "items": [
             {
-              "title": "No guns, blood or death if it's for kids.",
-              "text": "YouTube doesn't allow violence or death in cartoons aimed at young kids. Some of the big ones have guns in them. Don't copy that part. [Read it](https://support.google.com/youtube/answer/2801999)."
+              "title": "Don't tell the same story every week.",
+              "text": "YouTube won't pay for videos where the characters go through the same thing with the same ending each time. **Use the map again, but change the place, the person, the problem and the ending.** [Read it](https://support.google.com/youtube/answer/1311392)."
             },
             {
               "title": "Tell YouTube if it's made for kids.",
               "text": "You have to choose when you upload. Cartoon characters are one of the things that count. Set to made for kids, comments are off and it can earn less. [How to decide](https://support.google.com/youtube/answer/9528076)."
             },
             {
-              "title": "Don't tell the same story every week.",
-              "text": "YouTube won't pay for videos where the characters go through the same thing with the same ending each time. **Use the map again, but change the rule, the person, the problem and the ending.** [Read it](https://support.google.com/youtube/answer/1311392)."
-            },
-            {
-              "title": "Be careful with Roblox's name and look.",
-              "text": "Roblox says you can't use its name, its logo or its classic characters in commercial content without a license. Plenty of channels do it anyway. The safest thing is to design your own blocky people and leave the name and logo out. [Read it](https://en.help.roblox.com/hc/en-us/articles/115001708126-Roblox-Name-and-Logo-Guidelines)."
+              "title": "No guns, blood or death if it's for kids.",
+              "text": "YouTube doesn't allow violence or death in cartoons aimed at young kids. Some of the big ones have guns in them, so don't copy that part. [Read it](https://support.google.com/youtube/answer/2801999)."
             }
           ]
         },
         {
           "type": "gallery",
           "items": [
-            {
-              "src": "/guide/shorts-to-movies/img/mfkpay.jpg",
-              "alt": "YouTube Help: no personalized ads on kids content, which may result in a decrease in revenue for some creators who mark their content as made for kids",
-              "frame": "plain",
-              "caption": "Made for kids can earn less. Tap to read it.",
-              "href": "https://support.google.com/youtube/answer/9527654"
-            },
             {
               "src": "/guide/shorts-to-movies/img/same.jpg",
               "alt": "YouTube's list of what can't be monetized: videos where characters are put in the same situation over and over again with the same outcome",
@@ -625,17 +752,17 @@
               "href": "https://support.google.com/youtube/answer/1311392"
             },
             {
-              "src": "/guide/shorts-to-movies/img/rbrules.jpg",
-              "alt": "Roblox's name and logo rules: the name, logo and classic avatars are not permitted in commercial content without a licensing agreement",
+              "src": "/guide/shorts-to-movies/img/mfkpay.jpg",
+              "alt": "YouTube Help: no personalized ads on kids content, which may result in a decrease in revenue for some creators who mark their content as made for kids",
               "frame": "plain",
-              "caption": "Roblox's rule. Tap to read it.",
-              "href": "https://en.help.roblox.com/hc/en-us/articles/115001708126-Roblox-Name-and-Logo-Guidelines"
+              "caption": "Made for kids can earn less. Tap to read it.",
+              "href": "https://support.google.com/youtube/answer/9527654"
             }
           ]
         },
         {
           "type": "p",
-          "text": "**A young audience can pay less** for the same number of views. Go in knowing that."
+          "text": "**Views from young kids can pay less.** Niches for grown-ups, like cars, money and law, usually don't have that problem. One more reason to move it."
         }
       ]
     },
@@ -648,25 +775,25 @@
       "blocks": [
         {
           "type": "checklist",
-          "id": "movie",
+          "id": "movie-move",
           "title": "14 days, one video",
-          "note": "Never animated before? Give yourself longer for days 8 to 12.",
+          "note": "Never made a video before? Give yourself longer for days 8 to 12.",
           "items": [
             {
               "title": "Day 1: watch one",
               "text": "All the way through. Each time he gets out of trouble, write down what saved him and where you first saw it."
             },
             {
-              "title": "Day 2: pick your rule",
-              "text": "Put it in the checker. Look it up on YouTube."
+              "title": "Day 2: find your own one",
+              "text": "Fill in the three boxes. Search it, then count the channels."
             },
             {
-              "title": "Day 3: fill in the map",
-              "text": "Two or three lines a box."
+              "title": "Day 3: get your facts",
+              "text": "Find 15, check every link, and keep the best five."
             },
             {
-              "title": "Day 4: make your list",
-              "text": "What saves him, and where we see it first."
+              "title": "Day 4: fill in the map",
+              "text": "Two or three lines a box. Then make your list of what saves them."
             },
             {
               "title": "Days 5 and 6: write it",
@@ -678,7 +805,7 @@
             },
             {
               "title": "Day 8: make your people",
-              "text": "The main one, the kind one, the villain, and two places."
+              "text": "The main one, the baddie, and two places."
             },
             {
               "title": "Days 9 to 12: make the scenes",
@@ -690,7 +817,7 @@
             },
             {
               "title": "Day 14: upload it",
-              "text": "Title, thumbnail, the made for kids question. Then write down your next rule."
+              "text": "Search your title one last time first. Then title, thumbnail, and the made for kids question."
             }
           ]
         },
@@ -703,7 +830,7 @@
               "icon": "arrow-right"
             },
             {
-              "label": "Still doing Shorts? Start here",
+              "label": "Making Shorts instead? Start here",
               "href": "/guide/in-this-town-roblox?source=guide-movie",
               "icon": "arrow-right"
             }
@@ -721,8 +848,9 @@
           "title": "What this can't do",
           "tone": "sand",
           "paras": [
-            "**It can't promise you views or money.** We picked three channels where it worked. Most channels never get there, and Koozo's other nine videos didn't come close.",
-            "**Our story is an example.** We haven't made it into a video, so we can't tell you how it would do.",
+            "**It can't promise you views or money.** Most channels never get views like these.",
+            "**Our three stories are examples.** We haven't made them into videos, so we can't tell you how they'd do.",
+            "**An empty search isn't a promise.** Sometimes nobody's there because nobody's looking for it.",
             "**These channels aren't ours.** We're not connected to them, or to Roblox."
           ]
         }
@@ -738,7 +866,7 @@
     ]
   },
   "vsl": {
-    "title": "Got your world? *Watch this next.*",
+    "title": "Got your own one? *Watch this next.*",
     "body": [
       "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
     ],
@@ -746,12 +874,15 @@
   },
   "sources": [
     "Ferd's World, GantzRBLX and Koozo: their Videos pages and videos, read signed out, 27 December 2026.",
-    "The four moves and the box times: our read of three long videos' captions (yM7va9G5_5Y, kt3qhZoOkhU, vEvPsIWi3MY). Words a minute counted from the same captions: 202, 175, 222.",
-    "Ten worlds: one YouTube search each (all results, and the medium-length filter), first results only, 27 December 2026.",
+    "Titanic, Alcatraz and Area 51 counts: YouTube searches by the hub, 27 December 2026 (requests/movie-1227/SCRIPT.md).",
+    "Box times: our read of three long videos' captions (yM7va9G5_5Y, kt3qhZoOkhU, vEvPsIWi3MY). Words a minute: 202, 175, 222.",
+    "Car mechanic and credit score videos: hyl-PDzmYBg and R1YyfVI5pwM, 27 December 2026.",
+    "Debt, overdraft and card bill rules: consumerfinance.gov, read 27 December 2026.",
+    "Law: Berghuis v. Thompkins, Edwards v. Arizona, Riley v. California, the Brady rule (law.cornell.edu) and Ramos v. Louisiana (oyez.org), read 27 December 2026.",
+    "Cars: AAA, 16 CFR 455.3 and 49 USC 30120, read 27 December 2026.",
     "Kids content: support.google.com/youtube/answer/2801999, 9528076 and 9527654. Same story again: answer/1311392. Read 27 December 2026.",
-    "Roblox Name and Logo Guidelines: en.help.roblox.com article 115001708126, read 27 December 2026.",
-    "Roblox Studio, Animation Editor, Moon Animator 2 ($19.99, 33% off): create.roblox.com, 27 December 2026. Blender free: its Steam page, 27 December 2026.",
+    "Roblox Name and Logo Guidelines, Roblox Studio setup, and Blender's Steam page, read 27 December 2026.",
     "The eight facts: This Old House, Teach Engineering, Britannica, Tearfund, Scientific American, National Geographic, US Fire Administration, read 27 December 2026.",
-    "Pip's story and the people in the ten worlds: ours, written 27 December 2026."
+    "The three stories: ours, written 27 December 2026."
   ]
 }
