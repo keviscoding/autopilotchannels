@@ -1,0 +1,389 @@
+{
+  "slug": "post-clock",
+  "keyword": "CLOCK",
+  "video": {
+    "job": "clock-Dhb-1227",
+    "title": "The worst reason to post every day",
+    "ref": "my how often to post reel"
+  },
+  "promise": "Both numbers for your channel, worked out here.",
+  "asOf": "27 December 2026",
+  "meta": {
+    "title": "How often to post on YouTube, and how long to make it | HeadStart Channels",
+    "description": "Two quick tools: how many videos a week you can keep up, and the right length for your niche. Then a two-week plan with real dates.",
+    "ogImage": "/guide/post-clock/og.jpg"
+  },
+  "hero": {
+    "kicker": "Two tools, free",
+    "title": "How often to post, and *how long.*",
+    "sub": "Get **both numbers for your channel**, then a plan for the next two weeks.",
+    "fan": [
+      {
+        "src": "/guide/post-clock/img/latest.jpg",
+        "alt": "A small channel's Videos tab on Latest, 27 December 2026, names and pictures blurred: lengths 19:07, 19:59, 19:37, 21:18, 20:26",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/post-clock/img/popular.jpg",
+        "alt": "The same channel on Popular, names and pictures blurred: lengths 19:32, 18:43, 21:18, 19:37, 20:39 beside the view counts",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Two short tools",
+      "Works for Shorts too",
+      "Real dates for two weeks"
+    ]
+  },
+  "sections": [
+    {
+      "id": "often",
+      "title": "How *often?*",
+      "nav": "How often should you post?",
+      "lead": "As many as you can make **without them getting worse**.",
+      "blocks": [
+        {
+          "type": "howoften",
+          "title": "Your number",
+          "note": "Count everything for one video: idea, script, voice, edit, thumbnail."
+        },
+        {
+          "type": "p",
+          "text": "**For most people it's three a week.** One a day is great if you can keep them good. I'd only do two a day once views are already coming in."
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/post-clock/img/often.jpg",
+            "alt": "YouTube Help, Do I need to upload daily or at least once a week? No: growth in views across uploads is not correlated with time between uploads",
+            "frame": "plain",
+            "caption": "YouTube's own answer. Tap to read it.",
+            "href": "https://support.google.com/youtube/answer/141805"
+          }
+        }
+      ]
+    },
+    {
+      "id": "long",
+      "title": "How *long?*",
+      "nav": "How long should they be?",
+      "tone": "sand",
+      "lead": "Copy down the lengths of ten videos doing well in your niche. **The one in the middle is yours.**",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Where do I find the ten?",
+              "href": "#find",
+              "icon": "arrow-right"
+            }
+          ]
+        },
+        {
+          "type": "howlong",
+          "title": "Your length",
+          "speed": 170,
+          "example": [
+            "19:32",
+            "18:43",
+            "21:18",
+            "19:37",
+            "20:39",
+            "20:26",
+            "19:59",
+            "19:07",
+            "20:40",
+            "16:53"
+          ],
+          "note": "Everyone talks at a different speed. Read your script out loud for one minute, count the words, and put that number in."
+        },
+        {
+          "type": "p",
+          "text": "**Why the middle?** People who watch 30-minute videos and people who watch 8-minute ones usually aren't the same people. Match what your viewers already pick."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Mine came out just under 8",
+              "href": "#eight",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "find",
+      "title": "Find the *ten videos*",
+      "nav": "Find the ten videos",
+      "lead": "Five channels, two videos from each.",
+      "blocks": [
+        {
+          "type": "gallery",
+          "items": [
+            {
+              "src": "/guide/post-clock/img/popular.jpg",
+              "alt": "The same channel on Popular, names and pictures blurred: lengths 19:32, 18:43, 21:18, 19:37, 20:39 beside the view counts",
+              "frame": "phone",
+              "caption": "Popular. The length is on each picture."
+            },
+            {
+              "src": "/guide/post-clock/img/latest.jpg",
+              "alt": "A small channel's Videos tab on Latest, 27 December 2026, names and pictures blurred: lengths 19:07, 19:59, 19:37, 21:18, 20:26",
+              "frame": "phone",
+              "caption": "Latest. Check they still do well."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Open five channels like the one you want.",
+              "text": "Small ones are best. Their videos should be the kind you'll make."
+            },
+            {
+              "title": "Tap Videos, then Popular.",
+              "text": "Pick two that did well in the last few months. Skip the old ones."
+            },
+            {
+              "title": "Write down the length.",
+              "text": "It's in the corner of the picture."
+            },
+            {
+              "title": "Tap Latest.",
+              "text": "Are the new ones still getting views? If not, use another channel."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "This channel makes one kind of video, so nearly all of them are about 20 minutes. **That's what you're looking for.**"
+        },
+        {
+          "type": "details",
+          "summary": "How do I see how long a Short is?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "YouTube doesn't put the length on Shorts. Open the Short on a computer. In the address bar, change `shorts/` to `watch?v=` and press enter. Now it plays like a normal video, with the length at the bottom."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "I haven't got five channels",
+              "href": "/guide/where-to-start?source=guide-clock",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eight",
+      "title": "The *8-minute* check",
+      "nav": "The 8-minute check",
+      "tone": "sand",
+      "lead": "From 8 minutes, a monetized video can have ads in the middle.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/post-clock/img/eight.jpg",
+            "alt": "YouTube Help: on monetized videos that are 8 minutes or longer, you can turn on ads during the middle of the video",
+            "frame": "plain",
+            "caption": "YouTube's rule. Tap to read it.",
+            "href": "https://support.google.com/youtube/answer/6175006"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            "Your length",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "**6:30 to 7:59**",
+              "Add one more useful part and get it to 8"
+            ],
+            [
+              "**Under 6:30**",
+              "Leave it. People will feel you stretching it"
+            ],
+            [
+              "**8:00 or more**",
+              "You're already there"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**What to add, if you're close:**"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "A real example.",
+              "text": "Show it happening once, from start to finish."
+            },
+            {
+              "title": "The mistake most people make.",
+              "text": "And what to do about it."
+            },
+            {
+              "title": "The question in the comments.",
+              "text": "Look under the ten videos. If people keep asking something, answer it."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Don't talk slower or say things twice. If you've got nothing useful to add, **7 minutes is fine**."
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "title": "Your next *two weeks*",
+      "nav": "Your next two weeks",
+      "blocks": [
+        {
+          "type": "twoweeks",
+          "title": "Your two weeks",
+          "note": "The days don't matter much, so move them to suit you."
+        }
+      ]
+    },
+    {
+      "id": "after",
+      "title": "After *ten videos*",
+      "nav": "After ten videos",
+      "tone": "sand",
+      "lead": "Look at all ten together, and change **one thing at a time**.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "What you see",
+            "What to change"
+          ],
+          "rows": [
+            [
+              "**They don't click**",
+              "The title and thumbnail"
+            ],
+            [
+              "**They click, then leave**",
+              "The first 30 seconds"
+            ],
+            [
+              "**They stay, but few people are shown it**",
+              "The topic. Pick one more people want"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "For long videos, YouTube cares more about **how many minutes** people watch. For short ones, it's more about **how much of the video** they watch."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Type in your numbers and see what to fix",
+              "href": "/guide/three-week-test?source=guide-clock",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "worry",
+      "title": "You can *stop worrying about*",
+      "nav": "You can stop worrying about",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "The best time to post.",
+              "text": "YouTube says it isn't known to change how a video does in the long run. Lives and Premieres are different. [Read it](https://support.google.com/youtube/answer/16533387)."
+            },
+            {
+              "title": "Taking a break.",
+              "text": "YouTube looked at thousands of channels that took one. How long they stopped didn't match any change in views. [Read it](https://support.google.com/youtube/answer/141805)."
+            },
+            {
+              "title": "Posting every day.",
+              "text": "You don't need to. YouTube says good videos matter more than lots of them. [Read it](https://support.google.com/youtube/answer/16533387)."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/post-clock/img/when.jpg",
+            "alt": "YouTube Help, Don't overthink your publish time: it is not known to impact a video's long-term performance",
+            "frame": "plain",
+            "caption": "From the same page. Tap to read it.",
+            "href": "https://support.google.com/youtube/answer/16533387"
+          }
+        },
+        {
+          "type": "p",
+          "text": "One thing **is** worth worrying about. YouTube says that if you keep posting videos people don't enjoy, it can hurt your channel over time. So if they're getting worse, post less."
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this can't do",
+          "tone": "sand",
+          "paras": [
+            "**It can't promise you views.** The right number and the right length give a good video a fair chance. They won't save a bad idea.",
+            "**Three a week and the 5-second rule for Shorts are mine.** They're from what I've seen, not from YouTube.",
+            "**Your niche can change.** Look at ten new videos every couple of months."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Two *clients*",
+    "lead": "These are examples, not promises. Most channels take longer.",
+    "ids": [
+      "client_ten",
+      "client_month"
+    ]
+  },
+  "vsl": {
+    "title": "Got your two numbers? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "How often, breaks, relative and absolute watch time: support.google.com/youtube/answer/141805, read 27 December 2026.",
+    "Publish time, quality over quantity, sharing often what doesn't resonate: support.google.com/youtube/answer/16533387, read 27 December 2026.",
+    "Upload schedule: support.google.com/youtube/answer/13616979, read 27 December 2026.",
+    "Mid-roll ads from 8 minutes: support.google.com/youtube/answer/6175006, read 27 December 2026.",
+    "Three a week, one a day: Kevis, 7 June 2026. Two a day only with views coming in: Kevis, 2 and 7 October 2025. Match the length in the niche: Kevis, 2 September 2026.",
+    "165 to 175 words a minute: Kevis's own test, 1,200 words came out under 8 minutes and 1,400 at 8.",
+    "The channel in the pictures: a real one, read signed out, 27 December 2026.",
+    "A Short's length shows when shorts/ becomes watch?v=: tried 27 December 2026."
+  ]
+}
