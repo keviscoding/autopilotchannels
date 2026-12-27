@@ -307,6 +307,22 @@
 .gd-days__paces button, .gd-days__copy { font: inherit; font-size: 14.5px; font-weight: 700; color: var(--ink-900); background: #fff; border: 1px solid var(--line); border-radius: 99px; padding: 9px 15px; cursor: pointer; }
 .gd-days__paces button.is-on, .gd-days__copy { background: var(--green-700); border-color: var(--green-700); color: #fff; }
 .gd-days__copy { margin-top: 12px; padding: 11px 18px; }
+.gd-wk__q { margin: 16px 0 0; font-size: 14px; font-weight: 700; color: var(--ink-900); }
+.gd-wk .gd-days__paces { margin-top: 8px; }
+.gd-wk__days { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 5px; margin-top: 8px; }
+.gd-wk__days button { font: inherit; display: grid; gap: 3px; justify-items: center; padding: 9px 0; border: 1px solid var(--line); border-radius: 10px; background: #fff; color: var(--fg-muted); cursor: pointer; }
+.gd-wk__days b { font-size: 13px; color: inherit; }
+.gd-wk__days span { font-size: 12px; }
+.gd-wk__days .is-day { background: var(--green-50); border-color: var(--green-300); color: var(--green-800); }
+.gd-wk__days .is-night { background: var(--dark-bg); border-color: var(--dark-bg); color: #fff; }
+.gd-wk__times { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 10px; }
+.gd-wk__sum { margin: 20px 0 0; padding: 14px; border-radius: 12px; background: var(--green-50); font-size: 15px; line-height: 1.5; color: var(--ink-900); }
+.gd-wk__sum > b:first-child { font-family: var(--font-display); font-size: 19px; display: block; }
+.gd-wk__list { display: grid; margin: 8px 0 0; }
+.gd-wk__row { display: grid; grid-template-columns: 74px minmax(0, 1fr); gap: 10px; padding: 9px 0; border-top: 1px solid var(--line); font-size: 15px; line-height: 1.4; }
+.gd-wk__row time { font-size: 13.5px; font-weight: 700; color: var(--green-700); line-height: 1.55; }
+.gd-wk__row span { display: block; font-size: 13.5px; color: var(--fg-muted); }
+.gd-wk__btns { display: flex; flex-wrap: wrap; gap: 0 8px; }
 .gd-days__about { margin: 10px 0 0; font-size: 14.5px; line-height: 1.5; color: var(--fg-muted); }
 .gd-check .gd-days__date { display: grid; gap: 6px; padding: 12px 0 4px; font-size: 14px; font-weight: 700; color: var(--ink-900); }
 .gd-check .gd-days__date input { position: static; opacity: 1; font: inherit; font-size: 17px; color: var(--ink-900); background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; width: 100%; height: 48px; box-sizing: border-box; }
