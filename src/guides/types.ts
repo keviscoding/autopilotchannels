@@ -118,6 +118,11 @@ export type Block =
   | { type: 'howoften'; title: string; note?: string }
   | { type: 'howlong'; title: string; note?: string; speed: number; example: string[] }
   | { type: 'twoweeks'; title: string; note?: string }
+  /** MOVIE page: the story map, the plant list, ten worlds, and the checker the worlds feed. */
+  | { type: 'storymap'; boxes: { at: string; title: string; job: string; ours: string[] }[] }
+  | { type: 'plants'; id: string; title: string; note?: string; facts: { chip: string; saves: string; seen: string }[] }
+  | { type: 'worlds'; items: { rule: string; who: string; cost: string; pic: string; found: string }[] }
+  | { type: 'worldcheck'; title: string; note?: string }
   | { type: 'week'; id: string; title: string; note?: string; long: string }
   | {
       type: 'dayplan';

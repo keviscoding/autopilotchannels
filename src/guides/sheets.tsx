@@ -3,7 +3,7 @@ import { useEffect, useState } from 'react';
 import type { Block } from './types';
 import { Rich } from './rich';
 
-function useSaved<T>(key: string, first: T, ok: (x: unknown) => boolean): [T, (x: T) => void] {
+export function useSaved<T>(key: string, first: T, ok: (x: unknown) => boolean): [T, (x: T) => void] {
   const [v, setV] = useState<T>(first);
   useEffect(() => {
     try {
@@ -52,7 +52,7 @@ export function judge(count: number, views: number[], line: number): Verdict {
 type Chan = { name: string; count: string; views: string };
 const NONE: Chan = { name: '', count: '', views: '' };
 
-function CopyBtn({ label, text }: { label: string; text: () => string }) {
+export function CopyBtn({ label, text }: { label: string; text: () => string }) {
   const [said, setSaid] = useState('');
   return (
     <>
