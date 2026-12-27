@@ -141,13 +141,13 @@ export const PROOF: Record<string, Proof> = {
   ryan_dash: {
     id: 'ryan_dash',
     who: 'Ryan, HeadStart mentoring',
-    line: "His YouTube Studio on 21 December: US$2,210.78 for December so far, by YouTube's estimate, and 2.0M views in 28 days.",
+    line: "His YouTube Studio up to 20 December: US$2,210.78 for the month so far, by YouTube's estimate, and 2.0M views in 28 days.",
     img: '/guide/_shared/proof/ryan-dash.jpg',
     alt: "Ryan's YouTube Studio app, 23 November to 20 December 2026: US$2.2k estimated revenue, December so far US$2,210.78, and 2.0M views",
   },
   ryan_chat: {
     id: 'ryan_chat',
-    who: 'Ryan, the same day',
+    who: 'Ryan, when he sent it',
     line: 'I asked how the channel was doing. He was at work, so he sent it from his phone.',
     img: '/guide/_shared/proof/ryan-chat.jpg',
     alt: "Kevis asks Ryan for his analytics on 21 December 2026; Ryan says he's at work and can only send screenshots from his phone",
