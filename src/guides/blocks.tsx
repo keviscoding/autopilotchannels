@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState, type InputHTMLAttributes } from 'react';
 import type { Block, Img, Link } from './types';
+import { Deadline, Repeats } from './planners';
 import { Rich } from './rich';
 import { PROOF, PROOF_NOTE } from './proof';
 
@@ -856,6 +857,10 @@ function BlockView({ b }: { b: Block }) {
       );
     case 'board':
       return <Board b={b} />;
+    case 'deadline':
+      return <Deadline b={b} />;
+    case 'repeats':
+      return <Repeats b={b} />;
     case 'prompts':
       return <Prompts b={b} />;
     case 'tiers':
