@@ -1,0 +1,646 @@
+{
+  "slug": "stay-monetized",
+  "keyword": "SAFE",
+  "video": {
+    "job": "safe-DhBAP-1226",
+    "title": "Ranking your monetization fears",
+    "ref": "my monetization fears reel"
+  },
+  "promise": "What got those 50 channels, so you don't do it too.",
+  "asOf": "26 December 2026",
+  "meta": {
+    "title": "What got 50 channels demonetized, and how to check yours | HeadStart Channels",
+    "description": "Your monetization fears ranked, the mistakes we saw in 50 demonetized channels, a check for your own channel, and what to do if YouTube says no.",
+    "ogImage": "/guide/stay-monetized/og.jpg"
+  },
+  "hero": {
+    "kicker": "The 50-channel check",
+    "title": "What got 50 channels demonetized. *Now check yours.*",
+    "sub": "Find out which fear is real, then check your own channel. **It takes about ten minutes, and you can do it on your phone.**",
+    "fan": [
+      {
+        "src": "/guide/stay-monetized/img/reapply.jpg",
+        "alt": "YouTube Help: after a first rejection you can appeal within 21 days, or re-apply after a 30-day period; later ones wait 90 days",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/stay-monetized/img/generic.jpg",
+        "alt": "YouTube Help: channels where content feels interchangeable from video to video are not allowed to monetize",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/stay-monetized/img/hours.jpg",
+        "alt": "YouTube Help: starting Feb. 1, 2027, new creators need 8,000 qualified watch hours or 20M Shorts views, and still 1k subscribers",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Our own audit",
+      "YouTube rules read 26 Dec",
+      "Free to use"
+    ]
+  },
+  "sections": [
+    {
+      "id": "fears",
+      "title": "Which one *is yours?*",
+      "nav": "Tap your fear",
+      "blocks": [
+        {
+          "type": "tiers",
+          "title": "Tap your fear",
+          "tiers": [
+            "S",
+            "A",
+            "B",
+            "C",
+            "D",
+            "F"
+          ],
+          "note": "**F = forget it. S = be scared.** This is my ranking, not YouTube's.",
+          "items": [
+            {
+              "tier": "F",
+              "name": "\"They'll demonetize me for AI\"",
+              "price": "Forget it",
+              "rows": [
+                {
+                  "label": "The straight answer.",
+                  "text": "Not just for using it. We looked at 50 channels that had been demonetized, and not one was hit just for AI. What YouTube won't pay for is generic, repetitive or mass-produced videos, and AI makes those very easy to make."
+                },
+                {
+                  "label": "How likely is it?",
+                  "text": "Low, if every video has its own story and your own thinking in it. High, if a stranger could make the same video with one prompt."
+                },
+                {
+                  "label": "Do this.",
+                  "text": "Do the newest five check further down this page."
+                }
+              ],
+              "link": {
+                "label": "Go to the check",
+                "href": "#check"
+              }
+            },
+            {
+              "tier": "D",
+              "name": "\"I'll get rejected\"",
+              "price": "It happens",
+              "rows": [
+                {
+                  "label": "The straight answer.",
+                  "text": "It does happen, and it isn't the end. After a first rejection you can appeal within 21 days, or fix the channel and apply again after 30."
+                },
+                {
+                  "label": "How likely is it?",
+                  "text": "Nobody can tell you. A person at YouTube decides, and they look at your whole channel."
+                },
+                {
+                  "label": "Do this.",
+                  "text": "Fix your newest five and your most viewed before you apply, not after."
+                }
+              ],
+              "link": {
+                "label": "What to do if they say no",
+                "href": "#no"
+              }
+            },
+            {
+              "tier": "C",
+              "name": "\"I'm back to zero\"",
+              "price": "Less than you think",
+              "rows": [
+                {
+                  "label": "The straight answer.",
+                  "text": "You'd lose the channel's income. You'd keep everything you learned making it, and that's the slow part."
+                },
+                {
+                  "label": "How likely is it?",
+                  "text": "It's happened to one of our clients. Their second channel got monetized."
+                },
+                {
+                  "label": "Do this.",
+                  "text": "Write down what worked as you go: titles, openings, how long each video took. Keep it somewhere that isn't the channel."
+                }
+              ],
+              "link": {
+                "label": "Read what they told us",
+                "href": "#lose"
+              }
+            },
+            {
+              "tier": "B",
+              "name": "\"I'll lose it later\"",
+              "price": "This one is real",
+              "rows": [
+                {
+                  "label": "The straight answer.",
+                  "text": "Yes, it can happen. YouTube keeps checking channels after they're accepted."
+                },
+                {
+                  "label": "How likely is it?",
+                  "text": "It goes up every time your videos get more alike. 43 of the 50 channels had made the same few mistakes."
+                },
+                {
+                  "label": "Do this.",
+                  "text": "Do the newest five check once a month, even when everything's going well."
+                }
+              ],
+              "link": {
+                "label": "What got the 50",
+                "href": "#fifty"
+              }
+            },
+            {
+              "tier": "S",
+              "name": "\"I'll wait until it's safe\"",
+              "price": "Be scared of this",
+              "rows": [
+                {
+                  "label": "The straight answer.",
+                  "text": "It won't get safer. There'll always be a new rule, and you can't learn to make videos by waiting."
+                },
+                {
+                  "label": "How likely is it?",
+                  "text": "Certain. If you don't start, you get nothing for sure."
+                },
+                {
+                  "label": "Do this.",
+                  "text": "Make one video this week. You don't have to post it."
+                }
+              ],
+              "link": {
+                "label": "Why waiting costs you",
+                "href": "#wait"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fifty",
+      "title": "What got *the 50*",
+      "nav": "What got the channels",
+      "tone": "sand",
+      "lead": "My team spent three weeks going through channels that had just been demonetized. **43 of the 50 made the same few mistakes.** It's our own audit, not YouTube's numbers.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": "1",
+              "icon": "refresh-cw",
+              "title": "The same video, with a few words swapped",
+              "rows": [
+                {
+                  "label": "What we saw.",
+                  "text": "The topic changed. The opening, the story and the ending didn't."
+                },
+                {
+                  "label": "Check yours.",
+                  "text": "Read your last three scripts one after another. Cover the topic. Could you tell which was which?"
+                },
+                {
+                  "label": "Fix it.",
+                  "text": "Give each video its own question, its own story and its own ending. You can keep the same intro and style. YouTube says that's fine.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": "2",
+              "icon": "copy",
+              "title": "A free template, used exactly as it came",
+              "rows": [
+                {
+                  "label": "What we saw.",
+                  "text": "Lots of people download the same free template and post on the same weekend."
+                },
+                {
+                  "label": "Check yours.",
+                  "text": "Search your topic, filter to this week, and look at the pictures. Do five other channels look like yours?"
+                },
+                {
+                  "label": "Fix it.",
+                  "text": "Keep what works about how it's built. Change the look, the angle and the way you tell it.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": "3",
+              "icon": "layout-grid",
+              "title": "Newest five that look like one video",
+              "rows": [
+                {
+                  "label": "What we saw.",
+                  "text": "Same picture, same words in the title, one thing changed."
+                },
+                {
+                  "label": "Check yours.",
+                  "text": "Open your Videos tab on your phone and look for three seconds. Then look away. How many videos do you remember?"
+                },
+                {
+                  "label": "Fix it.",
+                  "text": "Change the title and thumbnail on any that blur together. Then make your next video clearly different.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": "4",
+              "icon": "lightbulb",
+              "title": "The idea everyone else got",
+              "rows": [
+                {
+                  "label": "What we saw.",
+                  "text": "They asked an AI for ten viral ideas and used one. So did thousands of other people."
+                },
+                {
+                  "label": "Check yours.",
+                  "text": "Search your title on YouTube. How many came out this month?"
+                },
+                {
+                  "label": "Fix it.",
+                  "text": "Start from something real: a comment, a small channel that's doing well, or a question nobody's answered.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": "5",
+              "icon": "search",
+              "title": "A niche already in trouble",
+              "rows": [
+                {
+                  "label": "What we saw.",
+                  "text": "People spent weeks building in a niche that was already losing monetization."
+                },
+                {
+                  "label": "Check yours.",
+                  "text": "Search the niche with the word \"demonetized\" and read what people posted in the last month."
+                },
+                {
+                  "label": "Fix it.",
+                  "text": "If lots of channels were hit for the same kind of video, pick a different kind. Do this before you make anything.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": "6",
+              "icon": "triangle-alert",
+              "title": "Videos made to shock or trick people",
+              "rows": [
+                {
+                  "label": "What we saw.",
+                  "text": "Fake deaths, animals in danger, or clips with no story and no payoff."
+                },
+                {
+                  "label": "Check yours.",
+                  "text": "Would someone feel tricked ten seconds in?"
+                },
+                {
+                  "label": "Fix it.",
+                  "text": "Show people what the title promised. If the only reason to watch is shock, leave it.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": "7",
+              "icon": "eye",
+              "title": "Nobody watched it before posting",
+              "rows": [
+                {
+                  "label": "What we saw.",
+                  "text": "Broken voices and floating arms that anyone would have seen."
+                },
+                {
+                  "label": "Check yours.",
+                  "text": "When did you last watch your own video to the end, with the sound on?"
+                },
+                {
+                  "label": "Fix it.",
+                  "text": "Watch every video once before it goes up. That's the job you can't give away.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": "8",
+              "icon": "link",
+              "title": "A messy second channel",
+              "rows": [
+                {
+                  "label": "What we saw.",
+                  "text": "A lazy side channel caused trouble for the good one. That's happened to me too."
+                },
+                {
+                  "label": "Check yours.",
+                  "text": "List every channel you've ever made. Any strikes, stolen clips or old experiments?"
+                },
+                {
+                  "label": "Fix it.",
+                  "text": "Appeal or fix any strikes, because YouTube says they can count against your related accounts. Deleting the video won't clear a strike.",
+                  "accent": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "items": [
+            {
+              "src": "/guide/stay-monetized/img/generic.jpg",
+              "alt": "YouTube Help: channels where content feels interchangeable from video to video are not allowed to monetize",
+              "frame": "phone",
+              "caption": "YouTube on videos that feel the same. Tap to read it.",
+              "href": "https://support.google.com/youtube/answer/1311392"
+            },
+            {
+              "src": "/guide/stay-monetized/img/reviewers.jpg",
+              "alt": "YouTube Help: reviewers may focus on your main theme, most viewed videos, newest videos and biggest proportion of watch time",
+              "frame": "phone",
+              "caption": "What a reviewer may look at.",
+              "href": "https://support.google.com/youtube/answer/1311392"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "check",
+      "title": "Check *your channel*",
+      "nav": "Check your channel",
+      "lead": "Tick what's true. **Whatever's left is your list to fix.**",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "safe-niche",
+          "title": "Before you pick a niche",
+          "items": [
+            {
+              "title": "I searched it with the word \"demonetized\"",
+              "text": "And read what people said in the last month."
+            },
+            {
+              "title": "I found two small channels doing well with it"
+            },
+            {
+              "title": "I can name what I'd do differently from them",
+              "text": "One sentence, out loud."
+            },
+            {
+              "title": "I could make ten videos that aren't the same video"
+            },
+            {
+              "title": "It isn't an AI expert giving health, legal, money or political advice",
+              "text": "YouTube doesn't let those channels make money."
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "id": "safe-post",
+          "title": "Before you post",
+          "items": [
+            {
+              "title": "I watched the whole thing with the sound on"
+            },
+            {
+              "title": "The title is true"
+            },
+            {
+              "title": "It has a fact, a story or an opinion my last video didn't"
+            },
+            {
+              "title": "The pictures and music are mine to use"
+            },
+            {
+              "title": "I answered the AI question honestly",
+              "text": "Looks real but never happened? Yes. A cartoon? No. Saying yes doesn't stop a video earning."
+            },
+            {
+              "title": "I saved my project, script and drafts",
+              "text": "If you ever need to appeal, this is how you show the work's yours."
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "id": "safe-apply",
+          "title": "Before you apply",
+          "items": [
+            {
+              "title": "I put my newest five side by side",
+              "text": "Titles and thumbnails, on your phone."
+            },
+            {
+              "title": "A stranger could tell all five apart"
+            },
+            {
+              "title": "I checked my most viewed videos too",
+              "text": "Reviewers may look at those as well."
+            },
+            {
+              "title": "I don't have any active strikes"
+            },
+            {
+              "title": "My About section says what the channel is"
+            },
+            {
+              "title": "I'm not deleting or changing lots of things while they review it",
+              "text": "YouTube asks you not to."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Not sure if they're too alike? Do the swap test",
+              "href": "/guide/swap-test?source=guide-safe",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "title": "If YouTube *says no*",
+      "nav": "If YouTube says no",
+      "tone": "sand",
+      "lead": "Don't delete anything yet. **You've got two ways back.**",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "When",
+            "What you can do"
+          ],
+          "rows": [
+            [
+              "**The day you hear**",
+              "Read the reason in YouTube Studio, under **Earn**. Write down the date"
+            ],
+            [
+              "**Within 21 days**",
+              "Appeal, if you think they got it wrong"
+            ],
+            [
+              "**About 14 days after you appeal**",
+              "YouTube says it answers by then"
+            ],
+            [
+              "**After 30 days**",
+              "First time being rejected? Fix the channel and apply again"
+            ],
+            [
+              "**After 90 days**",
+              "Been rejected before, or lost your appeal? Apply again then"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/stay-monetized/img/reapply.jpg",
+            "alt": "YouTube Help: after a first rejection you can appeal within 21 days, or re-apply after a 30-day period; later ones wait 90 days",
+            "frame": "phone",
+            "caption": "YouTube's own page. Tap to read it.",
+            "href": "https://support.google.com/youtube/answer/72851"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Already making money and got a warning? The dates are different. **You may only have 7 days.**"
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "How to appeal, step by step",
+              "href": "/guide/appeal-checklist?source=guide-safe",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lose",
+      "title": "If you *lose one*",
+      "nav": "If you lose one",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "message-circle",
+          "title": "A client wrote this to us in March 2026",
+          "paras": [
+            "\"first channel got removed from partner program, but my second channel just got monetized. Started a 3rd channel and started testing some new formats. started slow but I think I found a format that might work, the views slowly starting to pock up but have to wait and see how it goes\"",
+            "That's their own message, word for word. It isn't typical, and plenty of people stop after the first one."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Keep a copy of what you can't get back:** your scripts, your project files, your list of titles with their views, and what you'd do differently. If the worst happens, you start again with all of that."
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "title": "Why waiting *costs you*",
+      "nav": "Why waiting costs you",
+      "tone": "sand",
+      "lead": "From 1 February 2027, YouTube's bar for new channels is twice as high.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "To earn from ads",
+            "Before, and from 1 February 2027"
+          ],
+          "rows": [
+            [
+              "**Watch hours in a year**",
+              "4,000, then **8,000**"
+            ],
+            [
+              "**Or Shorts views in 90 days**",
+              "10 million, then **20 million**"
+            ],
+            [
+              "**Subscribers**",
+              "1,000, and it stays 1,000"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Already in the program? **This change doesn't affect your place in it.** But if you haven't accepted the new terms in YouTube Studio by 31 January 2027, you stop earning until you do."
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/stay-monetized/img/hours.jpg",
+            "alt": "YouTube Help: starting Feb. 1, 2027, new creators need 8,000 qualified watch hours or 20M Shorts views, and still 1k subscribers",
+            "frame": "phone",
+            "caption": "YouTube's page on the change. Tap to read it.",
+            "href": "https://support.google.com/youtube/answer/12843009"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Don't rush out bad videos to beat a date. Start because every video teaches you something, and waiting doesn't."
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What I can't promise",
+          "tone": "sand",
+          "paras": [
+            "**I can't promise you'll get monetized.** Nobody can. YouTube decides, and it can get things wrong.",
+            "**AI isn't a free pass.** It's fine as a tool. A channel full of the same AI video isn't.",
+            "**50 channels isn't every channel.** It's what my team saw, and other channels get hit for other reasons.",
+            "**Rules change.** I read these on 26 December 2026. Tap the pictures to see what YouTube says today."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Two people who *kept going*",
+    "lead": "These are clients. They're examples, not promises, and most channels take longer.",
+    "ids": [
+      "leandro_ypp",
+      "bara"
+    ]
+  },
+  "vsl": {
+    "title": "Checked yours? *Here's how we pick a niche.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The 50-channel audit: Kevis's video, youtube.com/watch?v=6vWdQkc1u_U, 11 December 2026.",
+    "Rejection and re-apply dates, and 4,000 hours or 10 million Shorts views: support.google.com/youtube/answer/72851, read 26 December 2026.",
+    "Appeals and answers within 14 days: support.google.com/youtube/answer/9564590, read 26 December 2026.",
+    "Generic and repetitive content, AI personas, what reviewers look at, not deleting during review: support.google.com/youtube/answer/1311392, read 26 December 2026.",
+    "AI question and earning: support.google.com/youtube/answer/14328491, read 26 December 2026.",
+    "Strikes and related accounts: support.google.com/youtube/answer/1727191, read 26 December 2026.",
+    "1 February 2027 changes and the 31 January terms: support.google.com/youtube/answer/12843009, read 26 December 2026.",
+    "The client's message: 9 March 2026, from our proof library, shown as text without a name."
+  ]
+}
