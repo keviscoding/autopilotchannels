@@ -1,0 +1,578 @@
+{
+  "slug": "where-to-start",
+  "keyword": "PENCIL",
+  "video": {
+    "job": "start2-Dg0oG-1227",
+    "title": "Don't know where to start? Start here",
+    "ref": "my don't know where to start reel"
+  },
+  "promise": "The whole board, and the sheets to fill in.",
+  "asOf": "27 December 2026",
+  "meta": {
+    "title": "Don't know where to start on YouTube? Start here | HeadStart Channels",
+    "description": "The whole board from the reel, with sheets to fill in. Leave with three real channels and five video ideas written down.",
+    "ogImage": "/guide/where-to-start/og.jpg"
+  },
+  "hero": {
+    "kicker": "The whole board, free",
+    "title": "Don't know where to start? *Start here.*",
+    "sub": "By the end you'll have **three channels and five video ideas** written down.",
+    "fan": [
+      {
+        "src": "/guide/where-to-start/img/search.jpg",
+        "alt": "YouTube search, signed out: how did people sleep in medieval times, with videos on 1.2M and 190K views",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/where-to-start/img/chan.jpg",
+        "alt": "StrangeFacts' Videos tab on Latest, 27 December 2026: 5.39K subscribers, 11 videos, the newest on 89K, 109K views",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/where-to-start/img/board-left.jpg",
+        "alt": "The left of the board: a channel, search as the viewer, under 50, Latest not Popular, 30k, then three channels with ticks",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Checks each channel for you",
+      "30 searches to try",
+      "Copy it all to your notes"
+    ]
+  },
+  "sections": [
+    {
+      "id": "board",
+      "title": "The *whole board*",
+      "nav": "The whole board",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/where-to-start/img/board.jpg",
+            "alt": "The whole board, hand drawn: a channel, search as the viewer, under 50, Latest not Popular, 30k, three channels, five videos, they'd click because, and how much last",
+            "frame": "plain",
+            "caption": "Tap to open it, then press and hold to save it.",
+            "href": "/guide/where-to-start/img/board.jpg"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Most people start on the right, with the money. **Start on the left, with a channel.** Money's the last thing on the board because you can't work it out until you know what you're making."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Find your channels",
+              "href": "#account",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "I know my niche, give me the videos",
+              "href": "#five",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "account",
+      "title": "Search *like your viewer*",
+      "nav": "Search like your viewer",
+      "tone": "sand",
+      "lead": "Your own YouTube is full of things you like. You need to see what **they** see.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Make a new Google account.",
+              "text": "It's free. Use it for looking, and nothing else. [Google's steps are here](https://support.google.com/accounts/answer/27441)."
+            },
+            {
+              "title": "Open YouTube with it.",
+              "text": "In the app, tap your picture, then switch account."
+            },
+            {
+              "title": "Pick one person.",
+              "text": "Not \"people who like history\". Think of someone who falls asleep to history videos every night."
+            },
+            {
+              "title": "Search what they'd type.",
+              "text": "Watch what they'd watch, and skip the rest. After a while the home page should look like theirs."
+            },
+            {
+              "title": "Tap on small channels.",
+              "text": "Look for faceless videos with 30,000 views or more, from a channel you've never heard of."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/where-to-start/img/search.jpg",
+            "alt": "YouTube search, signed out: how did people sleep in medieval times, with videos on 1.2M and 190K views",
+            "frame": "phone",
+            "caption": "What a search looks like, 27 Dec. Tap to try it.",
+            "href": "https://www.youtube.com/results?search_query=how+did+people+sleep+in+medieval+times"
+          }
+        },
+        {
+          "type": "p",
+          "text": "**Need some to start with?** Switch to your new account first, then tap one. They show you how to search. I'm not saying these are good niches."
+        },
+        {
+          "type": "details",
+          "summary": "Someone who falls asleep to history",
+          "blocks": [
+            {
+              "type": "links",
+              "items": [
+                {
+                  "label": "how did people sleep in medieval times",
+                  "href": "https://www.youtube.com/results?search_query=how+did+people+sleep+in+medieval+times",
+                  "icon": "search"
+                },
+                {
+                  "label": "what did poor people eat in the 1800s",
+                  "href": "https://www.youtube.com/results?search_query=what+did+poor+people+eat+in+the+1800s",
+                  "icon": "search"
+                },
+                {
+                  "label": "a day in the life of a roman soldier",
+                  "href": "https://www.youtube.com/results?search_query=a+day+in+the+life+of+a+roman+soldier",
+                  "icon": "search"
+                },
+                {
+                  "label": "life in a castle in winter",
+                  "href": "https://www.youtube.com/results?search_query=life+in+a+castle+in+winter",
+                  "icon": "search"
+                },
+                {
+                  "label": "how people kept warm before heating",
+                  "href": "https://www.youtube.com/results?search_query=how+people+kept+warm+before+heating",
+                  "icon": "search"
+                },
+                {
+                  "label": "worst jobs in victorian london",
+                  "href": "https://www.youtube.com/results?search_query=worst+jobs+in+victorian+london",
+                  "icon": "search"
+                },
+                {
+                  "label": "what happened to the vikings",
+                  "href": "https://www.youtube.com/results?search_query=what+happened+to+the+vikings",
+                  "icon": "search"
+                },
+                {
+                  "label": "how did people wash before showers",
+                  "href": "https://www.youtube.com/results?search_query=how+did+people+wash+before+showers",
+                  "icon": "search"
+                },
+                {
+                  "label": "life on a pirate ship",
+                  "href": "https://www.youtube.com/results?search_query=life+on+a+pirate+ship",
+                  "icon": "search"
+                },
+                {
+                  "label": "boring history for sleep",
+                  "href": "https://www.youtube.com/results?search_query=boring+history+for+sleep",
+                  "icon": "search"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "Someone who loves machines",
+          "blocks": [
+            {
+              "type": "links",
+              "items": [
+                {
+                  "label": "how do submarines stay underwater",
+                  "href": "https://www.youtube.com/results?search_query=how+do+submarines+stay+underwater",
+                  "icon": "search"
+                },
+                {
+                  "label": "why do ships not sink",
+                  "href": "https://www.youtube.com/results?search_query=why+do+ships+not+sink",
+                  "icon": "search"
+                },
+                {
+                  "label": "how are tunnels built under the sea",
+                  "href": "https://www.youtube.com/results?search_query=how+are+tunnels+built+under+the+sea",
+                  "icon": "search"
+                },
+                {
+                  "label": "biggest machines ever made",
+                  "href": "https://www.youtube.com/results?search_query=biggest+machines+ever+made",
+                  "icon": "search"
+                },
+                {
+                  "label": "how does a jet engine work",
+                  "href": "https://www.youtube.com/results?search_query=how+does+a+jet+engine+work",
+                  "icon": "search"
+                },
+                {
+                  "label": "why was concorde stopped",
+                  "href": "https://www.youtube.com/results?search_query=why+was+concorde+stopped",
+                  "icon": "search"
+                },
+                {
+                  "label": "how do cranes get so high",
+                  "href": "https://www.youtube.com/results?search_query=how+do+cranes+get+so+high",
+                  "icon": "search"
+                },
+                {
+                  "label": "engineering mistakes that cost millions",
+                  "href": "https://www.youtube.com/results?search_query=engineering+mistakes+that+cost+millions",
+                  "icon": "search"
+                },
+                {
+                  "label": "inside an aircraft carrier",
+                  "href": "https://www.youtube.com/results?search_query=inside+an+aircraft+carrier",
+                  "icon": "search"
+                },
+                {
+                  "label": "how bridges are built in water",
+                  "href": "https://www.youtube.com/results?search_query=how+bridges+are+built+in+water",
+                  "icon": "search"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "Someone who wants to feel better at 60",
+          "blocks": [
+            {
+              "type": "links",
+              "items": [
+                {
+                  "label": "exercises for people over 60",
+                  "href": "https://www.youtube.com/results?search_query=exercises+for+people+over+60",
+                  "icon": "search"
+                },
+                {
+                  "label": "how to sleep better after 60",
+                  "href": "https://www.youtube.com/results?search_query=how+to+sleep+better+after+60",
+                  "icon": "search"
+                },
+                {
+                  "label": "foods to eat after 60",
+                  "href": "https://www.youtube.com/results?search_query=foods+to+eat+after+60",
+                  "icon": "search"
+                },
+                {
+                  "label": "how to stop knee pain when walking",
+                  "href": "https://www.youtube.com/results?search_query=how+to+stop+knee+pain+when+walking",
+                  "icon": "search"
+                },
+                {
+                  "label": "things to stop doing after 60",
+                  "href": "https://www.youtube.com/results?search_query=things+to+stop+doing+after+60",
+                  "icon": "search"
+                },
+                {
+                  "label": "how to make friends after retirement",
+                  "href": "https://www.youtube.com/results?search_query=how+to+make+friends+after+retirement",
+                  "icon": "search"
+                },
+                {
+                  "label": "morning routine for seniors",
+                  "href": "https://www.youtube.com/results?search_query=morning+routine+for+seniors",
+                  "icon": "search"
+                },
+                {
+                  "label": "balance exercises at home",
+                  "href": "https://www.youtube.com/results?search_query=balance+exercises+at+home",
+                  "icon": "search"
+                },
+                {
+                  "label": "how much should you walk at 60",
+                  "href": "https://www.youtube.com/results?search_query=how+much+should+you+walk+at+60",
+                  "icon": "search"
+                },
+                {
+                  "label": "what doctors tell people over 60",
+                  "href": "https://www.youtube.com/results?search_query=what+doctors+tell+people+over+60",
+                  "icon": "search"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The last one is about health, so be careful. YouTube won't let an AI \"doctor\" make money, and wrong advice can hurt someone.",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "id": "channels",
+      "title": "Find your *three channels*",
+      "nav": "Find your three channels",
+      "lead": "Open a small channel and tap **Latest**. Then type in what you see, and I'll tell you to keep it or leave it.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/where-to-start/img/chan.jpg",
+            "alt": "StrangeFacts' Videos tab on Latest, 27 December 2026: 5.39K subscribers, 11 videos, the newest on 89K, 109K views",
+            "frame": "phone",
+            "caption": "StrangeFacts on Latest, 27 Dec. Tap to open.",
+            "href": "https://www.youtube.com/@StrangeFactsY/videos"
+          }
+        },
+        {
+          "type": "channels",
+          "id": "pencil",
+          "title": "Your three channels",
+          "line": 30000,
+          "example": {
+            "name": "@StrangeFactsY",
+            "count": "11",
+            "views": "89K, 109K, 254K, 318K, 127K, 218K, 2.4K, 788K, 1.2K, 1.7K"
+          },
+          "note": "**30,000 is where I start looking.** It isn't a promise you'll get it. New videos need a few days to get their views, so don't leave a channel because of one from yesterday. It's all saved on this phone, in this browser."
+        },
+        {
+          "type": "details",
+          "summary": "I can't find three",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "**Only found one?** That might be one lucky channel. Try five more searches for the same person."
+            },
+            {
+              "type": "p",
+              "text": "**Everyone's big?** Add a detail. \"History\" is full of big channels. \"What poor people ate in the 1800s\" might not be."
+            },
+            {
+              "type": "p",
+              "text": "**Still nothing after an hour?** Pick a different person and start again. That's one hour gone, not six months."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "five",
+      "title": "Pick your *five videos*",
+      "nav": "Pick your five videos",
+      "tone": "sand",
+      "lead": "Five, not thirty. Three are what's already working. Two come from next to it.",
+      "blocks": [
+        {
+          "type": "gallery",
+          "items": [
+            {
+              "src": "/guide/where-to-start/img/board-videos.jpg",
+              "alt": "The board up close: five boxes, three for what works and two for next to it, then they'd click because",
+              "frame": "plain",
+              "caption": "This part of the board."
+            },
+            {
+              "src": "/guide/where-to-start/img/beside.jpg",
+              "alt": "What YouTube suggested beside a StrangeFacts video about Contact: How Did Sliders End? on 270K views, and another channel's Forbidden Planet video on 117K",
+              "frame": "plain",
+              "caption": "Suggested beside a film video, 27 Dec.",
+              "href": "https://www.youtube.com/watch?v=g3JrpDhe8FY"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Three that already work.",
+              "text": "Look at the best videos on your three channels. Make the same **kind** of video with your own story in it. Never copy the video, the title or the thumbnail."
+            },
+            {
+              "title": "Two from next to it.",
+              "text": "Open their best video and look at what YouTube suggests. Keep tapping until you find one that looks similar but is about something else."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "StrangeFacts is about films. Beside its video on Contact, YouTube suggested **how an old TV show ended**. It's the same kind of viewer with a new topic, so TV shows would be one of my two."
+        },
+        {
+          "type": "ideas",
+          "id": "pencil",
+          "title": "Your five videos",
+          "slots": [
+            {
+              "kind": "already works",
+              "hint": "Your own title"
+            },
+            {
+              "kind": "already works",
+              "hint": "Your own title"
+            },
+            {
+              "kind": "already works",
+              "hint": "Your own title"
+            },
+            {
+              "kind": "next to it",
+              "hint": "Same style, new topic"
+            },
+            {
+              "kind": "next to it",
+              "hint": "Same style, new topic"
+            }
+          ],
+          "note": "**Can't finish \"they'd click because\"?** Don't make that one. \"Because it's interesting\" doesn't count. Say what they'd want to find out."
+        }
+      ]
+    },
+    {
+      "id": "make",
+      "title": "Can you *really make it?*",
+      "nav": "Can you really make it?",
+      "lead": "Do this before you fall in love with an idea.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "pencil-make",
+          "title": "Check these for one video",
+          "items": [
+            {
+              "title": "I know what it costs",
+              "text": "Voice, pictures and editing. Times it by five, because you're making five."
+            },
+            {
+              "title": "I know how long it takes",
+              "text": "And I've got that much time in a normal week."
+            },
+            {
+              "title": "I know where the pictures come from",
+              "text": "I'm making them, or I'm allowed to use them."
+            },
+            {
+              "title": "It isn't news",
+              "text": "If you've got a job, you'll be at work when it breaks."
+            },
+            {
+              "title": "I could make four more",
+              "text": "If it only works once, it's a video, not a channel."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Plan it around your job",
+              "href": "/guide/around-your-job?source=guide-pencil",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "What the tools cost",
+              "href": "/guide/what-to-pay-for?source=guide-pencil",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "What gets channels demonetized",
+              "href": "/guide/stay-monetized?source=guide-pencil",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "after",
+      "title": "You've posted five. *What now?*",
+      "nav": "You've posted five. What now?",
+      "tone": "sand",
+      "lead": "Wait two days after the last one. Then look at all five together.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "What you see",
+            "What to change"
+          ],
+          "rows": [
+            [
+              "**Hardly anyone was shown it**",
+              "The idea. Go back to your three channels and get closer to what they're doing now"
+            ],
+            [
+              "**They saw it but didn't click**",
+              "The title and thumbnail. Would a stranger get it in a second?"
+            ],
+            [
+              "**They clicked, then left**",
+              "The first 30 seconds. Get to what you promised straight away"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Change one thing, then make five more.** Five is enough to see what to fix. It isn't enough to say the niche is dead."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Type in your numbers and see what to fix",
+              "href": "/guide/three-week-test?source=guide-pencil",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this can't do",
+          "tone": "sand",
+          "paras": [
+            "**It can't promise you views or money.** Three channels doing well means people want it. You've still got to make something good.",
+            "**I started on the wrong end too.** I've posted on channels for months that failed, because I didn't check the niche first.",
+            "**Numbers move.** The channel on this page was checked on 27 December. Look at it again yourself."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Two people who *started*",
+    "lead": "These are clients. They're examples, not promises, and most channels take longer.",
+    "ids": [
+      "bara",
+      "leandro_views"
+    ]
+  },
+  "vsl": {
+    "title": "Got your three channels? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The board: drawn for the reel, 27 December 2026.",
+    "Blank account and searching as the viewer, 30,000 views and up: Kevis, client Loom 2ae09db9, 32:12 and 37:20.",
+    "Under 50 videos is small, Latest not Popular: Kevis, client Loom 923d7c94, 03:12 and 04:48.",
+    "Three from the niche and two from next to it, YouTube's suggestions, why they'd click: Kevis, client Loom 09e04b4d, 04:09, 27:59 and 58:52.",
+    "\"Three\" channels is a simple number to aim for; Kevis says several.",
+    "StrangeFacts, its last ten videos and what YouTube suggested: read signed out, 27 December 2026.",
+    "New Google account: support.google.com/accounts/answer/27441, read 27 December 2026.",
+    "AI doctors: support.google.com/youtube/answer/1311392, read 26 December 2026."
+  ]
+}

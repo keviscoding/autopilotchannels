@@ -2,6 +2,7 @@ import { useEffect, useRef, useState, type InputHTMLAttributes, type MouseEvent 
 import type { Block, Img, Link } from './types';
 import { DayPlan, Deadline, Diagnose, Repeats } from './planners';
 import { WeekPlan } from './weekplan';
+import { Channels, Ideas } from './sheets';
 import { Rich, jump } from './rich';
 import { PROOF, PROOF_NOTE } from './proof';
 
@@ -861,6 +862,10 @@ function BlockView({ b }: { b: Block }) {
       return <Board b={b} />;
     case 'deadline':
       return <Deadline b={b} />;
+    case 'channels':
+      return <Channels b={b} />;
+    case 'ideas':
+      return <Ideas b={b} />;
     case 'week':
       return <WeekPlan b={b} />;
     case 'dayplan':
