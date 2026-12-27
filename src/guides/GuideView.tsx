@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import type { GuideSpec } from './types';
 import { Blocks, Icon, ProofCards, Shot } from './blocks';
-import { Rich } from './rich';
+import { Rich, scrollToId } from './rich';
 import { captureAttribution } from '../attribution';
 import './guides.css';
 
@@ -57,7 +57,7 @@ export default function GuideView({ spec }: { spec: GuideSpec }) {
   const goto = (id: string) => (e: React.MouseEvent) => {
     // Hash routing owns location.hash, so anchors scroll by hand.
     e.preventDefault();
-    document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    scrollToId(id);
   };
 
   return (

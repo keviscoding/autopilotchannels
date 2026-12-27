@@ -1,7 +1,7 @@
-import { useEffect, useRef, useState, type InputHTMLAttributes } from 'react';
+import { useEffect, useRef, useState, type InputHTMLAttributes, type MouseEvent } from 'react';
 import type { Block, Img, Link } from './types';
 import { Deadline, Repeats } from './planners';
-import { Rich } from './rich';
+import { Rich, jump } from './rich';
 import { PROOF, PROOF_NOTE } from './proof';
 
 /** Lucide icon (the site loads lucide's UMD build in index.html). */
@@ -22,6 +22,7 @@ export function Icon({ name }: { name: string }) {
 }
 
 function ext(href: string) {
+  if (/^#[a-z]/.test(href)) return { onClick: (e: MouseEvent<HTMLAnchorElement>) => jump(e, href.slice(1)) }; // the router owns the hash
   return /^https?:\/\//.test(href) ? { target: '_blank', rel: 'noreferrer' } : {};
 }
 
@@ -207,7 +208,7 @@ function Tiers({ b }: { b: Extract<Block, { type: 'tiers' }> }) {
         {cur.rows.map((r) => (
           <p key={r.label}><strong>{r.label}</strong> <Rich text={r.text} /></p>
         ))}
-        {cur.link && <a className="gd-tiers__link" href={cur.link.href} target={cur.link.href.startsWith('/') ? undefined : '_blank'} rel="noreferrer">{cur.link.label}</a>}
+        {cur.link && <a className="gd-tiers__link" href={cur.link.href} {...ext(cur.link.href)}>{cur.link.label}</a>}
       </div>
       {b.note && <p className="gd-board__note"><Rich text={b.note} /></p>}
     </div>
@@ -894,7 +895,7 @@ function BlockView({ b }: { b: Block }) {
       return (
         <div className="gd-links">
           {b.items.map((l) => (
-            <LinkBtn l={l} key={l.href} />
+            <LinkBtn l={l} key={l.label} />
           ))}
         </div>
       );

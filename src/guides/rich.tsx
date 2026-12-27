@@ -9,9 +9,31 @@ function isExternal(href: string) {
 }
 
 /** Hash routing owns location.hash, so a #anchor link scrolls by hand instead of leaving the page. */
-function jump(e: MouseEvent<HTMLAnchorElement>, id: string) {
+export function jump(e: MouseEvent<HTMLAnchorElement>, id: string) {
   e.preventDefault();
-  document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  scrollToId(id);
+}
+
+/** Pictures load on the way down and push the section along, so check again once it has settled. A touch or a wheel
+ *  means the reader has taken over: leave them alone. */
+export function scrollToId(id: string) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  let on = true;
+  const stop = () => { on = false; };
+  window.addEventListener('touchstart', stop, { once: true, passive: true });
+  window.addEventListener('wheel', stop, { once: true, passive: true });
+  el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  let last = NaN;
+  let tries = 0;
+  const tick = () => {
+    if (!on || ++tries > 25) return;
+    const top = el.getBoundingClientRect().top;
+    if (Math.abs(top - last) < 1 && Math.abs(top) > 120) el.scrollIntoView({ block: 'start' });
+    last = top;
+    window.setTimeout(tick, 120);
+  };
+  window.setTimeout(tick, 200);
 }
 
 export function Rich({ text }: { text: string }) {
