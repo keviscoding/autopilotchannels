@@ -212,11 +212,10 @@ function check() {
       // post-scoped flow, so its own typo triggers are not a clash.
       const clash = k === 'headstart' ? null : others.find((w) => w !== k && (k.includes(w) || w.includes(k)));
       if (clash) bad(`keyword ${word} overlaps the live chat33 word "${clash}" (substring match)`);
-      const allowed = (s, f) => (s.overlapsKeywordOf || []).includes(f.replace(/\.json$/, ''));
       for (const [other, f] of keywords) {
         const shared = [spec.takesKeywordFrom, readSpec(f).takesKeywordFrom].some((s) => s && (s === f.replace(/\.json$/, '') || s === file.replace(/\.json$/, '')));
         if (other === k && !shared) bad(`keyword ${word} is also used by ${f}`);
-        else if (other !== k && (other.includes(k) || k.includes(other)) && !allowed(spec, f) && !allowed(readSpec(f), file)) bad(`keyword ${word} overlaps ${f}'s keyword (substring match)`);
+        else if (other !== k && (other.includes(k) || k.includes(other))) bad(`keyword ${word} overlaps ${f}'s keyword (substring match)`);
       }
       keywords.set(k, file);
     }
