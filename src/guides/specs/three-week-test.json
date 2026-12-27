@@ -1,0 +1,611 @@
+{
+  "slug": "three-week-test",
+  "keyword": "STEPS",
+  "overlapsKeywordOf": [
+    "claude-five-steps"
+  ],
+  "video": {
+    "job": "steps-Dg-ad-1226",
+    "title": "10 Ways to Not Waste Months on YouTube",
+    "ref": "my don't waste months on YouTube reel"
+  },
+  "promise": "The whole plan, day by day.",
+  "asOf": "27 December 2026",
+  "meta": {
+    "title": "The three-week YouTube test, day by day | HeadStart Channels",
+    "description": "Pick a start date and get your plan: check the niche, plan ten videos, post them, and know what to fix after each check-in.",
+    "ogImage": "/guide/three-week-test/og.jpg"
+  },
+  "hero": {
+    "kicker": "The whole plan, free",
+    "title": "Ten videos. *Then you'll know.*",
+    "sub": "Pick the day you want to start, and I'll tell you **what to do each day**.",
+    "fan": [
+      {
+        "src": "/guide/three-week-test/img/thirty.jpg",
+        "alt": "YouTube Help: Intro tells you what percentage of your audience still watched your video after the first 30 seconds",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/three-checks/img/strange-facts-latest.jpg",
+        "alt": "StrangeFacts' Videos tab, newest first, 25 December 2026: 5.31K subscribers, 11 videos; 86K, 108K and 250K views",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/three-week-test/img/ctr.jpg",
+        "alt": "YouTube Help: half of all channels and videos on YouTube have an impressions click-through rate between 2% and 10%",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "A date for every step",
+      "Works out what to fix",
+      "A slower plan if you have a job"
+    ]
+  },
+  "sections": [
+    {
+      "id": "first",
+      "title": "I *failed* first",
+      "nav": "I failed first",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "I've posted on channels for months, and they still failed. Mostly I'd picked the wrong niche, and I didn't find out until I'd already made the videos."
+        },
+        {
+          "type": "p",
+          "text": "**So I can't promise you this will work. Nobody can.** What I can do is help you find out sooner, and know what to fix if it doesn't."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Pick your start date",
+              "href": "#plan",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "I already have videos up",
+              "href": "#fix",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "title": "Pick your *start date*",
+      "nav": "Pick your start date",
+      "tone": "sand",
+      "lead": "Pick a pace and a day, and you'll get a date for everything.",
+      "blocks": [
+        {
+          "type": "dayplan",
+          "id": "steps",
+          "title": "Your ten-video plan",
+          "paces": [
+            {
+              "label": "Every other day",
+              "text": "Four days to get ready, then ten videos in under three weeks. **Make each one on the day in between.**",
+              "groups": [
+                {
+                  "name": "Before you post",
+                  "days": [
+                    {
+                      "d": 1,
+                      "title": "Find two small channels",
+                      "text": "Under about 50,000 subscribers, on the same topic, and both getting views now. If you only find one, look at another topic."
+                    },
+                    {
+                      "d": 2,
+                      "title": "Look at their newest videos",
+                      "text": "Tap **Latest**, not Popular. You want their last few videos getting views, not one hit from a year ago."
+                    },
+                    {
+                      "d": 3,
+                      "title": "Work out what one video costs",
+                      "text": "Add up the voice, pictures and editing, then times it by ten. If ten would hurt, make the videos simpler now."
+                    },
+                    {
+                      "d": 4,
+                      "title": "Plan all ten videos",
+                      "text": "Ten titles, on one topic. Use the sheet further down. Then start making the first one."
+                    }
+                  ]
+                },
+                {
+                  "name": "Videos 1 to 4",
+                  "days": [
+                    {
+                      "d": 5,
+                      "title": "Post video 1",
+                      "text": "Get it finished and get it up. It won't be your best one, and that's fine."
+                    },
+                    {
+                      "d": 7,
+                      "title": "Post video 2",
+                      "text": "Same topic. Make the first ten seconds better than last time."
+                    },
+                    {
+                      "d": 9,
+                      "title": "Post video 3",
+                      "text": "After this one, stop looking at the numbers for two days."
+                    },
+                    {
+                      "d": 11,
+                      "title": "Post video 4",
+                      "text": "Keep everything the same for now. Video 3 needs time."
+                    },
+                    {
+                      "d": 12,
+                      "title": "Check in on video 3",
+                      "text": "Use the tool below, and write down **one** thing to change."
+                    }
+                  ]
+                },
+                {
+                  "name": "Videos 5 and 6",
+                  "days": [
+                    {
+                      "d": 13,
+                      "title": "Post video 5",
+                      "text": "You're halfway. Use the one fix from your check-in."
+                    },
+                    {
+                      "d": 15,
+                      "title": "Post video 6",
+                      "text": "Same fix again, so you can see if it's helping."
+                    },
+                    {
+                      "d": 16,
+                      "title": "Check in on video 5",
+                      "text": "Did your fix help? If yes, keep it and pick the next one. If no, try the same part a different way."
+                    }
+                  ]
+                },
+                {
+                  "name": "Videos 7 to 10",
+                  "days": [
+                    {
+                      "d": 17,
+                      "title": "Post video 7",
+                      "text": "Look at your two channels again. What have they posted since you started?"
+                    },
+                    {
+                      "d": 19,
+                      "title": "Post video 8",
+                      "text": "If one of yours did better than the rest, make this one closer to it."
+                    },
+                    {
+                      "d": 21,
+                      "title": "Post video 9",
+                      "text": "Look at your list of ten. Swap any idea you don't believe in any more."
+                    },
+                    {
+                      "d": 23,
+                      "title": "Post video 10",
+                      "text": "Last one. Put everything you've fixed into it."
+                    },
+                    {
+                      "d": 26,
+                      "title": "Decide",
+                      "text": "Look at all ten together, then go to the video ten part of this page."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "label": "I've got a job",
+              "text": "Two videos a week. It's the same plan, but it takes **nearly six weeks**, and that's fine. Start on the day you've got the most time.",
+              "groups": [
+                {
+                  "name": "Before you post",
+                  "days": [
+                    {
+                      "d": 1,
+                      "title": "Find two small channels",
+                      "text": "Under about 50,000 subscribers, on the same topic, and both getting views now. If you only find one, look at another topic."
+                    },
+                    {
+                      "d": 2,
+                      "title": "Look at their newest videos",
+                      "text": "Tap **Latest**, not Popular. You want their last few videos getting views, not one hit from a year ago."
+                    },
+                    {
+                      "d": 3,
+                      "title": "Work out what one video costs",
+                      "text": "Add up the voice, pictures and editing, then times it by ten. If ten would hurt, make the videos simpler now."
+                    },
+                    {
+                      "d": 4,
+                      "title": "Plan all ten videos",
+                      "text": "Ten titles, on one topic. Use the sheet further down. Then start making the first one."
+                    }
+                  ]
+                },
+                {
+                  "name": "Videos 1 to 4",
+                  "days": [
+                    {
+                      "d": 7,
+                      "title": "Post video 1",
+                      "text": "Get it finished and get it up. It won't be your best one, and that's fine."
+                    },
+                    {
+                      "d": 10,
+                      "title": "Post video 2",
+                      "text": "Same topic. Make the first ten seconds better than last time."
+                    },
+                    {
+                      "d": 14,
+                      "title": "Post video 3",
+                      "text": "After this one, stop looking at the numbers for two days."
+                    },
+                    {
+                      "d": 16,
+                      "title": "Check in on video 3",
+                      "text": "Use the tool below, and write down **one** thing to change."
+                    },
+                    {
+                      "d": 17,
+                      "title": "Post video 4",
+                      "text": "Keep everything the same for now. Video 3 needs time."
+                    }
+                  ]
+                },
+                {
+                  "name": "Videos 5 and 6",
+                  "days": [
+                    {
+                      "d": 21,
+                      "title": "Post video 5",
+                      "text": "You're halfway. Use the one fix from your check-in."
+                    },
+                    {
+                      "d": 23,
+                      "title": "Check in on video 5",
+                      "text": "Did your fix help? If yes, keep it and pick the next one. If no, try the same part a different way."
+                    },
+                    {
+                      "d": 24,
+                      "title": "Post video 6",
+                      "text": "Same fix again, so you can see if it's helping."
+                    }
+                  ]
+                },
+                {
+                  "name": "Videos 7 to 10",
+                  "days": [
+                    {
+                      "d": 28,
+                      "title": "Post video 7",
+                      "text": "Look at your two channels again. What have they posted since you started?"
+                    },
+                    {
+                      "d": 31,
+                      "title": "Post video 8",
+                      "text": "If one of yours did better than the rest, make this one closer to it."
+                    },
+                    {
+                      "d": 35,
+                      "title": "Post video 9",
+                      "text": "Look at your list of ten. Swap any idea you don't believe in any more."
+                    },
+                    {
+                      "d": 38,
+                      "title": "Post video 10",
+                      "text": "Last one. Put everything you've fixed into it."
+                    },
+                    {
+                      "d": 40,
+                      "title": "Decide",
+                      "text": "Look at all ten together, then go to the video ten part of this page."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "Your ticks stay on this phone, in the browser you're using now. **Copy your plan too**, so you don't lose it. Missed a day? Change the start date and carry on."
+        }
+      ]
+    },
+    {
+      "id": "niche",
+      "title": "Days 1 to 3: *the niche*",
+      "nav": "Days 1 to 3: the niche",
+      "lead": "This is where I went wrong, so take your time. Here's a small channel I'd be happy to find.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/three-checks/img/strange-facts-latest.jpg",
+            "alt": "StrangeFacts' Videos tab, newest first, 25 December 2026: 5.31K subscribers, 11 videos; 86K, 108K and 250K views",
+            "frame": "phone",
+            "caption": "StrangeFacts, newest first, 25 Dec. Tap to open.",
+            "href": "https://www.youtube.com/@StrangeFactsY/videos"
+          }
+        },
+        {
+          "type": "p",
+          "text": "It had about 5,000 subscribers and 11 videos, and its newest ones had 86K, 108K and 250K views. **It's small, and it's getting views now.** Then find a second one like it, because one channel could just be lucky."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "See the three checks on real channels",
+              "href": "/guide/three-checks?source=guide-steps",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ten",
+      "title": "Day 4: *plan ten videos*",
+      "nav": "Day 4: plan ten videos",
+      "tone": "sand",
+      "lead": "If you can't think of ten, it's better to find out now than after video three.",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "Your planning sheet",
+          "fields": [
+            {
+              "key": "topic",
+              "label": "Your topic",
+              "placeholder": "your topic"
+            },
+            {
+              "key": "one",
+              "label": "Small channel one",
+              "placeholder": "channel one"
+            },
+            {
+              "key": "two",
+              "label": "Small channel two",
+              "placeholder": "channel two"
+            }
+          ],
+          "items": [
+            {
+              "title": "Stuck for ideas?",
+              "where": "Paste this into Claude, or any AI chat. Add the titles from the two channels at the end.",
+              "text": "Help me plan ten YouTube videos on one topic: {topic}.\n\nTwo small channels are doing well with this right now: {one} and {two}. I'll paste the titles of their newest videos, with the views, under this message.\n\n1. Tell me what their best new videos have in common. Only use what I paste. If something isn't there, say so.\n2. Give me twenty video ideas for the same kind of viewer. Don't copy their titles or their stories.\n3. For each one, write a title under 60 characters and one line on what makes someone click.\n4. Tell me which ten you'd make first, and why. Put the easiest to make at the start.\n\nDon't make up views, facts or numbers. Don't promise me any results.\n\n[Paste the titles and views here]"
+            },
+            {
+              "title": "Your sheet",
+              "where": "Paste it into your notes and fill it in.",
+              "copyLabel": "Copy the sheet",
+              "text": "My topic: {topic}\nTwo small channels already doing well: {one} and {two}\nWho watches: [one kind of person]\nOne video costs me: [amount]. Ten cost: [amount]\n\nTen videos, one topic:\n1. [title]\n2. [title]\n3. [title]\n4. [title]\n5. [title]\n6. [title]\n7. [title]\n8. [title]\n9. [title]\n10. [title]\n\nAfter video 3 I changed: [one thing]\nAfter video 5 I changed: [one thing]\nAfter video 10 I'm going to: [keep going / change one thing / switch]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fix",
+      "title": "What's wrong *with my video?*",
+      "nav": "What's wrong with my video?",
+      "lead": "Get three numbers from YouTube Studio, and this tells you **the one thing to change**.",
+      "blocks": [
+        {
+          "type": "details",
+          "summary": "Where do I find them?",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "title": "Open YouTube Studio.",
+                  "text": "Tap **Content**, tap your video, then tap **Analytics**."
+                },
+                {
+                  "title": "Get the first two from Reach.",
+                  "text": "You want **Impressions** and **Impressions click-through rate**."
+                },
+                {
+                  "title": "Get the last one from Engagement.",
+                  "text": "Look for the graph of how long people watched. It tells you how many were still watching at 0:30."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "text": "The names move around a bit between the app and a computer. This is for long videos, because Shorts are measured differently.",
+              "size": "small"
+            }
+          ]
+        },
+        {
+          "type": "diagnose",
+          "title": "Type in your numbers",
+          "seen": 500,
+          "click": 2,
+          "stay": 60,
+          "early": "I don't judge a video in the first 48 hours. YouTube also says not to check your click rate straight after you upload. Work on the next one and come back.",
+          "unseen": "YouTube has barely shown it to anyone, so you can't tell yet if the title and thumbnail are bad. **Make the next video about something people are already watching.** Look at what's new on your two channels.",
+          "unclicked": "People are seeing it and scrolling past. Wait until the views have stopped, then change both **once**. Could someone who's never seen your channel tell what it's about in a second?",
+          "left": "They clicked, so the title worked. Then they left. **Get to the thing you promised straight away**, cut any slow parts, and show something new in the first few seconds. You can't change this one, so do it in the next.",
+          "fine": "That doesn't mean it'll take off, but none of these three is the problem. Keep the topic and the style, and make another one like it. If your other videos have a better click rate, try to match that next.",
+          "note": "**Where the lines are.** Under 2% clicks: YouTube says half of all videos get between 2% and 10%. Under 60% at 30 seconds is my own guide, not YouTube's. Under 500 impressions is only a rough line, because there's no official one."
+        },
+        {
+          "type": "p",
+          "text": "**Only change one thing at a time.** If you change the topic, the title and the opening together, you won't know which one helped."
+        },
+        {
+          "type": "gallery",
+          "items": [
+            {
+              "src": "/guide/three-week-test/img/ctr.jpg",
+              "alt": "YouTube Help: half of all channels and videos on YouTube have an impressions click-through rate between 2% and 10%",
+              "frame": "phone",
+              "caption": "YouTube on click rate. Tap to read it.",
+              "href": "https://support.google.com/youtube/answer/7628154"
+            },
+            {
+              "src": "/guide/three-week-test/img/thirty.jpg",
+              "alt": "YouTube Help: Intro tells you what percentage of your audience still watched your video after the first 30 seconds",
+              "frame": "phone",
+              "caption": "YouTube on the first 30 seconds.",
+              "href": "https://support.google.com/youtube/answer/9314415"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Every video stops at the same views?",
+              "href": "/guide/view-jail?source=guide-steps",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "Worried YouTube doesn't trust your channel?",
+              "href": "/guide/trust-score?source=guide-steps",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "decide",
+      "title": "Video ten: *what now?*",
+      "nav": "Video ten: what now?",
+      "tone": "sand",
+      "lead": "Look at all ten together. Which one sounds like yours?",
+      "blocks": [
+        {
+          "type": "board",
+          "title": "Tap the one that's true",
+          "items": [
+            {
+              "cmd": "Views are going up",
+              "text": "**Keep going.** Plan another ten on the same topic. Don't change the format because you're bored of it."
+            },
+            {
+              "cmd": "One or two did better",
+              "text": "**Keep the niche, change the videos.** Put your best two next to your worst two and find what's different. Then make the next five like the best two."
+            },
+            {
+              "cmd": "Shown, but not clicked",
+              "text": "**Keep the niche, change the titles and thumbnails.** People are being shown your videos, so the topic might be fine."
+            },
+            {
+              "cmd": "They click, then leave",
+              "text": "**Keep the niche, change the openings.** Rewrite the first 30 seconds before you make anything else."
+            },
+            {
+              "cmd": "Nobody saw any of them",
+              "text": "**Check your two channels again.** Are their newest videos still getting views? If not, switch. If they are, look hard at how your ideas are different from theirs, and try five closer to what's working before you leave."
+            },
+            {
+              "cmd": "I didn't make ten",
+              "text": "**Then it's too early to say.** Work out why you stopped. If each video took too long, make them simpler or go to two a week, then finish the ten."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "refresh-cw",
+          "title": "Switching isn't failing",
+          "paras": [
+            "You'll know how to pick a niche, write a title and finish a video. **You take all of that with you**, so the next ten should be easier.",
+            "What you don't want is another six months on something nobody's watching."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ryan",
+      "title": "What it looked like *for Ryan*",
+      "nav": "What it looked like for Ryan",
+      "lead": "Ryan's in my mentoring, and has a job. **Please don't expect the same.** Most channels take longer.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "When",
+            "What happened"
+          ],
+          "rows": [
+            [
+              "**18 November**",
+              "92 impressions across three videos"
+            ],
+            [
+              "**About 16 videos in**",
+              "Ryan posts the big one"
+            ],
+            [
+              "**29 November**",
+              "It's on 335,000 views"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "If Ryan had stopped after those three videos, that one would never have been made. But posting more wasn't all of it. **Ryan also changed what the videos were about.**"
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "What Ryan changed",
+              "href": "/guide/what-ryan-changed?source=guide-steps",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this can't do",
+          "tone": "sand",
+          "paras": [
+            "**It won't get you monetized in three weeks.** It's a test, so you find out if this is worth more of your time.",
+            "**Ten videos can still be too few.** Some channels take a lot longer. I use ten because it's enough to see what you need to fix.",
+            "**Every other day only works if the videos are good.** If you're rushing, pick the slower plan."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Two people who *kept going*",
+    "lead": "These are clients. They're examples, not promises, and most channels take longer.",
+    "ids": [
+      "ryan",
+      "bara"
+    ]
+  },
+  "vsl": {
+    "title": "Want help with *day one?*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Click rate, 2% to 10%, not checking straight after upload: support.google.com/youtube/answer/7628154, read 27 December 2026.",
+    "Share still watching after 30 seconds: support.google.com/youtube/answer/9314415, read 27 December 2026.",
+    "Under 60% at 30 seconds, the 48 hours: Kevis, Why Your Videos DIE After 48 Hours, 01:27 to 03:51.",
+    "Impressions, clicks and leaving early, in that order: Kevis, YouTube Channel Plan, Step by Step, 25:51 to 26:04.",
+    "Ten videos before switching: Kevis, client Loom 80dc4ac8, 23:28.",
+    "Ryan: message of 18 November 2026, calls of 29 November and 6 December 2026.",
+    "StrangeFacts: its Videos tab, 25 December 2026."
+  ]
+}

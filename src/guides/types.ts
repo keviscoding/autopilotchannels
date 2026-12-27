@@ -110,6 +110,16 @@ export type Block =
       options: { label: string; ask: string; text: string; dates: { label: string; days: number }[] }[];
     }
   /** Tick what repeats from video to video, and it says what to change first. Put the most important item first. */
+  /** Day by day from the reader's own start date. `d` counts from day 1. Ticks, date and pace stay in this browser under the id. */
+  | {
+      type: 'dayplan';
+      id: string;
+      title: string;
+      note?: string;
+      paces: { label: string; text: string; groups: { name: string; days: { d: number; title: string; text: string }[] }[] }[];
+    }
+  /** YouTube Studio numbers in, one thing to change out. Line: `seen` impressions, `click` %, `stay` % left at 30 seconds. */
+  | { type: 'diagnose'; title: string; note?: string; seen: number; click: number; stay: number; early: string; unseen: string; unclicked: string; left: string; fine: string }
   | { type: 'repeats'; title: string; note?: string; none: string; items: { label: string; fix: string }[] }
   /** A big set of prompts in groups: a tab per group, a search over all of them, and the reader's own words filled into
    *  every {key}. Numbers restart in each group, as on the reel. */
@@ -181,6 +191,8 @@ export type GuideSpec = {
   /** A posted reel that SAYS an older guide's word gets its own page: that word's DM points here now (owner 12-21,
    *  MONETIZE on dn9). Names the slug whose keyword this page takes over, so guide:check allows the shared word. */
   takesKeywordFrom?: string;
+  /** Slugs whose keyword contains this one (STEPS in FIVESTEPS). Only when this word's DM is tied to its own reel, never any post. */
+  overlapsKeywordOf?: string[];
   /** A paid follower ad's page (Meta ads): guide:check refuses money words, dollar signs and any proof but AD_PROOF. */
   ad?: boolean;
   source?: string;
