@@ -173,6 +173,24 @@ export const PROOF: Record<string, Proof> = {
   },
   // Added 2026-12-21. His WhatsApp to Kevis, Wed 20 May: the Silver Creator Award letter and play button, his name on
   // it whited out.
+  // Added 2026-12-27 (CLOCK page, "no client names"). Sasha's Studio, 26 Feb to 25 Mar 2026, a frame of kevis_sasha_raw in
+  // the proof library. "On my 10th video, I reached the 1K and even more than necessary watch hours", then "eight, nine
+  // days". Revenue box blurred. The marks under the chart are upload days.
+  client_ten: {
+    id: 'client_ten',
+    who: 'One of our clients',
+    line: 'They reached 1,000 subscribers and the watch hours on video ten. This is a month from their Studio, with uploads on eight days: 1,364,468 views.',
+    img: '/guide/_shared/proof/client-ten.jpg',
+    alt: "A client's YouTube Studio, 26 February to 25 March 2026: 1,364,468 views, 60.8K watch hours, +4.4K subscribers, uploads marked on eight days, revenue blurred",
+  },
+  // The same screen as leandro_views, for pages that name no clients.
+  client_month: {
+    id: 'client_month',
+    who: 'Another client',
+    line: '236.9K views in 28 days, on their own channel insights.',
+    img: '/guide/_shared/proof/leandro-insights.jpg',
+    alt: "A client's channel insights: 236.9K views in 28 days",
+  },
   bara: {
     id: 'bara',
     who: 'Bara',

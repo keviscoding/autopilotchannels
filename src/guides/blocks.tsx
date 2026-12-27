@@ -3,6 +3,7 @@ import type { Block, Img, Link } from './types';
 import { DayPlan, Deadline, Diagnose, Repeats } from './planners';
 import { WeekPlan } from './weekplan';
 import { Channels, Ideas } from './sheets';
+import { HowLong, HowOften, TwoWeeks } from './clocktools';
 import { Rich, jump } from './rich';
 import { PROOF, PROOF_NOTE } from './proof';
 
@@ -866,6 +867,12 @@ function BlockView({ b }: { b: Block }) {
       return <Channels b={b} />;
     case 'ideas':
       return <Ideas b={b} />;
+    case 'howoften':
+      return <HowOften b={b} />;
+    case 'howlong':
+      return <HowLong b={b} />;
+    case 'twoweeks':
+      return <TwoWeeks b={b} />;
     case 'week':
       return <WeekPlan b={b} />;
     case 'dayplan':

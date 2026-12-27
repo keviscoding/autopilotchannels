@@ -114,6 +114,10 @@ export type Block =
   /** Three channels, judged on their last ten view counts. `line` = the views he starts looking at. */
   | { type: 'channels'; id: string; title: string; note?: string; line: number; example: { name: string; count: string; views: string } }
   | { type: 'ideas'; id: string; title: string; note?: string; slots: { kind: string; hint: string }[] }
+  /** CLOCK page. `howoften` feeds `twoweeks` on the same page. */
+  | { type: 'howoften'; title: string; note?: string }
+  | { type: 'howlong'; title: string; note?: string; speed: number; example: string[] }
+  | { type: 'twoweeks'; title: string; note?: string }
   | { type: 'week'; id: string; title: string; note?: string; long: string }
   | {
       type: 'dayplan';
