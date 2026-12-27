@@ -307,6 +307,17 @@
 .gd-days__paces button, .gd-days__copy { font: inherit; font-size: 14.5px; font-weight: 700; color: var(--ink-900); background: #fff; border: 1px solid var(--line); border-radius: 99px; padding: 9px 15px; cursor: pointer; }
 .gd-days__paces button.is-on, .gd-days__copy { background: var(--green-700); border-color: var(--green-700); color: #fff; }
 .gd-days__copy { margin-top: 12px; padding: 11px 18px; }
+.gd-sheet fieldset { border: 1px solid var(--line); border-radius: 14px; margin: 14px 0 0; padding: 6px 14px 14px; min-width: 0; }
+.gd-sheet fieldset.is-done { border-color: var(--green-300); background: var(--green-50); }
+.gd-sheet legend { font-family: var(--font-display); font-size: 16px; font-weight: 700; color: var(--green-800); padding: 0 6px; }
+.gd-check.gd-sheet label { display: grid; gap: 5px; padding: 8px 0 0; font-size: 14px; font-weight: 700; color: var(--ink-900); cursor: default; }
+.gd-check.gd-sheet input, .gd-sheet textarea { position: static; opacity: 1; font: inherit; font-size: 16px; font-weight: 500; color: var(--ink-900); background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 11px 12px; width: 100%; height: auto; box-sizing: border-box; resize: vertical; }
+.gd-sheet input::placeholder, .gd-sheet textarea::placeholder { color: var(--fg-subtle); font-weight: 400; }
+.gd-sheet__out { margin: 12px 0 0; font-size: 14.5px; line-height: 1.5; color: var(--fg-muted); }
+.gd-sheet__out b { display: block; font-family: var(--font-display); font-size: 18px; color: var(--ink-900); }
+.gd-sheet__out.is-keep b { color: var(--green-700); }
+.gd-sheet__out.is-leave b { color: #b3261e; }
+.gd-sheet__eg { font: inherit; font-size: 14px; font-weight: 700; color: var(--green-800); background: none; border: 0; padding: 12px 0 0; text-decoration: underline; cursor: pointer; }
 .gd-wk__q { margin: 16px 0 0; font-size: 14px; font-weight: 700; color: var(--ink-900); }
 .gd-wk .gd-days__paces { margin-top: 8px; }
 .gd-wk__days { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 5px; margin-top: 8px; }

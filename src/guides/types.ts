@@ -111,6 +111,9 @@ export type Block =
     }
   /** Tick what repeats from video to video, and it says what to change first. Put the most important item first. */
   /** Day by day from the reader's own start date. `d` counts from day 1. Ticks, date and pace stay in this browser under the id. */
+  /** Three channels, judged on their last ten view counts. `line` = the views he starts looking at. */
+  | { type: 'channels'; id: string; title: string; note?: string; line: number; example: { name: string; count: string; views: string } }
+  | { type: 'ideas'; id: string; title: string; note?: string; slots: { kind: string; hint: string }[] }
   | { type: 'week'; id: string; title: string; note?: string; long: string }
   | {
       type: 'dayplan';
