@@ -4,6 +4,7 @@ import { DayPlan, Deadline, Diagnose, Repeats } from './planners';
 import { WeekPlan } from './weekplan';
 import { Channels, Ideas } from './sheets';
 import { HowLong, HowOften, TwoWeeks } from './clocktools';
+import { Plants, StoryMap, WorldCheck, Worlds } from './movietools';
 import { Rich, jump } from './rich';
 import { PROOF, PROOF_NOTE } from './proof';
 
@@ -873,6 +874,14 @@ function BlockView({ b }: { b: Block }) {
       return <HowLong b={b} />;
     case 'twoweeks':
       return <TwoWeeks b={b} />;
+    case 'storymap':
+      return <StoryMap b={b} />;
+    case 'plants':
+      return <Plants b={b} />;
+    case 'worlds':
+      return <Worlds b={b} />;
+    case 'worldcheck':
+      return <WorldCheck b={b} />;
     case 'week':
       return <WeekPlan b={b} />;
     case 'dayplan':
