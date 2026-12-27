@@ -102,6 +102,15 @@ export type Block =
       /** Shown when the reader types more videos than one plan covers. */
       cap?: { videos: number; text: string };
     }
+  /** What happened and on what day: counts out each date that follows from it (see planners.tsx). */
+  | {
+      type: 'deadline';
+      title: string;
+      note?: string;
+      options: { label: string; ask: string; text: string; dates: { label: string; days: number }[] }[];
+    }
+  /** Tick what repeats from video to video, and it says what to change first. Put the most important item first. */
+  | { type: 'repeats'; title: string; note?: string; none: string; items: { label: string; fix: string }[] }
   /** A big set of prompts in groups: a tab per group, a search over all of them, and the reader's own words filled into
    *  every {key}. Numbers restart in each group, as on the reel. */
   | {

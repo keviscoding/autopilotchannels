@@ -1,0 +1,732 @@
+{
+  "slug": "adsense-ai-check",
+  "keyword": "PAUSE",
+  "video": {
+    "job": "pause-Dg-vS-1226",
+    "title": "Ranking AdSense and AI mistakes",
+    "ref": "my AdSense and AI mistakes reel"
+  },
+  "promise": "The whole check, free, so you can fix it yourself.",
+  "asOf": "26 December 2026",
+  "meta": {
+    "title": "Paused your YouTube channel? The AdSense and AI check | HeadStart Channels",
+    "description": "Work out your appeal date, build your appeal video, check your videos for repeats, answer the AI question right and sort out AdSense.",
+    "ogImage": "/guide/adsense-ai-check/og.jpg"
+  },
+  "hero": {
+    "kicker": "The whole check, free",
+    "title": "Paused your channel? *Let's fix it.*",
+    "sub": "**Don't delete anything yet.** Tell me where you are, and start with the part that's yours.",
+    "fan": [
+      {
+        "src": "/guide/adsense-ai-check/img/adsense.jpg",
+        "alt": "YouTube Help: one AdSense account per payee name; duplicate accounts will not be approved and monetization will be turned off",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/adsense-ai-check/img/nodelete.jpg",
+        "alt": "YouTube Help: you shouldn't delete videos before submitting your appeal; appeal within 7 days if scheduled, 21 days if suspended",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/adsense-ai-check/img/ailist.jpg",
+        "alt": "YouTube Help: examples that don't need an AI label, like help with a script, outline, title or thumbnail",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "YouTube's own rules, read 26 Dec",
+      "Works out your dates",
+      "Nothing to pay for"
+    ]
+  },
+  "sections": [
+    {
+      "id": "where",
+      "title": "Where are you *right now?*",
+      "nav": "Where are you right now?",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "I paused it myself",
+              "href": "#paused",
+              "icon": "circle-pause"
+            },
+            {
+              "label": "I got a warning",
+              "href": "#dates",
+              "icon": "triangle-alert"
+            },
+            {
+              "label": "I'm already demonetized",
+              "href": "#dates",
+              "icon": "circle-dollar-sign"
+            },
+            {
+              "label": "My AdSense got refused",
+              "href": "#adsense",
+              "icon": "credit-card"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "file-check",
+          "title": "Already making money? Check this first",
+          "paras": [
+            "YouTube has new terms. **If you haven't accepted them by 31 January 2027, you stop earning until you do.** It doesn't matter if your channel's paused.",
+            "Open YouTube Studio, tap **Earn**, and look for the notice about new terms. If it's after that date and you missed it, accept them now and you can earn again.",
+            "[Read it on YouTube's page](https://support.google.com/youtube/answer/12843009)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paused",
+      "title": "I paused it *myself*",
+      "nav": "I paused it myself",
+      "tone": "sand",
+      "lead": "I get why you stopped. But the videos that worried you are still up, so pausing hasn't fixed them.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "See if anything's actually wrong.",
+              "text": "Open YouTube Studio and tap **Earn**. No warning there? Then you've got time to fix things calmly."
+            },
+            {
+              "title": "Check for strikes.",
+              "text": "They show on your Studio dashboard. Look at your old channels too."
+            },
+            {
+              "title": "Do the same video check.",
+              "text": "It's further down this page, and it's what I'd worry about most."
+            },
+            {
+              "title": "Then start again, slowly.",
+              "text": "The restart plan is at the bottom."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**How long can you stop for?** Before 1 February 2027, YouTube says it may turn off monetization after 6 months with no upload and no post. From 1 February 2027 the rule changes. Your channel counts as active if you have **any one** of these:"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Any one of these",
+            "From 1 February 2027"
+          ],
+          "rows": [
+            [
+              "**Uploads**",
+              "2 long videos or 5 Shorts every 90 days"
+            ],
+            [
+              "**Or watch hours**",
+              "1,000 in the last 365 days"
+            ],
+            [
+              "**Or Shorts views**",
+              "1 million in the last 90 days"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "If you drop below all three, YouTube gives you 90 days to get back to the watch hours or the Shorts views.",
+          "size": "small"
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/adsense-ai-check/img/active.jpg",
+            "alt": "YouTube Help: from February 1, 2027 a channel is active with 1,000 watch hours in 365 days, 1 million Shorts views in 90 days, or 2 long videos or 5 Shorts every 90 days",
+            "frame": "phone",
+            "caption": "YouTube's new rule. Tap to read it.",
+            "href": "https://support.google.com/youtube/answer/12843009"
+          }
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Do the same video check",
+              "href": "#same",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "Go to the restart plan",
+              "href": "#restart",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dates",
+      "title": "I got a warning, *or lost it*",
+      "nav": "I got a warning, or lost it",
+      "lead": "**Don't delete videos before you appeal.** YouTube looks at your channel as it is now, and says not to.",
+      "blocks": [
+        {
+          "type": "deadline",
+          "title": "What happened?",
+          "options": [
+            {
+              "label": "They've warned me",
+              "ask": "What day did the notice come?",
+              "text": "This is for a notice that says your channel is **scheduled** to be suspended. Appeal in time and the suspension waits while they look, and they answer within 14 days. **You only get one appeal**, so make it a good one. If you miss this date, you can still appeal within 21 days of being suspended.",
+              "dates": [
+                {
+                  "label": "Last day to appeal",
+                  "days": 7
+                }
+              ]
+            },
+            {
+              "label": "It's already gone",
+              "ask": "What day were you suspended?",
+              "text": "YouTube answers within 14 days of your appeal. If they say yes, you should be back within 30 days. If they say no, or you don't appeal, you can apply again after 90 days. **Already appealed the warning and lost?** Then you can't appeal again, so use the second date.",
+              "dates": [
+                {
+                  "label": "Last day to appeal",
+                  "days": 21
+                },
+                {
+                  "label": "You can apply again from",
+                  "days": 90
+                }
+              ]
+            },
+            {
+              "label": "I applied and got rejected",
+              "ask": "What day did they say no?",
+              "text": "The 30 days is only for your **first** rejection. If you've been rejected before, it's 90.",
+              "dates": [
+                {
+                  "label": "Last day to appeal",
+                  "days": 21
+                },
+                {
+                  "label": "First rejection: apply again from",
+                  "days": 30
+                },
+                {
+                  "label": "Rejected before: apply again from",
+                  "days": 90
+                }
+              ]
+            }
+          ],
+          "note": "**The date in YouTube Studio is the one that counts.** It's under Earn, next to the Start Appeal button. If it's different from this one, go with Studio."
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/adsense-ai-check/img/nodelete.jpg",
+            "alt": "YouTube Help: you shouldn't delete videos before submitting your appeal; appeal within 7 days if scheduled, 21 days if suspended",
+            "frame": "phone",
+            "caption": "YouTube on appeals. Tap to read it.",
+            "href": "https://support.google.com/youtube/answer/9564590"
+          }
+        },
+        {
+          "type": "callout",
+          "icon": "circle-help",
+          "title": "Appeal, or fix it and wait?",
+          "tone": "sand",
+          "paras": [
+            "**Appeal** if you make the videos yourself and can show how.",
+            "**Fix it and apply again** if you did the check below and you know they've got a point. It's slower, but an appeal can't fix videos that really are the same."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "appeal",
+      "title": "Make your *appeal video*",
+      "nav": "Make your appeal video",
+      "tone": "sand",
+      "lead": "Record your screen and talk over it. You don't have to show your face.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "pause-appeal",
+          "title": "YouTube's rules for the video",
+          "items": [
+            {
+              "title": "It's under 5 minutes"
+            },
+            {
+              "title": "It's a new upload, on the channel you're appealing"
+            },
+            {
+              "title": "It's set to unlisted"
+            },
+            {
+              "title": "My channel link is in the first 30 seconds",
+              "text": "Say it and show it."
+            },
+            {
+              "title": "I show how I make my videos",
+              "text": "Your script, your project, your drafts."
+            },
+            {
+              "title": "I talk about the whole channel",
+              "text": "Not only my best video."
+            },
+            {
+              "title": "I name the rule and show how I follow it",
+              "text": "Studio tells you which rule it was."
+            },
+            {
+              "title": "Nothing about the appeal is in the description",
+              "text": "YouTube only wants the video."
+            }
+          ]
+        },
+        {
+          "type": "kit",
+          "title": "Your script",
+          "fields": [
+            {
+              "key": "link",
+              "label": "Your channel link",
+              "placeholder": "your channel link"
+            },
+            {
+              "key": "topic",
+              "label": "Your channel is about",
+              "placeholder": "your topic"
+            },
+            {
+              "key": "rule",
+              "label": "The rule they named",
+              "placeholder": "the rule in Studio"
+            },
+            {
+              "key": "video",
+              "label": "A video you worked hard on",
+              "placeholder": "the title of one video"
+            }
+          ],
+          "note": "**Only say what's true.** Change any line that isn't how you work.",
+          "items": [
+            {
+              "title": "What to say",
+              "where": "Read it out loud first. It should sound like you.",
+              "copyLabel": "Copy your script",
+              "text": "Hi. My channel is {link}. I make videos about {topic}, and I'm appealing because of the rule on {rule}.\n\nI'll show you how I make one, from the start.\n\nThis is {video}. The idea came from [where you got it]. Here are my notes, and here's where I checked the facts. [Show them]\n\nThis is my script. I wrote [which parts], and I used [any AI tool] to help with [what it did]. Here's a bit I changed, and why. [Show an old version and the new one]\n\nThis is the project. You can see the voice, the pictures and the cuts. I chose this picture because [your reason]. [Scroll through it slowly]\n\nHere are two more videos from my channel. This one is about [its story]. This one is about [its story]. They look alike because it's one channel, but the story, the facts and the ending are different. [Show both]\n\nThe rule says [say the rule in your own words]. This is how my channel follows it: [one clear example].\n\n[If something was wrong: say which videos, and what you'll do differently.]\n\nThank you for looking at my whole channel. That's {link}."
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "items": [
+            {
+              "src": "/guide/adsense-ai-check/img/appealvideo.jpg",
+              "alt": "YouTube Help: an appeal video must be less than 5 minutes, unlisted, a new upload, on the channel you're appealing",
+              "frame": "phone",
+              "caption": "YouTube's list for the video.",
+              "href": "https://support.google.com/youtube/answer/9564590"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "No project files left? Show what you do have: notes, drafts, the chat where you worked on the script, your folders. **From today, keep everything.**"
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "More help with the appeal",
+              "href": "/guide/appeal-checklist?source=guide-pause",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "same",
+      "title": "Are they all *the same video?*",
+      "nav": "Are they all the same video?",
+      "lead": "Open seven videos: **your newest five, your most viewed, and the one with the most watch time.** YouTube says those are some of the places its reviewers look.",
+      "blocks": [
+        {
+          "type": "repeats",
+          "title": "Tap what's the same in most of them",
+          "none": "Nothing's the same? Then read the first lines of three scripts out loud, just to be sure.",
+          "items": [
+            {
+              "label": "The story",
+              "fix": "This is the big one. Give the next video a different question, a different person or a different problem. If only the names change, it's the same story."
+            },
+            {
+              "label": "The ending",
+              "fix": "If every video ends the same way, people know what's coming. End on something only that video could end on."
+            },
+            {
+              "label": "First ten seconds",
+              "fix": "Open on a different thing each time: a moment, a fact, a mistake, a question. A short intro that's always the same is fine."
+            },
+            {
+              "label": "The pictures",
+              "fix": "Stop using the same clips and backgrounds. Every picture should show what's being said right then."
+            },
+            {
+              "label": "The title",
+              "fix": "Write a new kind of title, not the old one with a word changed. You can do this on videos that are already up."
+            }
+          ],
+          "note": "**This isn't a score.** It tells you what to fix first, not what YouTube will decide."
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/adsense-ai-check/img/reviewers.jpg",
+            "alt": "YouTube Help: reviewers may focus on your main theme, most viewed videos, newest videos and biggest proportion of watch time",
+            "frame": "phone",
+            "caption": "Where YouTube says reviewers may look.",
+            "href": "https://support.google.com/youtube/answer/1311392"
+          }
+        },
+        {
+          "type": "p",
+          "text": "**Reviewing you right now?** YouTube asks you not to delete videos or change lots of titles and settings until it's done. Put the changes into your next videos."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Not sure? Do the swap test",
+              "href": "/guide/swap-test?source=guide-pause",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "The AI box: *yes or no?*",
+      "nav": "The AI box",
+      "tone": "sand",
+      "lead": "It's called **AI use**, and you see it when you upload. The question is really: **could someone think this is real?**",
+      "blocks": [
+        {
+          "type": "board",
+          "title": "Tap what your video has",
+          "items": [
+            {
+              "cmd": "Cartoon or animation",
+              "text": "**No label needed.** If it's clearly drawn or animated, nobody thinks it happened."
+            },
+            {
+              "cmd": "AI helped the script",
+              "text": "**No label needed.** YouTube lists scripts, outlines, titles, thumbnails and ideas as help you don't have to mention."
+            },
+            {
+              "cmd": "Realistic scene",
+              "text": "**Yes, tick it.** It looks real, but it never happened. A storm hitting a real city is one of YouTube's own examples."
+            },
+            {
+              "cmd": "A real person",
+              "text": "**Yes, tick it.** This is for making someone real look like they said or did something they didn't."
+            },
+            {
+              "cmd": "AI music",
+              "text": "**Yes, tick it.** YouTube has it on the list of things you need to say yes to."
+            },
+            {
+              "cmd": "My own voice, cloned",
+              "text": "**No label needed.** YouTube says cloning your own voice for a voice over is fine."
+            },
+            {
+              "cmd": "Extra shots of a real place",
+              "text": "**Yes, tick it.** Made up footage of a real place counts, even if it's only a beach."
+            },
+            {
+              "cmd": "A ready-made AI voice",
+              "text": "**YouTube's list doesn't name this one.** I'd say no for a normal ready-made voice, and yes if it sounds like a real person who never said it."
+            },
+            {
+              "cmd": "Captions or upscaling",
+              "text": "**No label needed.** Captions, sharpening and repairing the sound are all small edits."
+            },
+            {
+              "cmd": "A realistic history scene",
+              "text": "**I'd say yes.** YouTube doesn't name history, but if it looks like real footage, people could believe it is."
+            }
+          ],
+          "note": "**Saying yes doesn't stop a video from earning.** YouTube says so. Never saying yes when you should can get you suspended."
+        },
+        {
+          "type": "gallery",
+          "items": [
+            {
+              "src": "/guide/adsense-ai-check/img/ailist.jpg",
+              "alt": "YouTube Help: examples that don't need an AI label, like help with a script, outline, title or thumbnail",
+              "frame": "phone",
+              "caption": "Things you don't have to label.",
+              "href": "https://support.google.com/youtube/answer/14328491"
+            },
+            {
+              "src": "/guide/adsense-ai-check/img/persona.jpg",
+              "alt": "YouTube Help: AI Personas Related to Sensitive Topics, an AI expert giving advice on health, legal issues, finances or politics",
+              "frame": "phone",
+              "caption": "AI experts can't make money.",
+              "href": "https://support.google.com/youtube/answer/1311392"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "octagon-alert",
+          "title": "The one that can't make money",
+          "tone": "sand",
+          "paras": [
+            "An AI \"doctor\", \"lawyer\" or \"money expert\" who gives people advice. YouTube doesn't let those channels make money, and that covers health, legal, money and politics.",
+            "**If that's your channel, ticking the box won't fix it.** Change what the channel does: tell stories or explain how things work, without a fake expert telling people what to do."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adsense",
+      "title": "Sort out *AdSense*",
+      "nav": "Sort out AdSense",
+      "lead": "**One name, one AdSense account.** It can pay you for all your channels, so you don't need a second one.",
+      "blocks": [
+        {
+          "type": "details",
+          "summary": "It says I already have an account",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "title": "Find the old one.",
+                  "text": "Search every email you've got for **adsense-noreply@google.com**, and for the words \"You already have an existing AdSense account\"."
+                },
+                {
+                  "title": "Choose which one to keep.",
+                  "text": "The old one is easiest, if you can still get into it."
+                },
+                {
+                  "title": "Keeping the old one?",
+                  "text": "In YouTube Studio, tap **Change Association**, pick the Google account that owns it, then accept."
+                },
+                {
+                  "title": "Keeping the new one?",
+                  "text": "Close the old account first. Then sign in to the new one and confirm it's closed. It can take a few days."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "I made it on the AdSense website",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "That's the wrong place, and YouTube says it'll be refused. Make it inside YouTube Studio: tap **Earn**, then **Start** on the AdSense card."
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "I've got more than one channel",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Use the same account for all of them. On each channel, open **Earn** and choose the Google account that already has your AdSense."
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "I want to change which account I use",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "You can, but only **once every 32 days**. Check you've picked the right one before you tap accept."
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "My monetization says paused",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "That's YouTube's word for a different problem. It means there's no working AdSense account linked, so link one. **It can also happen if you haven't confirmed your address within 4 months.** They post you a PIN once you've made $10, and you type it into AdSense. No card after 3 weeks? Ask for another."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/adsense-ai-check/img/adsense.jpg",
+            "alt": "YouTube Help: one AdSense account per payee name; duplicate accounts will not be approved and monetization will be turned off",
+            "frame": "phone",
+            "caption": "YouTube on second accounts. Tap to read it.",
+            "href": "https://support.google.com/youtube/answer/72866"
+          }
+        },
+        {
+          "type": "p",
+          "text": "**Please don't open one in a friend's or relative's name** to get around this. It can make things much worse, and AdSense accounts can't be handed over to someone else."
+        }
+      ]
+    },
+    {
+      "id": "old",
+      "title": "Check your *old channels*",
+      "nav": "Check your old channels",
+      "tone": "sand",
+      "lead": "YouTube says strikes, and videos that match other people's, can count against **all your related accounts**.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "pause-old",
+          "title": "Do this for every channel you own",
+          "items": [
+            {
+              "title": "I've listed every channel I've ever made",
+              "text": "Try every Google account you've had. Old gaming ones count too."
+            },
+            {
+              "title": "I checked each one for strikes",
+              "text": "They're on the dashboard in YouTube Studio."
+            },
+            {
+              "title": "I looked for clips that aren't mine",
+              "text": "Films, sport, music, or other people's videos."
+            },
+            {
+              "title": "I've appealed or sorted out any strikes",
+              "text": "Deleting the video doesn't remove a strike."
+            },
+            {
+              "title": "I'm not testing risky ideas on any of them"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Can't fix a strike? YouTube says it may turn monetization back on after 3 months, if nothing new happens in that time."
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/adsense-ai-check/img/related.jpg",
+            "alt": "YouTube Help: strikes may contribute to monetization suspension on all your related accounts",
+            "frame": "phone",
+            "caption": "YouTube on related accounts. Tap to read it.",
+            "href": "https://support.google.com/youtube/answer/1727191"
+          }
+        }
+      ]
+    },
+    {
+      "id": "restart",
+      "title": "Then start *again*",
+      "nav": "Then start again",
+      "lead": "You don't need to fix everything first. You need your next video to be clearly different.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "pause-restart",
+          "title": "Your restart plan",
+          "items": [
+            {
+              "title": "Today: do the same video check",
+              "text": "Write down the first thing it tells you to change."
+            },
+            {
+              "title": "Today: check Earn, strikes and AdSense",
+              "text": "Three screens. Ten minutes."
+            },
+            {
+              "title": "This week: make one video",
+              "text": "Change that one thing. Watch it to the end before you post it."
+            },
+            {
+              "title": "The day after: put it next to your last three",
+              "text": "Would a stranger know which one is new? If not, change more next time."
+            },
+            {
+              "title": "Next week: make another",
+              "text": "Different story, different opening."
+            },
+            {
+              "title": "After that: go back to your normal pace",
+              "text": "And do the check again once a month."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "What got 50 channels demonetized",
+              "href": "/guide/stay-monetized?source=guide-pause",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What I can't do for you",
+          "tone": "sand",
+          "paras": [
+            "**I can't promise you'll get your money back.** Nobody can. YouTube decides.",
+            "**This isn't legal advice.** It's YouTube's own rules, read on 26 December 2026, with my advice on top.",
+            "**The dates are worked out from what you type.** Check them against YouTube Studio.",
+            "**If your videos really are all the same, a good appeal won't save them.** Changing them might."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Two people who *kept going*",
+    "lead": "These are clients. They're examples, not promises, and most channels take longer.",
+    "ids": [
+      "leandro_ypp",
+      "bara"
+    ]
+  },
+  "vsl": {
+    "title": "Fixed it? *Here's what we'd make next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Appeals, 7, 14, 21, 30 and 90 days, not deleting, the video's rules: support.google.com/youtube/answer/9564590, read 26 December 2026.",
+    "Rejected applications, 30 and 90 days, 6 months inactive: support.google.com/youtube/answer/72851, read 26 December 2026.",
+    "Terms by 31 January 2027, activity rules from 1 February 2027: support.google.com/youtube/answer/12843009, read 26 December 2026.",
+    "What reviewers look at, changes during review, AI personas, repetitive content: support.google.com/youtube/answer/1311392, read 26 December 2026.",
+    "AI use question and examples: support.google.com/youtube/answer/14328491, read 26 December 2026.",
+    "AdSense: support.google.com/youtube/answer/72866, read 26 December 2026.",
+    "Related accounts, strikes, 3 months, paused and disabled: support.google.com/youtube/answer/1727191, read 26 December 2026."
+  ]
+}
