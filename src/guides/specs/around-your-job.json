@@ -1,0 +1,371 @@
+{
+  "slug": "around-your-job",
+  "keyword": "SHIFT",
+  "video": {
+    "job": "shift-Dg-ad-1227",
+    "title": "10 Ways to Fit YouTube Around a 9 to 5",
+    "ref": "my YouTube around a 9 to 5 reel"
+  },
+  "promise": "Your week, planned around your job.",
+  "asOf": "27 December 2026",
+  "meta": {
+    "title": "Fit YouTube around your job: plan your week | HeadStart Channels",
+    "description": "Put in your shifts, days off and how long you've really got. Get a week you can keep, a script prompt, and a plan for bad weeks.",
+    "ogImage": "/guide/around-your-job/og.jpg"
+  },
+  "hero": {
+    "kicker": "Your week, planned",
+    "title": "Keep the job. *Plan the week.*",
+    "sub": "Tell me when you work, and I'll show you **where the videos fit**. It takes about a minute.",
+    "fan": [
+      {
+        "src": "/guide/around-your-job/img/memo.jpg",
+        "alt": "Apple Support: speech in your audio recordings can be transcribed to text in Voice Memos, on iPhone 12 or later",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/around-your-job/img/kevis.jpg",
+        "alt": "Kevis at his table with a laptop, 25 December 2026",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/around-your-job/img/sched.jpg",
+        "alt": "YouTube Help: Schedule a video to publish later, with the steps in YouTube Studio or the YouTube app",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Days, nights or changing shifts",
+      "Copy it or add it to your calendar",
+      "A plan for bad weeks too"
+    ]
+  },
+  "sections": [
+    {
+      "id": "me",
+      "title": "I did this *after night shifts*",
+      "nav": "I did this after night shifts",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "I worked nights in a factory, making baguettes. Not the nice kind where you're shaping dough. It was heavy machines, and I was too tired to think when I got home."
+        },
+        {
+          "type": "p",
+          "text": "So I kept it small. I'd take **30 minutes to find an idea and 20 to edit a Short**, and that channel got monetized."
+        },
+        {
+          "type": "p",
+          "text": "**Those were Shorts.** Long videos take longer, so the plan below gives you more time for each one."
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/around-your-job/img/kevis.jpg",
+            "alt": "Kevis at his table with a laptop, 25 December 2026",
+            "frame": "plain",
+            "caption": "Me on 25 December. No baguettes."
+          }
+        }
+      ]
+    },
+    {
+      "id": "week",
+      "title": "Build *your week*",
+      "nav": "Build your week",
+      "tone": "sand",
+      "lead": "Be honest about how long you've got. **A small week you finish beats a big one you don't.**",
+      "blocks": [
+        {
+          "type": "week",
+          "id": "shift",
+          "title": "When can you do it?",
+          "long": "This is with Claude writing the script and a tool doing the edit. **Editing by hand takes a lot longer**, so start with one.",
+          "note": "The times for each job are my rough guesses. Your first few will be slower. It's saved on this phone, in this browser."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Which three videos should I make?",
+              "href": "/guide/3-3-3-plan?source=guide-shift",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "less",
+      "title": "Too much? *Take one out*",
+      "nav": "Too much? Take one out",
+      "lead": "One a week is fine. It takes longer to get to ten videos, and that's all.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Videos a week",
+            "What it takes"
+          ],
+          "rows": [
+            [
+              "**One**",
+              "About 1 hour 50 minutes a week. Ten videos in 10 weeks"
+            ],
+            [
+              "**Two**",
+              "About 3 hours 20 minutes a week. Ten videos in 5 weeks"
+            ],
+            [
+              "**Three**",
+              "About 4 hours 50 minutes a week. Ten videos in 4 weeks"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Why ten? That's how many I'd make before deciding if a niche is working."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "What to check as you go",
+              "href": "/guide/three-week-test?source=guide-shift",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "off",
+      "title": "Cross these *off first*",
+      "nav": "Cross these off first",
+      "tone": "sand",
+      "lead": "Before you look for more time, stop giving it to these.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "shift-off",
+          "title": "What I'm not doing",
+          "items": [
+            {
+              "title": "Videos that need four hours of editing",
+              "text": "You might manage it for a week. Then work gets busy and you stop."
+            },
+            {
+              "title": "News",
+              "text": "It breaks at 2pm and you're at work. By the time you're home, everyone else has done it."
+            },
+            {
+              "title": "Three channels",
+              "text": "You'd be learning three things at once, with a third of the time for each."
+            },
+            {
+              "title": "Posting every day",
+              "text": "You'll rush them, then you'll run out of ideas. Two good ones are better than seven bad ones."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "voice",
+      "title": "The *voice note*",
+      "nav": "The voice note",
+      "lead": "You've picked your title. On the way home, answer these five out loud. **If you're driving, start it before you set off and don't touch your phone.** Or wait until you're parked.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "What's the video about?",
+              "text": "Say it like you're telling a friend."
+            },
+            {
+              "title": "What surprised you?",
+              "text": "That's often your opening."
+            },
+            {
+              "title": "What do most people get wrong about it?",
+              "text": "Say why you think so."
+            },
+            {
+              "title": "What's the best example?",
+              "text": "One real person, place or number. Say where you found it."
+            },
+            {
+              "title": "What should they remember?",
+              "text": "One thing. That's your ending."
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "How do I turn it into text?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "**On an iPhone 12 or newer,** open the recording in Voice Memos and choose **Copy Transcript**. It doesn't work in every country or language."
+            },
+            {
+              "type": "p",
+              "text": "**On anything else,** open a note, tap the microphone on your keyboard and talk. It'll type as you go."
+            },
+            {
+              "type": "figure",
+              "img": {
+                "src": "/guide/around-your-job/img/memo.jpg",
+                "alt": "Apple Support: speech in your audio recordings can be transcribed to text in Voice Memos, on iPhone 12 or later",
+                "frame": "phone",
+                "caption": "Apple's steps. Tap to read them.",
+                "href": "https://support.apple.com/guide/iphone/view-a-transcription-iph00953a982/ios"
+              }
+            }
+          ]
+        },
+        {
+          "type": "kit",
+          "title": "Turn it into a script",
+          "fields": [
+            {
+              "key": "title",
+              "label": "Your title",
+              "placeholder": "your title"
+            },
+            {
+              "key": "mins",
+              "label": "How many minutes long",
+              "placeholder": "8"
+            }
+          ],
+          "items": [
+            {
+              "title": "Give it to Claude",
+              "where": "Paste your voice note at the bottom.",
+              "text": "Turn my voice note into a YouTube script.\n\nThe title is: {title}\nHow long it should be: {mins} minutes, at about 150 words a minute\n\nHere's how I want you to do it:\n\n1. Keep my opinions and the way I say things. Tidy up the grammar, but don't make me sound posh.\n2. Start with the thing the title promises, in the first two sentences. No welcome, no intro.\n3. Use short sentences I can say in one breath.\n4. Only use facts I gave you. If you want to add one, put [CHECK] next to it and tell me where you got it.\n5. If part of my note is too thin, don't pad it. Ask me a question instead.\n6. Finish on one clear point, not a summary.\n\nGive me your questions first. Wait for my answers, then write the script.\n\nMy voice note:\n[Paste it here]"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Read it out loud before you use it.** Check every fact too, because AI can get them wrong."
+        }
+      ]
+    },
+    {
+      "id": "sleep",
+      "title": "While you *sleep*",
+      "nav": "While you sleep",
+      "tone": "sand",
+      "lead": "Start the edit before bed, or before your shift. You don't have to watch it work.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "You'll need a tool that puts the voice, pictures and captions together by itself. Leave your laptop plugged in, and stop it going to sleep if the tool runs on it."
+        },
+        {
+          "type": "p",
+          "text": "**Always watch it before it goes out.** Then schedule it, so it can go up while you're at work."
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/around-your-job/img/sched.jpg",
+            "alt": "YouTube Help: Schedule a video to publish later, with the steps in YouTube Studio or the YouTube app",
+            "frame": "phone",
+            "caption": "How to schedule it. Tap to read.",
+            "href": "https://support.google.com/youtube/answer/1270709"
+          }
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Which tools do I need?",
+              "href": "/guide/what-to-pay-for?source=guide-shift",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bad",
+      "title": "Having a *bad week?*",
+      "nav": "Having a bad week?",
+      "lead": "You're ill, there's overtime, or the kids are up all night. **Do 15 minutes, once.** That's your whole week.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "shift-bad",
+          "title": "The 15-minute week",
+          "items": [
+            {
+              "title": "5 minutes: write down one idea",
+              "text": "Only the title."
+            },
+            {
+              "title": "5 minutes: say what you think about it",
+              "text": "A messy voice note is fine."
+            },
+            {
+              "title": "5 minutes: pick the day you start again",
+              "text": "Put it in your calendar now."
+            }
+          ],
+          "note": "Can't even do that? Then rest."
+        },
+        {
+          "type": "callout",
+          "icon": "moon",
+          "title": "If you miss a night",
+          "paras": [
+            "**Don't start again, and don't try to catch up.** Do the next job on your list, on the next night you've got.",
+            "If you miss most of them two weeks in a row, the plan's too big. Go back up and take a video out."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this plan is",
+          "tone": "sand",
+          "paras": [
+            "**It's a way to find the time.** It can't tell you if the videos will get views, or if you'll make any money.",
+            "**Don't leave your job because of a plan on a page.** Having a wage means you can take your time.",
+            "**Sleep comes first.** If you work nights or drive for a living, don't take these minutes out of your sleep."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Someone who did it *with a job*",
+    "lead": "Ryan's a client. It's an example, not a promise, and most channels take longer.",
+    "ids": [
+      "ryan_chat",
+      "ryan_dash"
+    ]
+  },
+  "vsl": {
+    "title": "Got 22 minutes *this week?*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The factory, night shifts, 30 minutes for an idea, 20 to edit a Short, and that channel getting monetized: Kevis's own story, two of his client Looms (56a29231 and a1d11f3a).",
+    "Four hours of editing, one channel, no news: Kevis, client Loom f493fbe3, 00:07, 02:24 and 06:47.",
+    "Voice Memos transcripts: support.apple.com/guide/iphone/view-a-transcription-iph00953a982, read 27 December 2026.",
+    "Scheduling a video: support.google.com/youtube/answer/1270709, read 27 December 2026.",
+    "Minutes for each job: Kevis's page, rough guesses. One video is 90 minutes, planning is 20 minutes a week."
+  ]
+}

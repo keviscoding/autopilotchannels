@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, type InputHTMLAttributes, type MouseEvent } from 'react';
 import type { Block, Img, Link } from './types';
 import { DayPlan, Deadline, Diagnose, Repeats } from './planners';
+import { WeekPlan } from './weekplan';
 import { Rich, jump } from './rich';
 import { PROOF, PROOF_NOTE } from './proof';
 
@@ -860,6 +861,8 @@ function BlockView({ b }: { b: Block }) {
       return <Board b={b} />;
     case 'deadline':
       return <Deadline b={b} />;
+    case 'week':
+      return <WeekPlan b={b} />;
     case 'dayplan':
       return <DayPlan b={b} />;
     case 'diagnose':
