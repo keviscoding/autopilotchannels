@@ -1,0 +1,399 @@
+{
+  "slug": "watch-hours",
+  "keyword": "TWICE",
+  "video": {
+    "job": "feb-1228",
+    "title": "YouTube doubles the watch hours",
+    "ref": "my watch hours reel"
+  },
+  "promise": "The page with your own number of views, and the prompts for a video people stay for.",
+  "asOf": "28 December 2026",
+  "meta": {
+    "title": "8,000 watch hours: how many views do you need? | HeadStart Channels",
+    "description": "YouTube asks new channels for 8,000 watch hours from 1 February 2027. Work out your own number of views, then plan a video people stay for.",
+    "ogImage": "/guide/watch-hours/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free, all on this page",
+    "title": "8,000 hours is *fewer views* than you think.",
+    "sub": "If people **stay longer**. Get your own number, then plan one video that holds them.",
+    "fan": [
+      {
+        "src": "/guide/watch-hours/img/ball.jpg",
+        "alt": "You Can't Clamp a Ball. So How Did They Make It Perfectly Round? by Inked Engineering, 13:28, 1M views, 28 December 2026",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/watch-hours/img/rule.jpg",
+        "alt": "YouTube Help: Starting Feb. 1, 2027, YPP entry thresholds for new creators are changing to 8,000 qualified watch hours in the last 365 days, or 20M qualified Shorts views in the last 90 days, in addition to still needing 1k subscribers",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Your number of views",
+      "A five-part planner",
+      "Five prompts for Claude"
+    ]
+  },
+  "sections": [
+    {
+      "id": "rule",
+      "title": "The rule, *before and after*",
+      "nav": "The rule, before and after",
+      "lead": "This is for **new channels**, and it's about earning from ads.",
+      "blocks": [
+        {
+          "type": "ruleswitch",
+          "before": "**It changes on February 1, 2027.** Until then, it's still 4,000 hours.",
+          "after": "**It changed on February 1, 2027.** It's 8,000 hours now.",
+          "inBefore": "**Already in the program?** You stay in. But accept the new terms in YouTube Studio by January 31, or you'll stop earning from February 1 until you do.",
+          "inAfter": "**Already in the program?** You're still in. If your ad money stopped on February 1, look in the Earn tab. You probably haven't accepted the new terms yet.",
+          "rows": [
+            [
+              "Subscribers",
+              "1,000",
+              "1,000"
+            ],
+            [
+              "Watch hours in a year",
+              "4,000",
+              "8,000"
+            ],
+            [
+              "Or Shorts views in 90 days",
+              "10M",
+              "20M"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/watch-hours/img/rule.jpg",
+            "alt": "YouTube Help: Starting Feb. 1, 2027, YPP entry thresholds for new creators are changing to 8,000 qualified watch hours in the last 365 days, or 20M qualified Shorts views in the last 90 days, in addition to still needing 1k subscribers",
+            "frame": "plain",
+            "caption": "YouTube's own page. Tap to read it.",
+            "href": "https://support.google.com/youtube/answer/12843009"
+          }
+        },
+        {
+          "type": "details",
+          "summary": "Two more things on that page",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "**Fan funding hasn't moved.** That's things like memberships and Super Thanks. It's still 500 subscribers, and 3,000 hours in a year or 3 million Shorts views in 90 days."
+            },
+            {
+              "type": "p",
+              "text": "**Do you earn from Shorts?** From February 1 you need 10 million Shorts views over the last 90 days to be paid from the Shorts pool. Miss it and you stay in the program, and your long videos still earn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "number",
+      "title": "*Your* number",
+      "nav": "Your number",
+      "tone": "sand",
+      "lead": "YouTube counts **hours**, not views. So the longer people stay, the fewer views you need.",
+      "blocks": [
+        {
+          "type": "hoursleft",
+          "title": "How many views do you need?",
+          "example": {
+            "have": "850",
+            "len": "15",
+            "watch": "4:30",
+            "vids": "10"
+          },
+          "note": "It's a sum, not a promise. Only the last 365 days count, so old hours drop off."
+        },
+        {
+          "type": "details",
+          "summary": "Where do I find these?",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "title": "Watch hours so far.",
+                  "text": "In YouTube Studio, tap Earn. That's the number YouTube goes by. It can be two or three days behind."
+                },
+                {
+                  "title": "How long they watch.",
+                  "text": "Tap Analytics, then a video. Look for **Average view duration**."
+                },
+                {
+                  "title": "No channel yet?",
+                  "text": "Type 0 hours, 15 minutes and 4:30. Then change them once you've got real ones."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Two minutes against six.** At two minutes each, 4,000 hours is 120,000 views. At six minutes each, 8,000 hours is 80,000. The rule doubled, and it's still fewer views."
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "title": "Plan it in *five parts*",
+      "nav": "Plan it in five parts",
+      "lead": "People stay because **they want to know something**. So every part needs a question.",
+      "blocks": [
+        {
+          "type": "fiveparts",
+          "title": "My five parts",
+          "example": {
+            "big": "How do you make a ball perfectly round if you can't hold it?",
+            "ans": "Let it roll loose between two grooved plates, so every side gets ground.",
+            "parts": [
+              {
+                "q": "How did anyone make a ball at all?",
+                "a": "By hand, one at a time. Turn half, flip it over, turn the rest.",
+                "n": "Then bicycles needed millions of them."
+              },
+              {
+                "q": "Why did they have to be so perfect?",
+                "a": "One ball a bit too big takes all the weight, and breaks.",
+                "n": "So how do you make thousands that are all the same?"
+              },
+              {
+                "q": "Where do you even start?",
+                "a": "Squash a bit of wire into a rough ball. It comes out with a ridge round its middle.",
+                "n": "The last bit has to come off evenly, and you still can't hold it."
+              },
+              {
+                "q": "What takes the ridge off?",
+                "a": "It rolls loose between two grooved plates, and every side gets ground.",
+                "n": "But how would you know it was really round?"
+              },
+              {
+                "q": "Can't you just measure it?",
+                "a": "No. Some shapes measure the same all the way round and still aren't circles. They rolled them down glass.",
+                "n": "They got so good at it that a war was fought over one town."
+              }
+            ]
+          },
+          "note": "Five is just easy to work with. YouTube doesn't ask for five."
+        }
+      ]
+    },
+    {
+      "id": "real",
+      "title": "See it in *a real one*",
+      "nav": "See it in a real one",
+      "tone": "sand",
+      "lead": "It's 13 minutes about **steel balls**, and it's had a million views.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/watch-hours/img/ball.jpg",
+            "alt": "You Can't Clamp a Ball. So How Did They Make It Perfectly Round? by Inked Engineering, 13:28, 1M views, 28 December 2026",
+            "frame": "plain",
+            "caption": "Tap to watch it. It's by Inked Engineering.",
+            "href": "https://www.youtube.com/watch?v=ekU6XxPFmp8"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            "When",
+            "What you want to know"
+          ],
+          "rows": [
+            [
+              "0:00",
+              "You can't hold a ball while you shape it. **So how did one factory make 14 million?**"
+            ],
+            [
+              "2:00",
+              "Bicycles needed them. **Why did they have to be so perfect?**"
+            ],
+            [
+              "3:45",
+              "One bad ball breaks the lot. **So where do you start?**"
+            ],
+            [
+              "5:30",
+              "Now it's rough, with a ridge. **How do you get that off without holding it?**"
+            ],
+            [
+              "7:15",
+              "You roll it. **But why does it come out round, and not just smaller?**"
+            ],
+            [
+              "9:15",
+              "It looks round. **Can you measure that?** You can't, not the normal way."
+            ],
+            [
+              "11:10",
+              "They got very good at it. **Why did bombers go after one small town?**"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Look at when each question turns up.** It comes just as the last one's answered. There's never a good place to leave."
+        },
+        {
+          "type": "p",
+          "text": "Those are our words, from its transcript. We can't see how long people really watched, only that a lot of them clicked."
+        }
+      ]
+    },
+    {
+      "id": "prompts",
+      "title": "Five prompts for *Claude Opus 5.6*",
+      "nav": "Five prompts for Claude",
+      "lead": "Use them **in order, in one chat**. On the free plan, use whichever model Claude gives you.",
+      "blocks": [
+        {
+          "type": "details",
+          "summary": "How to get a transcript",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "title": "Open the video on YouTube.",
+                  "text": ""
+                },
+                {
+                  "title": "Open the description.",
+                  "text": "Tap **...more** under the title."
+                },
+                {
+                  "title": "Tap Show transcript.",
+                  "text": "Then select the text and copy it. Not every video has one."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "copy",
+          "label": "1. Map three winners",
+          "text": "Here are the transcripts of three long\nvideos doing well in my niche:\n[PASTE ALL THREE]\n\nFor each one, list every place it opens\na new question, with the time. Say what\nanswers it, and when. Then tell me what\nall three do the same way.\nDescribe the structure only.\nDon't reuse any of their sentences."
+        },
+        {
+          "type": "copy",
+          "label": "2. Plan mine in five parts",
+          "text": "My video: [TITLE]\nWhat I know about it: [YOUR NOTES]\n\nPlan it in five parts. For each part:\nthe question it opens, what answers it,\nand why they'd stay for the next one.\nKeep the big answer for part 4 or 5.\nIf my notes don't answer something,\nask me. Don't make it up."
+        },
+        {
+          "type": "copy",
+          "label": "3. Write part one only",
+          "text": "Write part 1 only, about [2] minutes.\nThat's roughly 150 words a minute.\nStart with the question. No welcome,\nand no \"in this video\".\nShort sentences, the way people talk.\nThen stop and wait for me."
+        },
+        {
+          "type": "copy",
+          "label": "4. You're bored. Where do you leave?",
+          "text": "You're tired, you're bored, and your\nthumb's on the next video.\nRead part 1 again.\nQuote the exact sentence where you'd\nleave, and tell me why.\nDon't fix it yet. Don't be nice."
+        },
+        {
+          "type": "copy",
+          "label": "5. Fix only the weak bit",
+          "text": "Rewrite only that bit. Leave the rest\nexactly as it is.\nShow me the old version and the new one.\nThen tell me if you'd still leave."
+        },
+        {
+          "type": "p",
+          "text": "**Then do 3, 4 and 5 again for the next part.** It's slower than asking for the whole script, and you'll catch the boring bits early."
+        },
+        {
+          "type": "p",
+          "text": "Check every fact yourself. Claude can get things wrong and sound sure about it."
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "title": "What *doesn't count*",
+      "nav": "What doesn't count",
+      "tone": "sand",
+      "lead": "Only hours on **public long videos** go towards it.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/watch-hours/img/counts.jpg",
+            "alt": "YouTube Help, what doesn't count as a watch hour: private videos, unlisted videos, deleted videos, ad campaigns, YouTube Shorts, livestreams that aren't turned into videos",
+            "frame": "plain",
+            "caption": "YouTube's own list. Tap to read the page.",
+            "href": "https://support.google.com/youtube/answer/72851"
+          }
+        }
+      ]
+    },
+    {
+      "id": "longer",
+      "title": "Longer *isn't the goal*",
+      "nav": "Longer isn't the goal",
+      "lead": "A 30-minute video people leave after two minutes gives you **two minutes**.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "So don't stretch it. If you've got eight good minutes, make eight good minutes."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "How long should your videos be?",
+              "href": "/guide/post-clock?source=guide-twice",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "Plan your first eight videos",
+              "href": "/guide/eight-videos?source=guide-twice",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this can't do",
+          "tone": "sand",
+          "paras": [
+            "**It can't promise you'll get in.** Once you've got the hours and the subscribers, YouTube still looks at your whole channel.",
+            "**It can't make people stay.** Nobody can tell you they'll watch six minutes until they do.",
+            "**We haven't tested these prompts on your niche.** Try them on one video first."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Two *clients*",
+    "lead": "They got there before the rule changed. These are examples, not promises, and most channels take longer.",
+    "ids": [
+      "client_ten",
+      "client_month"
+    ]
+  },
+  "vsl": {
+    "title": "Got your number? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "YouTube Help 12843009 (Changes to the YouTube Partner Program) and 72851 (overview and eligibility), read 28 December 2026.",
+    "You Can't Clamp a Ball, Inked Engineering, ekU6XxPFmp8: captions read 28 December 2026, 1M views on the channel page that day.",
+    "Sums: hours left x 60 / minutes watched.",
+    "The planner's checks: our own rules of thumb."
+  ]
+}
