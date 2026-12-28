@@ -144,6 +144,10 @@ export type Block =
   | { type: 'whoswitch'; title: string; yes: { label: string; text: string }; no: { label: string; text: string } }
   | { type: 'ifwho'; who: 'yes' | 'no'; blocks: Block[] }
   | { type: 'filerank'; title: string; note?: string; example: string }
+  /** MASHUP page. "Use this pair" fills the mixer. */
+  | { type: 'mashmix'; title: string; note?: string }
+  | { type: 'mashdone'; title: string; note?: string; example: { a: string; b: string; n: string; best: string } }
+  | { type: 'mashpairs'; pairs: { a: string; b: string; join: 'lens' | 'inside' | 'same' | 'versus'; title: string; seen: string }[] }
   | { type: 'nicheboard'; title: string; note?: string; example: { name: string; vids: string; over: string; like: string; who: string; mins: string; last: string; rpm: string }[] }
   | { type: 'viewsneed'; title: string; note?: string; target: number; rpm: number; low: number }
   | { type: 'week'; id: string; title: string; note?: string; long: string }
