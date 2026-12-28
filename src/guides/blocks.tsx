@@ -7,6 +7,7 @@ import { HowLong, HowOften, TwoWeeks } from './clocktools';
 import { FiveParts, HoursLeft, RuleSwitch } from './twicetools';
 import { FlopDoctor } from './stricttools';
 import { FiveChecks, MyFive, NextDoor, StuckCheck, TitleSwap } from './escapetools';
+import { FileRank, IfWho, WhoSwitch } from './exporttools';
 import { NicheBoard } from './markertool';
 import { EightPlan, IsFull, PickOne, ViewsNeed } from './seedtools';
 import { Mover, Plants, StoryMap, TooLate } from './movietools';
@@ -911,6 +912,12 @@ function BlockView({ b }: { b: Block }) {
       return <TitleSwap b={b} />;
     case 'myfive':
       return <MyFive b={b} />;
+    case 'whoswitch':
+      return <WhoSwitch b={b} />;
+    case 'ifwho':
+      return <IfWho who={b.who}><Blocks blocks={b.blocks} /></IfWho>;
+    case 'filerank':
+      return <FileRank b={b} />;
     case 'nicheboard':
       return <NicheBoard b={b} />;
     case 'viewsneed':

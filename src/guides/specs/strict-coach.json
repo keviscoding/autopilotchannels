@@ -522,6 +522,11 @@
               "label": "How many views do you need?",
               "href": "/guide/watch-hours?source=guide-strict",
               "icon": "arrow-right"
+            },
+            {
+              "label": "The one file to give Claude",
+              "href": "/guide/claude-channel-file?source=guide-strict",
+              "icon": "arrow-right"
             }
           ]
         }
