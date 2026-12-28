@@ -393,7 +393,8 @@
         },
         {
           "type": "p",
-          "text": "**First you have to be let in.** To earn from ads you need 1,000 subscribers and 4,000 hours watched in a year (or 10 million Shorts views in 90 days). [YouTube's rules](https://support.google.com/youtube/answer/72851)."
+          "text": "**First you have to be let in.** To earn from ads you need 1,000 subscribers and 4,000 hours watched in a year (or 10 million Shorts views in 90 days). **From February 1, 2027 it's 8,000 hours**, or 20 million Shorts views, if you're not in yet. [YouTube's rules](https://support.google.com/youtube/answer/12843009).",
+          "after": "**First you have to be let in.** To earn from ads you need 1,000 subscribers and 8,000 hours watched in a year (or 20 million Shorts views in 90 days). It was 4,000 hours until February 1, 2027. [YouTube's rules](https://support.google.com/youtube/answer/12843009)."
         },
         {
           "type": "p",
@@ -486,7 +487,7 @@
     "A train channel (not named on the page): 140 videos, last ten 8K, 1.8K, 1.8K, 2.6K, 132K, 3.7K, 1.8K, 12K, 2.6K, 1.1K, 28 December 2026.",
     "Others getting views: YouTube search, this month, several searches for each, channels with the same kind of video at 10K views or more, 28 December 2026. The 10K line is ours.",
     "Who's watching: top comments on one video for each channel, our reading.",
-    "YouTube Help 6175006 and 72851, read 28 December 2026.",
+    "YouTube Help 6175006 and 12843009, read 28 December 2026.",
     "The board's cut-offs: Kevis's reel and our own rule of thumb."
   ]
 }
