@@ -4,6 +4,7 @@ import { DayPlan, Deadline, Diagnose, Repeats } from './planners';
 import { WeekPlan } from './weekplan';
 import { Channels, Ideas } from './sheets';
 import { HowLong, HowOften, TwoWeeks } from './clocktools';
+import { EightPlan, IsFull, PickOne, ViewsNeed } from './seedtools';
 import { Mover, Plants, StoryMap, TooLate } from './movietools';
 import { Rich, jump } from './rich';
 import { PROOF, PROOF_NOTE } from './proof';
@@ -882,6 +883,14 @@ function BlockView({ b }: { b: Block }) {
       return <Mover b={b} />;
     case 'toolate':
       return <TooLate b={b} />;
+    case 'eightplan':
+      return <EightPlan b={b} />;
+    case 'isfull':
+      return <IsFull b={b} />;
+    case 'pickone':
+      return <PickOne b={b} />;
+    case 'viewsneed':
+      return <ViewsNeed b={b} />;
     case 'week':
       return <WeekPlan b={b} />;
     case 'dayplan':
