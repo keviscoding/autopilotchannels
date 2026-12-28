@@ -133,6 +133,12 @@ export type Block =
   | { type: 'fiveparts'; title: string; note?: string; example: { big: string; ans: string; parts: { q: string; a: string; n: string }[] } }
   /** STRICT page: a flop against the reader's own normal. */
   | { type: 'flopdoctor'; title: string; note?: string; example: Record<'v' | 'n', { seen: string; click: string; watch: string; len: string }> }
+  /** ESCAPE page. `titleswap` can add a title to `myfive` on the same page. `tap` = which words of the example are the subject. */
+  | { type: 'stuckcheck'; title: string; note?: string }
+  | { type: 'nextdoor'; title: string; note?: string }
+  | { type: 'fivechecks'; title: string; note?: string; example: { views: string; norm: string; ups: string; age: 'new' | 'old'; door: 'yes' | 'no' } }
+  | { type: 'titleswap'; title: string; note?: string; example: { title: string; tap: number[]; mine: string[] } }
+  | { type: 'myfive'; title: string; note?: string }
   | { type: 'nicheboard'; title: string; note?: string; example: { name: string; vids: string; over: string; like: string; who: string; mins: string; last: string; rpm: string }[] }
   | { type: 'viewsneed'; title: string; note?: string; target: number; rpm: number; low: number }
   | { type: 'week'; id: string; title: string; note?: string; long: string }
