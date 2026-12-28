@@ -1,0 +1,492 @@
+{
+  "slug": "niche-board",
+  "keyword": "MARKER",
+  "video": {
+    "job": "marker-1228",
+    "title": "Niche strategy for 5K a month",
+    "ref": "my niche strategy reel"
+  },
+  "promise": "The board that puts your niches side by side and tells you which to start.",
+  "asOf": "28 December 2026",
+  "meta": {
+    "title": "The niche board: which niche should you start? | HeadStart Channels",
+    "description": "Put up to three YouTube niches side by side, answer seven questions about each, and see which one to start. Free, with three real examples.",
+    "ogImage": "/guide/niche-board/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free, all on this page",
+    "title": "Three niches in. *One comes out.*",
+    "sub": "The reel gave you **seven answers**. Here's how to get them for your niche.",
+    "fan": [
+      {
+        "src": "/guide/niche-board/img/fan-west.jpg",
+        "alt": "Outlaw Explains on YouTube, 28 December 2026: 878 subscribers, 15 videos. Every Wild West Food Explained, 54K views. How Wanted Posters Actually Worked, 248",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/niche-board/img/fan-machines.jpg",
+        "alt": "Inked Engineering on YouTube, 28 December 2026: 9.83K subscribers, 23 videos. How Did They Make the First Flat Surface, 314K views. How Did They Drill a Hole Two Feet Long, 903K",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "The niche board",
+      "Three real channels",
+      "Two short prompts"
+    ]
+  },
+  "sections": [
+    {
+      "id": "board",
+      "title": "The board, *filled in*",
+      "nav": "The board, filled in",
+      "lead": "**Press and hold** the picture to save it.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/niche-board/img/board.jpg",
+            "alt": "Kevis's board: channel size under 50, last 10 videos most over 30K, channels like it 3 to 10, who's watching over 35 USA, video length over 8 minutes, topic still works in 2 years, views you need 1 million at $5 per 1000, not a promise",
+            "frame": "plain",
+            "caption": "These are the answers you want to see."
+          }
+        },
+        {
+          "type": "details",
+          "summary": "Why each one matters",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "title": "Channel size.",
+                  "text": "If a small channel's winning, you don't need years of videos to get in."
+                },
+                {
+                  "title": "Last ten videos.",
+                  "text": "It tells you people want this now, and that it wasn't one lucky video."
+                },
+                {
+                  "title": "Channels like it.",
+                  "text": "A few means it works for more than one person. Lots means you're late."
+                },
+                {
+                  "title": "Who's watching.",
+                  "text": "Older viewers in America are usually worth more to advertisers. Usually, not always."
+                },
+                {
+                  "title": "Video length.",
+                  "text": "At eight minutes or longer you can turn on ads in the middle, once you're earning. [YouTube's page](https://support.google.com/youtube/answer/6175006)."
+                },
+                {
+                  "title": "Topic.",
+                  "text": "If it still makes sense in two years, it can still bring people in."
+                },
+                {
+                  "title": "Views you need.",
+                  "text": "It's the number you're aiming at. It isn't what you'll get."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fill",
+      "title": "Fill in *yours*",
+      "nav": "Fill in yours",
+      "tone": "sand",
+      "lead": "**One channel for each niche.** Up to three. It saves as you type.",
+      "blocks": [
+        {
+          "type": "nicheboard",
+          "title": "My niche board",
+          "note": "The colors are our own rule of thumb, not YouTube's. Not sure how to find a number? [All seven are here](#find).",
+          "example": [
+            {
+              "name": "Old machines",
+              "vids": "23",
+              "over": "8",
+              "like": "8",
+              "who": "mix",
+              "mins": "13",
+              "last": "yes",
+              "rpm": "3"
+            },
+            {
+              "name": "Wild West",
+              "vids": "15",
+              "over": "5",
+              "like": "3",
+              "who": "mix",
+              "mins": "10",
+              "last": "yes",
+              "rpm": "3"
+            },
+            {
+              "name": "Trains",
+              "vids": "140",
+              "over": "1",
+              "like": "4",
+              "who": "dk",
+              "mins": "24",
+              "last": "yes",
+              "rpm": "3"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Don't have a channel yet?** [Find three small ones here first](/guide/where-to-start?source=guide-marker)."
+        }
+      ]
+    },
+    {
+      "id": "find",
+      "title": "Find *each number*",
+      "nav": "Find each number",
+      "lead": "About ten minutes for each niche.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Channel size.",
+              "text": "Open the channel. The number of videos is under its name."
+            },
+            {
+              "title": "Last ten videos.",
+              "text": "Tap Videos, then Latest. Count how many of the first ten are over 30,000. If one's only a day old, give it a few days."
+            },
+            {
+              "title": "Channels like it.",
+              "text": "Search its best title. Tap Filters, then This month. Count the **other channels with a video over 10,000 views**."
+            },
+            {
+              "title": "Who's watching.",
+              "text": "Read thirty comments on its biggest video. Look for ages, jobs, places, prices and spelling. It's a guess, so be honest with yourself."
+            },
+            {
+              "title": "Video length.",
+              "text": "Look at the time on its last ten. Take the middle one."
+            },
+            {
+              "title": "Still works in two years?",
+              "text": "Read its titles out loud. Would they make sense in two years? News won't. How a thing was made will."
+            },
+            {
+              "title": "Money for 1,000 views.",
+              "text": "You can't see this on somebody else's channel. Use $3 until you've got your own number."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Skip the copies nobody's watching.** We searched a few niches for this page, and every one had lots of videos with under 100 views. That doesn't mean it's full. It means copying didn't work."
+        },
+        {
+          "type": "p",
+          "text": "**Big views, different country.** One channel we read had four videos with a million views or more. In the comments, people kept saying hello from India. It's a real audience, but ads usually pay less there, so you'd need more views."
+        }
+      ]
+    },
+    {
+      "id": "three",
+      "title": "Three *real ones*",
+      "nav": "Three real ones",
+      "tone": "sand",
+      "lead": "We read these on **28 December**. The money row is our guess of $3.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/niche-board/img/machines.jpg",
+            "alt": "Inked Engineering on YouTube, 28 December 2026: 9.83K subscribers, 23 videos. How Did They Make the First Flat Surface, 314K views. How Did They Drill a Hole Two Feet Long, 903K",
+            "frame": "plain",
+            "caption": "1. How old machines did it. Tap to open the channel.",
+            "href": "https://www.youtube.com/@InkedEngineering/videos"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            "Inked Engineering",
+            "What we saw"
+          ],
+          "rows": [
+            [
+              "Channel size",
+              "23 videos ✓"
+            ],
+            [
+              "Last ten over 30,000",
+              "8 of 10 ✓"
+            ],
+            [
+              "Others getting views",
+              "8 ✓ (and filling up)"
+            ],
+            [
+              "Who's watching",
+              "A mix ~ Some work with machines. Others wrote in Spanish, German and Portuguese."
+            ],
+            [
+              "Length",
+              "About 13 minutes ✓"
+            ],
+            [
+              "In two years",
+              "Yes ✓"
+            ],
+            [
+              "Views for $5K at $3",
+              "1.7 million ~"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**The board says start here.** But hurry, and don't copy its titles. We found the same title, word for word, on several other channels in the same week. Find an old machine nobody's explained yet."
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/niche-board/img/west.jpg",
+            "alt": "Outlaw Explains on YouTube, 28 December 2026: 878 subscribers, 15 videos. Every Wild West Food Explained, 54K views. How Wanted Posters Actually Worked, 248",
+            "frame": "plain",
+            "caption": "2. The Wild West. Tap to open the channel.",
+            "href": "https://www.youtube.com/@OutlawExplains/videos"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            "Outlaw Explains",
+            "What we saw"
+          ],
+          "rows": [
+            [
+              "Channel size",
+              "15 videos ✓"
+            ],
+            [
+              "Last ten over 30,000",
+              "5 of 10 ~"
+            ],
+            [
+              "Others getting views",
+              "3 ✓"
+            ],
+            [
+              "Who's watching",
+              "A mix ~ One was at school in the 1980s. Another drinks eggnog with their dad."
+            ],
+            [
+              "Length",
+              "About 10 minutes ✓"
+            ],
+            [
+              "In two years",
+              "Yes ✓"
+            ],
+            [
+              "Views for $5K at $3",
+              "1.7 million ~"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Close.** Four of its five big ones start with the word \"Every\". Every rifle, every drink, every type of cowboy. So that's the kind you'd make."
+        },
+        {
+          "type": "table",
+          "head": [
+            "3. A train channel",
+            "What we saw"
+          ],
+          "rows": [
+            [
+              "Channel size",
+              "140 videos ✕"
+            ],
+            [
+              "Last ten over 30,000",
+              "1 of 10 ✕"
+            ],
+            [
+              "Others getting views",
+              "4 ✓"
+            ],
+            [
+              "Who's watching",
+              "Didn't check ~"
+            ],
+            [
+              "Length",
+              "About 24 minutes ✓"
+            ],
+            [
+              "In two years",
+              "Yes ✓"
+            ],
+            [
+              "Views for $5K at $3",
+              "1.7 million ~"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Leave it.** One video had 132,000 views, and it's easy to stop looking there. The other nine were all under 15,000. Trains might still work. This just isn't the channel to learn from."
+        }
+      ]
+    },
+    {
+      "id": "break",
+      "title": "When to *break a rule*",
+      "nav": "When to break a rule",
+      "lead": "A red box isn't always a no.",
+      "blocks": [
+        {
+          "type": "cards",
+          "items": [
+            {
+              "icon": "check",
+              "title": "Live with it: short videos",
+              "text": "Theirs are six minutes? Yours can be ten, if there's really ten minutes to say."
+            },
+            {
+              "icon": "check",
+              "title": "Live with it: a big channel",
+              "text": "As long as you can find a small one doing the same thing, and it's winning too."
+            },
+            {
+              "icon": "x",
+              "title": "Don't: nobody's watching",
+              "text": "If three or fewer of the last ten did well, a better thumbnail won't save you."
+            },
+            {
+              "icon": "x",
+              "title": "Don't: it's packed",
+              "text": "More than ten channels getting views already? You'd have to be a lot better, not a bit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "title": "The *maths*",
+      "nav": "The maths",
+      "tone": "sand",
+      "lead": "At $5 for every 1,000 views, it's **a million views a month**. At $3, it's 1.7 million.",
+      "blocks": [
+        {
+          "type": "viewsneed",
+          "title": "Views you need",
+          "target": 5000,
+          "rpm": 5,
+          "low": 3,
+          "note": "$5 is what I aim for. My own average was nearer $3. Yours depends on your niche, and on who watches and where they live."
+        },
+        {
+          "type": "p",
+          "text": "**First you have to be let in.** To earn from ads you need 1,000 subscribers and 4,000 hours watched in a year (or 10 million Shorts views in 90 days). [YouTube's rules](https://support.google.com/youtube/answer/72851)."
+        },
+        {
+          "type": "p",
+          "text": "Most channels never earn this."
+        }
+      ]
+    },
+    {
+      "id": "prompts",
+      "title": "Two *short prompts*",
+      "nav": "Two short prompts",
+      "lead": "The free plans of ChatGPT and Claude are fine for these.",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "1. Guess who's watching",
+          "text": "Here are 30 comments from a\nYouTube video:\n[PASTE THEM]\n\nHow old do these people sound, and\nwhere do they live? Show me the\ncomments that made you think so.\nIf you can't tell, say so."
+        },
+        {
+          "type": "copy",
+          "label": "2. Will it last two years?",
+          "text": "My niche: [YOUR NICHE]\nGive me 20 video titles that will\nstill make sense in two years.\nNo news, no trends, no dates.\nIf you run out, stop and tell me."
+        },
+        {
+          "type": "p",
+          "text": "**Don't ask it for the numbers.** It'll guess. Get those off YouTube yourself."
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "title": "Picked one? *Do this next*",
+      "nav": "Picked one?",
+      "tone": "sand",
+      "lead": "A niche isn't a channel until there's a video on it.",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Plan your first eight videos",
+              "href": "/guide/eight-videos?source=guide-marker",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "Grade it properly first",
+              "href": "/guide/grade-a-niche?source=guide-marker",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this can't do",
+          "tone": "sand",
+          "paras": [
+            "**It can't promise you views or money.** Seven green boxes means it's worth trying. That's all.",
+            "**The numbers move.** We read these channels on one day. Go and look at them again.",
+            "**Two of the seven are guesses.** That's who's watching, and the money.",
+            "**None of these channels are ours.** We're not connected to them, and we don't know what they earn."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Two *clients*",
+    "lead": "They didn't use this exact board. These are examples, not promises, and most channels take longer.",
+    "ids": [
+      "client_ten",
+      "bara"
+    ]
+  },
+  "vsl": {
+    "title": "Got your niche? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Inked Engineering and Outlaw Explains: Videos tab, newest ten, read signed out, 28 December 2026.",
+    "A train channel (not named on the page): 140 videos, last ten 8K, 1.8K, 1.8K, 2.6K, 132K, 3.7K, 1.8K, 12K, 2.6K, 1.1K, 28 December 2026.",
+    "Others getting views: YouTube search, this month, several searches for each, channels with the same kind of video at 10K views or more, 28 December 2026. The 10K line is ours.",
+    "Who's watching: top comments on one video for each channel, our reading.",
+    "YouTube Help 6175006 and 72851, read 28 December 2026.",
+    "The board's cut-offs: Kevis's reel and our own rule of thumb."
+  ]
+}
