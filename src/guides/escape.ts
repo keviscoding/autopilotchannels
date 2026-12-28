@@ -33,6 +33,9 @@ export function stuck(s: Stuck): Says {
   return { head: 'Nothing looks broken', text: "**They click and they stay.** You probably need ideas that more people want. That's what's below." };
 }
 
+/** YouTube's own filter: videos from this month. Checked on the phone and desktop sites, 28 December 2026. */
+export const newest = (href: string) => `${href}&sp=EgQIBBAB`;
+
 /** Same viewer, different subject. Our own picks: [name, what to search]. */
 type Door = { is: RegExp; name: string; next: [string, string][] };
 const DOORS: Door[] = [
@@ -101,7 +104,7 @@ export function fiveChecks(v: Vid): Five {
       { ok: ups < 50, text: ups < 50 ? `Small channel, ${f(ups)} video${ups === 1 ? '' : 's'}` : `${f(ups)} videos. You want under 50` },
       { ok: t >= 3, text: t >= 3 ? 'At least 3 times their normal' : 'Not 3 times their normal' },
       { ok: views > 30000, text: views > 30000 ? 'Over 30,000 views' : 'Not over 30,000 views' },
-      { ok: v.age === 'new', text: v.age === 'new' ? 'Under a year old' : 'Over a year old' },
+      { ok: v.age === 'new', text: v.age === 'new' ? 'Under a month old' : 'Over a month old' },
     ],
   };
 }
