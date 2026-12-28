@@ -4,6 +4,7 @@ import { DayPlan, Deadline, Diagnose, Repeats } from './planners';
 import { WeekPlan } from './weekplan';
 import { Channels, Ideas } from './sheets';
 import { HowLong, HowOften, TwoWeeks } from './clocktools';
+import { FiveParts, HoursLeft, RuleSwitch } from './twicetools';
 import { NicheBoard } from './markertool';
 import { EightPlan, IsFull, PickOne, ViewsNeed } from './seedtools';
 import { Mover, Plants, StoryMap, TooLate } from './movietools';
@@ -890,6 +891,12 @@ function BlockView({ b }: { b: Block }) {
       return <IsFull b={b} />;
     case 'pickone':
       return <PickOne b={b} />;
+    case 'ruleswitch':
+      return <RuleSwitch b={b} />;
+    case 'hoursleft':
+      return <HoursLeft b={b} />;
+    case 'fiveparts':
+      return <FiveParts b={b} />;
     case 'nicheboard':
       return <NicheBoard b={b} />;
     case 'viewsneed':
