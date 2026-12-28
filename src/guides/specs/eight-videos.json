@@ -1,0 +1,471 @@
+{
+  "slug": "eight-videos",
+  "keyword": "SEED",
+  "video": {
+    "job": "seed-1228",
+    "title": "The 5K a month posting schedule",
+    "ref": "my posting schedule reel"
+  },
+  "promise": "The page that plans all eight videos for your niche.",
+  "asOf": "28 December 2026",
+  "meta": {
+    "title": "Plan your first eight YouTube videos, in order | HeadStart Channels",
+    "description": "A free planner for your first eight videos: four for one viewer, a check, two everybody knows, and two more of your best. With dates.",
+    "ogImage": "/guide/eight-videos/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free, all on this page",
+    "title": "Your first eight videos, *in the right order.*",
+    "sub": "Leave with **eight titles and eight dates**. Two videos a week, for four weeks.",
+    "fan": [
+      {
+        "src": "/guide/eight-videos/img/fan-later.jpg",
+        "alt": "Three later FactZaara videos, 28 December 2026: How Burj Khalifa Gets Water 828 Meters Into the Sky 4.1M views, What If the Whole World Had Rain for 1 Year? 1M, World's Largest Cruise Ship 1.4M",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/eight-videos/img/fan-first.jpg",
+        "alt": "FactZaara's three oldest videos on YouTube, 28 December 2026: From Crude Oil to LPG Cylinder 453K views, How Crude Oil Goes From Ocean Floor To A Massive Tanker Ship 3.7M, How Gas Travels From Ocean Floor To Your Kitchen 352K",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "An eight-video planner",
+      "A check for full ideas",
+      "Three short prompts"
+    ]
+  },
+  "sections": [
+    {
+      "id": "seed",
+      "title": "What a *seed* is",
+      "nav": "What a seed is",
+      "lead": "It's **who your first few videos bring in**.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Your channel's new.",
+              "text": "YouTube has very little to go on."
+            },
+            {
+              "title": "Your first videos get shown to some people.",
+              "text": "It watches what they do."
+            },
+            {
+              "title": "If the same kind of person keeps clicking, that's your seed.",
+              "text": "YouTube gets a clearer idea of who else to show it to."
+            },
+            {
+              "title": "If every video is for somebody different, it's a mess.",
+              "text": "The next one starts from nothing again."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**\"Seed\" is my word for it.** You won't find it in YouTube's help pages."
+        },
+        {
+          "type": "details",
+          "summary": "What YouTube says about it",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "**It looks for videos for each viewer.** It goes by what they watch, what they skip and what they search for. [Read it](https://support.google.com/youtube/answer/141805)."
+            },
+            {
+              "type": "p",
+              "text": "**New channels take time.** It says you need plenty of videos, so somebody who finds one can go and watch the rest. [Read it](https://support.google.com/youtube/answer/16559651)."
+            },
+            {
+              "type": "p",
+              "text": "**One bad video doesn't hurt the whole channel.** It says that too, on the same page. So don't panic about a flop."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "real",
+      "title": "See it on *a real channel*",
+      "nav": "See it on a real channel",
+      "tone": "sand",
+      "lead": "This is FactZaara. **Oil, oil, gas.** Then, months later, things everybody knows.",
+      "blocks": [
+        {
+          "type": "gallery",
+          "items": [
+            {
+              "src": "/guide/eight-videos/img/first.jpg",
+              "alt": "FactZaara's three oldest videos on YouTube, 28 December 2026: From Crude Oil to LPG Cylinder 453K views, How Crude Oil Goes From Ocean Floor To A Massive Tanker Ship 3.7M, How Gas Travels From Ocean Floor To Your Kitchen 352K",
+              "frame": "plain",
+              "caption": "Its first three. Tap to open the channel.",
+              "href": "https://www.youtube.com/@FactZaara/videos"
+            },
+            {
+              "src": "/guide/eight-videos/img/later.jpg",
+              "alt": "Three later FactZaara videos, 28 December 2026: How Burj Khalifa Gets Water 828 Meters Into the Sky 4.1M views, What If the Whole World Had Rain for 1 Year? 1M, World's Largest Cruise Ship 1.4M",
+              "frame": "plain",
+              "caption": "Three from later on.",
+              "href": "https://www.youtube.com/@FactZaara/videos"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "Video",
+            "Views on 28 December"
+          ],
+          "rows": [
+            [
+              "1. From Crude Oil to LPG Cylinder (27 March)",
+              "453,988"
+            ],
+            [
+              "2. How Crude Oil Goes From Ocean Floor To A Massive Tanker Ship (2 April)",
+              "**3.8M**"
+            ],
+            [
+              "3. How Gas Travels From Ocean Floor To Your Kitchen (11 April)",
+              "352,161"
+            ],
+            [
+              "4. How 8,000 Cars Cross The Ocean (23 April)",
+              "813,093"
+            ],
+            [
+              "Later: how the Burj Khalifa gets water (6 October)",
+              "**4.1M**"
+            ],
+            [
+              "Later: the world's largest cruise ship",
+              "1.4M"
+            ],
+            [
+              "Later: what if the whole world had rain for a year?",
+              "1M"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**What this doesn't prove.** We can see the order they posted in. We can't see that the order is what got the views. They also stopped for five months after video 4, so they weren't following this plan."
+        },
+        {
+          "type": "p",
+          "text": "**And one hit doesn't carry the rest.** Another channel we looked at has seven videos. One has 5.5 million views, and four are under 4,000."
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "title": "Plan *your eight*",
+      "nav": "Plan your eight",
+      "lead": "Find **one small channel that's winning** in your niche first. Then fill this in. It saves as you type.",
+      "blocks": [
+        {
+          "type": "eightplan",
+          "title": "Your first eight videos",
+          "note": "Two a week, always the same two days. If life gets in the way, move the dates and keep the order.",
+          "example": {
+            "chan": "(made up, to show you)",
+            "best": "Why Truckers Hit Their Tires With a Stick",
+            "who": "people who drive trucks, or used to",
+            "why": "it's about their own job, and nobody ever explained it to them",
+            "vids": [
+              {
+                "t": "Why Truck Brakes Hiss Every Time They Stop",
+                "b": "they've heard it a thousand times and never found out why",
+                "a": "yes"
+              },
+              {
+                "t": "How a Loaded Truck Gets Down a Mountain Without Burning Its Brakes",
+                "b": "it's the bit of the job that scares them most",
+                "a": "yes"
+              },
+              {
+                "t": "What Happens at a Weigh Station When You're Too Heavy",
+                "b": "they've sat in that line, hoping the number's low enough",
+                "a": "yes"
+              },
+              {
+                "t": "Why Some Truck Wheels Never Touch the Road",
+                "b": "they see it every day, and their kids keep asking about it",
+                "a": "yes"
+              },
+              {
+                "t": "How Fresh Fish Gets to a Supermarket 1,000 Miles From the Sea",
+                "b": "everybody's bought it, and nobody's thought about the trip",
+                "a": "yes"
+              },
+              {
+                "t": "How They Move a Whole House Down the Road",
+                "b": "people have been stuck behind one, or seen it on the news",
+                "a": "yes"
+              },
+              {
+                "t": "How Ice Cream Stays Frozen for 2,000 Miles",
+                "b": "video 5 did best, and this is the same trip with a harder problem",
+                "a": "5"
+              },
+              {
+                "t": "How Your Christmas Tree Gets to Your Living Room",
+                "b": "video 5 did best, and everybody's had one of these in the house",
+                "a": "5"
+              }
+            ]
+          }
+        },
+        {
+          "type": "p",
+          "text": "**How do you find the small channel?** [This page takes you through it](/guide/where-to-start?source=guide-seed), and you leave with three."
+        },
+        {
+          "type": "p",
+          "text": "**Weeks three and four can change.** Fill them in now anyway. It's much easier to swap a title than to stare at an empty box."
+        }
+      ]
+    },
+    {
+      "id": "full",
+      "title": "Is it *already full?*",
+      "nav": "Is it already full?",
+      "tone": "sand",
+      "lead": "Do this **for every title**, before you make it.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Search your idea on YouTube.",
+              "text": "Use the link under each box in the planner."
+            },
+            {
+              "title": "Tap Filters, then This month.",
+              "text": "Old videos from big channels get in the way."
+            },
+            {
+              "title": "Count the ones about the same thing.",
+              "text": "Then count how many of those are under 1,000 views."
+            }
+          ]
+        },
+        {
+          "type": "isfull",
+          "title": "Go, twist it, or pick another",
+          "example": {
+            "label": "Show me the deepest mine",
+            "all": "10",
+            "dead": "8"
+          },
+          "note": "The cut-offs are our own rule of thumb, not YouTube's. **The example:** we searched \"deepest mine on earth\" on 28 December, last month only. Ten videos, and eight of them under 1,000. Most were only days or weeks old."
+        }
+      ]
+    },
+    {
+      "id": "check",
+      "title": "The *seed check*",
+      "nav": "The seed check",
+      "lead": "After video 4, **stop before you make another one**. This takes five minutes.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Open YouTube Studio and tap Content.",
+              "text": ""
+            },
+            {
+              "title": "Tap one of your videos, then Analytics.",
+              "text": ""
+            },
+            {
+              "title": "Tap Reach.",
+              "text": ""
+            },
+            {
+              "title": "Find the card called \"Traffic source: Suggested videos\".",
+              "text": "Those are the videos sending people to yours. Do it for all four."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/eight-videos/img/reach.jpg",
+            "alt": "YouTube Help: suggested videos are traffic from suggestions that appear next to or after other videos. You can see specific videos on the Traffic source: Suggested videos card of the Reach tab",
+            "frame": "plain",
+            "caption": "YouTube's own words for it. Tap to read the page.",
+            "href": "https://support.google.com/youtube/answer/9314355"
+          }
+        },
+        {
+          "type": "pickone",
+          "title": "What do you see?",
+          "options": [
+            {
+              "label": "Channels like mine",
+              "head": "You're in. Go wide.",
+              "paras": [
+                "YouTube is putting you next to the right videos. Make week three as planned.",
+                "Open the videos that send you the most people. What would those viewers want next? That's a good video 9."
+              ]
+            },
+            {
+              "label": "Random videos",
+              "head": "Fix the titles first.",
+              "paras": [
+                "**Read your four titles like a stranger.** Could you tell who each one is for? The one you can't is probably the one bringing in the wrong people.",
+                "Rewrite that title and thumbnail. Then make **one more** for your viewer before you go wide."
+              ]
+            },
+            {
+              "label": "Nothing there yet",
+              "head": "That's normal.",
+              "paras": [
+                "A new channel often has no suggested videos at all. It isn't a sign you've failed.",
+                "Look at \"YouTube Search\" on the same page instead. The words people typed tell you who's finding you. Then carry on, and look again in two weeks."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "title": "What *$5K* takes",
+      "nav": "What $5K takes",
+      "tone": "sand",
+      "lead": "At $5 for every 1,000 views, it's **a million views a month**. Across all your videos, not on each one.",
+      "blocks": [
+        {
+          "type": "viewsneed",
+          "title": "Views you need",
+          "target": 5000,
+          "rpm": 5,
+          "low": 3,
+          "note": "$5 is what I aim for. My own average was nearer $3. Yours depends on your niche, and on who watches and where they live."
+        },
+        {
+          "type": "p",
+          "text": "**Month one won't pay.** To earn from ads you need 1,000 subscribers and 4,000 hours watched in a year first (or 10 million Shorts views in 90 days). [YouTube's rules](https://support.google.com/youtube/answer/72851)."
+        },
+        {
+          "type": "p",
+          "text": "Most channels never earn this. The eight videos are where you start, not where you get paid."
+        }
+      ]
+    },
+    {
+      "id": "prompts",
+      "title": "Three *short prompts*",
+      "nav": "Three short prompts",
+      "lead": "The free plans of ChatGPT and Claude are fine for these.",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "1. What would they click next?",
+          "text": "My viewer: [WHO WATCHES]\nThey just watched: [ITS BEST TITLE]\n\nGive me 10 titles that same person\nwould click next. Not the same video\nagain. For each one, tell me in one\nline why they'd click it."
+        },
+        {
+          "type": "copy",
+          "label": "2. Make it something everybody knows",
+          "text": "My channel explains [YOUR SUBJECT].\nGive me 10 titles in the same style\nabout things everybody has seen, used\nor heard of. If my neighbor wouldn't\nknow what it is, leave it out."
+        },
+        {
+          "type": "copy",
+          "label": "3. Find the odd one out",
+          "text": "My viewer: [WHO WATCHES]\nMy eight titles:\n[PASTE YOUR EIGHT]\n\nWhich ones would that person skip?\nTell me why. Don't be nice about it."
+        },
+        {
+          "type": "p",
+          "text": "Use them for ideas, then **search every title yourself**. AI can't tell you if it's already full."
+        }
+      ]
+    },
+    {
+      "id": "wrecks",
+      "title": "What *wrecks it*",
+      "nav": "What wrecks it",
+      "tone": "sand",
+      "lead": "Three ways people lose their month.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Changing the topic after one flop.",
+              "text": "One bad video isn't an answer. Finish all four for the same viewer, then look."
+            },
+            {
+              "title": "Copying the best video.",
+              "text": "They've already seen it. Make the one they'd want straight after."
+            },
+            {
+              "title": "Going wide in week one.",
+              "text": "If your first video is for everybody, you can't tell who it worked on."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "How often to post, and how long?",
+              "href": "/guide/post-clock?source=guide-seed",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "Move a big idea to your niche",
+              "href": "/guide/shorts-to-movies?source=guide-seed",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this can't do",
+          "tone": "sand",
+          "paras": [
+            "**It can't promise you views or money.** It's the order I'd post in. It isn't a rule from YouTube.",
+            "**Eight videos might not be enough.** For plenty of channels it isn't.",
+            "**The truck example is made up.** We haven't posted those videos, so we can't tell you how they'd do.",
+            "**FactZaara isn't ours.** We're not connected to them."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Two *clients*",
+    "lead": "They had their own plans, not this exact one. These are examples, not promises, and most channels take longer.",
+    "ids": [
+      "client_ten",
+      "client_month"
+    ]
+  },
+  "vsl": {
+    "title": "Got your eight? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "FactZaara (UCA-YgUVu08lDRywq0u0V9_A): Videos tab, oldest first, read signed out, 28 December 2026. Exact counts and dates: requests/seed-DUHG-1228/SCRIPT.md, same day.",
+    "Tivano (not named on the page): 7 videos, 5.5M best, four at 1.1K to 3.2K, 28 December 2026.",
+    "YouTube Help 16559651, 141805 and 9314355, read 28 December 2026.",
+    "\"Deepest mine on earth\", YouTube search, last month only, 28 December 2026: 10 videos, 8 under 1,000 (6, 16, 64, 72, 178, 254, 443, 703), two over (11K, 34K).",
+    "The planner's rules, the cut-offs and the truck example: ours, 28 December 2026."
+  ]
+}

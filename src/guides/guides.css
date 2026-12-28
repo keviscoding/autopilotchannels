@@ -365,6 +365,14 @@
 .gd-world .gd-calc__one input { font-size: 16px; font-weight: 500; }
 .gd-world a { color: var(--green-300) !important; font-size: 15px; font-weight: 700; }
 .gd-world .gd-calc__out strong.gd-ck__h { font-size: 20px; color: #fff; }
+.gd-map__chips button.is-on { background: var(--green-700); border-color: var(--green-700); color: #fff; }
+.gd-eight__ask { margin: 12px 0 0; font-size: 14px; font-weight: 700; color: var(--ink-900); }
+.gd-eight .gd-map__chips { margin-top: 8px; }
+.gd-eight legend small { font-size: 13px; font-weight: 500; color: var(--fg-muted); }
+.gd-eight__stop { margin: 18px 0 0; padding: 14px 16px; border-radius: 12px; background: var(--dark-bg); color: var(--dark-text); font-size: 15px; line-height: 1.5; }
+.gd-eight__stop b { display: block; font-family: var(--font-display); font-size: 18px; color: #fff; }
+.gd-eight__stop a { color: var(--green-300) !important; }
+.gd-eight__go { display: inline-block; padding: 10px 0 2px; font-size: 14.5px; font-weight: 700; }
 .gd-wk__q { margin: 16px 0 0; font-size: 14px; font-weight: 700; color: var(--ink-900); }
 .gd-wk .gd-days__paces { margin-top: 8px; }
 .gd-wk__days { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 5px; margin-top: 8px; }
