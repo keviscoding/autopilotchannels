@@ -134,7 +134,7 @@ export function PickOne({ b }: { b: Extract<Block, { type: 'pickone' }> }) {
         {b.options.map((x, k) => <button type="button" key={x.label} aria-pressed={i === k} className={i === k ? 'is-on' : ''} onClick={() => setI(k)}>{x.label}</button>)}
       </div>
       <div className="gd-calc__out gd-ck__out" aria-live="polite">
-        {o ? <><strong className="gd-ck__h">{o.head}</strong>{o.paras.map((t) => <p key={t}><Rich text={t} /></p>)}</> : <p>Tap the one that looks like yours.</p>}
+        {o ? <><strong className="gd-ck__h">{o.head}</strong>{o.paras.map((t) => <p key={t}><Rich text={t} /></p>)}{o.copy && <div className="gd-ck__btns"><CopyBtn key={o.label} label={o.copy.label} text={() => o.copy?.text || ''} done="Copied. Paste it into a new Claude chat." /></div>}</> : <p>Tap the one that looks like yours.</p>}
       </div>
       {b.note && <p className="gd-calc__note"><Rich text={b.note} /></p>}
     </div>

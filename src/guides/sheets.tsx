@@ -52,7 +52,7 @@ export function judge(count: number, views: number[], line: number): Verdict {
 type Chan = { name: string; count: string; views: string };
 const NONE: Chan = { name: '', count: '', views: '' };
 
-export function CopyBtn({ label, text }: { label: string; text: () => string }) {
+export function CopyBtn({ label, text, done = 'Copied. Paste it in your notes.' }: { label: string; text: () => string; done?: string }) {
   const [said, setSaid] = useState('');
   return (
     <>
@@ -62,7 +62,7 @@ export function CopyBtn({ label, text }: { label: string; text: () => string }) 
         onClick={async () => {
           try {
             await navigator.clipboard.writeText(text());
-            setSaid('Copied. Paste it in your notes.');
+            setSaid(done);
           } catch {
             setSaid("Your browser wouldn't copy it. A screenshot works too.");
           }

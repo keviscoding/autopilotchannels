@@ -5,6 +5,7 @@ import { WeekPlan } from './weekplan';
 import { Channels, Ideas } from './sheets';
 import { HowLong, HowOften, TwoWeeks } from './clocktools';
 import { FiveParts, HoursLeft, RuleSwitch } from './twicetools';
+import { FlopDoctor } from './stricttools';
 import { NicheBoard } from './markertool';
 import { EightPlan, IsFull, PickOne, ViewsNeed } from './seedtools';
 import { Mover, Plants, StoryMap, TooLate } from './movietools';
@@ -897,6 +898,8 @@ function BlockView({ b }: { b: Block }) {
       return <HoursLeft b={b} />;
     case 'fiveparts':
       return <FiveParts b={b} />;
+    case 'flopdoctor':
+      return <FlopDoctor b={b} />;
     case 'nicheboard':
       return <NicheBoard b={b} />;
     case 'viewsneed':

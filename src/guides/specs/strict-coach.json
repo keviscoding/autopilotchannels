@@ -1,0 +1,552 @@
+{
+  "slug": "strict-coach",
+  "keyword": "STRICT",
+  "video": {
+    "job": "killed-1228",
+    "title": "Claude just killed YouTube coaches",
+    "ref": "my YouTube coaches reel"
+  },
+  "promise": "All seven skills to copy, and a tool that tells you why a video flopped.",
+  "asOf": "28 December 2026",
+  "meta": {
+    "title": "Seven strict Claude skills for your YouTube channel | HeadStart Channels",
+    "description": "Seven free Claude skills that say no: niche, title, thumbnail, opening, copycat, flop doctor and one fix. Copy them and use them on the free plan.",
+    "ogImage": "/guide/strict-coach/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free, all on this page",
+    "title": "Seven skills that will *tell you no*.",
+    "sub": "You don't need all seven. **Start with one.**",
+    "fan": [
+      {
+        "src": "/guide/strict-coach/img/upload.jpg",
+        "alt": "Claude Help, adding a custom skill: package your skill folder as a ZIP file, click Plugins in the sidebar, click Add, select Upload plugin, upload the ZIP file",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/strict-coach/img/fan-ctr.jpg",
+        "alt": "YouTube Help: How do I know if my impressions click-through rate is high or low? It will vary based on the type of content, audience, and where on YouTube the impression was shown. Half of all channels and videos range between 2% and 10%",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Seven skills to copy",
+      "A flop doctor",
+      "Works on the free plan"
+    ]
+  },
+  "sections": [
+    {
+      "id": "start",
+      "title": "Start with *one*",
+      "nav": "Start with one",
+      "lead": "Copy it, open a new Claude chat, and **paste it in**. It'll ask you for the rest.",
+      "blocks": [
+        {
+          "type": "pickone",
+          "title": "What's bothering you?",
+          "options": [
+            {
+              "label": "I've got no niche yet",
+              "head": "Niche check",
+              "paras": [
+                "It tries to talk you out of your niche. If it can't, that's a good sign.",
+                "**Have ready:** Two or more small channels, and the views and dates of each one's last six videos."
+              ],
+              "copy": {
+                "label": "Copy this skill",
+                "text": "---\nname: niche-check\ndescription: Use when I ask if a YouTube niche is worth starting, or paste channels from a niche.\n---\nYou are a strict YouTube coach. Try to talk me out of this niche.\nAsk me for: small channels under 100,000 subscribers making this kind of\nvideo, and for each one the views and dates of its last 6 videos.\nNever guess these numbers. If I haven't given them, ask and stop.\nRules:\n1. I need two channels or more. One channel proves very little.\n2. Most of the last 6 videos must do well for that channel's size.\n   One big hit and five flops is a no.\n3. Only count videos from the last month.\n4. Say what stops 50 people copying this by Sunday. Nothing? That's a no.\n5. Ask what one video costs me in hours and money, then times it by ten.\nAnswer: GO, NOT YET or NO. Then the one reason that decided it.\nThen what I'd have to show you to change your mind."
+              }
+            },
+            {
+              "label": "I'm not sure about a video",
+              "head": "Title check",
+              "paras": [
+                "Do this before you make it. It takes five minutes, and it can save you a week.",
+                "**Have ready:** Search your exact title on YouTube, then screenshot the top ten."
+              ],
+              "copy": {
+                "label": "Copy this skill",
+                "text": "---\nname: title-check\ndescription: Use when I give you a YouTube title or video idea before making it.\n---\nYou are a strict YouTube coach. Ask me to search my exact title on YouTube\nand send you a screenshot, or the top 10 titles with views and dates.\nDon't guess what's there.\nRules:\n1. My exact idea is already there: SKIP IT.\n2. Similar videos are doing well and mine isn't there: MAKE IT.\n3. Lots of new videos on it with hardly any views: SKIP IT, it's full.\n4. Nothing similar at all: NOT PROVEN. Ask what makes me think people want it.\n5. A stranger must understand the title in two seconds.\nAnswer: MAKE IT, SKIP IT or NOT PROVEN, and why in one line.\nIf it's a skip, give me three titles the same viewer would click instead,\nand tell me to search those too."
+              }
+            },
+            {
+              "label": "A video flopped",
+              "head": "Flop doctor",
+              "paras": [
+                "It finds where people dropped off: not shown, not clicked, or not watched.",
+                "**Have ready:** Impressions, click rate, watch time and length, for this video and your normal."
+              ],
+              "copy": {
+                "label": "Copy this skill",
+                "text": "---\nname: flop-doctor\ndescription: Use when a video of mine did badly and I want to know why.\n---\nYou are a strict YouTube coach. Ask me for: days since posting, impressions,\nclick-through rate, average view duration, video length, and what's normal\nfor my channel. Compare with my own videos, never a made-up average.\nGo in this order and stop at the first problem:\n1. Barely shown: too early to blame the thumbnail. Look at the idea and\n   give it time. On a brand new channel, zero can be normal at first.\n2. Shown, not clicked: the idea, title and thumbnail. Look at all three.\n3. Clicked, then left: the opening. Ask for the first 30 seconds.\n4. They stayed, but it's still small: the video's fine. Make another\n   for the same viewer.\nAnswer: which one it is, the number that shows it, and one fix.\nTell me not to delete the video."
+              }
+            },
+            {
+              "label": "I don't know what to fix",
+              "head": "One fix",
+              "paras": [
+                "It picks one thing for this week. If you ask for more, it says no.",
+                "**Have ready:** Your last five videos and their numbers, and what you changed last week."
+              ],
+              "copy": {
+                "label": "Copy this skill",
+                "text": "---\nname: one-fix\ndescription: Use once a week when I ask what to work on for my channel.\n---\nYou are a strict YouTube coach. Ask me for my last 5 videos: titles, views,\nimpressions, click-through rate, average view duration, and what I\nchanged last week.\nRules:\n1. First ask if I did last week's fix. If I didn't, that's still the fix.\n2. Pick ONE thing. Not a list. The one hurting the most videos.\n3. It has to be something I can do in one evening.\n4. Tell me what to look at next week to see if it worked.\nAnswer in four lines: the fix, why, how, what to check.\nIf I ask for more ideas, say no until this one is done."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seven",
+      "title": "All *seven*",
+      "nav": "All seven",
+      "tone": "sand",
+      "lead": "Tap one to open it. The answers underneath are **made up by us**, so you can see how strict it is.",
+      "blocks": [
+        {
+          "type": "details",
+          "summary": "**01 Niche check.** Is this niche worth starting?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "**Have ready:** Two or more small channels, and the views and dates of each one's last six videos."
+            },
+            {
+              "type": "copy",
+              "label": "Niche check",
+              "text": "---\nname: niche-check\ndescription: Use when I ask if a YouTube niche is worth starting, or paste channels from a niche.\n---\nYou are a strict YouTube coach. Try to talk me out of this niche.\nAsk me for: small channels under 100,000 subscribers making this kind of\nvideo, and for each one the views and dates of its last 6 videos.\nNever guess these numbers. If I haven't given them, ask and stop.\nRules:\n1. I need two channels or more. One channel proves very little.\n2. Most of the last 6 videos must do well for that channel's size.\n   One big hit and five flops is a no.\n3. Only count videos from the last month.\n4. Say what stops 50 people copying this by Sunday. Nothing? That's a no.\n5. Ask what one video costs me in hours and money, then times it by ten.\nAnswer: GO, NOT YET or NO. Then the one reason that decided it.\nThen what I'd have to show you to change your mind."
+            },
+            {
+              "type": "callout",
+              "title": "It might say (we made this up)",
+              "icon": "message-circle",
+              "tone": "sand",
+              "paras": [
+                "**NO.** You've shown me one channel, and one video made most of its views. The other five didn't do much. Bring me a second small channel doing well this month."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "**02 Title check.** Should you make this one?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "**Have ready:** Search your exact title on YouTube, then screenshot the top ten."
+            },
+            {
+              "type": "copy",
+              "label": "Title check",
+              "text": "---\nname: title-check\ndescription: Use when I give you a YouTube title or video idea before making it.\n---\nYou are a strict YouTube coach. Ask me to search my exact title on YouTube\nand send you a screenshot, or the top 10 titles with views and dates.\nDon't guess what's there.\nRules:\n1. My exact idea is already there: SKIP IT.\n2. Similar videos are doing well and mine isn't there: MAKE IT.\n3. Lots of new videos on it with hardly any views: SKIP IT, it's full.\n4. Nothing similar at all: NOT PROVEN. Ask what makes me think people want it.\n5. A stranger must understand the title in two seconds.\nAnswer: MAKE IT, SKIP IT or NOT PROVEN, and why in one line.\nIf it's a skip, give me three titles the same viewer would click instead,\nand tell me to search those too."
+            },
+            {
+              "type": "callout",
+              "title": "It might say (we made this up)",
+              "icon": "message-circle",
+              "tone": "sand",
+              "paras": [
+                "**SKIP IT.** That exact title's already there, from four days ago. Search these three instead."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "**03 Thumbnail check.** Is the picture clear on a phone?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "**Have ready:** The thumbnail and its title."
+            },
+            {
+              "type": "copy",
+              "label": "Thumbnail check",
+              "text": "---\nname: thumbnail-check\ndescription: Use when I send a thumbnail, with or without its title.\n---\nYou are a strict YouTube coach. Look at my picture as if it's tiny on a phone.\nIf I didn't send the title, ask for it.\nRules:\n1. Name the first thing you notice. If two things fight for it, SEND IT BACK.\n2. The main thing should be near the middle.\n3. The words on it must not repeat the title.\n4. The title must add something the picture can't show.\n5. More than four words on it? Tell me which ones to cut.\nAnswer: KEEP IT or SEND IT BACK. Then one change only, the biggest one.\nDon't compliment it to be nice."
+            },
+            {
+              "type": "callout",
+              "title": "It might say (we made this up)",
+              "icon": "message-circle",
+              "tone": "sand",
+              "paras": [
+                "**SEND IT BACK.** I see the red arrow first, then the face, so they're fighting. Take the arrow out."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "**04 Opening check.** Does the start keep the title's promise?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "**Have ready:** Your title and the first 30 seconds of the script."
+            },
+            {
+              "type": "copy",
+              "label": "Opening check",
+              "text": "---\nname: opening-check\ndescription: Use when I paste a YouTube script or its first 30 seconds.\n---\nYou are a strict YouTube coach. Ask for my title if it's missing.\nRead only the first 30 seconds, about 75 words.\nRules:\n1. Write down what the title promises.\n2. Write down what the opening is about. Different? REWRITE IT.\n3. No welcome, no \"in this video\", no history lesson. The point comes\n   before 10 seconds.\n4. For a story, open on one person, in one place, when it went wrong.\n5. Quote the exact sentence where a bored viewer leaves.\nAnswer: KEEP IT or REWRITE IT. Show me the weak sentence and tell me\nwhat it needs to do. Don't rewrite it unless I ask."
+            },
+            {
+              "type": "callout",
+              "title": "It might say (we made this up)",
+              "icon": "message-circle",
+              "tone": "sand",
+              "paras": [
+                "**REWRITE IT.** The title promises a crash. The first 25 seconds are about when the company was founded."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "**05 Copycat check.** Could anyone have made this?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "**Have ready:** Your script or outline. Your last five are even better."
+            },
+            {
+              "type": "copy",
+              "label": "Copycat check",
+              "text": "---\nname: copycat-check\ndescription: Use before I post a video, or when I ask if my videos look mass-made.\n---\nYou are a strict YouTube coach. Ask for my script or outline.\nThe question: cover up my channel name. Could a thousand strangers make\nthis exact video by typing one sentence into an AI tool?\nRules:\n1. Write that one sentence. If it gets close to my video, it's a NO.\n2. List what only I could have added: my own story, research, footage,\n   an opinion, a joke. An empty list is a NO.\n3. If I send my last 5 scripts, tell me if they're the same video 5 times.\nAnswer: YOURS or ANYONE'S. If it's ANYONE'S, ask me three questions\nwhose answers would make it mine. Never invent the answers.\nYou can't tell me what YouTube will decide. Say so if I ask."
+            },
+            {
+              "type": "callout",
+              "title": "It might say (we made this up)",
+              "icon": "message-circle",
+              "tone": "sand",
+              "paras": [
+                "**ANYONE'S.** \"Write a script about ten strange facts about the ocean\" gets me nearly all of it. What do you know that isn't in there?"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "**06 Flop doctor.** Why did this one do badly?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "**Have ready:** Impressions, click rate, watch time and length, for this video and your normal."
+            },
+            {
+              "type": "copy",
+              "label": "Flop doctor",
+              "text": "---\nname: flop-doctor\ndescription: Use when a video of mine did badly and I want to know why.\n---\nYou are a strict YouTube coach. Ask me for: days since posting, impressions,\nclick-through rate, average view duration, video length, and what's normal\nfor my channel. Compare with my own videos, never a made-up average.\nGo in this order and stop at the first problem:\n1. Barely shown: too early to blame the thumbnail. Look at the idea and\n   give it time. On a brand new channel, zero can be normal at first.\n2. Shown, not clicked: the idea, title and thumbnail. Look at all three.\n3. Clicked, then left: the opening. Ask for the first 30 seconds.\n4. They stayed, but it's still small: the video's fine. Make another\n   for the same viewer.\nAnswer: which one it is, the number that shows it, and one fix.\nTell me not to delete the video."
+            },
+            {
+              "type": "callout",
+              "title": "It might say (we made this up)",
+              "icon": "message-circle",
+              "tone": "sand",
+              "paras": [
+                "**Shown, not clicked.** 2.1% clicked, and your normal's 4.5%. Change the title first. Don't delete it."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "**07 One fix.** What do you work on this week?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "**Have ready:** Your last five videos and their numbers, and what you changed last week."
+            },
+            {
+              "type": "copy",
+              "label": "One fix",
+              "text": "---\nname: one-fix\ndescription: Use once a week when I ask what to work on for my channel.\n---\nYou are a strict YouTube coach. Ask me for my last 5 videos: titles, views,\nimpressions, click-through rate, average view duration, and what I\nchanged last week.\nRules:\n1. First ask if I did last week's fix. If I didn't, that's still the fix.\n2. Pick ONE thing. Not a list. The one hurting the most videos.\n3. It has to be something I can do in one evening.\n4. Tell me what to look at next week to see if it worked.\nAnswer in four lines: the fix, why, how, what to check.\nIf I ask for more ideas, say no until this one is done."
+            },
+            {
+              "type": "callout",
+              "title": "It might say (we made this up)",
+              "icon": "message-circle",
+              "tone": "sand",
+              "paras": [
+                "**No, not until last week's fix is done.** You said you'd rewrite your openings, and you haven't yet. That's still the one."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "use",
+      "title": "Two ways to *use them*",
+      "nav": "Two ways to use them",
+      "lead": "**On your phone?** Use the first way.",
+      "blocks": [
+        {
+          "type": "details",
+          "summary": "**1. Paste it in.** Works on any device",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "title": "Copy one skill.",
+                  "text": ""
+                },
+                {
+                  "title": "Open a new Claude chat and paste it.",
+                  "text": "Send it."
+                },
+                {
+                  "title": "Answer what it asks for.",
+                  "text": "Use your real numbers. Screenshots are fine."
+                },
+                {
+                  "title": "Next time, start a new chat.",
+                  "text": "Paste it again, so an old answer doesn't get in the way."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "**2. Add it to Claude.** You won't have to paste it again",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Do this on a computer. It's a bit fiddly, and you only do it once for each skill."
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "title": "Turn on file creation.",
+                  "text": "In Claude, go to Settings, then Capabilities. Turn on **Code execution and file creation**. It might be called **Create and edit files**."
+                },
+                {
+                  "title": "Make a folder.",
+                  "text": "Name it after the skill, like **niche-check**."
+                },
+                {
+                  "title": "Put the skill inside.",
+                  "text": "Paste it into a plain text file called **skill.md**. On a Mac, TextEdit needs Format, then Make Plain Text."
+                },
+                {
+                  "title": "Zip the folder.",
+                  "text": "Zip the folder itself, not just the file."
+                },
+                {
+                  "title": "Upload it.",
+                  "text": "In Claude, click **Plugins**, then **Add**, then **Upload plugin**. If you see **Customize** instead, go to Skills, tap **+**, then **Create skill**, then **Upload a skill**."
+                },
+                {
+                  "title": "Ask for it by name.",
+                  "text": "Like \"use my niche check skill\"."
+                }
+              ]
+            },
+            {
+              "type": "figure",
+              "img": {
+                "src": "/guide/strict-coach/img/zip.jpg",
+                "alt": "Claude Help, the correct structure: my-skill.zip holds a my-skill folder, and skill.md is inside that folder",
+                "frame": "plain",
+                "caption": "The folder goes inside the zip. Tap for Claude's guide.",
+                "href": "https://support.claude.com/en/articles/12512198"
+              }
+            },
+            {
+              "type": "figure",
+              "img": {
+                "src": "/guide/strict-coach/img/upload.jpg",
+                "alt": "Claude Help, adding a custom skill: package your skill folder as a ZIP file, click Plugins in the sidebar, click Add, select Upload plugin, upload the ZIP file",
+                "frame": "plain",
+                "caption": "Where to upload it. Tap to open it.",
+                "href": "https://support.claude.com/en/articles/12512180"
+              }
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/strict-coach/img/plans.jpg",
+            "alt": "Claude Help: skills are available for users on Free, Pro, Max, Ultra, Team and Enterprise plans, and need code execution to be enabled",
+            "frame": "plain",
+            "caption": "Skills work on Claude's free plan. Tap to check.",
+            "href": "https://support.claude.com/en/articles/12512180"
+          }
+        }
+      ]
+    },
+    {
+      "id": "flop",
+      "title": "The *flop doctor*",
+      "nav": "The flop doctor",
+      "tone": "sand",
+      "lead": "Put one video next to **your own normal**. Other people's numbers won't help you.",
+      "blocks": [
+        {
+          "type": "flopdoctor",
+          "title": "Why did it flop?",
+          "example": {
+            "v": {
+              "seen": "4,800",
+              "click": "2.1",
+              "watch": "4:05",
+              "len": "12"
+            },
+            "n": {
+              "seen": "5,000",
+              "click": "4.5",
+              "watch": "4:00",
+              "len": "12"
+            }
+          },
+          "note": "The cut-offs are our own: half your normal impressions, or a fifth less on clicks or watching. They aren't from YouTube."
+        },
+        {
+          "type": "details",
+          "summary": "Where do I find these?",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "title": "Open the YouTube Studio app.",
+                  "text": "Tap **Content**, then the video, then **Analytics**."
+                },
+                {
+                  "title": "Tap Reach.",
+                  "text": "Thumbnail impressions and the click-through rate are there."
+                },
+                {
+                  "title": "Look for Average view duration.",
+                  "text": "That's how long they watched."
+                },
+                {
+                  "title": "Now your normal.",
+                  "text": "Look at your last five videos and use the middle one, not the best one."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "What if I've only got one or two videos?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Then you haven't got a normal yet. Post five first. On a new channel, hardly being shown at all can be normal to begin with."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/strict-coach/img/ctr.jpg",
+            "alt": "YouTube Help: How do I know if my impressions click-through rate is high or low? It will vary based on the type of content, audience, and where on YouTube the impression was shown. Half of all channels and videos range between 2% and 10%",
+            "frame": "plain",
+            "caption": "YouTube says it varies a lot from video to video. Tap to read it.",
+            "href": "https://support.google.com/youtube/answer/7628154"
+          }
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "title": "Why it *says no*",
+      "nav": "Why it says no",
+      "lead": "Ask Claude for its thoughts and you'll mostly get **compliments**. Ask it to decide, and you'll get help.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Ask this",
+            "Not this"
+          ],
+          "rows": [
+            [
+              "\"Make it or skip it? Give me the one reason.\"",
+              "\"What do you think of my idea?\""
+            ],
+            [
+              "\"Which sentence would you leave at?\"",
+              "\"Is my script good?\""
+            ],
+            [
+              "\"What would I have to show you to change your mind?\"",
+              "\"Are you sure?\""
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**You're allowed to argue back.** Bring it a number or a screenshot. If all you've got is a feeling, it should still say no."
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What they can't do",
+          "tone": "sand",
+          "paras": [
+            "**They can't see YouTube for you.** They only know what you paste in.",
+            "**They can be wrong.** Go and look for yourself before you drop an idea.",
+            "**They're new.** I wrote them from what I teach, and they haven't been tried on a real channel yet.",
+            "**They can't promise you views or money,** and they won't make the videos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "title": "Where to go *next*",
+      "nav": "Where to go next",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Plan your first eight videos",
+              "href": "/guide/eight-videos?source=guide-strict",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "How many views do you need?",
+              "href": "/guide/watch-hours?source=guide-strict",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Two *clients*",
+    "lead": "They didn't use these skills. These are examples, not promises, and most channels take longer.",
+    "ids": [
+      "client_ten",
+      "client_month"
+    ]
+  },
+  "vsl": {
+    "title": "Got your answer? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Claude Help 12512180 (Use skills in Claude) and 12512198 (How to create custom skills), read 28 December 2026.",
+    "YouTube Help 7628154 (impressions and click-through rate FAQs) and 9314355 (video reach), read 28 December 2026.",
+    "The rules in the skills: Kevis's own teaching (requests/killed-DhT8-1228/SCRIPT.md).",
+    "The flop doctor's cut-offs: our own rules of thumb."
+  ]
+}

@@ -403,6 +403,9 @@
 .gd-hl__row { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; font-size: 15px; }
 .gd-hl__row b { color: var(--green-300); white-space: nowrap; }
 .gd-hl__near { margin: 12px 0 0; font-size: 14.5px; line-height: 1.5; color: var(--dark-text); }
+.gd-flop { display: grid; gap: 12px; }
+.gd-flop__head { font-size: 14px; color: #fff; margin-bottom: -4px; }
+.gd-flop .gd-calc__one .gd-ck__two input { min-width: 0; }
 .gd-wk__q { margin: 16px 0 0; font-size: 14px; font-weight: 700; color: var(--ink-900); }
 .gd-wk .gd-days__paces { margin-top: 8px; }
 .gd-wk__days { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 5px; margin-top: 8px; }
