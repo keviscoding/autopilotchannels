@@ -1,0 +1,499 @@
+{
+  "slug": "mashup-niches",
+  "keyword": "MASHUP",
+  "video": {
+    "job": "De6ZR4RO0JD",
+    "title": "Merge two documentary niches",
+    "ref": "my mashup reel"
+  },
+  "promise": "How to mix two niches, check it, and make the first video.",
+  "asOf": "28 December 2026",
+  "meta": {
+    "title": "Mix two YouTube niches into one: ten to start with | HeadStart Channels",
+    "description": "Pick two subjects that never touch, check nobody's made it, and plan the first video. Ten starter pairs, a Claude prompt and a worked example.",
+    "ogImage": "/guide/mashup-niches/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free, all on this page",
+    "title": "Two subjects. *One video* nobody else has.",
+    "sub": "Pick two, **check YouTube**, and plan the first one.",
+    "fan": [
+      {
+        "src": "/guide/mashup-niches/img/carrier.jpg",
+        "alt": "What If a Modern Aircraft Carrier Fought the Roman Empire?, by 2 am thoughts, 1M views, 28 December 2026",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/mashup-niches/img/chess.jpg",
+        "alt": "Battle of Waterloo, Analyzed Like Chess, by History Analyzed Like Chess, 106K views, 28 December 2026",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Ten starter pairs",
+      "A topic mixer",
+      "A first video plan"
+    ]
+  },
+  "sections": [
+    {
+      "id": "works",
+      "title": "People *already watch* these",
+      "nav": "People already watch these",
+      "lead": "The good ones have **one question** that needs both subjects.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/mashup-niches/img/chess.jpg",
+            "alt": "Battle of Waterloo, Analyzed Like Chess, by History Analyzed Like Chess, 106K views, 28 December 2026",
+            "frame": "plain",
+            "caption": "Chess and battles. Tap to watch it.",
+            "href": "https://www.youtube.com/watch?v=mGD7EDJ3iHI"
+          }
+        },
+        {
+          "type": "p",
+          "text": "**A whole channel built on one mix.** They've made 22 videos, all explained like a chess game. The biggest has 151K views and the middle one has about 14K."
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/mashup-niches/img/carrier.jpg",
+            "alt": "What If a Modern Aircraft Carrier Fought the Roman Empire?, by 2 am thoughts, 1M views, 28 December 2026",
+            "frame": "plain",
+            "caption": "The navy and ancient Rome. Tap to watch it.",
+            "href": "https://www.youtube.com/watch?v=ViIOj6crAZw"
+          }
+        },
+        {
+          "type": "p",
+          "text": "**Don't copy these two.** Other people already have. Take the way they mix, and use your own subjects."
+        }
+      ]
+    },
+    {
+      "id": "mix",
+      "title": "Mix *yours*",
+      "nav": "Mix yours",
+      "tone": "sand",
+      "lead": "Pick two that **don't normally go together**.",
+      "blocks": [
+        {
+          "type": "mashmix",
+          "title": "The mixer",
+          "note": "The searches only show videos from this year. The prompt works in any Claude chat, or in Claude Code."
+        }
+      ]
+    },
+    {
+      "id": "pairs",
+      "title": "Ten *starter pairs*",
+      "nav": "Starter pairs",
+      "lead": "We searched all ten on **28 December**. Search again before you make one, because it changes.",
+      "blocks": [
+        {
+          "type": "mashpairs",
+          "pairs": [
+            {
+              "a": "Medieval sieges",
+              "b": "Building underwater",
+              "join": "same",
+              "title": "How Do You Build Underwater While Someone's Attacking You?",
+              "seen": "Biggest video we found this year: 980K and 133K. Nothing close came up in the search."
+            },
+            {
+              "a": "Formula 1",
+              "b": "Ancient Rome",
+              "join": "versus",
+              "title": "Could a Roman Chariot Survive One Formula 1 Corner?",
+              "seen": "Biggest video we found this year: 3.5M and 679K. Plenty on chariot races, but nobody puts one on an F1 corner."
+            },
+            {
+              "a": "Medieval castles",
+              "b": "Heists",
+              "join": "inside",
+              "title": "How Would You Rob a Medieval Castle?",
+              "seen": "Biggest video we found this year: 1.1M and 3.6M. Lots on attacking one. One came close to robbing it, with 57 views."
+            },
+            {
+              "a": "Prison escapes",
+              "b": "Submarines",
+              "join": "versus",
+              "title": "Which Is Harder to Escape: Alcatraz or a Sunken Submarine?",
+              "seen": "Biggest video we found this year: 1.2M and 349K. Nothing close came up in the search."
+            },
+            {
+              "a": "Submarine crews",
+              "b": "Life on Mars",
+              "join": "inside",
+              "title": "Could a Submarine Crew Survive on Mars?",
+              "seen": "Biggest video we found this year: 1M and 687K. Nothing close came up in the search."
+            },
+            {
+              "a": "Samurai swords",
+              "b": "Jet engines",
+              "join": "versus",
+              "title": "Could a Samurai Sword Maker Build a Jet Engine?",
+              "seen": "Biggest video we found this year: 1.6M and 3.1M. Nothing close came up in the search."
+            },
+            {
+              "a": "Ancient Egypt",
+              "b": "Forensics",
+              "join": "lens",
+              "title": "What Would Forensic Detectives Find in a Pharaoh's Tomb?",
+              "seen": "Biggest video we found this year: 2.3M and 434K. Plenty on new tombs, but nobody treats one like a crime scene."
+            },
+            {
+              "a": "Medieval medicine",
+              "b": "Space stations",
+              "join": "inside",
+              "title": "Could a Medieval Doctor Save You on the Space Station?",
+              "seen": "Biggest video we found this year: 405K and 265K. Nothing close came up in the search."
+            },
+            {
+              "a": "Vikings",
+              "b": "Antarctica",
+              "join": "inside",
+              "title": "Could Vikings Have Reached the South Pole?",
+              "seen": "Biggest video we found this year: 994K and 1.3M. One came close, with 8 views."
+            },
+            {
+              "a": "Bridge collapses",
+              "b": "True crime",
+              "join": "lens",
+              "title": "Who Killed This Bridge?",
+              "seen": "Biggest video we found this year: 152K and 6.2M. One came close, with 35 views."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**These are ideas, and we haven't made them.** Some of the answers might be a quick no. Check that with Claude first."
+        }
+      ]
+    },
+    {
+      "id": "done",
+      "title": "Has it *been done*?",
+      "nav": "Has it been done?",
+      "tone": "sand",
+      "lead": "This takes about **two minutes** on YouTube.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Search the first subject.",
+              "text": "Set the filter to **This year**, and write down the most views you see."
+            },
+            {
+              "title": "Do the same for the second one.",
+              "text": ""
+            },
+            {
+              "title": "Now search your title.",
+              "text": "Count the videos with **both subjects and your question**. One of the two doesn't count."
+            },
+            {
+              "title": "Put it in here.",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "type": "mashdone",
+          "title": "Is it worth making?",
+          "example": {
+            "a": "980K",
+            "b": "133K",
+            "n": "0",
+            "best": ""
+          },
+          "note": "The cut-offs are ours: 100,000 views for each half, and 5,000 and 30,000 for the mix. YouTube doesn't have a rule for this."
+        }
+      ]
+    },
+    {
+      "id": "example",
+      "title": "One we *worked out*",
+      "nav": "One we worked out",
+      "lead": "The reel's own mix: **deep sea building and sieges**.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Step",
+            "What we did"
+          ],
+          "rows": [
+            [
+              "**First try**",
+              "\"Deep sea siege.\" It sounds good, but it isn't a question"
+            ],
+            [
+              "**Where they meet**",
+              "Tyre, 332 BC. Alexander the Great wanted a city on an island, so he built a road through the sea to get to it"
+            ],
+            [
+              "**What went wrong**",
+              "The city set a ship on fire and ran it into his towers. Later, divers cut his anchor ropes"
+            ],
+            [
+              "**What he did**",
+              "He swapped the ropes for chains"
+            ],
+            [
+              "**Has it been done?**",
+              "The plain story has, lots of times. So we changed the question"
+            ],
+            [
+              "**The title**",
+              "How Do You Build Underwater While Someone's Attacking You?"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**The reel says medieval, and this is older than that.** That's fine. Follow the best true story you can find, even if it moves your idea a bit."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Read about the siege",
+              "href": "https://en.wikipedia.org/wiki/Siege_of_Tyre_(332_BC)",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "title": "Your *first video*",
+      "nav": "Your first video",
+      "tone": "sand",
+      "lead": "About **ten minutes**. Keep going back and forth, so it never turns into two separate stories.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "When",
+            "What happens"
+          ],
+          "rows": [
+            [
+              "**0:00**",
+              "The worst moment, then the question. \"Divers are cutting his ropes. How do you build here?\""
+            ],
+            [
+              "**0:30**",
+              "The first subject. What they want, and why they can't have it"
+            ],
+            [
+              "**2:30**",
+              "The second subject. Why this is hard to do anywhere, even today"
+            ],
+            [
+              "**4:30**",
+              "They meet. Everything goes wrong"
+            ],
+            [
+              "**7:00**",
+              "How somebody got round it"
+            ],
+            [
+              "**9:00**",
+              "Answer the question. Then say what's left of it today"
+            ]
+          ]
+        },
+        {
+          "type": "copy",
+          "label": "Write the script",
+          "text": "Write a ten-minute YouTube script.\nTitle: [YOUR TITLE]\nThe two subjects: [FIRST] and [SECOND]\nThe true story where they meet: [PASTE IT]\n\nOpen on the worst moment, then ask the question in the title.\nGo back and forth between the two subjects. Don't do all of one and then all of the other.\nAnswer the question near the end, not before.\nShort sentences, like you're telling a friend.\n\nPut [CHECK] after every date, number and name, and list where I can check each one.\nIf you don't know something, leave it out."
+        },
+        {
+          "type": "checklist",
+          "id": "mashup-first",
+          "title": "Before you post it",
+          "items": [
+            {
+              "title": "I've checked every date, number and name"
+            },
+            {
+              "title": "The question comes up in the first 30 seconds"
+            },
+            {
+              "title": "It needs both subjects",
+              "text": "If you can take one out and it still works, it's not a mix."
+            },
+            {
+              "title": "The answer comes at the end"
+            },
+            {
+              "title": "The title and thumbnail are my own"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Plan the seven after it",
+              "href": "/guide/eight-videos?source=guide-mashup",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "make",
+      "title": "*Make* it",
+      "nav": "Make it",
+      "blocks": [
+        {
+          "type": "details",
+          "summary": "**Free:** put it together yourself",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "title": "Write it with the prompt above.",
+                  "text": "It works on Claude's free plan."
+                },
+                {
+                  "title": "Read it out yourself.",
+                  "text": "Your phone's fine. Sit somewhere quiet."
+                },
+                {
+                  "title": "Find footage you're allowed to use.",
+                  "text": "Our B-roll page shows you where."
+                },
+                {
+                  "title": "Cut it in any free editor.",
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "label": "Where to get free footage",
+                  "href": "/guide/b-roll-every-line?source=guide-mashup",
+                  "icon": "arrow-right"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "**Paid:** ChannelRecipe, from the reel",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "**It's our own tool.** It writes, voices, animates and edits the video on your computer. Plans start at **$49 a month**, and you need your own Claude account."
+            },
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "title": "Install Studio and pick a style.",
+                  "text": ""
+                },
+                {
+                  "title": "Type your title.",
+                  "text": "Or paste the script you've already checked."
+                },
+                {
+                  "title": "Pick how long you want it.",
+                  "text": "The reel says 8 to 20 minutes."
+                },
+                {
+                  "title": "Watch every scene before you post.",
+                  "text": "Fix anything that's wrong."
+                }
+              ]
+            },
+            {
+              "type": "figure",
+              "img": {
+                "src": "/guide/mashup-niches/img/cr2.jpg",
+                "alt": "channelrecipe.com, How it works: three steps, one finished video. Install Studio, pick or clone a style, type a title, review, post",
+                "frame": "plain",
+                "caption": "From the site today. Tap to open it.",
+                "href": "https://channelrecipe.com/"
+              }
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Open ChannelRecipe",
+              "href": "https://channelrecipe.com/",
+              "icon": "arrow-right"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/mashup-niches/img/disc.jpg",
+            "alt": "YouTube Help: creators must disclose GenAI content that seems realistic, such as a realistic scene that did not actually occur",
+            "frame": "plain",
+            "caption": "If it looks real and it's made with AI, tell YouTube when you upload. Tap to read the rule.",
+            "href": "https://www.youtube.com/14328491"
+          }
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this can't do",
+          "tone": "sand",
+          "paras": [
+            "**It can't promise you views or money.** A new mix gives people something they haven't seen. They still have to want it.",
+            "**No competition can be a bad sign.** Sometimes nobody's made it because nobody would click.",
+            "**If it works, people will copy it.** Have the next question ready.",
+            "**We haven't tested the prompts or the ten pairs.** Claude can make up a link between two subjects, so check its sources."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Two *clients*",
+    "lead": "They didn't use this page. These are examples, not promises, and most channels take longer.",
+    "ids": [
+      "leandro_views",
+      "client_ten"
+    ]
+  },
+  "vsl": {
+    "title": "Got your two? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The reel: instagram.com/reel/De6ZR4RO0JD, 25 October 2026.",
+    "History Analyzed Like Chess: all 22 long videos, best 151K, middle 14K. 2 am thoughts: 1M views. Read signed out, 28 December 2026.",
+    "Pairs: YouTube search on 28 December 2026, This year filter for each subject, no filter for each title, top twelve results.",
+    "Siege of Tyre (332 BC), Wikipedia, read 28 December 2026. It cites Arrian and Diodorus.",
+    "channelrecipe.com (steps, $49 a month Creator plan) and YouTube Help 14328491, read 28 December 2026.",
+    "The four ways to mix, the cut-offs and the plan: ours."
+  ]
+}
