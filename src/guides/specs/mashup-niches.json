@@ -353,82 +353,26 @@
       "id": "make",
       "title": "*Make* it",
       "nav": "Make it",
+      "lead": "You can do all of this **for free**.",
       "blocks": [
         {
-          "type": "details",
-          "summary": "**Free:** put it together yourself",
-          "blocks": [
+          "type": "steps",
+          "items": [
             {
-              "type": "steps",
-              "items": [
-                {
-                  "title": "Write it with the prompt above.",
-                  "text": "It works on Claude's free plan."
-                },
-                {
-                  "title": "Read it out yourself.",
-                  "text": "Your phone's fine. Sit somewhere quiet."
-                },
-                {
-                  "title": "Find footage you're allowed to use.",
-                  "text": "Our B-roll page shows you where."
-                },
-                {
-                  "title": "Cut it in any free editor.",
-                  "text": ""
-                }
-              ]
+              "title": "Write it with the prompt above.",
+              "text": "It works on Claude's free plan."
             },
             {
-              "type": "links",
-              "items": [
-                {
-                  "label": "Where to get free footage",
-                  "href": "/guide/b-roll-every-line?source=guide-mashup",
-                  "icon": "arrow-right"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "details",
-          "summary": "**Paid:** ChannelRecipe, from the reel",
-          "blocks": [
-            {
-              "type": "p",
-              "text": "**It's our own tool.** It writes, voices, animates and edits the video on your computer. Plans start at **$49 a month**, and you need your own Claude account."
+              "title": "Read it out yourself.",
+              "text": "Your phone's fine. Sit somewhere quiet."
             },
             {
-              "type": "steps",
-              "items": [
-                {
-                  "title": "Install Studio and pick a style.",
-                  "text": ""
-                },
-                {
-                  "title": "Type your title.",
-                  "text": "Or paste the script you've already checked."
-                },
-                {
-                  "title": "Pick how long you want it.",
-                  "text": "The reel says 8 to 20 minutes."
-                },
-                {
-                  "title": "Watch every scene before you post.",
-                  "text": "Fix anything that's wrong."
-                }
-              ]
+              "title": "Find footage you're allowed to use.",
+              "text": "Our B-roll page shows you where."
             },
             {
-              "type": "figure",
-              "img": {
-                "src": "/guide/mashup-niches/img/cr2.jpg",
-                "alt": "channelrecipe.com, How it works: three steps, one finished video. Install Studio, pick or clone a style, type a title, review, post",
-                "frame": "plain",
-                "caption": "From the site today. Tap to open it.",
-                "href": "https://channelrecipe.com/"
-              }
+              "title": "Cut it in any free editor.",
+              "text": ""
             }
           ]
         },
@@ -436,8 +380,8 @@
           "type": "links",
           "items": [
             {
-              "label": "Open ChannelRecipe",
-              "href": "https://channelrecipe.com/",
+              "label": "Where to get free footage",
+              "href": "/guide/b-roll-every-line?source=guide-mashup",
               "icon": "arrow-right"
             }
           ]
@@ -493,7 +437,7 @@
     "History Analyzed Like Chess: all 22 long videos, best 151K, middle 14K. 2 am thoughts: 1M views. Read signed out, 28 December 2026.",
     "Pairs: YouTube search on 28 December 2026, This year filter for each subject, no filter for each title, top twelve results.",
     "Siege of Tyre (332 BC), Wikipedia, read 28 December 2026. It cites Arrian and Diodorus.",
-    "channelrecipe.com (steps, $49 a month Creator plan) and YouTube Help 14328491, read 28 December 2026.",
+    "YouTube Help 14328491, read 28 December 2026.",
     "The four ways to mix, the cut-offs and the plan: ours."
   ]
 }
