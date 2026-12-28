@@ -19,8 +19,8 @@
     "sub": "They come from videos **that already worked**, in the niche next to yours.",
     "fan": [
       {
-        "src": "/guide/escape-view-jail/img/plane.jpg",
-        "alt": "Life Inside the World's Biggest Passenger Plane: 17 Hours Without Touching the Ground, by Colossal Feats, 4.3M views, 28 December 2026",
+        "src": "/guide/escape-view-jail/img/crew.jpg",
+        "alt": "How the Crew Lives on the World's Biggest Passenger Plane, by All Hands, 1.3M views, 4 days old, 28 December 2026",
         "frame": "phone"
       },
       {
@@ -82,7 +82,7 @@
         {
           "type": "nextdoor",
           "title": "Where should you look?",
-          "note": "These are our picks, not YouTube's. Set the search filter to videos, so you don't just get Shorts."
+          "note": "These are our picks, not YouTube's. The searches only show videos from this month. If you see older ones, open YouTube's filters and pick **This month**."
         },
         {
           "type": "details",
@@ -100,7 +100,7 @@
       "id": "five",
       "title": "Does it pass *all five*?",
       "nav": "Does it pass all five?",
-      "lead": "Found one? Put its numbers in before you copy anything.",
+      "lead": "Found one **from this month**? Put its numbers in before you copy anything.",
       "blocks": [
         {
           "type": "fivechecks",
@@ -162,7 +162,7 @@
       "id": "real",
       "title": "Three *real ones*",
       "nav": "Three real ones",
-      "lead": "We read these channels on 28 December. The second title is **our idea, and we haven't tested it**.",
+      "lead": "All three were **under a month old** on 28 December, when we read them. The second title is **our idea, and we haven't tested it**.",
       "blocks": [
         {
           "type": "figure",
@@ -198,11 +198,11 @@
         {
           "type": "figure",
           "img": {
-            "src": "/guide/escape-view-jail/img/plane.jpg",
-            "alt": "Life Inside the World's Biggest Passenger Plane: 17 Hours Without Touching the Ground, by Colossal Feats, 4.3M views, 28 December 2026",
+            "src": "/guide/escape-view-jail/img/crew.jpg",
+            "alt": "How the Crew Lives on the World's Biggest Passenger Plane, by All Hands, 1.3M views, 4 days old, 28 December 2026",
             "frame": "plain",
-            "caption": "13 times their normal. Tap to watch it.",
-            "href": "https://www.youtube.com/watch?v=1Y7Qe8HqLqI"
+            "caption": "20 times their normal. Tap to watch it.",
+            "href": "https://www.youtube.com/watch?v=E-RhqN0KhtY"
           }
         },
         {
@@ -214,17 +214,17 @@
           "rows": [
             [
               "They made",
-              "Life Inside the World's **Biggest Passenger Plane**: 17 Hours Without **Touching the Ground**"
+              "How the Crew Lives on the World's Biggest **Passenger Plane**"
             ],
             [
               "We'd try",
-              "Life Inside the World's **Longest Train Ride**: 7 Days Without **Getting Home**"
+              "How the Crew Lives on the World's Biggest **Cable-Laying Ship**"
             ]
           ]
         },
         {
           "type": "p",
-          "text": "Their normal is about **327K** views. That's the middle one of their 16."
+          "text": "Their normal is about **62.5K** views. That's the middle of their 8 videos."
         },
         {
           "type": "figure",
@@ -365,9 +365,9 @@
     "button": "Watch the free training"
   },
   "sources": [
-    "The Building Atlas (12 videos), Colossal Feats (16 videos), Xeno Anatomy (5 long videos): Videos tabs read signed out, 28 December 2026. Normal = the middle view count of all their long videos that day.",
+    "The Building Atlas (12 videos), All Hands (8 videos), Xeno Anatomy (5 long videos): Videos tabs read signed out, 28 December 2026. Posted 11, 23 and 24 December 2026. Normal = the middle view count of all their long videos that day.",
     "YouTube Help 7628154 (half of all channels and videos range between 2% and 10% CTR) and 9314355, read 28 December 2026.",
-    "The five checks: Kevis's own teaching (requests/jail-DTBc-1228/SCRIPT.md).",
+    "The five checks: Kevis's own teaching (requests/jail-DTBc-1228/SCRIPT.md); under a month is from the take, 28 December 2026.",
     "Next-door niches: our own picks."
   ]
 }

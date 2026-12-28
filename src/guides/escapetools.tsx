@@ -4,7 +4,7 @@ import type { Block } from './types';
 import { Rich } from './rich';
 import { CopyBtn, useSaved } from './sheets';
 import { searchFor } from './movie';
-import { checkFive, checkSwap, doorPrompt, fiveChecks, NO_STUCK, NO_VID, nextDoor, slots, split, stuck, swap, whoSay, type Stuck, type SwapSay, type Vid } from './escape';
+import { checkFive, checkSwap, doorPrompt, fiveChecks, NO_STUCK, NO_VID, nextDoor, slots, split, stuck, swap, whoSay, type Stuck, type SwapSay, type Vid, newest } from './escape';
 
 const strs = (o: object) => (x: unknown) => !!x && Object.keys(o).every((k) => typeof (x as Record<string, unknown>)[k] === 'string');
 const ADD = 'gd-escape-add';
@@ -45,9 +45,9 @@ export function NextDoor({ b }: { b: Extract<Block, { type: 'nextdoor' }> }) {
         {w && <p>{w}</p>}
         {r.say ? <p>{r.say}</p> : (
           <>
-            <span>Next door to {r.name}. Tap one to search it.</span>
-            <div className="gd-door__list">{r.next.map(([n, s]) => <a key={n} href={searchFor(s)} target="_blank" rel="noopener noreferrer">{n}</a>)}</div>
-            <p className="gd-ck__sm">Skip any your viewer wouldn't click. Want ten more? Copy the prompt.</p>
+            <span>Next door to {r.name}. Tap one to see this month's videos.</span>
+            <div className="gd-door__list">{r.next.map(([n, s]) => <a key={n} href={newest(searchFor(s))} target="_blank" rel="noopener noreferrer">{n}</a>)}</div>
+            <p className="gd-ck__sm">Skip any your viewer wouldn't click. Nothing good this month? Try the next one.</p>
           </>
         )}
         {/\p{L}{2}/u.test(q.niche) && <div className="gd-ck__btns"><CopyBtn label="Copy the prompt" done="Copied. Paste it into Claude." text={() => doorPrompt(q.niche, q.who)} /></div>}
@@ -58,7 +58,7 @@ export function NextDoor({ b }: { b: Extract<Block, { type: 'nextdoor' }> }) {
 }
 
 export function FiveChecks({ b }: { b: Extract<Block, { type: 'fivechecks' }> }) {
-  const [v, save] = useSaved<Vid>('gd-escape-vid', NO_VID, strs(NO_VID));
+  const [v, save] = useSaved<Vid>('gd-escape-vid-month', NO_VID, strs(NO_VID));
   const r = fiveChecks(v);
   const yes = r.list.filter((x) => x.ok).length;
   const box = (k: 'views' | 'norm' | 'ups', label: string, ph: string) => <label className="gd-calc__one"><span>{label}</span><input inputMode="text" maxLength={14} value={v[k]} placeholder={ph} onChange={(e) => save({ ...v, [k]: e.target.value })} /></label>;
@@ -73,7 +73,7 @@ export function FiveChecks({ b }: { b: Extract<Block, { type: 'fivechecks' }> })
         {box('norm', 'Their normal views', 'like 23K')}
         {box('ups', 'Videos they have', 'like 12')}
       </div>
-      {pick('age', 'How old is it?', [['new', 'Under a year'], ['old', 'Older']])}
+      {pick('age', 'How old is it?', [['new', 'Under a month'], ['old', 'Older']])}
       {pick('door', 'Is it next door?', [['yes', 'Yes, next door'], ['no', "No, it's my niche"]])}
       <div className="gd-calc__out gd-ck__out" aria-live="polite">
         {r.say ? <p>{r.say}</p> : (
@@ -81,7 +81,7 @@ export function FiveChecks({ b }: { b: Extract<Block, { type: 'fivechecks' }> })
             <span>{r.sum}</span>
             <strong>{r.times.toLocaleString('en-US')}x their normal</strong>
             <ul className="gd-five5__list">{r.list.map((x) => <li key={x.text} className={x.ok ? 'is-ok' : 'is-no'}><i aria-label={x.ok ? 'Yes' : 'No'}>{x.ok ? '✓' : '✗'}</i>{x.text}</li>)}</ul>
-            <p><b>{yes === 5 ? 'All five. Take the title.' : `${yes} of 5. Keep looking.`}</b></p>
+            <p><b>{yes === 5 ? 'All five. Take the title.' : `${yes} of 5. Keep looking.`}</b>{v.age === 'old' && " Don't go older. If there's nothing from this month, try another niche next door."}</p>
           </>
         )}
       </div>
