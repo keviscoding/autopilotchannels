@@ -127,6 +127,7 @@ export type Block =
   | { type: 'eightplan'; title: string; note?: string; example: { chan: string; best: string; who: string; why: string; vids: { t: string; b: string; a: string }[] } }
   | { type: 'isfull'; title: string; note?: string; example: { label: string; all: string; dead: string } }
   | { type: 'pickone'; title: string; note?: string; options: { label: string; head: string; paras: string[] }[] }
+  | { type: 'nicheboard'; title: string; note?: string; example: { name: string; vids: string; over: string; like: string; who: string; mins: string; last: string; rpm: string }[] }
   | { type: 'viewsneed'; title: string; note?: string; target: number; rpm: number; low: number }
   | { type: 'week'; id: string; title: string; note?: string; long: string }
   | {
