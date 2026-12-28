@@ -126,11 +126,13 @@ export type Block =
   /** SEED page. */
   | { type: 'eightplan'; title: string; note?: string; example: { chan: string; best: string; who: string; why: string; vids: { t: string; b: string; a: string }[] } }
   | { type: 'isfull'; title: string; note?: string; example: { label: string; all: string; dead: string } }
-  | { type: 'pickone'; title: string; note?: string; options: { label: string; head: string; paras: string[] }[] }
+  | { type: 'pickone'; title: string; note?: string; options: { label: string; head: string; paras: string[]; copy?: { label: string; text: string } }[] }
   /** TWICE page. `ruleswitch` and `hoursleft` turn over by themselves on 1 February 2027. */
   | { type: 'ruleswitch'; before: string; after: string; inBefore: string; inAfter: string; rows: [string, string, string][] }
   | { type: 'hoursleft'; title: string; note?: string; example: { have: string; len: string; watch: string; vids: string } }
   | { type: 'fiveparts'; title: string; note?: string; example: { big: string; ans: string; parts: { q: string; a: string; n: string }[] } }
+  /** STRICT page: a flop against the reader's own normal. */
+  | { type: 'flopdoctor'; title: string; note?: string; example: Record<'v' | 'n', { seen: string; click: string; watch: string; len: string }> }
   | { type: 'nicheboard'; title: string; note?: string; example: { name: string; vids: string; over: string; like: string; who: string; mins: string; last: string; rpm: string }[] }
   | { type: 'viewsneed'; title: string; note?: string; target: number; rpm: number; low: number }
   | { type: 'week'; id: string; title: string; note?: string; long: string }
