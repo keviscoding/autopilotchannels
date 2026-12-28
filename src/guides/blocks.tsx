@@ -4,7 +4,7 @@ import { DayPlan, Deadline, Diagnose, Repeats } from './planners';
 import { WeekPlan } from './weekplan';
 import { Channels, Ideas } from './sheets';
 import { HowLong, HowOften, TwoWeeks } from './clocktools';
-import { FiveParts, HoursLeft, RuleSwitch } from './twicetools';
+import { FromFeb, FiveParts, HoursLeft, RuleSwitch } from './twicetools';
 import { FlopDoctor } from './stricttools';
 import { FiveChecks, MyFive, NextDoor, StuckCheck, TitleSwap } from './escapetools';
 import { FileRank, IfWho, WhoSwitch } from './exporttools';
@@ -786,7 +786,7 @@ function BlockView({ b }: { b: Block }) {
     case 'p':
       return (
         <p className={'gd-p' + (b.size ? ` gd-p--${b.size}` : '')}>
-          <Rich text={b.text} />
+          {b.after ? <FromFeb before={b.text} after={b.after} /> : <Rich text={b.text} />}
         </p>
       );
     case 'steps':

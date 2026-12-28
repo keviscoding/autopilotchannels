@@ -13,6 +13,11 @@ function useChanged() {
   return on;
 }
 
+/** A line that turns over by itself on 1 February 2027. */
+export function FromFeb({ before, after }: { before: string; after: string }) {
+  return <Rich text={useChanged() ? after : before} />;
+}
+
 export function RuleSwitch({ b }: { b: Extract<Block, { type: 'ruleswitch' }> }) {
   const on = useChanged();
   return (

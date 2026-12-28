@@ -351,7 +351,8 @@
         },
         {
           "type": "p",
-          "text": "**Month one won't pay.** To earn from ads you need 1,000 subscribers and 4,000 hours watched in a year first (or 10 million Shorts views in 90 days). [YouTube's rules](https://support.google.com/youtube/answer/72851)."
+          "text": "**Month one won't pay.** To earn from ads you need 1,000 subscribers and 4,000 hours watched in a year first (or 10 million Shorts views in 90 days). **From February 1, 2027 it's 8,000 hours**, or 20 million Shorts views, if you're not in yet. [YouTube's rules](https://support.google.com/youtube/answer/12843009).",
+          "after": "**Month one won't pay.** To earn from ads you need 1,000 subscribers and 8,000 hours watched in a year first (or 20 million Shorts views in 90 days). It was 4,000 hours until February 1, 2027. [YouTube's rules](https://support.google.com/youtube/answer/12843009)."
         },
         {
           "type": "p",
@@ -464,7 +465,7 @@
   "sources": [
     "FactZaara (UCA-YgUVu08lDRywq0u0V9_A): Videos tab, oldest first, read signed out, 28 December 2026. Exact counts and dates: requests/seed-DUHG-1228/SCRIPT.md, same day.",
     "Tivano (not named on the page): 7 videos, 5.5M best, four at 1.1K to 3.2K, 28 December 2026.",
-    "YouTube Help 16559651, 141805 and 9314355, read 28 December 2026.",
+    "YouTube Help 16559651, 141805, 9314355 and 12843009, read 28 December 2026.",
     "\"Deepest mine on earth\", YouTube search, last month only, 28 December 2026: 10 videos, 8 under 1,000 (6, 16, 64, 72, 178, 254, 443, 703), two over (11K, 34K).",
     "The planner's rules, the cut-offs and the truck example: ours, 28 December 2026."
   ]

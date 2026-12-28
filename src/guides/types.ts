@@ -19,7 +19,8 @@ export type Img = {
 export type Link = { label: string; href: string; icon?: string };
 
 export type Block =
-  | { type: 'p'; text: string; size?: 'lead' | 'small' }
+  /** `after` replaces `text` from 1 February 2027, when the ad rules change. */
+  | { type: 'p'; text: string; after?: string; size?: 'lead' | 'small' }
   | { type: 'steps'; items: { title: string; text?: string; copy?: { label?: string; text: string }; img?: Img }[] }
   | { type: 'copy'; label?: string; text: string }
   | { type: 'details'; summary: string; blocks: Block[] }
