@@ -352,6 +352,11 @@
               "label": "Plan your first eight videos",
               "href": "/guide/eight-videos?source=guide-twice",
               "icon": "arrow-right"
+            },
+            {
+              "label": "The one file to give Claude",
+              "href": "/guide/claude-channel-file?source=guide-twice",
+              "icon": "arrow-right"
             }
           ]
         }

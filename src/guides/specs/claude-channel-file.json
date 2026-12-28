@@ -1,0 +1,566 @@
+{
+  "slug": "claude-channel-file",
+  "keyword": "EXPORT",
+  "video": {
+    "job": "opus-1228",
+    "title": "The one file to give Claude",
+    "ref": "my one-file reel"
+  },
+  "promise": "How to get the file, and every prompt in order.",
+  "asOf": "28 December 2026",
+  "meta": {
+    "title": "The one YouTube file to give Claude | HeadStart Channels",
+    "description": "Export your YouTube numbers, find the videos that bring in subscribers, and give Claude the file. Six prompts to copy, and a free way to do it.",
+    "ogImage": "/guide/claude-channel-file/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free, all on this page",
+    "title": "Give Claude *your real numbers*.",
+    "sub": "Then ask which videos **made people subscribe**, and make more of those.",
+    "fan": [
+      {
+        "src": "/guide/claude-channel-file/img/memory.jpg",
+        "alt": "Claude Code Docs: CLAUDE.md files give Claude persistent instructions for a project. Claude reads them at the start of every session",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/claude-channel-file/img/fan-export.jpg",
+        "alt": "YouTube Help, Export data for a channel or video: from the left menu select Insights, click Advanced Mode or See more, make any adjustments, then select Export current view and choose your file format",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Reads your file here",
+      "Six prompts, in order",
+      "A free way too"
+    ]
+  },
+  "sections": [
+    {
+      "id": "who",
+      "title": "Which one *are you*?",
+      "nav": "Which one are you?",
+      "lead": "The rest of the page changes to fit.",
+      "blocks": [
+        {
+          "type": "whoswitch",
+          "title": "Pick one",
+          "yes": {
+            "label": "I've got a channel",
+            "text": "You'll use **your own file** from YouTube Studio. You need about six videos with 500 views or more."
+          },
+          "no": {
+            "label": "I don't have one yet",
+            "text": "You'll copy **somebody else's video list**. It shows views, not subscribers, so your prompts are a bit different."
+          }
+        },
+        {
+          "type": "p",
+          "text": "**You need a computer** to get the file and set up the folder. You can read all of it on your phone first."
+        }
+      ]
+    },
+    {
+      "id": "get",
+      "title": "Get *the file*",
+      "nav": "Get the file",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "ifwho",
+          "who": "yes",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "title": "Open YouTube Studio on a computer.",
+                  "text": "Click **Insights** on the left. Some accounts still say **Analytics**."
+                },
+                {
+                  "title": "Click Advanced Mode.",
+                  "text": "It might say **See more**."
+                },
+                {
+                  "title": "Set the dates to the last 90 days.",
+                  "text": "It's near the top. If you only post now and then, pick a longer time."
+                },
+                {
+                  "title": "Check you can see Subscribers.",
+                  "text": "If you can't, add it under **Metrics**."
+                },
+                {
+                  "title": "Click Export current view.",
+                  "text": "Pick the comma-separated one, called CSV."
+                },
+                {
+                  "title": "Unzip it if you need to.",
+                  "text": "You want the file called **Table data**."
+                }
+              ]
+            },
+            {
+              "type": "figure",
+              "img": {
+                "src": "/guide/claude-channel-file/img/export.jpg",
+                "alt": "YouTube Help, Export data for a channel or video: from the left menu select Insights, click Advanced Mode or See more, make any adjustments, then select Export current view and choose your file format",
+                "frame": "plain",
+                "caption": "YouTube's own steps. Tap to read them.",
+                "href": "https://support.google.com/youtube/answer/9717005"
+              }
+            },
+            {
+              "type": "callout",
+              "title": "Your money can be in there",
+              "icon": "info",
+              "tone": "sand",
+              "paras": [
+                "If there's an **Estimated revenue** column and you'd rather not share it, open the file as a sheet, delete that column, and save it as CSV again. Don't send the file to anyone you don't trust."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ifwho",
+          "who": "no",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "title": "Find a small channel you wish was yours.",
+                  "text": "It should have under 50 videos, and be doing well this month."
+                },
+                {
+                  "title": "Open its Videos tab on a computer.",
+                  "text": "Scroll right down to the bottom, so they all load."
+                },
+                {
+                  "title": "Select all and copy.",
+                  "text": "Ctrl+A then Ctrl+C. On a Mac, use Cmd."
+                },
+                {
+                  "title": "Paste it into a text file.",
+                  "text": "Save it as **their-videos.txt**. It'll look messy, and Claude can read it anyway."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "text": "**Use it to learn what works.** Don't copy their titles or their scripts."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "label": "Help me pick a channel",
+                  "href": "/guide/niche-board?source=guide-export",
+                  "icon": "arrow-right"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "try",
+      "title": "Try it *here first*",
+      "nav": "Try it here first",
+      "lead": "This finds the videos that **brought in the most subscribers** for their views.",
+      "blocks": [
+        {
+          "type": "ifwho",
+          "who": "no",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "**This one needs subscriber numbers,** and you can't see those on somebody else's channel. Try the made-up one to see what you'll be able to do later."
+            }
+          ]
+        },
+        {
+          "type": "filerank",
+          "title": "Which videos made them subscribe?",
+          "example": "Content,Video title,Video publish time,Duration,Views,Watch time (hours),Subscribers,Impressions,Impressions click-through rate (%)\nTotal,,,,391700,31020,2391,5900000,4.6\nexample0000,\"Why Old Bridges Have Those Little Holes\",\"Oct 1, 2026\",742,184000,14720,460,2576000,6.1\nexample0001,\"The Lighthouse Keeper Who Refused to Leave\",\"Oct 2, 2026\",811,41000,3280,615,574000,4.4\nexample0002,\"How Sailors Kept Food Fresh, Before Ice\",\"Oct 3, 2026\",690,38500,3080,501,539000,4.2\nexample0003,\"10 Strange Facts About Ships\",\"Oct 4, 2026\",605,52000,4160,62,728000,5.0\nexample0004,\"What Happened to the Men in the Engine Room?\",\"Oct 5, 2026\",903,22400,1792,381,313600,3.9\nexample0005,\"Biggest Ships Ever Built, Ranked\",\"Oct 6, 2026\",640,31000,2480,40,434000,4.8\nexample0006,\"The Night a Whole Harbor Froze\",\"Oct 7, 2026\",778,12900,1032,206,180600,3.7\nexample0007,\"Ships vs Planes: Which Is Better?\",\"Oct 8, 2026\",588,9500,760,9,133000,2.9\nexample0008,\"My New Microphone\",\"Oct 9, 2026\",320,400,32,2,5600,1.1",
+          "note": "It skips anything under 500 views, because one or two subscribers would change the answer. That line's ours, not YouTube's."
+        }
+      ]
+    },
+    {
+      "id": "folder",
+      "title": "Set up *the folder*",
+      "nav": "Set up the folder",
+      "tone": "sand",
+      "lead": "So Claude still knows your channel **next month**.",
+      "blocks": [
+        {
+          "type": "details",
+          "summary": "**Paid plan:** a folder in Claude Code",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "title": "Make an empty folder.",
+                  "text": "Put the file inside. Name it after the channel."
+                },
+                {
+                  "title": "Open the Claude app and click Code.",
+                  "text": "It's at the top of the sidebar. You need Pro or higher."
+                },
+                {
+                  "title": "Open your folder.",
+                  "text": "Under the box you type in, pick **Local**, then **Open folder**."
+                },
+                {
+                  "title": "Pick Opus 5.6.",
+                  "text": "The model menu's in the same row."
+                }
+              ]
+            },
+            {
+              "type": "figure",
+              "img": {
+                "src": "/guide/claude-channel-file/img/folder.jpg",
+                "alt": "Claude Code Docs, choose an environment and folder: click the first control in the row under the prompt box, select the top entry in the Local group, then select Open folder",
+                "frame": "plain",
+                "caption": "Tap for the full steps.",
+                "href": "https://code.claude.com/docs/en/desktop-quickstart"
+              }
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "**Free plan:** a project on claude.ai",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "title": "Make a new project.",
+                  "text": "In Claude, open Projects and click **New project**."
+                },
+                {
+                  "title": "Add your file.",
+                  "text": "Use the **+** button in the project."
+                },
+                {
+                  "title": "Use whichever model it gives you.",
+                  "text": "The prompts are the same."
+                },
+                {
+                  "title": "Keep the notes in the instructions.",
+                  "text": "When prompt 6 gives you the notes, paste them into **Set project instructions**."
+                }
+              ]
+            },
+            {
+              "type": "figure",
+              "img": {
+                "src": "/guide/claude-channel-file/img/projects.jpg",
+                "alt": "Claude Help: projects are available to all users, including those with free Claude accounts. Free users can create a maximum of five projects",
+                "frame": "plain",
+                "caption": "You get up to five free ones. Tap to read it.",
+                "href": "https://support.claude.com/en/articles/9517075"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prompts",
+      "title": "Six prompts, *in order*",
+      "nav": "Six prompts, in order",
+      "lead": "Send them **one at a time**, in the same chat.",
+      "blocks": [
+        {
+          "type": "ifwho",
+          "who": "yes",
+          "blocks": [
+            {
+              "type": "copy",
+              "label": "1. Check the file",
+              "text": "Read the YouTube file I've added.\nTell me how many videos are in it, which columns you can see, and what's missing.\nIgnore the Total row.\nDon't give me any advice yet."
+            },
+            {
+              "type": "copy",
+              "label": "2. Find what makes people subscribe",
+              "text": "Work out subscribers per 1,000 views for each video. Leave out anything under 500 views. Keep videos of 3 minutes or less in their own list.\nShow a table, best first: title, views, subscribers, and the result.\nIf fewer than six are left, tell me it's too early to judge."
+            },
+            {
+              "type": "copy",
+              "label": "3. Top three against bottom three",
+              "text": "What do my top three have that my bottom three don't? Look at the subject, the title, the length and the click rate.\nShow me the numbers each time.\nIf you're guessing, write GUESS."
+            },
+            {
+              "type": "copy",
+              "label": "4. Ten titles",
+              "text": "Who do you think watches my top three?\nWrite ten new titles for that person.\nDon't copy my old titles.\nDrop any that look like my bottom three, and tell me which ones you dropped."
+            },
+            {
+              "type": "copy",
+              "label": "5. Argue with me",
+              "text": "I want to make these three:\n[PASTE THREE TITLES]\nArgue against each one. Use my numbers.\nThen tell me which one you'd make first, and what would prove you wrong."
+            },
+            {
+              "type": "copy",
+              "label": "6. Save what you learned",
+              "text": "Save what you learned about my channel in a file called CLAUDE.md in this folder.\nUnder 60 short lines. Put in: who watches, what works and the numbers, what flops, my title rules, what I'll never do, and the date of this file.\nMark anything you guessed.\nIf you can't save files here, write it out so I can copy it."
+            }
+          ]
+        },
+        {
+          "type": "ifwho",
+          "who": "no",
+          "blocks": [
+            {
+              "type": "copy",
+              "label": "1. Check the list",
+              "text": "This is a YouTube channel's Videos page, copied as text. It isn't my channel.\nMake a table: title, views, age, length.\nTell me how many videos you found.\nIf a line's unclear, leave it out and tell me. No advice yet."
+            },
+            {
+              "type": "copy",
+              "label": "2. Find what beat their normal",
+              "text": "Work out the channel's normal: put the views in order and use the middle one.\nLeave out anything under a week old.\nShow each video's views divided by that, best first.\nIf fewer than six are left, tell me it's too early to judge."
+            },
+            {
+              "type": "copy",
+              "label": "3. Top three against bottom three",
+              "text": "What do the top three have that the bottom three don't? Look at the subject, the title and the length.\nYou can't see subscribers or click rate, so don't talk about them.\nIf you're guessing, write GUESS."
+            },
+            {
+              "type": "copy",
+              "label": "4. Ten titles",
+              "text": "Who do you think watches their top three?\nWrite ten new titles for that person, for my own channel.\nDon't reuse their titles or their exact ideas.\nDrop any that look like the bottom three."
+            },
+            {
+              "type": "copy",
+              "label": "5. Argue with me",
+              "text": "I want to make these three:\n[PASTE THREE TITLES]\nArgue against each one. Use the numbers in the list.\nThen tell me which one you'd make first, and what would prove you wrong."
+            },
+            {
+              "type": "copy",
+              "label": "6. Save what you learned",
+              "text": "Save what you learned in a file called CLAUDE.md in this folder.\nUnder 60 short lines. Put in: who watches, what works and the numbers, what flops, my title rules, what I'll never do, and today's date.\nSay that it came from another channel, so it's only a starting point.\nIf you can't save files here, write it out so I can copy it."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Check the numbers in its table against the file** before you believe the rest. It can get them wrong."
+        }
+      ]
+    },
+    {
+      "id": "notes",
+      "title": "What goes in *CLAUDE.md*",
+      "nav": "What goes in CLAUDE.md",
+      "tone": "sand",
+      "lead": "Claude Code **reads this file every time** you open the folder.",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "Write it yourself instead",
+          "note": "The grey text is an example. Change it to yours.",
+          "fields": [
+            {
+              "key": "who",
+              "label": "Who watches",
+              "placeholder": "men over 50 who like old ships"
+            },
+            {
+              "key": "works",
+              "label": "What works, with numbers",
+              "placeholder": "stories about one person, 15 subscribers per 1,000 views"
+            },
+            {
+              "key": "flops",
+              "label": "What flops",
+              "placeholder": "lists and rankings, about 1 per 1,000"
+            },
+            {
+              "key": "rules",
+              "label": "Your title rules",
+              "placeholder": "one person, one place, one question"
+            },
+            {
+              "key": "never",
+              "label": "What you'll never do",
+              "placeholder": "invent facts, copy a title"
+            },
+            {
+              "key": "date",
+              "label": "Date of the last file",
+              "placeholder": "28 December 2026"
+            }
+          ],
+          "items": [
+            {
+              "title": "CLAUDE.md",
+              "where": "Paste it into Claude",
+              "copyLabel": "Copy it",
+              "text": "Save this as CLAUDE.md in this folder:\n\n# My YouTube channel\n\n## Who watches\n{who}\n\n## What works\n{works}\n\n## What flops\n{flops}\n\n## Title rules\n{rules}\n\n## Never do this\n{never}\n\n## Last file\n{date}. If it's over 60 days old, ask me for a new one."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/claude-channel-file/img/memory.jpg",
+            "alt": "Claude Code Docs: CLAUDE.md files give Claude persistent instructions for a project. Claude reads them at the start of every session",
+            "frame": "plain",
+            "caption": "From Claude's own guide. Tap to read it.",
+            "href": "https://code.claude.com/docs/en/memory"
+          }
+        }
+      ]
+    },
+    {
+      "id": "month",
+      "title": "*Next month*",
+      "nav": "Next month",
+      "blocks": [
+        {
+          "type": "ifwho",
+          "who": "yes",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "title": "Export the same 90 days again.",
+                  "text": ""
+                },
+                {
+                  "title": "Put the new file in the folder.",
+                  "text": "Keep the old one, and put the date in both names."
+                },
+                {
+                  "title": "Send this prompt.",
+                  "text": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ifwho",
+          "who": "no",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "title": "Copy the channel's Videos page again.",
+                  "text": ""
+                },
+                {
+                  "title": "Put it in the folder.",
+                  "text": "Keep the old one, and put the date in both names."
+                },
+                {
+                  "title": "Got your own channel by now?",
+                  "text": "Tap **I've got a channel** at the top, and use your own file."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "copy",
+          "label": "Compare the two files",
+          "text": "There are two files in here with different dates. Compare them.\nWhat got better, what got worse, and which videos are new?\nWere you wrong about anything in CLAUDE.md? Tell me first, then fix it.\nThen give me one thing to try next."
+        }
+      ]
+    },
+    {
+      "id": "wrong",
+      "title": "When it's *wrong*",
+      "nav": "When it's wrong",
+      "tone": "sand",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "What happens",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "**One lucky video** changes everything",
+              "Ask it to do the sum again without that one"
+            ],
+            [
+              "**Too few videos**",
+              "Wait, or use a longer date range"
+            ],
+            [
+              "**It says why people subscribed**",
+              "That's a guess. The file only shows that they did"
+            ],
+            [
+              "**It talks about today's YouTube**",
+              "It can't see it here. Go and look yourself"
+            ]
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Not enough videos yet? Plan eight",
+              "href": "/guide/eight-videos?source=guide-export",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "Stuck on low views?",
+              "href": "/guide/escape-view-jail?source=guide-export",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this can't do",
+          "tone": "sand",
+          "paras": [
+            "**It can't promise you views, subscribers or money.** It helps you pick the next video using your own numbers.",
+            "**Your top video isn't always a pattern.** Three good ones about the same thing tell you more than one.",
+            "**We haven't tested these prompts on your channel.** We wrote them for this page."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Two *clients*",
+    "lead": "They didn't use this page. These are examples, not promises, and most channels take longer.",
+    "ids": [
+      "client_ten",
+      "client_month"
+    ]
+  },
+  "vsl": {
+    "title": "Got your three? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "YouTube Help 9717005 (Advanced Mode, export, 500 rows), read 28 December 2026.",
+    "Claude Code Docs: desktop-quickstart (Code tab, paid plans, folder, model) and memory (CLAUDE.md), read 28 December 2026. Opus 5.6: model-config, same day.",
+    "Claude Help 9517075 and 9519177 (projects, free plan, instructions), read 28 December 2026.",
+    "The 500 views and six videos: our own rules of thumb. The example channel is made up."
+  ]
+}

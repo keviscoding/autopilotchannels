@@ -139,6 +139,10 @@ export type Block =
   | { type: 'fivechecks'; title: string; note?: string; example: { views: string; norm: string; ups: string; age: 'new' | 'old'; door: 'yes' | 'no' } }
   | { type: 'titleswap'; title: string; note?: string; example: { title: string; tap: number[]; mine: string[] } }
   | { type: 'myfive'; title: string; note?: string }
+  /** EXPORT page. Everything inside an `ifwho` shows only for the side they picked in `whoswitch`. */
+  | { type: 'whoswitch'; title: string; yes: { label: string; text: string }; no: { label: string; text: string } }
+  | { type: 'ifwho'; who: 'yes' | 'no'; blocks: Block[] }
+  | { type: 'filerank'; title: string; note?: string; example: string }
   | { type: 'nicheboard'; title: string; note?: string; example: { name: string; vids: string; over: string; like: string; who: string; mins: string; last: string; rpm: string }[] }
   | { type: 'viewsneed'; title: string; note?: string; target: number; rpm: number; low: number }
   | { type: 'week'; id: string; title: string; note?: string; long: string }
