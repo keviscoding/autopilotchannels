@@ -35,7 +35,7 @@
       }
     ],
     "facts": [
-      "Five swaps from one title",
+      "Five swaps, five endings",
       "Three real examples",
       "The rule to watch for"
     ]
@@ -51,7 +51,7 @@
           "type": "fillsheet",
           "sheet": "twist",
           "title": "My next five",
-          "note": "It checks your swaps are different words. It can't tell if they're good ideas."
+          "note": "It checks that no two end the same way. It can't tell if they're good ideas."
         },
         {
           "type": "p",
