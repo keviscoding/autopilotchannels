@@ -18,9 +18,10 @@ function Icon({ name }: { name: string }) {
   return <span ref={ref} style={{ display: 'inline-flex', lineHeight: 0 }} />;
 }
 
-function Reveal({ children, className = '', delay = 0, style }: { children: React.ReactNode; className?: string; delay?: number; style?: React.CSSProperties }) {
+/** `now`: on screen from the start. Video cards use it, because a half-faded card looks like a blank white one. */
+function Reveal({ children, className = '', delay = 0, style, now = false }: { children: React.ReactNode; className?: string; delay?: number; style?: React.CSSProperties; now?: boolean }) {
   const ref = useRef<HTMLDivElement>(null);
-  const [visible, setVisible] = useState(false);
+  const [visible, setVisible] = useState(now);
   useEffect(() => {
     const el = ref.current;
     if (!el || visible) return;
@@ -136,7 +137,7 @@ export default function Prep() {
             </p>
           </Reveal>
 
-          <Reveal className="case">
+          <Reveal now className="case">
             <div className="case__meta">
               <span className="case__who">Noah · United States · works in IT</span>
               <span className="case__keep">Still in the 9 to 5</span>
@@ -161,6 +162,55 @@ export default function Prep() {
             </p>
           </Reveal>
 
+          <div className="yt-grid">
+            {videoStories.map((v) => (
+              <Reveal now className="proof-card" key={v.id}>
+                <YtClip id={v.id} title={`${v.name} on his channel`} />
+                <div className="proof-card__body">
+                  <span className="proof-card__label"><Icon name="badge-check" /> Client result</span>
+                  <h4>{v.name}</h4>
+                  <p>{v.caption}</p>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+
+          <Reveal now className="proof-card" style={{ maxWidth: 380, margin: '32px auto 0' }}>
+            <div style={{ borderBottom: '1px solid var(--line)' }}>
+              <video
+                src="/mike-stats.mp4"
+                poster="/mike-revenue.png"
+                controls
+                playsInline
+                preload="metadata"
+                style={{ width: '100%', height: 'auto', display: 'block', background: '#111' }}
+              />
+            </div>
+            <div className="proof-card__body">
+              <span className="proof-card__label"><Icon name="badge-check" /> Client result</span>
+              <h4>Mike, in the UK</h4>
+              <p>85.5M views and $16,427 in 28 days</p>
+            </div>
+          </Reveal>
+
+          <Reveal now className="proof-card" style={{ maxWidth: 560, margin: '24px auto 0' }}>
+            <div style={{ borderBottom: '1px solid var(--line)' }}>
+              <video
+                src="/pamela-stats.mp4"
+                poster="/pamela-poster.jpg"
+                controls
+                playsInline
+                preload="metadata"
+                style={{ width: '100%', height: 'auto', display: 'block', background: '#111' }}
+              />
+            </div>
+            <div className="proof-card__body">
+              <span className="proof-card__label"><Icon name="badge-check" /> Client result</span>
+              <h4>Pamela, in Australia</h4>
+              <p>Past $10k a month, working on the channel once her kids are in bed</p>
+            </div>
+          </Reveal>
+
           <div className="proof-grid">
             {proofCards.map((t, i) => (
               <Reveal className="proof-card" key={t.name + i} delay={(i % 2) * 90}>
@@ -171,55 +221,6 @@ export default function Prep() {
                   <span className="proof-card__label"><Icon name="badge-check" /> Client result</span>
                   <h4>{t.name}</h4>
                   <p>{t.result}</p>
-                </div>
-              </Reveal>
-            ))}
-          </div>
-
-          <Reveal className="proof-card" style={{ maxWidth: 380, margin: '32px auto 0' }}>
-            <div style={{ borderBottom: '1px solid var(--line)' }}>
-              <video
-                src="/mike-stats.mp4"
-                poster="/mike-revenue.png"
-                controls
-                playsInline
-                preload="metadata"
-                style={{ width: '100%', height: 'auto', display: 'block' }}
-              />
-            </div>
-            <div className="proof-card__body">
-              <span className="proof-card__label"><Icon name="badge-check" /> Client result</span>
-              <h4>Mike, in the UK</h4>
-              <p>85.5M views and $16,427 in 28 days</p>
-            </div>
-          </Reveal>
-
-          <Reveal className="proof-card" style={{ maxWidth: 560, margin: '24px auto 0' }}>
-            <div style={{ borderBottom: '1px solid var(--line)' }}>
-              <video
-                src="/pamela-stats.mp4"
-                poster="/pamela-poster.jpg"
-                controls
-                playsInline
-                preload="metadata"
-                style={{ width: '100%', height: 'auto', display: 'block' }}
-              />
-            </div>
-            <div className="proof-card__body">
-              <span className="proof-card__label"><Icon name="badge-check" /> Client result</span>
-              <h4>Pamela, in Australia</h4>
-              <p>Past $10k a month, working on the channel once her kids are in bed</p>
-            </div>
-          </Reveal>
-
-          <div className="yt-grid">
-            {videoStories.map((v, i) => (
-              <Reveal className="proof-card" key={v.id} delay={(i % 2) * 60}>
-                <YtClip id={v.id} title={`${v.name} on his channel`} />
-                <div className="proof-card__body">
-                  <span className="proof-card__label"><Icon name="badge-check" /> Client result</span>
-                  <h4>{v.name}</h4>
-                  <p>{v.caption}</p>
                 </div>
               </Reveal>
             ))}
