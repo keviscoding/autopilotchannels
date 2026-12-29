@@ -754,6 +754,15 @@ button { font-family: inherit; cursor: pointer; }
   margin: 32px auto 0;
 }
 
+/* One card on its own sits in the middle, not in the left column. */
+@media (min-width: 821px) {
+  .proof-grid > :only-child, .yt-grid > :only-child {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc(50% - 11px);
+  }
+}
+
 @media (max-width: 820px) {
   .scenes { grid-template-columns: 1fr; }
   .fit { grid-template-columns: 1fr; }

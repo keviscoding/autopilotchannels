@@ -192,10 +192,8 @@ function SectionHead({ eyebrow, title, lead }: { eyebrow?: string; title: string
 
 /* ---- Proof ---- */
 const proofCards = [
-  { name: 'Theo', result: 'Went from nothing to $43,000 in a month', src: '/theo-dashboard.jpeg' },
-  { name: 'Fahad', result: 'Monetised in 29 days', src: '/fahad-29days.jpeg' },
-  { name: 'Anton', result: '100K subscribers in 30 days', src: '/anton-100k.jpeg' },
-  { name: 'Pluto', result: '149M views and 38.7K new subscribers in 28 days', src: '/pluto-149m.jpeg' },
+  { name: 'Fahad', result: '14.7M views on one Short', src: '/proof/fahad-short.png' },
+  { name: 'Anton', result: '35.2M views and 119K new subscribers in 28 days', src: '/proof/anton-28days.png' },
 ];
 
 const videoStories = [
@@ -208,9 +206,8 @@ const videoStories = [
 ];
 
 const moreResults = [
-  { name: 'Sasha', result: '1.4M views and $2,151 in 20 days', src: '/sasha-revenue.jpeg', aspect: 'landscape' },
-  { name: 'Pinoxy', result: '67M views and $7,573 in 28 days', src: '/pinoxy-revenue.png', aspect: 'landscape' },
-  { name: 'Theo', result: '$43,000 in a month', src: '/theo-43k.png', aspect: 'portrait' },
+  { name: 'Sasha', result: '1.4M views and $2,151 in 28 days', src: '/proof/sasha-28days.png', aspect: 'landscape' },
+  { name: 'Pinoxy', result: '67M views and $7,573 in 28 days', src: '/proof/pinoxy-28days.png', aspect: 'landscape' },
   { name: 'Bara', result: 'Silver play button on the wall', src: '/bara-playbutton.jpeg', aspect: 'portrait' },
 ];
 
@@ -697,7 +694,7 @@ export default function LandingPage() {
               </Reveal>
             ))}
           </div>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: 22, marginTop: 22, maxWidth: 960, marginLeft: 'auto', marginRight: 'auto' }}>
+          <div className="yt-grid" style={{ marginTop: 22 }}>
             {moreResults.filter(r => r.aspect === 'portrait').map((item, i) => (
               <Reveal key={item.src} delay={i * 60} className="proof-card">
                 <div style={{ borderBottom: '1px solid var(--line)' }}>
