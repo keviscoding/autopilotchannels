@@ -86,7 +86,7 @@ export const PROOF: Record<string, Proof> = {
   anton: {
     id: 'anton',
     who: 'Anton, teaches dance',
-    line: "35.2 million views in 28 days, and $847.78. He'd only been monetized for about ten of those days.",
+    line: "35.2 million views in 28 days, and his screen said $847.78. Shorts don't pay much, and he wasn't monetized for all of it.",
     img: '/guide/_shared/proof/anton-28.jpg',
     alt: "Anton's YouTube Studio, 10 September to 7 October 2025: 35,151,913 views, +119.0K subscribers, $847.78 estimated revenue",
   },
