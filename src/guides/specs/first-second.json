@@ -1,0 +1,288 @@
+{
+  "slug": "first-second",
+  "keyword": "HOTEL",
+  "video": {
+    "job": "students-1229-2",
+    "title": "Fix the first second",
+    "ref": "Pamela's story"
+  },
+  "promise": "Ten first lines to use tonight, and a box that shows you what to cut from yours.",
+  "asOf": "undated",
+  "meta": {
+    "title": "Fix the first second of your Short | HeadStart Channels",
+    "description": "Paste the opening of your Short and see what to cut. Plus ten first lines whose shape you can use, and where to find Stayed to watch.",
+    "ogImage": "/guide/first-second/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free, all on this page",
+    "title": "Fix the *first second.*",
+    "sub": "Ten first lines you can use tonight, and **a box that finds what to cut**.",
+    "fan": [
+      {
+        "src": "/guide/first-second/img/fan-1.jpg",
+        "alt": "Pamela's YouTube Studio, How viewers engaged, last 7 days: 84.1% stayed to watch, 15.9% swiped away",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/first-second/img/fan-2.jpg",
+        "alt": "One of Pamela's Shorts in YouTube Studio: 8.4m views, +2.1k subscribers, $2,404.11 estimated revenue",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/first-second/img/fan-3.jpg",
+        "alt": "YouTube Help, How viewers engaged: the percentage of times viewers stayed to watch past the initial seconds of a Short",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Ten first lines",
+      "A box for your opening",
+      "Where to find the number"
+    ]
+  },
+  "sections": [
+    {
+      "id": "cut",
+      "title": "What to *cut from yours*",
+      "nav": "What to cut from yours",
+      "lead": "Open your last Short and **write down exactly what you say first**.",
+      "blocks": [
+        {
+          "type": "fillsheet",
+          "sheet": "first",
+          "title": "Check my opening",
+          "note": "It looks for hellos and warm-ups, and counts about two and a half words a second. It can't watch your video."
+        },
+        {
+          "type": "p",
+          "text": "**We haven't tested this prompt on your niche.** Read what comes back, and check any facts."
+        }
+      ]
+    },
+    {
+      "id": "ten",
+      "title": "Ten *first lines*",
+      "nav": "Ten first lines",
+      "tone": "sand",
+      "lead": "We made these up. **Take the shape,** and put your own story in it.",
+      "blocks": [
+        {
+          "type": "cards",
+          "items": [
+            {
+              "title": "Room nine has no door handle on the inside.",
+              "text": "**Something's missing** that should be there."
+            },
+            {
+              "title": "The dog won't go past the third step.",
+              "text": "**Somebody knows something** you don't."
+            },
+            {
+              "title": "Don't eat the red one.",
+              "text": "**A warning,** with no reason given."
+            },
+            {
+              "title": "This bridge cost nine million. It doesn't go anywhere.",
+              "text": "**A big number,** then something silly."
+            },
+            {
+              "title": "Everyone got off the bus except him.",
+              "text": "**One person** doing something different."
+            },
+            {
+              "title": "That's not the real painting.",
+              "text": "**What you're looking at is wrong.**"
+            },
+            {
+              "title": "He's still paying for a gym that closed last year.",
+              "text": "**A mistake** nobody's noticed yet."
+            },
+            {
+              "title": "She's opened every letter except this one.",
+              "text": "**One thing** they're avoiding."
+            },
+            {
+              "title": "This plant's been dead for six weeks. Watch.",
+              "text": "**It looks finished,** and it isn't."
+            },
+            {
+              "title": "There are four plates on the table. Three people live here.",
+              "text": "**The numbers don't match.**"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "If your video doesn't have a room with no door handle, don't say it does. **The next line has to pay it off.**"
+        }
+      ]
+    },
+    {
+      "id": "silent",
+      "title": "Now watch it with the *sound off*",
+      "nav": "Watch it with the sound off",
+      "lead": "Just the first second. **Has anything happened?**",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Before",
+            "After"
+          ],
+          "rows": [
+            [
+              "\"Hey guys, today I'm going to show you a haunted hotel.\"",
+              "\"Room nine has no door handle on the inside.\""
+            ],
+            [
+              "You, talking",
+              "The door, from the inside"
+            ],
+            [
+              "They know what it's about",
+              "**They need to know why**"
+            ]
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Mute it.",
+              "text": ""
+            },
+            {
+              "title": "Play one second, then stop.",
+              "text": ""
+            },
+            {
+              "title": "Ask what changed on screen.",
+              "text": "If it's nothing, cut to the first bit where something does."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "number",
+      "title": "Where to find *Stayed to watch*",
+      "nav": "Where to find the number",
+      "tone": "sand",
+      "lead": "It's how many people **stayed, and didn't swipe past**.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/first-second/img/stayed.jpg",
+            "alt": "Pamela's YouTube Studio, How viewers engaged, last 7 days: 84.1% stayed to watch, 15.9% swiped away",
+            "frame": "plain",
+            "caption": "Pamela's channel, over one week. The other number is who swiped away."
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "For your whole channel.",
+              "text": "Open YouTube Studio, then Analytics, then Content. Look for **How viewers engaged**."
+            },
+            {
+              "title": "For one Short.",
+              "text": "Open that Short's analytics and find **Key moments for audience retention**. Stayed to watch is in there."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/first-second/img/helpstay.jpg",
+            "alt": "YouTube Help, How viewers engaged: the percentage of times viewers stayed to watch past the initial seconds of a Short",
+            "frame": "plain",
+            "caption": "YouTube's own words. Tap to read the page.",
+            "href": "https://support.google.com/youtube/answer/12220281"
+          }
+        },
+        {
+          "type": "p",
+          "text": "There's no magic number. **Compare your next Short with your last one.**"
+        }
+      ]
+    },
+    {
+      "id": "pamela",
+      "title": "What happened to *Pamela*",
+      "nav": "What happened to Pamela",
+      "lead": "She'd never posted a video before, and she fits it around her kids.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "One of her Shorts is 30 seconds long. It took her about an hour to edit, and it made **$2,404.11**. On that one, 87.2% stayed to watch."
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/first-second/img/pshort.jpg",
+            "alt": "One of Pamela's Shorts in YouTube Studio: 8.4m views, +2.1k subscribers, $2,404.11 estimated revenue",
+            "frame": "plain",
+            "caption": "That Short, in her YouTube Studio."
+          }
+        },
+        {
+          "type": "p",
+          "text": "We can't say the first second did all that. But nobody sees second two if they've already swiped."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Write the last line first",
+              "href": "/guide/last-line-first?source=guide-hotel",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "Study a rival's first line",
+              "href": "/guide/rival-homework?source=guide-hotel",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this can't do",
+          "tone": "sand",
+          "paras": [
+            "**A good first second won't save a boring video.** It only gets them to the next one.",
+            "**It can't tell if your line's interesting.** Say it to somebody, and see if they ask what happens."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Pamela,* and one more",
+    "lead": "These are examples, not promises. Most people's results are smaller. Most Shorts never make that kind of money.",
+    "ids": [
+      "pamela_june",
+      "leandro"
+    ]
+  },
+  "vsl": {
+    "title": "Fixed your first second? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "YouTube Help 12220281: what Stayed to watch means, and where it is in Studio.",
+    "Pamela's YouTube Studio, shown on recorded calls.",
+    "Speaking speed of 2.5 words a second and the ten-word limit: our own rules of thumb."
+  ]
+}

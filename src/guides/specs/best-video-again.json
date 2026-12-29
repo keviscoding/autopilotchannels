@@ -1,0 +1,260 @@
+{
+  "slug": "best-video-again",
+  "keyword": "TWIST",
+  "video": {
+    "job": "students-1229-3",
+    "title": "Make your best video again",
+    "ref": "Anton's story"
+  },
+  "promise": "Your best video in, five new ones out, with one thing swapped each time.",
+  "asOf": "undated",
+  "meta": {
+    "title": "Turn your best video into five more | HeadStart Channels",
+    "description": "Put in your best video, swap one thing at a time, and get five new ideas that are different enough to be new videos.",
+    "ogImage": "/guide/best-video-again/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free, all on this page",
+    "title": "Your best video, *five more times.*",
+    "sub": "Swap **one thing** each time. Then something different happens.",
+    "fan": [
+      {
+        "src": "/guide/best-video-again/img/fan-1.jpg",
+        "alt": "My Daughter Survives WORLD'S TINIEST HOUSE, by Jordan Matter, 73M views",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/best-video-again/img/fan-2.jpg",
+        "alt": "My Daughter Survives WORLD'S TINIEST BEDROOM, by Jordan Matter, 40M views",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/best-video-again/img/fan-3.jpg",
+        "alt": "My Daughter Survives WORLD'S TINIEST CAR, by Jordan Matter, 27M views",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Five swaps from one title",
+      "Three real examples",
+      "The rule to watch for"
+    ]
+  },
+  "sections": [
+    {
+      "id": "swap",
+      "title": "Your *five swaps*",
+      "nav": "Your five swaps",
+      "lead": "Look at your own channel, and **start with the one that did best**.",
+      "blocks": [
+        {
+          "type": "fillsheet",
+          "sheet": "twist",
+          "title": "My next five",
+          "note": "It checks your swaps are different words. It can't tell if they're good ideas."
+        },
+        {
+          "type": "p",
+          "text": "**We haven't tested this prompt on your niche.** Read what comes back, and check any facts."
+        }
+      ]
+    },
+    {
+      "id": "real",
+      "title": "One channel, *three times*",
+      "nav": "One channel, three times",
+      "tone": "sand",
+      "lead": "Same daughter, same idea. **Only the tiny thing changes.**",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/best-video-again/img/thouse.jpg",
+            "alt": "My Daughter Survives WORLD'S TINIEST HOUSE, by Jordan Matter, 73M views",
+            "frame": "plain",
+            "caption": "A house. Tap to watch it.",
+            "href": "https://www.youtube.com/watch?v=9F3n_qdhlRU"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/best-video-again/img/tbed.jpg",
+            "alt": "My Daughter Survives WORLD'S TINIEST BEDROOM, by Jordan Matter, 40M views",
+            "frame": "plain",
+            "caption": "Then a bedroom.",
+            "href": "https://www.youtube.com/watch?v=HK2QdT85a7k"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/best-video-again/img/tcar.jpg",
+            "alt": "My Daughter Survives WORLD'S TINIEST CAR, by Jordan Matter, 27M views",
+            "frame": "plain",
+            "caption": "Then a car.",
+            "href": "https://www.youtube.com/watch?v=G0h_-seyrIQ"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Jordan Matter's channel is huge, so don't expect those numbers. **Just look at how little changed in the title.**"
+        }
+      ]
+    },
+    {
+      "id": "what",
+      "title": "What can you *swap?*",
+      "nav": "What can you swap?",
+      "lead": "Our example is \"I spent a day as the smallest player\".",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Swap this",
+            "And you get"
+          ],
+          "rows": [
+            [
+              "The size",
+              "I spent a day as the **biggest** player"
+            ],
+            [
+              "The age",
+              "I spent a day as the **oldest** player"
+            ],
+            [
+              "The place",
+              "I spent a day as the smallest player **in Brazil**"
+            ],
+            [
+              "The job",
+              "I spent a day as the smallest **referee**"
+            ],
+            [
+              "The time",
+              "I spent **a week** as the smallest player"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**One at a time.** Swap three things and you won't know which one people came for."
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "title": "It has to be a *new video*",
+      "nav": "It has to be a new video",
+      "tone": "sand",
+      "lead": "**Never upload the same one twice.** And don't let it end the same way every time.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/best-video-again/img/again.jpg",
+            "alt": "YouTube Help, examples that can't be monetized, including videos where characters are put in the same situation over and over again with the same outcome",
+            "frame": "plain",
+            "caption": "YouTube's own list of what it won't pay for. Tap to read it.",
+            "href": "https://support.google.com/youtube/answer/1311392"
+          }
+        },
+        {
+          "type": "p",
+          "text": "The second one on that list is people in the same situation, over and over, with the same ending. So ask yourself **what happens this time that didn't happen last time**."
+        },
+        {
+          "type": "checklist",
+          "id": "twist-new",
+          "title": "Is it really new?",
+          "items": [
+            {
+              "title": "Something different happens in the middle"
+            },
+            {
+              "title": "It ends in a different way"
+            },
+            {
+              "title": "I've filmed or made new pictures for it"
+            },
+            {
+              "title": "Somebody who saw the first one would still watch this one"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anton",
+      "title": "What *Anton* did",
+      "nav": "What Anton did",
+      "lead": "Anton teaches dance. For two or three weeks, his new channel **got nowhere**.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Everyone else in his niche seemed to blow up straight away. He'd promised himself two or three months, so he kept going, and then one took off."
+        },
+        {
+          "type": "p",
+          "text": "Later, his views dropped. So he took his best video, changed one little thing and made it again. In his words, it did \"even better\"."
+        },
+        {
+          "type": "p",
+          "text": "His channel got 35 million views in 28 days. YouTube paid **$847.78**, because he'd only been monetized for about ten of them."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Work out why it worked",
+              "href": "/guide/five-from-one?source=guide-twist",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "Study a rival instead",
+              "href": "/guide/rival-homework?source=guide-twist",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this can't do",
+          "tone": "sand",
+          "paras": [
+            "**It won't work if nothing's done well yet.** If your best video is only a bit better than the rest, study a rival first.",
+            "**The second one can flop.** Give it a few before you decide."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* channels",
+    "lead": "These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "anton",
+      "leandro"
+    ]
+  },
+  "vsl": {
+    "title": "Got your next five? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Anton's own interview with Kevis, and the 28-day screen from the YouTube Studio.",
+    "YouTube Help 1311392: inauthentic and reused content.",
+    "View counts: each video's card on Jordan Matter's channel page."
+  ]
+}

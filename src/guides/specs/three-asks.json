@@ -1,0 +1,243 @@
+{
+  "slug": "three-asks",
+  "keyword": "TRIPLE",
+  "video": {
+    "job": "students-1229-6",
+    "title": "Ask three times",
+    "ref": "Vikash's story"
+  },
+  "promise": "The three lines for your niche, with the times to say them.",
+  "asOf": "undated",
+  "meta": {
+    "title": "Three ways to ask people to subscribe | HeadStart Channels",
+    "description": "Tell us your niche and how long your video is. Get three short asks, and when to say each one.",
+    "ogImage": "/guide/three-asks/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free, all on this page",
+    "title": "Ask them *three times.*",
+    "sub": "One sentence each, **then straight back to the story**.",
+    "fan": [
+      {
+        "src": "/guide/three-asks/img/fan-1.jpg",
+        "alt": "Vikash's YouTube Studio: 7,699.3 watch hours in 365 days",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/three-asks/img/fan-2.jpg",
+        "alt": "Vikash's YouTube Studio: +281 subscribers in 365 days",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/three-asks/img/fan-3.jpg",
+        "alt": "YouTube Help: from Feb. 1, 2027, new creators need 8,000 qualified watch hours in the last 365 days, or 20M qualified Shorts views in the last 90 days, as well as 1k subscribers",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Three lines for your niche",
+      "When to say each one",
+      "The rule on hours and subs"
+    ]
+  },
+  "sections": [
+    {
+      "id": "lines",
+      "title": "Your *three lines*",
+      "nav": "Your three lines",
+      "lead": "Tell me about the video, and **I'll write them and time them**.",
+      "blocks": [
+        {
+          "type": "fillsheet",
+          "sheet": "triple",
+          "title": "My three asks",
+          "note": "The times are a starting point. If something exciting's happening then, wait until it's over."
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "title": "Why there are *three*",
+      "nav": "Why there are three",
+      "tone": "sand",
+      "lead": "Each one's for **somebody different**.",
+      "blocks": [
+        {
+          "type": "cards",
+          "items": [
+            {
+              "title": "Right after your intro",
+              "text": "\"I'm a small channel. If you like this, subscribing is free, and it helps me a lot.\" **It's for people who like being asked nicely.**"
+            },
+            {
+              "title": "In the middle",
+              "text": "\"Still here? Then this channel's for you. Subscribe.\" **It's for people who've already stayed.**"
+            },
+            {
+              "title": "Just before the end",
+              "text": "\"Part two's next week. Subscribe so you don't miss it.\" **It's for people who want the next one.** Only say it if there is one."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Say the last one **before** the ending, not after it. Once it's over, they've gone."
+        }
+      ]
+    },
+    {
+      "id": "vikash",
+      "title": "Why *Vikash* needs it",
+      "nav": "Why Vikash needs it",
+      "lead": "People watch him. **They don't subscribe.**",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/three-asks/img/vhours.jpg",
+            "alt": "Vikash's YouTube Studio: 7,699.3 watch hours in 365 days",
+            "frame": "plain",
+            "caption": "His watch hours over a year."
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/three-asks/img/vsubs.jpg",
+            "alt": "Vikash's YouTube Studio: +281 subscribers in 365 days",
+            "frame": "plain",
+            "caption": "His new subscribers, over the same year."
+          }
+        },
+        {
+          "type": "p",
+          "text": "When he sent me these, he **wasn't monetized**. He had the hours, but you need 1,000 subscribers as well."
+        },
+        {
+          "type": "p",
+          "text": "His first video was only shown 12 times in a day, so he's come a long way. I'm showing you now because everybody else only shows you the end."
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "title": "You need *both*",
+      "nav": "You need both",
+      "tone": "sand",
+      "lead": "To earn from ads, you need the **subscribers and the watch hours**.",
+      "blocks": [
+        {
+          "type": "ruleswitch",
+          "before": "**It changes on February 1, 2027.** Until then, new channels need 4,000 hours.",
+          "after": "**It changed on February 1, 2027.** New channels need 8,000 hours now.",
+          "inBefore": "**Already in the program?** You stay in. But accept the new terms in YouTube Studio by January 31, or you'll stop earning from February 1 until you do.",
+          "inAfter": "**Already in the program?** You're still in. If your ad money stopped on February 1, look in the Earn tab. You probably haven't accepted the new terms yet.",
+          "rows": [
+            [
+              "Subscribers",
+              "1,000",
+              "1,000"
+            ],
+            [
+              "Watch hours in a year",
+              "4,000",
+              "8,000"
+            ],
+            [
+              "Or Shorts views in 90 days",
+              "10M",
+              "20M"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/three-asks/img/rule.jpg",
+            "alt": "YouTube Help: from Feb. 1, 2027, new creators need 8,000 qualified watch hours in the last 365 days, or 20M qualified Shorts views in the last 90 days, as well as 1k subscribers",
+            "frame": "plain",
+            "caption": "YouTube's own page. Tap to read it.",
+            "href": "https://support.google.com/youtube/answer/12843009"
+          }
+        }
+      ]
+    },
+    {
+      "id": "reply",
+      "title": "Then *reply to everyone*",
+      "nav": "Reply to everyone",
+      "lead": "You're small, so you can. **Later on, you won't have time.**",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Answer every comment.",
+              "text": "Even if it's just a few words."
+            },
+            {
+              "title": "Ask them something back.",
+              "text": "\"Which one should I do next?\" is a good one."
+            },
+            {
+              "title": "Pin the best one.",
+              "text": "Then new people see somebody's home."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Your own number of views",
+              "href": "/guide/watch-hours?source=guide-triple",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "Turn your best video into five more",
+              "href": "/guide/best-video-again?source=guide-triple",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this can't do",
+          "tone": "sand",
+          "paras": [
+            "**It can't make people like the video.** Asking helps when they already do.",
+            "**We can't promise you a number.** We haven't tested these exact lines against saying nothing.",
+            "**Never buy subscribers or swap them.** YouTube can take them away, and your channel with them."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "One still going, *one there*",
+    "lead": "These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "vikash",
+      "client_ten"
+    ]
+  },
+  "vsl": {
+    "title": "Got your three lines? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Vikash's YouTube Studio, sent to Kevis: 7,699.3 watch hours and +281 subscribers.",
+    "YouTube Help 12843009 (Changes to the YouTube Partner Program) and 3399767 (Fake engagement policy).",
+    "The times in the tool: our own rules of thumb."
+  ]
+}

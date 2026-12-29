@@ -1,0 +1,218 @@
+{
+  "slug": "pick-your-excuse",
+  "keyword": "EXCUSE",
+  "video": {
+    "job": "students-1229-7",
+    "title": "Pick your excuse",
+    "ref": "my excuses video"
+  },
+  "promise": "Tap your excuse and get the first thing to do about it.",
+  "asOf": "undated",
+  "meta": {
+    "title": "Pick your excuse, get the first step | HeadStart Channels",
+    "description": "Too old, no time, no laptop, or nobody watching? Tap yours and get one thing to do about it tonight.",
+    "ogImage": "/guide/pick-your-excuse/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free, all on this page",
+    "title": "Pick your *excuse.*",
+    "sub": "Tap yours. You'll get **one thing to do**, and somebody who had the same one.",
+    "fan": [
+      {
+        "src": "/guide/pick-your-excuse/img/fan-1.jpg",
+        "alt": "One of Fahad's Shorts in YouTube Studio: 14,657,967 views, +20.8K subscribers",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/pick-your-excuse/img/fan-2.jpg",
+        "alt": "One of Pamela's Shorts in YouTube Studio: 8.4m views, +2.1k subscribers, $2,404.11 estimated revenue",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/pick-your-excuse/img/fan-3.jpg",
+        "alt": "I Renovated This $1 House (Start To Finish), by Tia Weston, 39:05, 10M views",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Four excuses",
+      "One first step each",
+      "A free sheet for all of them"
+    ]
+  },
+  "sections": [
+    {
+      "id": "pick",
+      "title": "Which one's *yours?*",
+      "nav": "Which one's yours?",
+      "lead": "Be honest. **Tap the real one.**",
+      "blocks": [
+        {
+          "type": "pickone",
+          "title": "What's stopping you?",
+          "options": [
+            {
+              "label": "I'm too old",
+              "head": "Copy a shape, not a video",
+              "paras": [
+                "**Sasha's 53.** He didn't know what Dropbox was. He studied channels that were working, and wrote down what they did.",
+                "**Tonight:** pick one video that's doing well in your niche. Write down the first thing they say.",
+                "[Open the five-box sheet](/guide/rival-homework?source=guide-excuse)"
+              ]
+            },
+            {
+              "label": "I've got no time",
+              "head": "Make one short one",
+              "paras": [
+                "**Pamela's got kids.** One of her Shorts was 30 seconds long, and took about an hour to edit.",
+                "**Tonight:** open your last Short and watch one second with the sound off. If you haven't got one, write one first line.",
+                "[Get ten first lines](/guide/first-second?source=guide-excuse)"
+              ]
+            },
+            {
+              "label": "I've got no laptop",
+              "head": "Put your time into the ending",
+              "paras": [
+                "**Fahad edits on his phone.** He says the script made the difference, not the editing.",
+                "**Tonight:** write the last line of a story in your notes app. You don't need anything else for that.",
+                "[Open the story sheet](/guide/last-line-first?source=guide-excuse)"
+              ]
+            },
+            {
+              "label": "Nobody's watching",
+              "head": "Ask one real person",
+              "paras": [
+                "**YouTube showed Ryan's first three videos 92 times altogether.** So he made videos about whatever his brother was stuck on.",
+                "**Tonight:** message one beginner and ask what just went wrong.",
+                "[Get the three questions](/guide/ask-one-person?source=guide-excuse)"
+              ]
+            }
+          ],
+          "note": "More than one? Do the first one tonight, and come back tomorrow."
+        }
+      ]
+    },
+    {
+      "id": "proof2",
+      "title": "They had *the same ones*",
+      "nav": "They had the same ones",
+      "tone": "sand",
+      "lead": "These aren't normal results. **But they're normal people.**",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/pick-your-excuse/img/pshort.jpg",
+            "alt": "One of Pamela's Shorts in YouTube Studio: 8.4m views, +2.1k subscribers, $2,404.11 estimated revenue",
+            "frame": "plain",
+            "caption": "No time: one of Pamela's Shorts."
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/pick-your-excuse/img/fahad.jpg",
+            "alt": "One of Fahad's Shorts in YouTube Studio: 14,657,967 views, +20.8K subscribers",
+            "frame": "plain",
+            "caption": "No laptop: one of Fahad's Shorts, edited on a phone."
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/pick-your-excuse/img/house.jpg",
+            "alt": "I Renovated This $1 House (Start To Finish), by Tia Weston, 39:05, 10M views",
+            "frame": "plain",
+            "caption": "Too old: study one that's working. Tap to watch this one.",
+            "href": "https://www.youtube.com/watch?v=ZMMUemMiocs"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ten",
+      "title": "Your first *ten minutes*",
+      "nav": "Your first ten minutes",
+      "lead": "Do this now, **before you close the page**.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Tap your excuse up there.",
+              "text": ""
+            },
+            {
+              "title": "Open its page.",
+              "text": "It's free, and there's a sheet to fill in."
+            },
+            {
+              "title": "Fill in one box.",
+              "text": "Just one. You can finish it tomorrow, and it'll still be there on this phone."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "I'm too old: the five-box sheet",
+              "href": "/guide/rival-homework?source=guide-excuse",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "No time: ten first lines",
+              "href": "/guide/first-second?source=guide-excuse",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "No laptop: the story sheet",
+              "href": "/guide/last-line-first?source=guide-excuse",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "Nobody's watching: the three questions",
+              "href": "/guide/ask-one-person?source=guide-excuse",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "Some of them are real",
+          "tone": "sand",
+          "paras": [
+            "**You might really have no time.** If this isn't the month for it, that's fine. It'll still be here.",
+            "**A first step isn't a result.** All four of them kept going after it, and most people take longer than they did."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "The *other two*",
+    "lead": "These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "sasha_ad",
+      "ryan"
+    ]
+  },
+  "vsl": {
+    "title": "Picked yours? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Sasha's, Fahad's and Ryan's own interviews with Kevis, and Pamela's recorded calls.",
+    "Each person's own YouTube Studio screen."
+  ]
+}

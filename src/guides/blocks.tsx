@@ -9,6 +9,7 @@ import { FlopDoctor } from './stricttools';
 import { FiveChecks, MyFive, NextDoor, StuckCheck, TitleSwap } from './escapetools';
 import { FileRank, IfWho, WhoSwitch } from './exporttools';
 import { MashDone, MashMix, MashPairs } from './mashuptools';
+import { FillSheet } from './studenttools';
 import { NicheBoard } from './markertool';
 import { EightPlan, IsFull, PickOne, ViewsNeed } from './seedtools';
 import { Mover, Plants, StoryMap, TooLate } from './movietools';
@@ -925,6 +926,8 @@ function BlockView({ b }: { b: Block }) {
       return <MashDone b={b} />;
     case 'mashpairs':
       return <MashPairs b={b} />;
+    case 'fillsheet':
+      return <FillSheet b={b} />;
     case 'nicheboard':
       return <NicheBoard b={b} />;
     case 'viewsneed':
