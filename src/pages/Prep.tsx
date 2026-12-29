@@ -68,10 +68,10 @@ const proofCards = [
 ];
 
 const videoStories = [
-  { id: 'JKAP6p9nnh8', name: 'Fahad', caption: 'From a few hundred views to 15 million' },
   { id: 'YOALp81wuhU', name: 'Sasha', caption: '53, new to YouTube, monetised in 17 days' },
-  { id: 'q9mYCUKB5Vk', name: 'Pluto', caption: 'A job, a family, and a channel that pays' },
+  { id: 'JKAP6p9nnh8', name: 'Fahad', caption: 'From a few hundred views to 15 million' },
   { id: 'PmCeZxdI2nI', name: 'Anton', caption: '100K subscribers in 30 days' },
+  { id: 'q9mYCUKB5Vk', name: 'Pluto', caption: 'A job, a family, and a channel that pays' },
   { id: 'nMcltSa9_vw', name: 'Rich', caption: '$329 a day from 30-second videos' },
   { id: 'mcns8yAYJU8', name: 'Guilherme', caption: 'From flatlined uploads to $7K a month' },
 ];
