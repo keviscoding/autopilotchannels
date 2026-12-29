@@ -93,7 +93,10 @@ Only use what's really in my script. Don't make anything up.` };
 const TWIST: Field[] = [
   { k: 'title', label: 'Your best video so far', ph: 'like: I spent a day as the smallest player', big: true },
   { k: 'bit', label: "The bit you'll swap", ph: 'like: smallest' },
-  ...[1, 2, 3, 4, 5].map((n) => ({ k: `n${n}`, label: `Swap ${n}`, ph: ['like: biggest', 'like: oldest', 'like: slowest', 'like: only left-footed', 'like: newest'][n - 1] })),
+  ...[1, 2, 3, 4, 5].flatMap((n) => [
+    { k: `n${n}`, label: `Swap ${n}`, ph: ['like: biggest', 'like: oldest', 'like: slowest', 'like: only left-footed', 'like: newest'][n - 1] },
+    { k: `e${n}`, label: `How does ${n} end?`, ph: ['like: he breaks the goal', 'like: he scores the winner', 'like: he never gets the ball', 'like: he swaps feet', 'like: they pick him again'][n - 1] },
+  ]),
 ];
 function twist(v: Vals): Result {
   const title = tidy(v.title); const bit = bare(v.bit);
@@ -108,18 +111,26 @@ function twist(v: Vals): Result {
   if (same) return no(`"${same}" is what you've already got. That's the same video again.`);
   const twice = all.find((x, i) => all.findIndex((y) => low(y) === low(x)) !== i);
   if (twice) return no(`You've put "${twice}" in twice.`);
+  // Same situation, same outcome, over and over is on YouTube's list of what can't be monetized (Help 1311392): each one needs its own ending.
+  const used = [1, 2, 3, 4, 5].filter((n) => /[\p{L}\p{N}]/u.test(bare(v[`n${n}`])));
+  const ends = used.map((n) => tidy(v[`e${n}`]));
   const made = all.map((x) => up(title.slice(0, at) + x + title.slice(at + bit.length)));
+  const shown = made.map((text, i) => ({ label: words(ends[i]).length ? `Ends with: ${ends[i]}` : "You haven't said how it ends", text, cut: false }));
+  const open = ends.filter((e) => words(e).length < 2).length;
+  if (open) return { ok: false, head: `${open} ${open === 1 ? 'needs' : 'need'} an ending`, say: '**How does each one end?** If you can\'t say, or it ends the same way, drop it.', outs: shown };
+  const again = ends.findIndex((e, i) => ends.some((d, k) => k < i && alike(e, d) >= 0.7));
+  if (again > 0) return { ok: false, head: 'Two of them end the same way', say: `**Change how "${made[again]}" ends.** YouTube can stop paying you for the same ending over and over.`, outs: shown };
   return {
     ok: true, head: all.length === 5 ? 'Your next five' : `${all.length} so far`,
-    say: '**Something different has to happen in each one.** If you already know it would go the same way, drop it.',
-    outs: made.map((text, i) => ({ label: `${i + 1}`, text })),
+    say: 'Same start, one thing swapped, **and something different happens**.',
+    outs: shown,
     copy: { label: 'Check them with Claude', done: CLAUDE, text: `My best video was: ${title}
 I want to make it again with one thing changed. Here are my ideas:
-${made.map((x, i) => `${i + 1}. ${x}`).join('\n')}
+${made.map((x, i) => `${i + 1}. ${x}. It ends with: ${ends[i]}`).join('\n')}
 
 For each one, tell me:
 - what would happen in it that didn't happen in the first one
-- how it would end differently
+- if my ending is really different, or just sounds it
 - what I'd have to film or find
 
 If one would play out the same way as my first video, say so and drop it. YouTube doesn't pay for the same story over and over.
@@ -243,7 +254,7 @@ function triple(v: Vals): Result {
 export const SHEETS: Record<SheetId, Sheet> = {
   rival: { fields: RIVAL, run: rival, example: { first: "This house cost one dollar. Here's what's wrong with it.", look: 'Blue sky, yellow words, one person in front', pace: 'A new shot every 3 or 4 seconds', len: '12 minutes', end: 'They walk through the finished house', mine: 'a free boat' } },
   first: { fields: FIRST, run: first, example: { open: "Hey guys, today I'm going to show you a haunted hotel. Room nine has no door handle on the inside." } },
-  twist: { fields: TWIST, run: twist, example: { title: 'I spent a day as the smallest player', bit: 'smallest', n1: 'biggest', n2: 'oldest', n3: 'slowest', n4: 'only left-footed', n5: 'newest' } },
+  twist: { fields: TWIST, run: twist, example: { title: 'I spent a day as the smallest player', bit: 'smallest', n1: 'biggest', e1: 'he breaks the goal', n2: 'oldest', e2: 'he scores the winner', n3: 'slowest', e3: 'nobody passes to him, so he goes in goal', n4: 'only left-footed', e4: 'he has to take the penalty with his right', n5: 'newest', e5: 'they ask him to come back' } },
   ending: { fields: ENDING, run: ending, example: { who: 'the baker', last: "And that's when he found out the baker had been paying his rent.", first: "For two years, somebody paid this man's rent, and never left a name.", c1: "The landlord won't say who it is.", c2: 'The envelope smells of bread.', c3: 'The baker never lets him pay.' } },
   ask: { fields: ASK, run: ask, example: { new: 'air fryers', act: 'cook chicken in an air fryer', bad: 'it came out dry', fix: 'get a meat thermometer' } },
   triple: { fields: TRIPLE, run: triple, example: { niche: 'old shipwrecks', len: '12', next: 'the ship that sank twice' } },

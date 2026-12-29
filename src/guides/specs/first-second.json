@@ -20,7 +20,7 @@
     "fan": [
       {
         "src": "/guide/first-second/img/fan-1.jpg",
-        "alt": "Pamela's YouTube Studio, How viewers engaged, last 7 days: 84.1% stayed to watch, 15.9% swiped away",
+        "alt": "Pamela's YouTube Studio, Key moments for audience retention on one Short: Stayed to watch 87.2%",
         "frame": "phone"
       },
       {
@@ -174,21 +174,21 @@
           "type": "figure",
           "img": {
             "src": "/guide/first-second/img/stayed.jpg",
-            "alt": "Pamela's YouTube Studio, How viewers engaged, last 7 days: 84.1% stayed to watch, 15.9% swiped away",
+            "alt": "Pamela's YouTube Studio, Key moments for audience retention on one Short: Stayed to watch 87.2%",
             "frame": "plain",
-            "caption": "Pamela's channel, over one week. The other number is who swiped away."
+            "caption": "One of Pamela's Shorts. 87.2% of people stayed."
           }
         },
         {
           "type": "steps",
           "items": [
             {
-              "title": "For your whole channel.",
-              "text": "Open YouTube Studio, then Analytics, then Content. Look for **How viewers engaged**."
-            },
-            {
               "title": "For one Short.",
               "text": "Open that Short's analytics and find **Key moments for audience retention**. Stayed to watch is in there."
+            },
+            {
+              "title": "For your whole channel.",
+              "text": "Open YouTube Studio, then Analytics, then Content. Look for **How viewers engaged**."
             }
           ]
         },
