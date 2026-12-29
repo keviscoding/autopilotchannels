@@ -18,6 +18,9 @@ export type Img = {
 
 export type Link = { label: string; href: string; icon?: string };
 
+/** A recorded video with chapters. `t` is in seconds. */
+export type CallClip = { src: string; poster: string; label: string; note: string; chapters: { t: number; title: string }[] };
+
 export type Block =
   /** `after` replaces `text` from 1 February 2027, when the ad rules change. */
   | { type: 'p'; text: string; after?: string; size?: 'lead' | 'small' }
@@ -150,6 +153,11 @@ export type Block =
   | { type: 'mashpairs'; pairs: { a: string; b: string; join: 'lens' | 'inside' | 'same' | 'versus'; title: string; seen: string }[] }
   /** Student-story pages: one checked sheet each (student.ts). */
   | { type: 'fillsheet'; sheet: 'rival' | 'first' | 'twist' | 'ending' | 'ask' | 'triple'; title: string; note?: string }
+  /** LESSON page (first-call). */
+  | { type: 'feedperson'; title: string; note?: string; people: { label: string; who: string }[] }
+  | { type: 'deadcount'; title: string; note?: string; example: { name: string; marks: string; done: boolean } }
+  | { type: 'dropcheck'; title: string; note?: string; examples: { label: string; q: { v1: string; m1: string; v2: string; m2: string } }[] }
+  | { type: 'showncheck'; title: string; note?: string; example: { imp: string; ctr: string; age: 'new' | 'old' } }
   | { type: 'nicheboard'; title: string; note?: string; example: { name: string; vids: string; over: string; like: string; who: string; mins: string; last: string; rpm: string }[] }
   | { type: 'viewsneed'; title: string; note?: string; target: number; rpm: number; low: number }
   | { type: 'week'; id: string; title: string; note?: string; long: string }
@@ -239,7 +247,9 @@ export type GuideSpec = {
   /** The video this page belongs to: our job id and its title/hook, so a reader knows they are in the right place. */
   video: { job: string; title: string;
     /** Shown instead of the quoted title, e.g. "my view jail reel": fits however he films the opening line. */
-    ref?: string; url?: string };
+    ref?: string; url?: string;
+    /** Replaces "Here is all of it." after the comment word. */
+    here?: string };
   /** What the video promised, in one line. The page must deliver all of it. */
   promise: string;
   /** Date the figures and screenshots were taken, shown under the page. */
@@ -255,6 +265,8 @@ export type GuideSpec = {
     img?: Img;
     /** Several phone screenshots fanned out instead of one picture. */
     fan?: Img[];
+    /** The page IS this video: it plays at the top, in place of the pictures. */
+    call?: CallClip;
     /** Small facts under the hero, e.g. "Free · MIT". */
     facts?: string[];
   };

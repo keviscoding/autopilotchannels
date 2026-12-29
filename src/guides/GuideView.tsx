@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import type { GuideSpec } from './types';
 import { Blocks, Icon, ProofCards, Shot } from './blocks';
+import { CallVideo } from './firsttools';
 import { Rich, scrollToId } from './rich';
 import { captureAttribution } from '../attribution';
 import './guides.css';
@@ -77,7 +78,7 @@ export default function GuideView({ spec }: { spec: GuideSpec }) {
               <div>
                 <b>Kevis Marr</b> <span className="gd-by__h">@kevis.marr</span>
                 <span className="gd-by__v">
-                  You commented <b>{word}</b> on {spec.video.ref || `“${spec.video.title}”`}. Here is all of it.
+                  You commented <b>{word}</b> on {spec.video.ref || `“${spec.video.title}”`}. {spec.video.here || 'Here is all of it.'}
                 </span>
               </div>
             </div>
@@ -100,6 +101,7 @@ export default function GuideView({ spec }: { spec: GuideSpec }) {
               </ul>
             )}
           </div>
+          {spec.hero.call && <div className="gd-hero__media gd-hero__media--call"><CallVideo c={spec.hero.call} /></div>}
           {(spec.hero.img || spec.hero.fan) && (
             <div className="gd-hero__media">
               {spec.hero.fan ? (

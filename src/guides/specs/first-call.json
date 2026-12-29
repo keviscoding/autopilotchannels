@@ -1,0 +1,463 @@
+{
+  "slug": "first-call",
+  "keyword": "LESSON",
+  "video": {
+    "job": "first-call-1229",
+    "title": "My first call with a new student",
+    "ref": "my reel",
+    "here": "Here's the call, and everything you need to do it yourself."
+  },
+  "promise": "The call with a new student, in chapters, and the tools to do the same checks tonight without paying.",
+  "asOf": "undated",
+  "meta": {
+    "title": "The call I had with a new student | HeadStart Channels",
+    "description": "Watch the call, then find a niche, check it isn't full, and plan your first seven days. It's all free.",
+    "ogImage": "/guide/first-call/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free, all on this page",
+    "title": "The call I had with *a new student*",
+    "sub": "It's about 3 and a half minutes. Watch it, then **do the same checks yourself tonight**. You don't have to buy anything.",
+    "call": {
+      "src": "/guide/first-call/call.mp4",
+      "poster": "/guide/first-call/img/poster.jpg",
+      "label": "Kevis on a call with a new student",
+      "note": "**This is my side of the call.** The student's side and the private screens are cut out.",
+      "chapters": [
+        {
+          "t": 0,
+          "title": "Look for who's failing"
+        },
+        {
+          "t": 34.4,
+          "title": "The custom feed"
+        },
+        {
+          "t": 109.4,
+          "title": "Pick one you like"
+        },
+        {
+          "t": 125.6,
+          "title": "How often to post"
+        },
+        {
+          "t": 135.3,
+          "title": "Already monetized?"
+        },
+        {
+          "t": 142.5,
+          "title": "Views or pay?"
+        },
+        {
+          "t": 148.8,
+          "title": "Is it a shadowban?"
+        },
+        {
+          "t": 158.9,
+          "title": "Stop consuming"
+        },
+        {
+          "t": 177.2,
+          "title": "No time to watch?"
+        },
+        {
+          "t": 201.0,
+          "title": "Before the next call"
+        }
+      ]
+    },
+    "facts": [
+      "Find a niche in ten minutes",
+      "Check if it's already full",
+      "A plan for your first 7 days",
+      "5 Claude prompts to copy"
+    ]
+  },
+  "sections": [
+    {
+      "id": "feed",
+      "title": "Type *a person*, not a niche",
+      "nav": "Type a person",
+      "lead": "YouTube will build you a feed for anyone. **So tell it who's watching.**",
+      "blocks": [
+        {
+          "type": "feedperson",
+          "title": "Who are you making videos for?",
+          "note": "It's free. You need to be signed in, with YouTube in English and your history on. It doesn't work on tablets.",
+          "people": [
+            {
+              "label": "A 40 year old American",
+              "who": "a 40 year old American would watch on a weekday evening"
+            },
+            {
+              "label": "A retired truck driver",
+              "who": "a retired truck driver who loves history would watch"
+            },
+            {
+              "label": "A night shift nurse",
+              "who": "a nurse would watch after a night shift"
+            },
+            {
+              "label": "A dad who fixes things",
+              "who": "a dad who fixes everything himself would watch on a Sunday"
+            },
+            {
+              "label": "An 80s kid",
+              "who": "someone who grew up in the 1980s and misses it would watch"
+            },
+            {
+              "label": "A true crime fan",
+              "who": "a woman in her fifties who loves true crime would watch before bed"
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "Where do I paste it?",
+          "blocks": [
+            {
+              "type": "figure",
+              "img": {
+                "src": "/guide/niche-radar/img/yt-steps.jpg",
+                "alt": "YouTube Help: go to Home, tap the plus sign at the top left, enter a prompt, then select Enter to create your feed",
+                "frame": "phone",
+                "caption": "YouTube's own steps for a phone. Tap to read them.",
+                "href": "https://support.google.com/youtube/answer/17081258"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "small",
+      "title": "Find a *small channel* with no face",
+      "nav": "Find a small channel",
+      "tone": "sand",
+      "lead": "Scroll past the famous ones. **You want one that's small and doing well anyway.**",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/custom-feed-niches/img/rug-card.jpg",
+            "alt": "Two videos in a custom feed. Why Every Kid Had This Exact Same Rug, by Millennial History: 354K views in 7 days, 59.6K subscribers",
+            "frame": "plain",
+            "caption": "Look at the one on the left. 59.6K subscribers, and 354K views in a week.",
+            "href": "https://www.youtube.com/@millennialhistoryofficial/videos"
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "More views than subscribers.",
+              "text": "A lot more. It means people who'd never heard of them are clicking."
+            },
+            {
+              "title": "Nobody on camera.",
+              "text": "Open a video and skip through it. If you only see pictures and hear a voice, you could make that."
+            },
+            {
+              "title": "At least three of the last five did well.",
+              "text": "If it's only one, that was luck. If it's three, save it."
+            },
+            {
+              "title": "Then change the person.",
+              "text": "You'll get a completely different feed. Do it for ten minutes and you've got a list."
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "What three out of five looks like",
+          "blocks": [
+            {
+              "type": "figure",
+              "img": {
+                "src": "/guide/niche-radar/img/millennial-history.jpg",
+                "alt": "Millennial History's newest videos: 65.6K subscribers, with 120K views in 2 days, 277K in 8 days and 628K in 12 days",
+                "frame": "phone",
+                "caption": "The same channel a bit later. Every one of these is doing well.",
+                "href": "https://www.youtube.com/@millennialhistoryofficial/videos"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dead",
+      "title": "Now look for *who's failing*",
+      "nav": "Look for who's failing",
+      "lead": "Everyone checks who's winning. **Count the ones who aren't.**",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Search the niche on YouTube.",
+              "text": "Filter it to this month."
+            },
+            {
+              "title": "Skip the big channels. Open the small ones.",
+              "text": "You need twenty. If there aren't twenty, count what's there."
+            },
+            {
+              "title": "Look at their last five videos.",
+              "text": "If they're still posting and every one's under 1,000 views, that channel's dead. A video from today doesn't count yet."
+            }
+          ]
+        },
+        {
+          "type": "deadcount",
+          "title": "The dead channel count",
+          "example": {
+            "name": "scary stories",
+            "marks": "ddaddadddaddaddaddad",
+            "done": false
+          },
+          "note": "**This is our rule of thumb, not a promise.** If half of them are dead, we'd walk away. Our example is made up."
+        },
+        {
+          "type": "p",
+          "text": "Say \"scary stories\" is full. **Try \"scary stories from lighthouse keepers\".** If you find four channels and three are getting views, that's the one I'd test."
+        }
+      ]
+    },
+    {
+      "id": "drop",
+      "title": "Is it the *views or the money*?",
+      "nav": "Views or money?",
+      "tone": "sand",
+      "lead": "If your money drops, don't change anything yet. **Find out which one went down.**",
+      "blocks": [
+        {
+          "type": "dropcheck",
+          "title": "Which one dropped?",
+          "examples": [
+            {
+              "label": "Example: views",
+              "q": {
+                "v1": "100,000",
+                "m1": "$400",
+                "v2": "50,000",
+                "m2": "$200"
+              }
+            },
+            {
+              "label": "Example: pay",
+              "q": {
+                "v1": "100,000",
+                "m1": "$400",
+                "v2": "100,000",
+                "m2": "$200"
+              }
+            }
+          ],
+          "note": "Use the same number of days for both. You'll find them in YouTube Studio, on the Earn tab (some people see Revenue). Pay per 1,000 views is what YouTube calls RPM."
+        },
+        {
+          "type": "p",
+          "text": "**Not earning yet?** Skip this one, and come back when you are."
+        }
+      ]
+    },
+    {
+      "id": "shown",
+      "title": "*Was it shown?*",
+      "nav": "Was it shown?",
+      "lead": "Before you say you're shadowbanned, **look at the impressions**. That's how many times YouTube showed your picture to people.",
+      "blocks": [
+        {
+          "type": "showncheck",
+          "title": "Shown, or not clicked?",
+          "example": {
+            "imp": "4,000",
+            "ctr": "2",
+            "age": "old"
+          },
+          "note": "Open the video in YouTube Studio and tap Reach. This is for long videos, because Shorts don't work with clicks. Under 1,000 impressions and under 3% are our own lines."
+        },
+        {
+          "type": "details",
+          "summary": "What's a normal click rate?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "YouTube says half of all channels and videos are **between 2% and 10%**."
+            },
+            {
+              "type": "figure",
+              "img": {
+                "src": "/guide/why-no-views/img/yt-ctr.jpg",
+                "alt": "YouTube Help: half of all channels and videos on YouTube have an impressions click-through rate between 2% and 10%",
+                "frame": "phone",
+                "caption": "YouTube's own page. Tap to read it.",
+                "href": "https://support.google.com/youtube/answer/7628154"
+              }
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "\"My trip to Norway\" could be **\"The town where nobody's allowed to die\"**. Same video, and now you want to know why."
+        }
+      ]
+    },
+    {
+      "id": "week",
+      "title": "Your *first seven days*",
+      "nav": "Your first 7 days",
+      "tone": "sand",
+      "lead": "One small job a day. **By Sunday you've posted one, and you know what to fix.**",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "first-call",
+          "title": "My first 7 days",
+          "items": [
+            {
+              "title": "Monday: find ten small channels.",
+              "text": "All getting views this month. Use the custom feed."
+            },
+            {
+              "title": "Tuesday: cross out the full niches.",
+              "text": "Do the dead channel count on each one."
+            },
+            {
+              "title": "Wednesday: pick one.",
+              "text": "Just one. If two are close, take the one you'd enjoy making."
+            },
+            {
+              "title": "Thursday: write the script.",
+              "text": "Start where something goes wrong."
+            },
+            {
+              "title": "Friday: voice and edit.",
+              "text": "Your phone's fine for the first one."
+            },
+            {
+              "title": "Saturday: post it.",
+              "text": "Even if you hate it."
+            },
+            {
+              "title": "Sunday: find where people left.",
+              "text": "Open the video in YouTube Studio and look at the audience retention line. Where does it fall? Fix that in video two."
+            }
+          ],
+          "note": "Your ticks stay on this phone. If you work long days, take two weeks. The order matters more than the days."
+        }
+      ]
+    },
+    {
+      "id": "claude",
+      "title": "Five jobs *for Claude*",
+      "nav": "5 Claude prompts",
+      "lead": "Fill in the two boxes, then **copy one at a time**.",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "5 jobs for Claude",
+          "note": "You can use the free version of Claude. It has a limit, so you might have to wait before the next one.",
+          "fields": [
+            {
+              "key": "niche",
+              "label": "Your niche",
+              "placeholder": "your niche"
+            },
+            {
+              "key": "idea",
+              "label": "Your video idea",
+              "placeholder": "your video idea"
+            }
+          ],
+          "items": [
+            {
+              "title": "The niche checker",
+              "where": "Paste in the small channels you found, with their last five view counts.",
+              "text": "I'm choosing a niche for a new YouTube channel. These are small channels I found, with the views on their last five videos:\n\n[PASTE: niche, channel name, five view counts, one channel per line]\n\nWhich of these niches is full of dead channels? Call a channel dead if all five videos are under 1,000 views.\nShow me the count for each niche. If I haven't given you enough channels to tell, say so. Only use the numbers I gave you."
+            },
+            {
+              "title": "The teacher",
+              "where": "For a long video you don't have time to watch. On YouTube, open the description and tap Show transcript.",
+              "text": "This is the transcript of a long YouTube video:\n\n[PASTE THE TRANSCRIPT]\n\nWhat are the five things I should do, in order?\nQuote the line each one comes from. If it's their opinion and not a fact, tell me. Don't add advice that isn't in there."
+            },
+            {
+              "title": "The first line",
+              "where": "Ten ways to start your video.",
+              "text": "My YouTube channel is about {niche}. This video is about {idea}.\n\nWrite ten first lines. Start where it goes wrong. Keep each one under fifteen words.\nNo hello, and no \"in this video\". Don't make up facts. If you need to know something, ask me first."
+            },
+            {
+              "title": "The boring check",
+              "where": "Do this before you record.",
+              "text": "This is my script for a YouTube video about {idea}:\n\n[PASTE YOUR SCRIPT]\n\nRead it like someone who's never heard of me. Where would you stop watching, and why?\nGive me the exact line, and the shortest fix. If there's more than one, start with the earliest."
+            },
+            {
+              "title": "The picture",
+              "where": "Three ideas for your thumbnail.",
+              "text": "My YouTube video is about {idea}. The channel is about {niche}.\n\nGive me three thumbnail ideas with one object and no more than three words.\nIt has to make sense on a phone, at the size of a stamp. Only show something that's really in the video."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**You still choose.** If you post whatever it gives you, it'll look like everyone else's."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Copy the bigger set of 50 prompts",
+              "href": "/guide/50-prompts?source=guide-lesson",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "More prompts for the custom feed",
+              "href": "/guide/custom-feed-niches?source=guide-lesson",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this can't do",
+          "tone": "sand",
+          "paras": [
+            "**It can't promise you views.** You've taken out some of the bad ideas before you start, and that's all.",
+            "**The numbers in the tools are our rules of thumb.** YouTube doesn't publish a line for a dead channel or a full niche.",
+            "**We haven't tested these prompts on your niche.** Check any facts before you say them on YouTube.",
+            "**It isn't the whole call.** The student's side is private, so it's not in there."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "They both *started quiet*",
+    "lead": "These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "ryan",
+      "vikash"
+    ]
+  },
+  "vsl": {
+    "title": "Done the checks? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The call: Kevis's own words, recorded with a new student. Only his side is used.",
+    "YouTube Help 17081258 (custom feeds) and 7628154 (impressions and click-through rate).",
+    "Millennial History: its own YouTube page and a custom feed on Kevis's computer, December 2026.",
+    "The day-by-day plan and the lines in the tools: our own rules of thumb. The scary stories, $400 and 4,000 impressions examples are made up."
+  ]
+}
