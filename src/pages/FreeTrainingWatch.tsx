@@ -172,9 +172,8 @@ export default function FreeTrainingWatch() {
   // Full testimonials for watch page - Pamela first, then all others
   const testimonials = [
     { name: 'Pamela', result: 'Past $10k a month, working on the channel once her kids are in bed', video: '/pamela-stats.mp4', poster: '/pamela-poster.jpg', location: 'Australia' },
-    { name: 'Theo', result: 'Went from nothing to $43,000 in a month', src: '/theo-dashboard.jpeg' },
     { name: 'Fahad', result: 'Monetised in 29 days', lead: 'From a few hundred views to 15 million', video: 'JKAP6p9nnh8' },
-    { name: 'Anton', result: '100K subscribers in 30 days', src: '/anton-100k.jpeg' },
+    { name: 'Anton', result: '35.2M views and 119K new subscribers in 28 days', src: '/proof/anton-28days.png' },
     { name: 'Pluto', result: '149M views and 38.7K new subscribers in 28 days', lead: 'A job, a family, and a channel that pays', video: 'q9mYCUKB5Vk' },
     { name: 'Sasha', result: '53, new to YouTube, monetised in 17 days', video: 'YOALp81wuhU' },
     { name: 'Guilherme', result: 'From flatlined uploads to $7K a month', video: 'mcns8yAYJU8' },
@@ -184,11 +183,9 @@ export default function FreeTrainingWatch() {
 
   // Same extra proof as the homepage #results section (images already in /public).
   const moreImages = [
-    { name: 'Fahad', result: 'Monetised in 29 days', src: '/fahad-29days.jpeg' },
-    { name: 'Pluto', result: '149M views and 38.7K new subscribers in 28 days', src: '/pluto-149m.jpeg' },
-    { name: 'Sasha', result: '1.4M views and $2,151 in 20 days', src: '/sasha-revenue.jpeg' },
-    { name: 'Pinoxy', result: '67M views and $7,573 in 28 days', src: '/pinoxy-revenue.png' },
-    { name: 'Theo', result: '$43,000 in a month', src: '/theo-43k.png' },
+    { name: 'Fahad', result: '14.7M views on one Short', src: '/proof/fahad-short.png' },
+    { name: 'Sasha', result: '1.4M views and $2,151 in 28 days', src: '/proof/sasha-28days.png' },
+    { name: 'Pinoxy', result: '67M views and $7,573 in 28 days', src: '/proof/pinoxy-28days.png' },
     { name: 'Bara', result: 'Silver play button on the wall', src: '/bara-playbutton.jpeg' },
   ];
 
@@ -355,7 +352,7 @@ export default function FreeTrainingWatch() {
 
           {showMore && (
             <>
-              <div className="proof-grid" style={{ marginTop: '32px' }}>
+              <div className="proof-grid" style={{ marginTop: '32px', alignItems: 'start' }}>
                 {moreImages.map((t, i) => (
                   <Reveal className="proof-card" key={t.src} delay={(i % 2) * 90}>
                     <div style={{ borderBottom: '1px solid var(--line)' }}>

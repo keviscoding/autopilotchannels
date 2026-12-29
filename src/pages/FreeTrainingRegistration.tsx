@@ -260,8 +260,7 @@ export default function FreeTrainingRegistration() {
   // Shortened proof testimonials for registration page (Pamela + 2 others)
   const testimonials = [
     { name: 'Pamela', result: 'Past $10k a month, working on the channel once her kids are in bed', video: '/pamela-stats.mp4', poster: '/pamela-poster.jpg', location: 'Australia' },
-    { name: 'Theo', result: 'Went from nothing to $43,000 in a month', src: '/theo-dashboard.jpeg' },
-    { name: 'Anton', result: '100K subscribers in 30 days', src: '/anton-100k.jpeg' },
+    { name: 'Anton', result: '35.2M views and 119K new subscribers in 28 days', src: '/proof/anton-28days.png' },
   ];
 
   return (
