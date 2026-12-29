@@ -1,0 +1,259 @@
+{
+  "slug": "last-line-first",
+  "keyword": "BAKER",
+  "video": {
+    "job": "students-1229-4",
+    "title": "Write the last line first",
+    "ref": "Fahad's story"
+  },
+  "promise": "A sheet for your last line, your first line and three clues, with a full example.",
+  "asOf": "undated",
+  "meta": {
+    "title": "Write the last line of your story first | HeadStart Channels",
+    "description": "Start with the ending, write a first line that hides it, then add three clues. A free sheet with a full worked example.",
+    "ogImage": "/guide/last-line-first/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free, all on this page",
+    "title": "Write the *last line first.*",
+    "sub": "Then the first line's easy, and the middle's **just three clues**.",
+    "fan": [
+      {
+        "src": "/guide/last-line-first/img/fan-1.jpg",
+        "alt": "One of Fahad's Shorts in YouTube Studio: 14,657,967 views, +20.8K subscribers",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/last-line-first/img/fan-2.jpg",
+        "alt": "Alabama farmer secretly paid pharmacy bills for those in need, by NBC News, 2:49, 81K views",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/last-line-first/img/fan-3.jpg",
+        "alt": "YouTube Help, Intros: what percentage of your audience still watched your video after the first 30 seconds",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "A story sheet",
+      "A full example",
+      "A real one to watch"
+    ]
+  },
+  "sections": [
+    {
+      "id": "sheet",
+      "title": "Your *story*",
+      "nav": "Your story",
+      "lead": "Don't start at the start. **What do they find out at the end?**",
+      "blocks": [
+        {
+          "type": "fillsheet",
+          "sheet": "ending",
+          "title": "My story",
+          "note": "It checks you haven't given the ending away. It can't tell if it's a good ending."
+        },
+        {
+          "type": "p",
+          "text": "**We haven't tested this prompt on your niche.** Read what comes back, and check any facts."
+        }
+      ]
+    },
+    {
+      "id": "example",
+      "title": "The rent and *the baker*",
+      "nav": "The rent and the baker",
+      "tone": "sand",
+      "lead": "**We made this one up,** so you can see how it fits together.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Write it in this order",
+            "What it says"
+          ],
+          "rows": [
+            [
+              "1. The last line",
+              "And that's when he found out the baker had been paying his rent."
+            ],
+            [
+              "2. The first line",
+              "For two years, somebody paid this man's rent, and never left a name."
+            ],
+            [
+              "3. A small clue",
+              "The landlord won't say who it is."
+            ],
+            [
+              "4. A stranger clue",
+              "The envelope smells of bread."
+            ],
+            [
+              "5. The one that nearly tells you",
+              "The baker never lets him pay."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The first line says **what** happened. It doesn't say **who**. That's why you stay."
+        },
+        {
+          "type": "p",
+          "text": "And when you hear the ending, all three clues make sense. If one doesn't, take it out."
+        }
+      ]
+    },
+    {
+      "id": "real",
+      "title": "A true one, *with a real secret*",
+      "nav": "A true one",
+      "lead": "It's from the news, and it's **nearly the same shape**.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/last-line-first/img/farmer.jpg",
+            "alt": "Alabama farmer secretly paid pharmacy bills for those in need, by NBC News, 2:49, 81K views",
+            "frame": "plain",
+            "caption": "Alabama farmer secretly paid pharmacy bills, by NBC News. Tap to watch it. Under three minutes.",
+            "href": "https://www.youtube.com/watch?v=1PNV4St14kI"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            "The part",
+            "What happens"
+          ],
+          "rows": [
+            [
+              "The start",
+              "A man walks into a pharmacy and asks if anybody can't afford their medicine."
+            ],
+            [
+              "A clue",
+              "He leaves a $100 bill, and makes them promise not to say who it's from."
+            ],
+            [
+              "Another clue",
+              "He comes back every month, for years."
+            ],
+            [
+              "The end",
+              "His family finds out. He'd given about $10,000."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The title gives it away, because it's news. **If you told it, you'd save who he was for last.**"
+        },
+        {
+          "type": "p",
+          "text": "With a true story, stick to what really happened. And if you made it up, don't call it true."
+        }
+      ]
+    },
+    {
+      "id": "fahad",
+      "title": "What changed for *Fahad*",
+      "nav": "What changed for Fahad",
+      "tone": "sand",
+      "lead": "Fahad edits on his phone. For months, a thousand views was a big thing.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/last-line-first/img/fahad.jpg",
+            "alt": "One of Fahad's Shorts in YouTube Studio: 14,657,967 views, +20.8K subscribers",
+            "frame": "plain",
+            "caption": "One of his Shorts. The baker story is ours, not his."
+          }
+        },
+        {
+          "type": "p",
+          "text": "He told us it wasn't the editing that changed. **It was the script.** His stories had an ending you wait for."
+        },
+        {
+          "type": "p",
+          "text": "It still took him four or five hours a video, one every other day. And it was his fourth or fifth one that hit a million."
+        }
+      ]
+    },
+    {
+      "id": "check",
+      "title": "Did they *stay for it?*",
+      "nav": "Did they stay for it?",
+      "lead": "YouTube shows you **where people leave**.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/last-line-first/img/intro.jpg",
+            "alt": "YouTube Help, Intros: what percentage of your audience still watched your video after the first 30 seconds",
+            "frame": "plain",
+            "caption": "For longer videos. Tap to read YouTube's page.",
+            "href": "https://support.google.com/youtube/answer/9314415"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Open the video in YouTube Studio, tap Analytics, and find **Key moments for audience retention**. If there's a big drop just before your ending, they'd probably guessed it."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Fix your first second",
+              "href": "/guide/first-second?source=guide-baker",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "Turn it into five more",
+              "href": "/guide/best-video-again?source=guide-baker",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this can't do",
+          "tone": "sand",
+          "paras": [
+            "**It can't make an ending good.** Tell it to a friend, and stop before the last line. If they ask who it was, you've got one.",
+            "**Not every Short gets millions.** Most don't."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people who kept going",
+    "lead": "These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "ryan",
+      "pamela_short"
+    ]
+  },
+  "vsl": {
+    "title": "Got your ending? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Fahad's own interview with Kevis, and one Short's screen from the YouTube Studio.",
+    "NBC News, Alabama farmer secretly paid pharmacy bills for those in need: its captions.",
+    "YouTube Help 9314415: key moments for audience retention."
+  ]
+}

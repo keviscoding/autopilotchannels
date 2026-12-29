@@ -1,0 +1,259 @@
+{
+  "slug": "rival-homework",
+  "keyword": "RIVALS",
+  "video": {
+    "job": "students-1229-1",
+    "title": "Sasha is 53",
+    "ref": "Sasha's story"
+  },
+  "promise": "The five-box sheet, a worked example, and the prompt that turns it into your own video.",
+  "asOf": "undated",
+  "meta": {
+    "title": "Study one rival video in five boxes | HeadStart Channels",
+    "description": "Pick a channel getting views right now, fill in five boxes about one video, and use the shape for your own story.",
+    "ogImage": "/guide/rival-homework/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free, all on this page",
+    "title": "Pick a rival. *Do your homework.*",
+    "sub": "One video, five boxes. You **keep the shape** and bring your own story.",
+    "fan": [
+      {
+        "src": "/guide/rival-homework/img/fan-1.jpg",
+        "alt": "I Renovated This $1 House (Start To Finish), by Tia Weston, 39:05, 10M views",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/rival-homework/img/fan-2.jpg",
+        "alt": "We Found Out What's Wrong With Our FREE Abandoned Yacht, by Elevated Fabworks, 54:10, 1.4M views",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/rival-homework/img/fan-3.jpg",
+        "alt": "EVERYTHING Went Wrong Moving Our FREE Abandoned Yacht!, by Elevated Fabworks, 1:20:01, 1.3M views",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "A five-box sheet",
+      "A worked example",
+      "One prompt for Claude"
+    ]
+  },
+  "sections": [
+    {
+      "id": "sheet",
+      "title": "Your *five boxes*",
+      "nav": "Your five boxes",
+      "lead": "Open one video that's doing well in your niche, and **fill these in while you watch**.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/rival-homework/img/house.jpg",
+            "alt": "I Renovated This $1 House (Start To Finish), by Tia Weston, 39:05, 10M views",
+            "frame": "plain",
+            "caption": "The house in our example. It's an older one, so pick something newer.",
+            "href": "https://www.youtube.com/watch?v=ZMMUemMiocs"
+          }
+        },
+        {
+          "type": "fillsheet",
+          "sheet": "rival",
+          "title": "My rival sheet",
+          "note": "It's saved on this phone, so you can come back to it."
+        },
+        {
+          "type": "p",
+          "text": "**We haven't tested this prompt on your niche.** Read what comes back, and check any facts."
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "title": "Pick one that's working *right now*",
+      "nav": "Pick one that works now",
+      "tone": "sand",
+      "lead": "Not the one that got ten million ages ago. **You want what people are clicking on now.**",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Search your niche on YouTube.",
+              "text": ""
+            },
+            {
+              "title": "Open a few channels and tap Videos.",
+              "text": "Look at the newest ones, not the biggest ones."
+            },
+            {
+              "title": "Find one that's done much better than the rest.",
+              "text": "If most of them get 10,000 and one got 200,000, that's your homework."
+            },
+            {
+              "title": "Check it's about a month old, or less.",
+              "text": "If the only big one's from two years ago, keep looking."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "example",
+      "title": "A house and *a boat*",
+      "nav": "A house and a boat",
+      "lead": "This one's our example. Look at **what stays and what goes**.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Theirs",
+            "Yours"
+          ],
+          "rows": [
+            [
+              "\"This house cost one dollar. Here's what's wrong with it.\"",
+              "\"This boat was free. Here's why nobody wanted it.\""
+            ],
+            [
+              "Something cheap",
+              "Something free"
+            ],
+            [
+              "Then something wrong",
+              "Then why nobody wanted it"
+            ],
+            [
+              "A house",
+              "**A boat.** This is the part you never copy."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "And it works for boats too. These two are real."
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/rival-homework/img/yacht.jpg",
+            "alt": "We Found Out What's Wrong With Our FREE Abandoned Yacht, by Elevated Fabworks, 54:10, 1.4M views",
+            "frame": "plain",
+            "caption": "Free, then what's wrong with it. Tap to watch it.",
+            "href": "https://www.youtube.com/watch?v=AOflta9RpCY"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/rival-homework/img/moving.jpg",
+            "alt": "EVERYTHING Went Wrong Moving Our FREE Abandoned Yacht!, by Elevated Fabworks, 1:20:01, 1.3M views",
+            "frame": "plain",
+            "caption": "The same channel, the same yacht.",
+            "href": "https://www.youtube.com/watch?v=gT5--uepVgU"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sasha",
+      "title": "What *Sasha* did",
+      "nav": "What Sasha did",
+      "tone": "sand",
+      "lead": "Sasha's 53, and before this, he didn't know what Dropbox was.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "His long videos couldn't get a hundred views. **It wasn't his age.** He kept switching formats."
+        },
+        {
+          "type": "p",
+          "text": "So he studied channels that were getting views at the time. What do they say first? What colours? How fast does it move?"
+        },
+        {
+          "type": "p",
+          "text": "His third video blew up, and he was monetized in 17 days. He went all in, and most people take a lot longer than that."
+        }
+      ]
+    },
+    {
+      "id": "dont",
+      "title": "What you *leave alone*",
+      "nav": "What you leave alone",
+      "lead": "The shape's fine to borrow. **These aren't.**",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "rival-dont",
+          "title": "Before you post it",
+          "items": [
+            {
+              "title": "The words are mine",
+              "text": "I haven't used any of their sentences."
+            },
+            {
+              "title": "The subject's mine",
+              "text": "Somebody who's seen theirs wouldn't think it's the same video."
+            },
+            {
+              "title": "The pictures are mine",
+              "text": "I haven't used their clips or their thumbnail."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Turn one video into five more",
+              "href": "/guide/best-video-again?source=guide-rivals",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "Fix the first second",
+              "href": "/guide/first-second?source=guide-rivals",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this can't do",
+          "tone": "sand",
+          "paras": [
+            "**It can't tell you why a video worked.** We can see what they did. We can't see what made people click.",
+            "**One video isn't proof.** If three videos do the same thing, that's a much better sign."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people who did the work",
+    "lead": "These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "sasha_ad",
+      "leandro"
+    ]
+  },
+  "vsl": {
+    "title": "Got your sheet? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Sasha's own interview with Kevis: age, Dropbox, switching formats, the third video, 17 days.",
+    "View counts: each video's card on its own channel page.",
+    "The checks in the sheet are our own rules of thumb."
+  ]
+}

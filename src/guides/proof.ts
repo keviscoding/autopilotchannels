@@ -67,6 +67,29 @@ export const PROOF: Record<string, Proof> = {
     img: '/guide/_shared/proof/leandro-insights.jpg',
     alt: "Leandro's channel insights: 236.9K views, 7.2K watch hours, 101,553 views in 48 hours",
   },
+  // Added 2026-12-29 (student-story pages). Cropped from recorded calls: no names, faces, titles or channels.
+  pamela_short: {
+    id: 'pamela_short',
+    who: 'Pamela, Australia',
+    line: 'One 30-second Short: 8.4 million views and $2,404.11, in its first 12 days or so. She says it took about an hour to edit.',
+    img: '/guide/_shared/proof/pamela-short.jpg',
+    alt: "One of Pamela's Shorts in YouTube Studio: 8.4m views, +2.1k subscribers, $2,404.11 estimated revenue",
+  },
+  // NEVER say or hint that Fahad was monetized: the revenue box is blank on his screen.
+  fahad: {
+    id: 'fahad',
+    who: 'Fahad, edits on his phone',
+    line: 'One Short: 14,657,967 views. Before that, 1,000 views was a big thing for him.',
+    img: '/guide/_shared/proof/fahad-short.jpg',
+    alt: "One of Fahad's Shorts in YouTube Studio: 14,657,967 views, +20.8K subscribers",
+  },
+  anton: {
+    id: 'anton',
+    who: 'Anton, teaches dance',
+    line: "35.2 million views in 28 days, and $847.78. He'd only been monetized for about ten of those days.",
+    img: '/guide/_shared/proof/anton-28.jpg',
+    alt: "Anton's YouTube Studio, 10 September to 7 October 2025: 35,151,913 views, +119.0K subscribers, $847.78 estimated revenue",
+  },
   // Added 2026-12-23 (HUMAN page): the same screen, saying only what it shows.
   leandro_views: {
     id: 'leandro_views',

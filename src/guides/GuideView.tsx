@@ -188,7 +188,7 @@ export default function GuideView({ spec }: { spec: GuideSpec }) {
       <footer className="footer gd-foot">
         <div className="container">
           <p className="gd-foot__asof">
-            Screenshots and figures on this page are from {spec.asOf}. Channels move every day: go and look rather than take our word for it.
+            {spec.asOf === 'undated' ? 'Screenshots and figures on this page are from the day we took them. They move every day, so go and look for yourself.' : <>Screenshots and figures on this page are from {spec.asOf}. Channels move every day: go and look rather than take our word for it.</>}
           </p>
           <div className="footer__legal" style={{ borderTop: 'none', marginTop: 0, paddingTop: 0 }}>
             <p>

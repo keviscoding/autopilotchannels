@@ -148,6 +148,8 @@ export type Block =
   | { type: 'mashmix'; title: string; note?: string }
   | { type: 'mashdone'; title: string; note?: string; example: { a: string; b: string; n: string; best: string } }
   | { type: 'mashpairs'; pairs: { a: string; b: string; join: 'lens' | 'inside' | 'same' | 'versus'; title: string; seen: string }[] }
+  /** Student-story pages: one checked sheet each (student.ts). */
+  | { type: 'fillsheet'; sheet: 'rival' | 'first' | 'twist' | 'ending' | 'ask' | 'triple'; title: string; note?: string }
   | { type: 'nicheboard'; title: string; note?: string; example: { name: string; vids: string; over: string; like: string; who: string; mins: string; last: string; rpm: string }[] }
   | { type: 'viewsneed'; title: string; note?: string; target: number; rpm: number; low: number }
   | { type: 'week'; id: string; title: string; note?: string; long: string }

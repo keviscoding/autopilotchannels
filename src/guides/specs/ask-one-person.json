@@ -1,0 +1,251 @@
+{
+  "slug": "ask-one-person",
+  "keyword": "CHICKEN",
+  "video": {
+    "job": "students-1229-5",
+    "title": "Ask one real person",
+    "ref": "Ryan's story"
+  },
+  "promise": "Three questions to ask one beginner, and the titles their answers turn into.",
+  "asOf": "undated",
+  "meta": {
+    "title": "Get your next video from one real person | HeadStart Channels",
+    "description": "Ask one beginner three questions, then turn what went wrong into a title. With a full air fryer example.",
+    "ogImage": "/guide/ask-one-person/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free, all on this page",
+    "title": "Ask *one person.*",
+    "sub": "Find somebody who's new at it. **What just went wrong** is your next video.",
+    "fan": [
+      {
+        "src": "/guide/ask-one-person/img/fan-1.jpg",
+        "alt": "Don't Cook a Whole Chicken in the Air Fryer Until You Try This Trick!, by Emma Kitchen Hacks, 118K views",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/ask-one-person/img/fan-2.jpg",
+        "alt": "The Air Fryers I'd KEEP if I Quit YouTube - Don't Buy an Air Fryer Until You Watch THIS, by Empowered Cooks, 433K views",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/ask-one-person/img/fan-3.jpg",
+        "alt": "Stop Using Your Air Fryer Wrong! 12 Common Mistakes, And How To Fix Them, by Sanjay Cooks, 1.6M views",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Three questions to send",
+      "A title maker",
+      "Three real titles"
+    ]
+  },
+  "sections": [
+    {
+      "id": "ask",
+      "title": "The *three questions*",
+      "nav": "The three questions",
+      "lead": "Send these to **one person** who's just started. Your mum's fine.",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "Send this",
+          "text": "Can I ask you three quick things?\n1. What were you trying to do last time?\n2. What went wrong?\n3. What did you try after that?"
+        },
+        {
+          "type": "p",
+          "text": "**Don't help them yet.** Just write down what they say, in their own words."
+        },
+        {
+          "type": "details",
+          "summary": "Don't know anybody?",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "title": "Look under a beginner video in your niche.",
+                  "text": "Sort the comments by newest."
+                },
+                {
+                  "title": "Find someone who's stuck.",
+                  "text": "Look for \"why does mine\" or \"I tried this and\"."
+                },
+                {
+                  "title": "Use what they said, not their name.",
+                  "text": "You're after the problem."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titles",
+      "title": "Now turn it into *a title*",
+      "nav": "Turn it into a title",
+      "tone": "sand",
+      "lead": "\"It went wrong\" becomes **\"don't do this until\"**.",
+      "blocks": [
+        {
+          "type": "fillsheet",
+          "sheet": "ask",
+          "title": "My title maker",
+          "note": "It puts your words into three shapes. You need to check the fix really works."
+        },
+        {
+          "type": "p",
+          "text": "**We haven't tested this prompt on your niche.** Read what comes back, and check any facts."
+        }
+      ]
+    },
+    {
+      "id": "example",
+      "title": "The *dry chicken*",
+      "nav": "The dry chicken",
+      "lead": "Say your mum got an air fryer.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "You ask",
+            "She says"
+          ],
+          "rows": [
+            [
+              "What were you trying to do?",
+              "Cook chicken in it."
+            ],
+            [
+              "What went wrong?",
+              "It came out dry."
+            ],
+            [
+              "What did you try next?",
+              "She gave up and used the oven."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "There's your video. **\"Don't cook chicken in an air fryer until you do this.\"**"
+        },
+        {
+          "type": "p",
+          "text": "Now find out what really fixes it. If it's food, or anything else that could hurt somebody, check it somewhere official first."
+        }
+      ]
+    },
+    {
+      "id": "real",
+      "title": "Real titles *like that*",
+      "nav": "Real titles like that",
+      "tone": "sand",
+      "lead": "These all start with **something going wrong**.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/ask-one-person/img/wrong.jpg",
+            "alt": "Stop Using Your Air Fryer Wrong! 12 Common Mistakes, And How To Fix Them, by Sanjay Cooks, 1.6M views",
+            "frame": "plain",
+            "caption": "Tap to watch it.",
+            "href": "https://www.youtube.com/watch?v=UOHz5sgvGDU"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/ask-one-person/img/fryer.jpg",
+            "alt": "The Air Fryers I'd KEEP if I Quit YouTube - Don't Buy an Air Fryer Until You Watch THIS, by Empowered Cooks, 433K views",
+            "frame": "plain",
+            "caption": "\"Don't buy\" is the same shape.",
+            "href": "https://www.youtube.com/watch?v=M8lEVMrBFBQ"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/ask-one-person/img/whole.jpg",
+            "alt": "Don't Cook a Whole Chicken in the Air Fryer Until You Try This Trick!, by Emma Kitchen Hacks, 118K views",
+            "frame": "plain",
+            "caption": "And here's the chicken.",
+            "href": "https://www.youtube.com/watch?v=7ocFHpM0ZdA"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ryan",
+      "title": "What *Ryan* did",
+      "nav": "What Ryan did",
+      "lead": "Ryan posted three videos, and YouTube showed them **92 times altogether**.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "His brother had just got a game he'd waited 13 years for. So wherever his brother was up to, **that was Ryan's next video**."
+        },
+        {
+          "type": "p",
+          "text": "If his brother was stuck on chapter two that night, lots of other people were too."
+        },
+        {
+          "type": "p",
+          "text": "Eleven days after that 92, he had a video on 335,000 views. Most won't do that. But asking didn't cost him anything."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Study a rival",
+              "href": "/guide/rival-homework?source=guide-chicken",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "Fix your first second",
+              "href": "/guide/first-second?source=guide-chicken",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this can't do",
+          "tone": "sand",
+          "paras": [
+            "**One person isn't everybody.** Search the title before you make it. If nobody's ever made anything like it, ask two more people.",
+            "**You still need the answer.** If you can't fix their problem, it isn't your video yet."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Ryan,* and one more",
+    "lead": "These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "ryan",
+      "leandro"
+    ]
+  },
+  "vsl": {
+    "title": "Got your title? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Ryan's own interview with Kevis: his brother, the titles, 92 impressions and 335,000 views.",
+    "View counts: each video's card on its own channel page.",
+    "The three questions and title shapes: our own."
+  ]
+}
