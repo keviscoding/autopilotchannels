@@ -10,6 +10,7 @@ import { FiveChecks, MyFive, NextDoor, StuckCheck, TitleSwap } from './escapetoo
 import { FileRank, IfWho, WhoSwitch } from './exporttools';
 import { MashDone, MashMix, MashPairs } from './mashuptools';
 import { FillSheet } from './studenttools';
+import { DeadCount, DropCheck, FeedPerson, ShownCheck } from './firsttools';
 import { NicheBoard } from './markertool';
 import { EightPlan, IsFull, PickOne, ViewsNeed } from './seedtools';
 import { Mover, Plants, StoryMap, TooLate } from './movietools';
@@ -928,6 +929,14 @@ function BlockView({ b }: { b: Block }) {
       return <MashPairs b={b} />;
     case 'fillsheet':
       return <FillSheet b={b} />;
+    case 'feedperson':
+      return <FeedPerson b={b} />;
+    case 'deadcount':
+      return <DeadCount b={b} />;
+    case 'dropcheck':
+      return <DropCheck b={b} />;
+    case 'showncheck':
+      return <ShownCheck b={b} />;
     case 'nicheboard':
       return <NicheBoard b={b} />;
     case 'viewsneed':
