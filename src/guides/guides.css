@@ -705,3 +705,18 @@
 .gd-nap__tick span { margin: 0 !important; font-size: 17px !important; }
 .gd-nap__t { margin-top: 16px; }
 .gd-nap__call { background: var(--green-700); color: #fff !important; }
+.gd-fifty__q { margin-top: 20px; padding: 16px; border-radius: 14px; background: #eef3f0; }
+.gd-fifty__q small { font-size: 14px; font-weight: 700; color: var(--green-700); }
+.gd-fifty__q label { margin-top: 6px !important; }
+.gd-fifty__q label b { display: block; font-family: var(--font-display); font-size: 21px; line-height: 1.25; margin-bottom: 12px; }
+.gd-fifty__q textarea { width: 100%; font: inherit; font-size: 17px; line-height: 1.45; padding: 12px; border: 1px solid #c9d3cd; border-radius: 10px; background: #fff; resize: vertical; box-sizing: border-box; }
+.gd-fifty__nav { display: flex; gap: 10px; margin-top: 12px; }
+.gd-fifty__nav button { min-height: 48px; padding: 0 22px; border-radius: 999px; border: 1.5px solid var(--green-700); background: #fff; color: var(--green-700); font: inherit; font-weight: 700; cursor: pointer; }
+.gd-fifty__nav .is-next { flex: 1; background: var(--green-700); color: #fff; }
+.gd-fifty__nav button:disabled { opacity: .4; cursor: default; }
+.gd-fifty__jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0; }
+.gd-fifty__jump button { min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid #c9d3cd; background: #fff; color: inherit; font: inherit; font-size: 15px; cursor: pointer; }
+.gd-fifty__jump .is-on { border-color: var(--green-700); box-shadow: inset 0 0 0 1px var(--green-700); font-weight: 700; }
+.gd-fifty__ch { margin: 16px 0 0; padding-left: 22px; }
+.gd-fifty__ch > li { margin-bottom: 12px; }
+.gd-fifty__ch ul { margin: 4px 0 0; padding-left: 18px; font-size: 15.5px; line-height: 1.45; overflow-wrap: anywhere; }
