@@ -156,6 +156,9 @@ export type Block =
   /** Same-ending page: five videos on paper, repeated endings ringed (endings.ts). `tenends` = the ten endings, worked through. */
   | { type: 'endsheet'; title: string; note?: string }
   | { type: 'tenends' }
+  /** Follow-ideas pages (follow.ts, followtools.tsx). `golist`: finished lines, each with a YouTube search for this month. */
+  | { type: 'owntitles'; title: string; note?: string }
+  | { type: 'golist'; button: string; items: { title: string; q: string; text?: string; flag?: string }[] }
   /** LESSON page (first-call). */
   | { type: 'feedperson'; title: string; note?: string; people: { label: string; who: string }[] }
   | { type: 'deadcount'; title: string; note?: string; example: { name: string; marks: string; done: boolean } }
