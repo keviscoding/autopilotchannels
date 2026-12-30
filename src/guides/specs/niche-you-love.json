@@ -1,0 +1,449 @@
+{
+  "slug": "niche-you-love",
+  "keyword": "RAILROAD",
+  "video": {
+    "job": "blackhat-feed-1230-3",
+    "title": "You still haven't picked a niche",
+    "ref": "my railroad reel"
+  },
+  "promise": "From something you love to one title: the prompt, two small channels, what to keep, what to change, and one worked all the way through.",
+  "asOf": "30 December 2026",
+  "meta": {
+    "title": "You love it, but you'd never call it a niche | HeadStart Channels",
+    "description": "Type in what you love, find two small channels doing well with it, keep how they make it, change the story, and finish with one title.",
+    "ogImage": "/guide/niche-you-love/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free, all on this page",
+    "title": "You love it. *Could it be your niche?*",
+    "sub": "Start with something you'd look up for free. **You'll finish with one title.**",
+    "fan": [
+      {
+        "src": "/guide/niche-you-love/img/fan-rails.jpg",
+        "alt": "Rails Remembered on YouTube: 708 subscribers, 10 videos",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/niche-you-love/img/fan-lines.jpg",
+        "alt": "Lines That Built the World on YouTube: 1.56K subscribers, 8 videos",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/niche-you-love/img/fan-search.jpg",
+        "alt": "YouTube search results for Lincoln's funeral train on an animated map",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "No camera",
+      "One example, start to finish",
+      "Works without Custom feed"
+    ]
+  },
+  "sections": [
+    {
+      "id": "type",
+      "title": "Type *yourself* in",
+      "nav": "Type yourself in",
+      "lead": "What do you love that you'd never call a niche? **Put that in the last box.**",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "Build your prompt",
+          "note": "The grey text is the one from the reel.",
+          "fields": [
+            {
+              "key": "age",
+              "label": "How old are you?",
+              "placeholder": "45"
+            },
+            {
+              "key": "who",
+              "label": "Where are you from?",
+              "placeholder": "American"
+            },
+            {
+              "key": "love",
+              "label": "What do you love?",
+              "placeholder": "old trains"
+            }
+          ],
+          "items": [
+            {
+              "title": "Paste this in",
+              "where": "Home, then **+ Custom feed**",
+              "text": "Long videos a {age} year old {who} who loves {love} would watch. Nobody talking to the camera."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "[Haven't got Custom feed? Do it this way](#without)."
+        },
+        {
+          "type": "p",
+          "text": "**Nothing good in it?** Take out your age and try again. Your feed won't look like ours either, because YouTube picks it for your account."
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "title": "Find *two small channels*",
+      "nav": "Find two small channels",
+      "tone": "sand",
+      "lead": "You're looking for two that make **the same kind of video**. These are ours. We found them by searching, not in a custom feed.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/niche-you-love/img/rails.jpg",
+            "alt": "Rails Remembered on YouTube: 708 subscribers and 10 videos. The First Major American Railroad Ever Abandoned has 42K views, the Chicago Great Western one has 29K",
+            "frame": "phone",
+            "caption": "708 subscribers, 10 videos. The one from the reel is on 42K. Tap to look.",
+            "href": "https://www.youtube.com/@RailsRemembered/videos"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/niche-you-love/img/lines.jpg",
+            "alt": "Lines That Built the World on YouTube: 1.56K subscribers and 8 videos. Transcontinental Railroads After 1869 has 85K views, the Santa Fe one has 51K",
+            "frame": "phone",
+            "caption": "1.56K subscribers, 8 videos, and one on 85K. Tap to look.",
+            "href": "https://www.youtube.com/@LinesThatBuilt/videos"
+          }
+        },
+        {
+          "type": "p",
+          "text": "**They're both a map with a line moving across it.** Not all of them do well, though. The newest ones on Rails Remembered only have a few hundred views so far."
+        },
+        {
+          "type": "twosmall",
+          "id": "railroad",
+          "title": "My two channels",
+          "note": "It's saved on this phone.",
+          "example": {
+            "c": [
+              {
+                "name": "Rails Remembered",
+                "vids": "10",
+                "subs": "708",
+                "best": "42K",
+                "when": "new"
+              },
+              {
+                "name": "Lines That Built the World",
+                "vids": "8",
+                "subs": "1.56K",
+                "best": "85K",
+                "when": "new"
+              }
+            ],
+            "why": "A railroad that disappeared, on a map"
+          }
+        }
+      ]
+    },
+    {
+      "id": "keep",
+      "title": "Keep how it looks. *Change the story.*",
+      "nav": "Keep one thing, change one thing",
+      "lead": "When something works, people copy it. **We found about ten more channels making train maps,** and some of those videos have under 50 views.",
+      "blocks": [
+        {
+          "type": "keepchange",
+          "title": "My first video",
+          "note": "It's saved on this phone.",
+          "example": {
+            "copies": "10",
+            "keep": "animated map",
+            "story": "Lincoln funeral train",
+            "found": "1",
+            "title": "The Train That Carried Lincoln Home: 1,654 Miles on a Map"
+          }
+        }
+      ]
+    },
+    {
+      "id": "train",
+      "title": "The Lincoln train, *worked through*",
+      "nav": "One worked all the way through",
+      "tone": "sand",
+      "lead": "In 1865 a train carried Abraham Lincoln's body home, from Washington to Springfield, Illinois. **1,654 miles, through seven states.** It never went faster than 20 miles an hour.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/niche-you-love/img/search.jpg",
+            "alt": "YouTube search for Lincoln funeral train animated map: the first result is a 23-second animated path with 124 views, and the others tell it another way",
+            "frame": "phone",
+            "caption": "What came up when we searched it with \"animated map\". Tap to look.",
+            "href": "https://www.youtube.com/results?search_query=Lincoln+funeral+train+animated+map"
+          }
+        },
+        {
+          "type": "p",
+          "text": "**There are lots of videos about this train.** But in the first ten here, only one shows the journey on a map. It's 23 seconds long, with 124 views. We found a Short that does it too, with 74."
+        },
+        {
+          "type": "p",
+          "text": "So the story isn't new. **Telling it this way nearly is.** That's what you're looking for in your own niche."
+        },
+        {
+          "type": "details",
+          "summary": "The route, with the dates",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Where",
+                "When, in 1865"
+              ],
+              "rows": [
+                [
+                  "Washington",
+                  "21 April, 8 a.m."
+                ],
+                [
+                  "Baltimore",
+                  "21 April"
+                ],
+                [
+                  "Harrisburg",
+                  "21 to 22 April"
+                ],
+                [
+                  "Philadelphia",
+                  "22 to 24 April"
+                ],
+                [
+                  "New York City",
+                  "24 to 25 April"
+                ],
+                [
+                  "Albany",
+                  "25 to 26 April"
+                ],
+                [
+                  "Buffalo",
+                  "27 April"
+                ],
+                [
+                  "Cleveland",
+                  "28 April"
+                ],
+                [
+                  "Columbus",
+                  "29 April"
+                ],
+                [
+                  "Indianapolis",
+                  "30 April"
+                ],
+                [
+                  "Michigan City",
+                  "1 May"
+                ],
+                [
+                  "Chicago",
+                  "1 to 2 May"
+                ],
+                [
+                  "Springfield",
+                  "3 May"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "He was buried in Springfield on 4 May. This is from [Wikipedia](https://en.wikipedia.org/wiki/State_funeral_of_Abraham_Lincoln). **Check every date somewhere else before you put it in a video.**"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Pick your own train, though.** Everybody who asked for this page has seen that one. And if your story's about somebody dying, tell it like it matters."
+        }
+      ]
+    },
+    {
+      "id": "maps",
+      "title": "Maps you're *allowed to use*",
+      "nav": "Maps you can use",
+      "lead": "Don't screenshot a map you found on Google. **These two tell you exactly what you can do.**",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Map",
+            "What they ask for"
+          ],
+          "rows": [
+            [
+              "[Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/)",
+              "Nothing. It's public domain, so you can change it and use it how you like."
+            ],
+            [
+              "[OpenStreetMap](https://www.openstreetmap.org/copyright)",
+              "You have to credit them where people can see it. If you change their data, you share it under the same licence."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Lines That Built the World uses the first one.** Zoom in on the corner of their Santa Fe thumbnail and it says so."
+        },
+        {
+          "type": "p",
+          "text": "They're today's maps, so an old railroad won't be on them. **You draw that line yourself.**"
+        },
+        {
+          "type": "checklist",
+          "id": "niche-love-map",
+          "title": "For any other old map",
+          "items": [
+            {
+              "title": "Find the page it came from",
+              "text": "Not the picture in the search results."
+            },
+            {
+              "title": "Look for the word \"rights\" or \"licence\"",
+              "text": "If you can't find it, don't use it."
+            },
+            {
+              "title": "Save the link and take a screenshot",
+              "text": "Then you've got it if anybody asks."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "title": "You've got a title. *Now what?*",
+      "nav": "You've got a title. Now what?",
+      "tone": "sand",
+      "lead": "Make that one. **Don't go looking for a better niche this week.**",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Your first five videos, one at a time",
+              "href": "/guide/first-five?source=guide-niche-you-love",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "The first night, step by step",
+              "href": "/guide/first-night?source=guide-niche-you-love",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "without",
+      "title": "No Custom feed? *Do it this way*",
+      "nav": "No Custom feed?",
+      "tone": "sand",
+      "lead": "Not everybody has it yet. It has to be in English, with your watch and search history on, and it isn't on tablets. **This works on the YouTube you've already got.**",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Get 20 subjects",
+              "text": "Paste this into ChatGPT or Claude. Change the person to yours.",
+              "copy": {
+                "label": "Prompt",
+                "text": "Give me 20 subjects that a 45 year old American who loves old trains would happily watch in the evening. No news, no politics."
+              }
+            },
+            {
+              "title": "Search them one at a time",
+              "text": "Straight into YouTube search."
+            },
+            {
+              "title": "Click the ones with nobody on camera",
+              "text": "Skip everything else. You're showing YouTube what you want."
+            },
+            {
+              "title": "Go back to Home",
+              "text": "You should start seeing more channels like them. It takes longer than a custom feed."
+            },
+            {
+              "title": "Then carry on here",
+              "text": "[Count the videos](#count), the same way."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Check if you can get Custom feed",
+              "href": "/guide/niche-radar?source=guide-niche-you-love#have",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "title": "What changes on *February 1st*",
+      "nav": "What changes on February 1st",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**Only if you're not monetized yet.** To earn from ads you need 1,000 subscribers and 4,000 hours watched in a year (or 10 million Shorts views in 90 days). **From February 1, 2027 it's 8,000 hours**, or 20 million Shorts views. [YouTube's rules](https://support.google.com/youtube/answer/12843009).",
+          "after": "**Only if you're not monetized yet.** To earn from ads you need 1,000 subscribers and 8,000 hours watched in a year (or 20 million Shorts views in 90 days). It was 4,000 hours until February 1, 2027. [YouTube's rules](https://support.google.com/youtube/answer/12843009)."
+        },
+        {
+          "type": "p",
+          "text": "**One video won't get you there,** and we can't promise you'll make it by any date. But you can't start counting hours until there's a video up."
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this can't tell you",
+          "tone": "sand",
+          "paras": [
+            "**We haven't tested the custom feed prompt.** It's a place to start. Change the words if your feed comes back weak.",
+            "**Loving it doesn't mean other people will watch it.** That's what the two channels are for. If you can't find two, try the next thing you love.",
+            "**Your first video might not take off.** Most don't.",
+            "**The numbers move.** We read them on 30 December 2026. Search your own idea again on the day you make it."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people we worked with",
+    "lead": "These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "leandro",
+      "pamela_short"
+    ]
+  },
+  "vsl": {
+    "title": "Got your title? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Rails Remembered and Lines That Built the World: their own YouTube pages, read 30 December 2026. The other channels: YouTube searches the same day, signed out.",
+    "The Lincoln train: Wikipedia, State funeral of Abraham Lincoln, read 30 December 2026.",
+    "The maps: Natural Earth's terms of use and OpenStreetMap's copyright page, read 30 December 2026.",
+    "Custom feed: support.google.com/youtube/answer/17081258. The watch hours: support.google.com/youtube/answer/12843009."
+  ]
+}
