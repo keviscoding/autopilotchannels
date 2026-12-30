@@ -67,6 +67,16 @@
         {
           "type": "p",
           "text": "**Don't use all ten the same way.** If somebody's behind the wardrobe every week, you're back where you started."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Got one? Write that last line first",
+              "href": "/guide/last-line-first?source=guide-same-ending",
+              "icon": "arrow-right"
+            }
+          ]
         }
       ]
     },
