@@ -153,6 +153,9 @@ export type Block =
   | { type: 'mashpairs'; pairs: { a: string; b: string; join: 'lens' | 'inside' | 'same' | 'versus'; title: string; seen: string }[] }
   /** Student-story pages: one checked sheet each (student.ts). */
   | { type: 'fillsheet'; sheet: 'rival' | 'first' | 'twist' | 'ending' | 'ask' | 'triple'; title: string; note?: string }
+  /** Same-ending page: five videos on paper, repeated endings ringed (endings.ts). `tenends` = the ten endings, worked through. */
+  | { type: 'endsheet'; title: string; note?: string }
+  | { type: 'tenends' }
   /** LESSON page (first-call). */
   | { type: 'feedperson'; title: string; note?: string; people: { label: string; who: string }[] }
   | { type: 'deadcount'; title: string; note?: string; example: { name: string; marks: string; done: boolean } }
