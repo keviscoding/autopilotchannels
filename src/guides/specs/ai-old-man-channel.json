@@ -86,29 +86,24 @@
         {
           "type": "table",
           "head": [
-            "Who",
-            "What he did",
+            "Who, and what he did",
             "The sentence"
           ],
           "rows": [
             [
-              "Cop",
-              "Shoots an Unarmed Man in His Bed in 2 Seconds",
+              "Cop Shoots an Unarmed Man in His Bed in 2 Seconds",
               "Judge Gives Him NO PRISON!"
             ],
             [
-              "Deputy",
-              "Drives Around a Barricade With 2 Women Locked in a Cage",
+              "Deputy Drives Around a Barricade With 2 Women Locked in a Cage",
               "18 YEARS!"
             ],
             [
-              "Cop",
-              "Throws a Cooler at a Fleeing Man's Head",
+              "Cop Throws a Cooler at a Fleeing Man's Head",
               "Then the Judge Says PRISON!"
             ],
             [
-              "Deputy",
-              "Gets 1 Year for Killing an Unarmed Man",
+              "Deputy Gets 1 Year for Killing an Unarmed Man",
               "Then the Feds Make It 12 YEARS!"
             ]
           ]
