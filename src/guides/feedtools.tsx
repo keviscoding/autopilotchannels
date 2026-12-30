@@ -2,7 +2,7 @@
 import type { Block } from './types';
 import { Rich } from './rich';
 import { CopyBtn, useSaved } from './sheets';
-import { fiveNotes, keepNotes, keepSearch, NO_FIVE, NO_KEEP, NO_SMALL, readClick, readCopies, readFive, readKeep, readSmall, readTwo, searchUrl, type Keep, type Small, type Subject } from './feed';
+import { fiveNotes, keepNotes, keepSearch, likesSay, lookNotes, NO_FIVE, NO_KEEP, NO_LOOK, NO_SMALL, readClick, readCopies, readFive, readKeep, readLook, readSmall, readThree, readTwo, searchUrl, type Keep, type Look, type Small, type Subject } from './feed';
 
 const texts = (x: unknown, keys: string[]) => !!x && keys.every((k) => typeof (x as Record<string, unknown>)[k] === 'string');
 const Out = ({ r }: { r: { state: string; head: string; say: string } }) => (
@@ -113,6 +113,51 @@ export function KeepChange({ b }: { b: Extract<Block, { type: 'keepchange' }> })
         {r.state === 'ok' && <CopyBtn label="Copy for my notes" text={() => keepNotes(k)} />}
         <button type="button" onClick={() => save(b.example)}>Show me the train</button>
         <button type="button" onClick={() => save(NO_KEEP)}>Clear</button>
+      </div>
+      {b.note && <p className="gd-end__note"><Rich text={b.note} /></p>}
+    </div>
+  );
+}
+
+const NO_LOOKS: Look[] = [NO_LOOK, NO_LOOK, NO_LOOK];
+const isLooks = (x: unknown) => Array.isArray(x) && x.length === 3 && x.every((l) => texts(l, Object.keys(NO_LOOK)) && ['', 'new', 'mid', 'old'].includes(l.when));
+export function ThreeLooks({ b }: { b: Extract<Block, { type: 'threelooks' }> }) {
+  const [p, save] = useSaved<Look[]>('gd-threelooks', NO_LOOKS, isLooks);
+  const put = (i: number, k: keyof Look, v: string) => save(p.map((x, j) => (j === i ? { ...x, [k]: v } : x)));
+  const all = readThree(p);
+  const box = (i: number, k: keyof Look, label: string, wide = false) => (
+    <label className={wide ? 'gd-two__w' : undefined}><span>{label}</span><input type="text" maxLength={k === 'name' ? 60 : 14} value={p[i][k]} placeholder={b.example[i][k]} onChange={(e) => put(i, k, e.target.value)} /></label>
+  );
+  return (
+    <div className="gd-end gd-look">
+      <b className="gd-end__title">{b.title}</b>
+      {p.map((l, i) => {
+        const r = readLook(l);
+        const likes = likesSay(l);
+        return (
+          <fieldset key={i} className="gd-two__c">
+            <legend>Channel {i + 1}</legend>
+            {box(i, 'name', 'Name', true)}
+            {box(i, 'subs', '1. Subscribers')}
+            <label><span>2. Biggest one went up</span>
+              <select value={l.when} onChange={(e) => put(i, 'when', e.target.value)}>
+                <option value="">Pick one</option><option value="new">Under a month</option><option value="mid">1 to 3 months</option><option value="old">Longer</option>
+              </select>
+            </label>
+            {box(i, 'best', '3. Views on it')}
+            {box(i, 'more', '4. Others over 20K')}
+            {box(i, 'likes', '5. Likes on it')}
+            {box(i, 'talk', 'Comments on it')}
+            {r.head && <p className={`gd-two__say is-${r.state}`} aria-live="polite"><b>{r.head}{r.head.endsWith('?') ? '' : '.'}</b> <Rich text={r.say} /></p>}
+            {likes && <p className="gd-two__say" aria-live="polite"><Rich text={likes} /></p>}
+          </fieldset>
+        );
+      })}
+      <Out r={all} />
+      <div className="gd-end__foot">
+        {all.state !== 'wait' && <CopyBtn label="Copy for my notes" text={() => lookNotes(p)} />}
+        <button type="button" onClick={() => save(b.example)}>Show me the three from the reel</button>
+        <button type="button" onClick={() => save(NO_LOOKS)}>Clear</button>
       </div>
       {b.note && <p className="gd-end__note"><Rich text={b.note} /></p>}
     </div>

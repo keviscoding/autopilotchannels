@@ -11,7 +11,7 @@ import { FileRank, IfWho, WhoSwitch } from './exporttools';
 import { MashDone, MashMix, MashPairs } from './mashuptools';
 import { FillSheet } from './studenttools';
 import { EndSheet, TenEnds } from './endingtool';
-import { FiveSubjects, KeepChange, TwoSmall } from './feedtools';
+import { FiveSubjects, KeepChange, ThreeLooks, TwoSmall } from './feedtools';
 import { DeadCount, DropCheck, FeedPerson, ShownCheck } from './firsttools';
 import { NicheBoard } from './markertool';
 import { EightPlan, IsFull, PickOne, ViewsNeed } from './seedtools';
@@ -937,6 +937,8 @@ function BlockView({ b }: { b: Block }) {
       return <TwoSmall b={b} />;
     case 'fivesubjects':
       return <FiveSubjects b={b} />;
+    case 'threelooks':
+      return <ThreeLooks b={b} />;
     case 'keepchange':
       return <KeepChange b={b} />;
     case 'tenends':
