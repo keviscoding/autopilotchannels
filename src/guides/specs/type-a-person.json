@@ -1,0 +1,581 @@
+{
+  "slug": "type-a-person",
+  "keyword": "KANGAROO",
+  "video": {
+    "job": "feed-easiest-1230",
+    "title": "Going for $10K a month on YouTube? Start here",
+    "ref": "my custom feed reel"
+  },
+  "promise": "What to type into custom feed, what to do without it, and one first video worked out to the end, with a link for every fact.",
+  "asOf": "30 December 2026",
+  "meta": {
+    "title": "Type a person, not a niche: find your first video | HeadStart Channels",
+    "description": "What to type into YouTube custom feed, the other way in if you haven't got it, and one full video worked out with a link for every fact.",
+    "ogImage": "/guide/type-a-person/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free, all on this page",
+    "title": "Type a person. *Find your first video.*",
+    "sub": "Every step from the reel, and one video worked out to the end. **This finds you a first video. It doesn't promise you any money.**",
+    "fan": [
+      {
+        "src": "/guide/type-a-person/img/fan-nemo.jpg",
+        "alt": "Nemo Explainer on YouTube: 966 subscribers",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/type-a-person/img/fan-truck.jpg",
+        "alt": "Truckiosity on YouTube: 1.64K subscribers",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "What to type",
+      "No custom feed? Still works",
+      "One full video"
+    ]
+  },
+  "sections": [
+    {
+      "id": "feed",
+      "title": "First, *type a person*",
+      "nav": "Type a person",
+      "lead": "On YouTube, go to Home, then **+ Custom feed**. On a phone it can just be a **+**. [Haven't got it?](#without)",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "My custom feed",
+          "note": "We haven't run these three. Change the words if your feed comes back weak.",
+          "fields": [
+            {
+              "key": "who",
+              "label": "Who are they?",
+              "placeholder": "a retired truck driver"
+            }
+          ],
+          "items": [
+            {
+              "title": "The one from the reel",
+              "where": "Start with this",
+              "text": "Long videos {who} would watch."
+            },
+            {
+              "title": "If you get people talking to the camera",
+              "where": "Try this next",
+              "text": "Long videos {who} would watch in the evening. Nobody talking to the camera. No news."
+            },
+            {
+              "title": "If you only get big channels",
+              "where": "Then this",
+              "text": "Long videos from small channels, explaining things {who} has seen a thousand times."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Not sure who to type?** Think of somebody you know who watches YouTube every night. What did they do for work?"
+        }
+      ]
+    },
+    {
+      "id": "without",
+      "title": "No Custom feed? *Do it this way*",
+      "nav": "No Custom feed?",
+      "tone": "sand",
+      "lead": "Not everybody has it yet. It has to be in English, with your watch and search history on, and it isn't on tablets. **This works on the YouTube you've already got.**",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Get 20 subjects",
+              "text": "Paste this into ChatGPT or Claude. Change the person to yours.",
+              "copy": {
+                "label": "Prompt",
+                "text": "Give me 20 things a retired truck driver has used, driven or argued about. Short, like something you'd type into YouTube."
+              }
+            },
+            {
+              "title": "Search them one at a time",
+              "text": "Straight into YouTube search."
+            },
+            {
+              "title": "Click the ones with nobody on camera",
+              "text": "Skip everything else. You're showing YouTube what you want."
+            },
+            {
+              "title": "Go back to Home",
+              "text": "You should start seeing more channels like them. It takes longer than a custom feed."
+            },
+            {
+              "title": "Then carry on here",
+              "text": "[Find the small ones](#count), the same way."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Check if you can get Custom feed",
+              "href": "/guide/niche-radar?source=guide-type-a-person#have",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "title": "Now find *the small ones*",
+      "nav": "Find the small ones",
+      "tone": "sand",
+      "lead": "Skip every channel you've heard of. **You want small channels with big views this month.** Here's two we'd save.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/type-a-person/img/truck.jpg",
+            "alt": "Truckiosity on YouTube, 1.64K subscribers: sleeper cabs 103K, semi truck trailers 129K",
+            "frame": "phone",
+            "caption": "1,640 subscribers. 103K and 129K.",
+            "href": "https://www.youtube.com/@Truckiosity/videos"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/type-a-person/img/nemo.jpg",
+            "alt": "Nemo Explainer on YouTube, 966 subscribers: 381K on Siberian truckers sleeping at -67, 120K on truckers sleeping at -40",
+            "frame": "phone",
+            "caption": "966 subscribers. 381K and 120K, both about truckers sleeping.",
+            "href": "https://www.youtube.com/@NemoExplainer/videos"
+          }
+        },
+        {
+          "type": "p",
+          "text": "We found these two by searching, not from that prompt. **Your feed will show you different ones.**"
+        },
+        {
+          "type": "checklist",
+          "id": "kangaroo-two",
+          "title": "Save a channel if",
+          "items": [
+            {
+              "title": "It's under 10,000 subscribers"
+            },
+            {
+              "title": "It got over 100,000 views on something this month or last"
+            },
+            {
+              "title": "Nobody's on camera"
+            },
+            {
+              "title": "You could make 20 videos like it"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Those numbers are our own rule, not YouTube's. **Get two channels before you go on.** One could be luck."
+        }
+      ]
+    },
+    {
+      "id": "title",
+      "title": "Take one title, *change one thing*",
+      "nav": "Change one thing",
+      "lead": "Type in the views on its last few videos. **It'll tell you if the big one's really big.**",
+      "blocks": [
+        {
+          "type": "fivex",
+          "title": "Is this the one to copy?",
+          "example": {
+            "views": "2.3K, 103K, 27K, 23K, 129K, 12K, 3.4K",
+            "old": "Every Type of Semi Truck Trailer Explained",
+            "mine": "Every Type of Tow Truck Explained"
+          },
+          "note": "Leave out any video it made with another channel. Truckiosity's got one like that, with 322K."
+        },
+        {
+          "type": "table",
+          "head": [
+            "What we changed it to",
+            "This month, on 30 December"
+          ],
+          "rows": [
+            [
+              "Every Type of Tow Truck Explained",
+              "**Nobody we could see.** [Look](https://www.youtube.com/results?search_query=every+type+of+tow+truck+explained&sp=EgIIBA%253D%253D)."
+            ],
+            [
+              "Every Type of Tugboat Explained",
+              "**Nobody we could see.** Plenty on how one works. [Look](https://www.youtube.com/results?search_query=every+type+of+tugboat+explained&sp=EgIIBA%253D%253D)."
+            ],
+            [
+              "Every Type of Garbage Truck Explained",
+              "**Nobody we could see.** Plenty on how one works. [Look](https://www.youtube.com/results?search_query=every+type+of+garbage+truck+explained&sp=EgIIBA%253D%253D)."
+            ],
+            [
+              "Every Type of Combine Harvester Explained",
+              "**Nobody we could see.** One goes through every part. [Look](https://www.youtube.com/results?search_query=every+type+of+combine+harvester+explained&sp=EgIIBA%253D%253D)."
+            ],
+            [
+              "Every Type of Fire Truck Explained",
+              "**Leave it.** We saw five in one month. [Look](https://www.youtube.com/results?search_query=every+type+of+fire+truck+explained&sp=EgIIBA%253D%253D)."
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/type-a-person/img/fire.jpg",
+            "alt": "Two videos called Every Type of Fire Truck Explained, posted this month: 3K and 377 views",
+            "frame": "phone",
+            "caption": "Same title, same month. So leave this one.",
+            "href": "https://www.youtube.com/results?search_query=every+type+of+fire+truck+explained&sp=EgIIBA%253D%253D"
+          }
+        },
+        {
+          "type": "p",
+          "text": "**Search it again on the day you start.** Somebody could've made it last night."
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "title": "Then *ask Claude*",
+      "nav": "Ask Claude",
+      "tone": "sand",
+      "lead": "Turn on web search first, so the links are real. **Change tow truck to yours.**",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "The question",
+          "text": "Give me ten types of tow truck. What each one's for, one thing drivers hate about it, and a link to where you found it."
+        },
+        {
+          "type": "p",
+          "text": "We ran that once, on 30 December 2026. It gave us ten types, with a link for each. **But it only found real drivers complaining about four of them, and it told us so.** We couldn't open the page for two of those, so we left them out."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Open every link",
+              "text": "Does the page really say that? If it doesn't, cut the line."
+            },
+            {
+              "title": "Fill the gaps yourself",
+              "text": "Read the comments under tow truck videos. Drivers love telling you what they hate."
+            },
+            {
+              "title": "Then say it your way",
+              "text": "Read it out loud. **If you wouldn't say it to a friend, change it.**"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "video",
+      "title": "The whole video, *worked out*",
+      "nav": "The whole video, worked out",
+      "lead": "**Every Type of Tow Truck Explained.** Ten types, about a minute on each. Take it if you want it.",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "The first 30 seconds",
+          "text": "There's a tow truck built to lift 75 tons and swing it round like a crane.\n\nAnd there's one that can take your car without the driver ever getting out.\n\nBut it all started with six men, some ropes, and a car stuck in a creek. That was in Tennessee. The man who had to get it out went and invented the tow truck, in 1916.\n\nSo here's every type, from the one that scratches your paint to the one you never want to see on your street. And at the end, the one that comes when all the others can't do it."
+        },
+        {
+          "type": "p",
+          "text": "The creek, the crane and the one that can take your car from inside the cab are all on [this page](https://en.wikipedia.org/wiki/Tow_truck). Now the ten. Every one's got a link."
+        },
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "Hook and chain",
+              "rows": [
+                {
+                  "label": "For",
+                  "text": "Junk cars, and cars on the way to the scrapyard."
+                },
+                {
+                  "label": "The bad part",
+                  "text": "The chains can damage the paint. [Where it says so](https://www.eldtnation.com/blog/different-types-of-tow-trucks-uses-features-and-recovery-applications)."
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "title": "Wheel lift",
+              "rows": [
+                {
+                  "label": "For",
+                  "text": "Short trips, and tight city streets. It picks up two wheels."
+                },
+                {
+                  "label": "The bad part",
+                  "text": "It can damage an all-wheel-drive car if two wheels stay on the ground. [Where it says so](https://www.jalopnik.com/2290008/flat-bed-vs-wheel-lift-tow-trucks-differences/)."
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "title": "Flatbed",
+              "rows": [
+                {
+                  "label": "For",
+                  "text": "Cars that can't roll, expensive cars, and long trips."
+                },
+                {
+                  "label": "The bad part",
+                  "text": "It's harder to get into a tight space. [Where it says so](https://www.jalopnik.com/2290008/flat-bed-vs-wheel-lift-tow-trucks-differences/)."
+                }
+              ]
+            },
+            {
+              "n": 4,
+              "title": "Boom truck",
+              "rows": [
+                {
+                  "label": "For",
+                  "text": "Getting a car out of a ditch, when the truck can't back up to it."
+                },
+                {
+                  "label": "The bad part",
+                  "text": "**We couldn't find one.** Ask a driver. [What it is](https://en.wikipedia.org/wiki/Tow_truck)."
+                }
+              ]
+            },
+            {
+              "n": 5,
+              "title": "Self-loader",
+              "rows": [
+                {
+                  "label": "For",
+                  "text": "Repossessions and badly parked cars. The driver works it from inside the cab."
+                },
+                {
+                  "label": "The bad part",
+                  "text": "**We couldn't find one.** Ask a driver. [What it is](https://en.wikipedia.org/wiki/Tow_truck)."
+                }
+              ]
+            },
+            {
+              "n": 6,
+              "title": "Lift flatbed",
+              "rows": [
+                {
+                  "label": "For",
+                  "text": "It lifts a parked car straight up and onto the bed. You'll see it a lot in Europe."
+                },
+                {
+                  "label": "The bad part",
+                  "text": "**We couldn't find one.** Ask a driver. [What it is](https://en.wikipedia.org/wiki/Tow_truck)."
+                }
+              ]
+            },
+            {
+              "n": 7,
+              "title": "Heavy-duty wrecker",
+              "rows": [
+                {
+                  "label": "For",
+                  "text": "Semis, buses and motor homes."
+                },
+                {
+                  "label": "The bad part",
+                  "text": "The job takes a lot longer, and the driveshaft's one reason why. [Where it says so](https://blog.agero.com/the-complexities-of-a-heavy-duty-tow)."
+                }
+              ]
+            },
+            {
+              "n": 8,
+              "title": "Sliding trailer",
+              "rows": [
+                {
+                  "label": "For",
+                  "text": "Moving heavy machines. It's a trailer, and [some people do recovery work with one](https://www.thetruckersreport.com/truckingindustryforum/posts/13129884)."
+                },
+                {
+                  "label": "The bad part",
+                  "text": "One hauler says the height and the weight would send them back for a lower trailer. [Where it says so](https://www.thetruckersreport.com/truckingindustryforum/posts/13134142)."
+                }
+              ]
+            },
+            {
+              "n": 9,
+              "title": "Army wrecker",
+              "rows": [
+                {
+                  "label": "For",
+                  "text": "Rescuing stuck army trucks."
+                },
+                {
+                  "label": "The bad part",
+                  "text": "**We couldn't find one.** Ask a driver. [What it is](https://en.wikipedia.org/wiki/Tow_truck)."
+                }
+              ]
+            },
+            {
+              "n": 10,
+              "title": "Rotator",
+              "rows": [
+                {
+                  "label": "For",
+                  "text": "The biggest crashes. [The arm turns like a crane](https://www.eldtnation.com/blog/different-types-of-tow-trucks-uses-features-and-recovery-applications)."
+                },
+                {
+                  "label": "The bad part",
+                  "text": "One person on a truckers' forum says some of them drive \"a bit squirrely\" with nothing on the back. [Where it says so](https://www.thetruckersreport.com/truckingindustryforum/posts/8962937)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "copy",
+          "label": "The ending",
+          "text": "So that's the one that comes when nothing else can. It started with six men and some ropes, and now there's a truck that turns like a crane.\n\nNext time you see one go past, look at the back. You'll know exactly which one it is.\n\nNow, have you ever wondered how a tiny tugboat moves a giant ship?"
+        }
+      ]
+    },
+    {
+      "id": "check",
+      "title": "Before *you record it*",
+      "nav": "Before you record it",
+      "tone": "sand",
+      "lead": "Four gaps, and a few things to look up.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "kangaroo-facts",
+          "title": "Do these first",
+          "items": [
+            {
+              "title": "Find the bad part for four of them",
+              "text": "Boom truck, self-loader, lift flatbed and army wrecker."
+            },
+            {
+              "title": "Check the forum ones with a real driver",
+              "text": "They're one person each. Say \"one driver says\", never \"drivers hate\"."
+            },
+            {
+              "title": "Check the 1916 story somewhere else too",
+              "text": "The towing museum in Chattanooga is a good place to look."
+            },
+            {
+              "title": "Get pictures you're allowed to use",
+              "text": "Or draw them. Ten simple drawings would do it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "title": "What changes on *February 1st*",
+      "nav": "What changes on February 1st",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**Only if you're not monetized yet.** To earn from ads you need 1,000 subscribers and 4,000 hours watched in a year (or 10 million Shorts views in 90 days). **From February 1, 2027 it's 8,000 hours**, or 20 million Shorts views. [YouTube's rules](https://support.google.com/youtube/answer/12843009).",
+          "after": "**Only if you're not monetized yet.** To earn from ads you need 1,000 subscribers and 8,000 hours watched in a year (or 20 million Shorts views in 90 days). It was 4,000 hours until February 1, 2027. [YouTube's rules](https://support.google.com/youtube/answer/12843009)."
+        },
+        {
+          "type": "p",
+          "text": "**One video won't get you there,** and we can't promise you'll make it by any date. But you can't start counting hours until there's a video up."
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "title": "What *you've got now*",
+      "nav": "What you've got now",
+      "tone": "sand",
+      "lead": "A person, a title and a script. And you haven't paid for anything.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "kangaroo-end",
+          "title": "You now have",
+          "items": [
+            {
+              "title": "A person to make videos for"
+            },
+            {
+              "title": "Two small channels they already watch"
+            },
+            {
+              "title": "A title nobody's made this month"
+            },
+            {
+              "title": "Ten parts, with a link for each"
+            },
+            {
+              "title": "The first 30 seconds"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Want help with yours?** Send me the word CHANNEL and tell me where you're at."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Message me CHANNEL",
+              "href": "https://ig.me/m/kevis.marr",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this can't promise",
+          "tone": "sand",
+          "paras": [
+            "**10K a month is what you might be going for. This page won't get you there on its own.** It finds you a first video, and that's all.",
+            "**We don't know what these channels earn.** Views don't tell you that.",
+            "**We haven't made the tow truck video.** It could get 40 views.",
+            "**We picked two channels that worked.** Lots of small ones never get a video like that.",
+            "**The numbers move.** We read them on 30 December 2026."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people we worked with",
+    "lead": "These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "leandro_views",
+      "fahad"
+    ]
+  },
+  "vsl": {
+    "title": "Got your title? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Truckiosity and Nemo Explainer: their own YouTube pages, read 30 December 2026.",
+    "The title searches: YouTube, This month, 30 December 2026.",
+    "Tow trucks: the pages linked beside each type, read 30 December 2026.",
+    "Custom feed: support.google.com/youtube/answer/17081258. The watch hours: support.google.com/youtube/answer/12843009."
+  ]
+}
