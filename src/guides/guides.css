@@ -689,3 +689,11 @@
 .gd-golist__flag { color: #8a5a00 !important; font-weight: 700; }
 .gd-kettle__q { margin-top: 14px; }
 .gd-two2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; margin-top: 14px; }
+.gd-row5 { border: 0; border-bottom: 1px solid #dfe6ee; margin: 0; padding: 14px 0 18px; min-width: 0; }
+.gd-row5 legend { font-family: var(--font-display); font-size: 17px; font-weight: 800; color: var(--green-700); padding: 0; float: left; width: 100%; }
+.gd-row5 legend + * { clear: both; }
+.gd-row5 label { margin-top: 12px; }
+.gd-row5__say { margin: 14px 0 0; padding: 10px 12px; border-radius: 10px; background: #eef3f0; font-size: 15.5px; line-height: 1.45; }
+.gd-row5__say.is-ok { background: #e3f4ea; }
+.gd-row5__say.is-mind { background: #fff4d9; }
+.gd-row5__say.is-bad { background: #fdeceb; }
