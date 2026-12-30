@@ -209,16 +209,16 @@
                 },
                 {
                   "label": "Your first video",
-                  "text": "Can Linux Mint Run on Almost No Memory?",
+                  "text": "Can a Windows 98 Laptop Still Go Online?",
                   "accent": true
                 },
                 {
                   "label": "When we searched it",
-                  "text": "**Two people just did it,** with 2 GB (4K views) and 1 GB (31 views). Go lower than they did, or change it."
+                  "text": "We didn't see the same one."
                 },
                 {
                   "label": "What's hard",
-                  "text": "You've got to run the test yourself, and record the screen."
+                  "text": "You need the old laptop, and you've got to film the test. **Never log in to anything or use a real password on it.** It hasn't had a security update in years."
                 }
               ],
               "links": [
@@ -344,12 +344,12 @@
                 },
                 {
                   "label": "Your first video",
-                  "text": "The Day a City Fell Into Jupiter",
+                  "text": "The Day a Moon Base Lost Its Power",
                   "accent": true
                 },
                 {
                   "label": "When we searched it",
-                  "text": "**This one's close.** YouTube showed us two titles for theirs, and the other was The Day a City Fell Into Saturn. Tell a different story, not just a different planet."
+                  "text": "We didn't see the same one. There are a few about surviving on the Moon."
                 },
                 {
                   "label": "What's hard",
@@ -553,12 +553,12 @@
             {
               "name": "Old computers",
               "titles": [
-                "Can Linux Mint Run on Almost No Memory?",
-                "Can ChromeOS Flex Save an Old Laptop?",
-                "Can Puppy Linux Bring Back a Dead Laptop?"
+                "Can a Windows 98 Laptop Still Go Online?",
+                "Can a Windows XP Laptop Still Go Online?",
+                "Can a 1990s Laptop Still Open a Website?"
               ],
-              "hard": "You've got to run the test yourself, and record the screen.",
-              "read": "your own test, and the system's own requirements page"
+              "hard": "You need the old laptop, and you've got to film the test. **Never log in to anything or use a real password on it.** It hasn't had a security update in years.",
+              "read": "your own test, and Microsoft's page on when its support ended"
             },
             {
               "name": "Strange places",
@@ -583,12 +583,12 @@
             {
               "name": "Space disasters",
               "titles": [
-                "The Day a City Fell Into Jupiter",
+                "The Day a Moon Base Lost Its Power",
                 "The Day the Lights Went Out Under Europa's Ice",
                 "The Last Night of a City on Mercury"
               ],
               "hard": "The animation has to be very good. And say it's made up.",
-              "read": "NASA on Jupiter, and a university page on what is under the clouds"
+              "read": "NASA on the place you pick, and a university page about it"
             },
             {
               "name": "Trucks",
