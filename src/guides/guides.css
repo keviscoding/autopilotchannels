@@ -783,3 +783,4 @@
 .gd-twenty__list li.is-cut > b { text-decoration: line-through; color: var(--fg-muted); font-weight: 500; }
 .gd-sunday__three { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 8px; }
 .gd-sunday__three label { align-content: end; }
+.gd .gd-fivex .gd-end__foot .gd-go { margin-top: 0; }

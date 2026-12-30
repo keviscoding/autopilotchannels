@@ -1,0 +1,486 @@
+{
+  "slug": "2027-plan",
+  "keyword": "TOMATO",
+  "video": {
+    "job": "pins-1230-growth",
+    "title": "2027 YouTube automation growth plan",
+    "ref": "my pinned reel"
+  },
+  "promise": "The whole 2027 plan on one page you can print, how to do every step, and one video planned from the title to the last line.",
+  "asOf": "30 December 2026",
+  "meta": {
+    "title": "The 2027 YouTube plan, on one page | HeadStart Channels",
+    "description": "Print it, then follow it one video at a time. How to do each step, a five-times checker, and one video planned all the way through.",
+    "ogImage": "/guide/2027-plan/og.jpg"
+  },
+  "hero": {
+    "kicker": "One page to print",
+    "title": "The 2027 YouTube plan. *One video at a time.*",
+    "sub": "Print it, or keep it on your phone. **Under it is how you do every step.**",
+    "fan": [
+      {
+        "src": "/guide/2027-plan/img/fan-hollow.jpg",
+        "alt": "Hollow Britain on YouTube: 743 subscribers and three videos",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/2027-plan/img/fan-plan.jpg",
+        "alt": "The 2027 plan, one page with boxes to tick",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "One page to print",
+      "Every step explained",
+      "One video planned for you"
+    ]
+  },
+  "sections": [
+    {
+      "id": "print",
+      "title": "The *one page*",
+      "nav": "The one page",
+      "lead": "Print one for every video you make.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/2027-plan/img/plan.jpg",
+            "alt": "The 2027 YouTube plan: five steps with boxes to tick and lines to write on",
+            "frame": "plain",
+            "caption": "Tap it to open the page you can print.",
+            "href": "/guide/2027-plan/plan.pdf"
+          }
+        },
+        {
+          "type": "p",
+          "text": "**Can't print from Instagram?** Tap the three dots at the top and open this page in your browser first."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Open it to print",
+              "href": "/guide/2027-plan/plan.pdf",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "people",
+      "title": "It isn't about *subscribers*",
+      "nav": "It isn't about subscribers",
+      "tone": "sand",
+      "lead": "People think YouTube sends your video to your subscribers. **It looks at each person and finds videos for them.**",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "[YouTube says that itself](https://support.google.com/youtube/answer/141805). So a tiny channel can still get seen."
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/2027-plan/img/hollow.jpg",
+            "alt": "Hollow Britain on YouTube, 743 subscribers: 87K, 32K and 46K views",
+            "frame": "phone",
+            "caption": "743 subscribers. Three videos.",
+            "href": "https://www.youtube.com/@HollowBritain/videos"
+          }
+        },
+        {
+          "type": "p",
+          "text": "**Now you've got three numbers to watch.** Did they click? Were they still there after 30 seconds? How long did they stay?"
+        },
+        {
+          "type": "table",
+          "head": [
+            "If this is bad",
+            "Fix this"
+          ],
+          "rows": [
+            [
+              "They don't click",
+              "The title and the thumbnail"
+            ],
+            [
+              "They leave in 30 seconds",
+              "Your first line"
+            ],
+            [
+              "They leave halfway",
+              "The question, and the small answers"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "click",
+      "title": "Get the *click*",
+      "nav": "Get the click",
+      "lead": "Don't start with your own idea. **Start with one that's already worked for somebody small.**",
+      "blocks": [
+        {
+          "type": "fivex",
+          "title": "Is it five times better?",
+          "example": {
+            "views": "364, 1.7K, 16K, 1.8K, 417, 120K",
+            "old": "How Truckers Sleep at -40°F With the Engine Off",
+            "mine": "How Trawler Crews Sleep in a Winter Storm"
+          },
+          "note": "It takes the biggest video and compares it to what's normal for the rest. Five times is our own rule, not YouTube's."
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/2027-plan/img/nemo.jpg",
+            "alt": "Nemo Explainer on YouTube, 966 subscribers: 1.7K, 1.8K, and 120K for How Truckers Sleep at -40°F With the Engine Off",
+            "frame": "phone",
+            "caption": "966 subscribers. Two normal ones, then the big one.",
+            "href": "https://www.youtube.com/@NemoExplainer/videos"
+          }
+        },
+        {
+          "type": "p",
+          "text": "**Try it with that channel.** Its last six are written in the box. Truckers got 120K, when it normally gets about 1.7K. Its biggest video ever is about truckers sleeping too. So you keep how they sleep, and you change who's sleeping. We didn't see one about trawler crews in the first ten results this month."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Then make three thumbnails",
+              "text": "Change the picture, not just the color. One with a face, one with a place, one with a thing."
+            },
+            {
+              "title": "Let YouTube test them",
+              "text": "In YouTube Studio on a computer, tap A/B Testing under the thumbnail and add all three. [You need advanced features turned on](https://support.google.com/youtube/answer/13861714), and it doesn't work on Shorts."
+            },
+            {
+              "title": "Then leave it alone",
+              "text": "**YouTube picks the one with the most watch time, not the most clicks.** It should be done within two weeks. If you change the title or the thumbnail, the test stops."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/2027-plan/img/test.jpg",
+            "alt": "YouTube Help: test up to three titles and thumbnails, and the one with the highest watch time is shown to everybody",
+            "frame": "phone",
+            "caption": "YouTube's own page about testing.",
+            "href": "https://support.google.com/youtube/answer/13861714"
+          }
+        }
+      ]
+    },
+    {
+      "id": "thirty",
+      "title": "Get past *30 seconds*",
+      "nav": "Get past 30 seconds",
+      "tone": "sand",
+      "lead": "YouTube has a number for this. It's called Intro, and it's [how many people are still watching after 30 seconds](https://support.google.com/youtube/answer/9314415).",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Your first line gives them what the title promised. Say the title out loud, then the line. **If they could be from two different videos, write the line again.**"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Don't start like this",
+            "Start like this"
+          ],
+          "rows": [
+            [
+              "Hey guys, welcome back. Today we're talking about Scotland.",
+              "Over a thousand herring boats used to fish from this harbor."
+            ],
+            [
+              "In this video I'll show you how truckers sleep.",
+              "It's minus 40, the engine's off, and the driver has to stay in there until morning."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stay",
+      "title": "Make them *stay*",
+      "nav": "Make them stay",
+      "lead": "One question at the start. A small answer about once a minute. **The full answer at the end.**",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "Plan it with Claude",
+          "text": "My video's called: [your title]\nIt's for: [one person]\nWhat I've read about it, with links: [paste it here]\n\nPlan a 10-minute video.\n1. First line: give them what the title promised.\n2. One question near the start that can't be answered in one sentence.\n3. Ten small answers, one for each minute. Each one should make them want the next one.\n4. The full answer to the question, right at the end.\n\nOnly use facts from what I pasted, and put the link beside each one. If you're missing something, tell me. Don't fill it in."
+        },
+        {
+          "type": "p",
+          "text": "That's a prompt we wrote for this page. We haven't tested it, so change whatever doesn't work for you."
+        }
+      ]
+    },
+    {
+      "id": "whole",
+      "title": "One video, *start to end*",
+      "nav": "One video, start to end",
+      "tone": "sand",
+      "lead": "This is the next one we'd make if we had that channel. **Take it if you want it.**",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "What",
+            "What we wrote"
+          ],
+          "rows": [
+            [
+              "Theirs",
+              "12 Yorkshire Pit Villages Britain Left Behind. **87K views.**"
+            ],
+            [
+              "What we changed",
+              "Yorkshire to Scotland. Mining to fishing."
+            ],
+            [
+              "Ours",
+              "**12 Scottish Fishing Villages Britain Left Behind**"
+            ],
+            [
+              "Search it",
+              "We looked on 30 December 2026. Dying Highland villages, yes. Fishing villages, no. [Look again before you start](https://www.youtube.com/results?search_query=12+scottish+fishing+villages+britain+left+behind&sp=EgIIBA%253D%253D)."
+            ],
+            [
+              "Three thumbnails",
+              "An empty harbor. An old boat on dry land. A row of closed shops by the sea."
+            ],
+            [
+              "First line",
+              "\"Over a thousand herring boats used to fish from this harbor.\""
+            ],
+            [
+              "The question",
+              "\"So where did they all go?\""
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Now the small answers.** You've still got work to do after this. It's three places, and you need twelve. Wikipedia's where you start, so check each one somewhere else too."
+        },
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "Small answer: how big it was",
+              "rows": [
+                {
+                  "label": "Fact",
+                  "text": "By the 1840s, more than 1,000 herring boats were reported in the harbor at Wick. [Where we read it](https://en.wikipedia.org/wiki/Wick,_Caithness)."
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "title": "Small answer: what it cost",
+              "rows": [
+                {
+                  "label": "Fact",
+                  "text": "One storm drowned 189 fishermen, and most of them came from Eyemouth. [Where we read it](https://en.wikipedia.org/wiki/Eyemouth_disaster)."
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "title": "Small answer: the best year",
+              "rows": [
+                {
+                  "label": "Fact",
+                  "text": "In 1907, two and a half million barrels were cured and sent abroad, mostly to Germany, Eastern Europe and Russia. [Where we read it](https://en.wikipedia.org/wiki/Fishing_industry_in_Scotland)."
+                }
+              ]
+            },
+            {
+              "n": 4,
+              "title": "Small answer: what closed with it",
+              "rows": [
+                {
+                  "label": "Fact",
+                  "text": "One boat builder in St Monans was there for over 200 years. Nobody builds boats in the village now. [Where we read it](https://en.wikipedia.org/wiki/St_Monans)."
+                }
+              ]
+            },
+            {
+              "n": 5,
+              "title": "The full answer, at the end",
+              "rows": [
+                {
+                  "label": "Fact",
+                  "text": "It wasn't one thing. Fewer and fewer people worked in fishing up to the Second World War. Then in the 1970s the herring ran so low that the fishing had to be closed. [Where we read it](https://en.wikipedia.org/wiki/Fishing_industry_in_Scotland)."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "winner",
+      "title": "When one *wins*",
+      "nav": "When one wins",
+      "lead": "When a video beats all your others, stop looking for ideas. **Make it again somewhere new.**",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "That's what Hollow Britain did. Old mining towns in Wales got 46K. Then Durham got 32K. Then Yorkshire got 87K. **The second one went down, and they still made the third.**"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Change this",
+            "Like this"
+          ],
+          "rows": [
+            [
+              "The place",
+              "Yorkshire, then Scotland"
+            ],
+            [
+              "The person",
+              "Truckers, then trawler crews"
+            ],
+            [
+              "The year",
+              "1955, then 1975"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hours",
+      "title": "Why *staying* matters more now",
+      "nav": "Why staying matters more now",
+      "tone": "sand",
+      "lead": "**Only if you're not monetized yet.** From February 1st, 2027, YouTube asks for more before it lets you in for ads.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "When",
+            "What you need for ads"
+          ],
+          "rows": [
+            [
+              "Until January 31st",
+              "1,000 subscribers, and 4,000 hours watched in a year"
+            ],
+            [
+              "From February 1st",
+              "1,000 subscribers, and **8,000 hours** watched in a year"
+            ],
+            [
+              "Or with Shorts",
+              "1,000 subscribers, and 20 million Shorts views in 90 days"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "[YouTube's page about it](https://support.google.com/youtube/answer/12843009). If you're already in, this doesn't change that."
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "title": "Before you *close this*",
+      "nav": "Before you close this",
+      "lead": "Don't start until you can tick all of these.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "tomato-end",
+          "title": "You now have",
+          "items": [
+            {
+              "title": "The plan, printed or saved"
+            },
+            {
+              "title": "A small channel with one big video"
+            },
+            {
+              "title": "A title with one thing changed",
+              "text": "And you've searched it."
+            },
+            {
+              "title": "A first line that matches the title"
+            },
+            {
+              "title": "A question, and the answer you're saving"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Want help with yours?** Send me the word CHANNEL and tell me where you're at."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Message me CHANNEL",
+              "href": "https://ig.me/m/kevis.marr",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this can't promise",
+          "tone": "sand",
+          "paras": [
+            "**You can follow all of it and still get no views.** Hollow Britain could've been lucky.",
+            "**Ryan's one person, not a promise.** His first three videos were shown 92 times. We changed the idea, and one got 335,000 views.",
+            "**Five times, and an answer every minute, are our own rules.** YouTube doesn't say either.",
+            "**We don't know what any of these channels earn.** Views don't tell you that.",
+            "**Numbers move.** We read these on 30 December 2026."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people we worked with",
+    "lead": "These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "leandro_views",
+      "ryan_dash"
+    ]
+  },
+  "vsl": {
+    "title": "Got the plan? *See how we pick the niche.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Who YouTube shows videos to: support.google.com/youtube/answer/141805.",
+    "The first 30 seconds: support.google.com/youtube/answer/9314415.",
+    "Testing thumbnails: support.google.com/youtube/answer/13861714.",
+    "The February 1st change: support.google.com/youtube/answer/12843009.",
+    "Hollow Britain and Nemo Explainer on YouTube, read 30 December 2026.",
+    "Scottish fishing: the Wikipedia pages linked beside each fact, read 30 December 2026.",
+    "Ryan's numbers: his own messages and channel, November and December 2026."
+  ]
+}
