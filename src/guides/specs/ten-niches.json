@@ -19,8 +19,8 @@
     "sub": "Two channels to study in each one, and what's hard about it. **Pick one tonight.**",
     "fan": [
       {
-        "src": "/guide/ten-niches/img/fan-hamster.jpg",
-        "alt": "Existential Hamster on YouTube: 5.88K subscribers",
+        "src": "/guide/ten-niches/img/fan-blackout.jpg",
+        "alt": "The Blackout Minute on YouTube: 2.97K subscribers",
         "frame": "phone"
       },
       {
@@ -193,15 +193,15 @@
               "n": 4,
               "title": "Old computers",
               "img": {
-                "src": "/guide/ten-niches/img/cheese.jpg",
-                "alt": "IWantMoreCheese on YouTube: 5.07K subscribers. This $25 OS Claims To Beat Windows 11 (It Doesn't), 289K views",
+                "src": "/guide/ten-niches/img/ussr.jpg",
+                "alt": "Meanwhile in the USSR on YouTube: 3.83K subscribers. How Soviet People Built Computers From Almost Nothing, 603K views",
                 "frame": "phone",
-                "href": "https://www.youtube.com/watch?v=sED0GYkevMk"
+                "href": "https://www.youtube.com/watch?v=HWNwqyUyhgE"
               },
               "rows": [
                 {
                   "label": "Study this one",
-                  "text": "IWantMoreCheese, 5.07K subscribers. **289K views** on \"This $25 OS Claims To Beat Windows 11 (It Doesn't)\""
+                  "text": "Meanwhile in the USSR, 3.83K subscribers. **603K views** on \"How Soviet People Built Computers From Almost Nothing\""
                 },
                 {
                   "label": "And this one",
@@ -209,22 +209,22 @@
                 },
                 {
                   "label": "Your first video",
-                  "text": "Can a Windows 98 Laptop Still Go Online?",
+                  "text": "How East Germans Built Computers From Almost Nothing",
                   "accent": true
                 },
                 {
                   "label": "When we searched it",
-                  "text": "We didn't see the same one."
+                  "text": "We didn't see the same one. One about an East German chip had 74 views."
                 },
                 {
                   "label": "What's hard",
-                  "text": "You need the old laptop, and you've got to film the test. **Never log in to anything or use a real password on it.** It hasn't had a security update in years."
+                  "text": "A lot of the best pages are in German, so you'll be translating. And you need photos of the real machines that you're allowed to use."
                 }
               ],
               "links": [
                 {
-                  "label": "IWantMoreCheese",
-                  "href": "https://www.youtube.com/@IWantMoreCheeses/videos",
+                  "label": "Meanwhile in the USSR",
+                  "href": "https://www.youtube.com/@MeanwhileintheUSSR/videos",
                   "icon": "arrow-right"
                 },
                 {
@@ -328,15 +328,15 @@
               "n": 7,
               "title": "Space disasters",
               "img": {
-                "src": "/guide/ten-niches/img/hamster.jpg",
-                "alt": "Existential Hamster on YouTube: 5.88K subscribers. Life in a City That Floats on Saturn, 612K views",
+                "src": "/guide/ten-niches/img/blackout.jpg",
+                "alt": "The Blackout Minute on YouTube: 2.97K subscribers. China's Rocket Flew Sideways. Nobody Knows How Many Died., 479K views",
                 "frame": "phone",
-                "href": "https://www.youtube.com/watch?v=1kAOJlQuUPo"
+                "href": "https://www.youtube.com/watch?v=I2LSoSMwglc"
               },
               "rows": [
                 {
                   "label": "Study this one",
-                  "text": "Existential Hamster, 5.88K subscribers. **612K views** on \"Life in a City That Floats on Saturn\""
+                  "text": "The Blackout Minute, 2.97K subscribers. **479K views** on \"China's Rocket Flew Sideways. Nobody Knows How Many Died.\""
                 },
                 {
                   "label": "And this one",
@@ -344,22 +344,22 @@
                 },
                 {
                   "label": "Your first video",
-                  "text": "The Day a Moon Base Lost Its Power",
+                  "text": "America's Rocket Blew Up in 13 Seconds. It Landed on Their Cars.",
                   "accent": true
                 },
                 {
                   "label": "When we searched it",
-                  "text": "We didn't see the same one. There are a few about surviving on the Moon."
+                  "text": "One about the same rocket, with 47 views. Not the same title."
                 },
                 {
                   "label": "What's hard",
-                  "text": "The animation has to be very good. And say it's made up."
+                  "text": "This really happened, in Florida in 1997. So every number has to be right, and you need footage you're allowed to use."
                 }
               ],
               "links": [
                 {
-                  "label": "Existential Hamster",
-                  "href": "https://www.youtube.com/@ExistentialHamster/videos",
+                  "label": "The Blackout Minute",
+                  "href": "https://www.youtube.com/@blackoutminute/videos",
                   "icon": "arrow-right"
                 },
                 {
@@ -553,12 +553,12 @@
             {
               "name": "Old computers",
               "titles": [
-                "Can a Windows 98 Laptop Still Go Online?",
-                "Can a Windows XP Laptop Still Go Online?",
-                "Can a 1990s Laptop Still Open a Website?"
+                "How East Germans Built Computers From Almost Nothing",
+                "How Yugoslavs Built Computers From Almost Nothing",
+                "How East German Kids Played Video Games Without Nintendo"
               ],
-              "hard": "You need the old laptop, and you've got to film the test. **Never log in to anything or use a real password on it.** It hasn't had a security update in years.",
-              "read": "your own test, and Microsoft's page on when its support ended"
+              "hard": "A lot of the best pages are in German, so you'll be translating. And you need photos of the real machines that you're allowed to use.",
+              "read": "a computer museum, and the Wikipedia page on the Z 1013, a kit people wired up at home"
             },
             {
               "name": "Strange places",
@@ -583,12 +583,12 @@
             {
               "name": "Space disasters",
               "titles": [
-                "The Day a Moon Base Lost Its Power",
-                "The Day the Lights Went Out Under Europa's Ice",
-                "The Last Night of a City on Mercury"
+                "America's Rocket Blew Up in 13 Seconds. It Landed on Their Cars.",
+                "Russia's Rocket Flipped Over and Crashed. A Part Was Fitted the Wrong Way.",
+                "Europe's Rocket Blew Up in Under a Minute. It Was the Software."
               ],
-              "hard": "The animation has to be very good. And say it's made up.",
-              "read": "NASA on the place you pick, and a university page about it"
+              "hard": "This really happened, in Florida in 1997. So every number has to be right, and you need footage you're allowed to use.",
+              "read": "the accident report, and the Wikipedia page on GPS IIR-1"
             },
             {
               "name": "Trucks",
