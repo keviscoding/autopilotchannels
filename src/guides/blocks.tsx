@@ -10,6 +10,7 @@ import { FiveChecks, MyFive, NextDoor, StuckCheck, TitleSwap } from './escapetoo
 import { FileRank, IfWho, WhoSwitch } from './exporttools';
 import { MashDone, MashMix, MashPairs } from './mashuptools';
 import { FillSheet } from './studenttools';
+import { GuessPairs, LastThree } from './guesstool';
 import { FiftyAsk } from './fiftytool';
 import { FiveRows, GoList, NapkinSheet, SixVideos, KettleSheet, OwnTitles, SwapPick } from './followtools';
 import { EndSheet, TenEnds } from './endingtool';
@@ -936,6 +937,10 @@ function BlockView({ b }: { b: Block }) {
       return <EndSheet b={b} />;
     case 'owntitles':
       return <OwnTitles b={b} />;
+    case 'guesspairs':
+      return <GuessPairs b={b} />;
+    case 'lastthree':
+      return <LastThree b={b} />;
     case 'fifty':
       return <FiftyAsk b={b} />;
     case 'napkin':

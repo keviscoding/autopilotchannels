@@ -159,6 +159,8 @@ export type Block =
   /** Follow-ideas pages (follow.ts, followtools.tsx). `golist`: finished lines, each with a YouTube search for this month. */
   | { type: 'owntitles'; title: string; note?: string }
   | { type: 'swappick'; title: string; note?: string; swaps: { not: string; make: string; like: string; line: string; look: string }[] }
+  | { type: 'guesspairs'; pairs: { title: string; a: { name: string; how: string; titles: string[] }; b: { name: string; how: string; titles: string[] }; answer: 'A' | 'B'; why: string; line: string }[] }
+  | { type: 'lastthree'; title: string; note?: string }
   | { type: 'fifty'; title: string; note?: string }
   | { type: 'napkin'; title: string; note?: string; call: { label: string; href: string } }
   | { type: 'sixvideos'; title: string; note?: string }

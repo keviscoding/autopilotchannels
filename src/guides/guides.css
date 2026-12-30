@@ -720,3 +720,14 @@
 .gd-fifty__ch { margin: 16px 0 0; padding-left: 22px; }
 .gd-fifty__ch > li { margin-bottom: 12px; }
 .gd-fifty__ch ul { margin: 4px 0 0; padding-left: 18px; font-size: 15.5px; line-height: 1.45; overflow-wrap: anywhere; }
+.gd-guess__pair { margin-bottom: 20px; }
+.gd-guess__made { margin: 4px 0 14px; font-size: 14px; font-weight: 700; color: #7a5a00; }
+.gd-guess__ch { display: flex; gap: 14px; padding: 16px; margin-top: 12px; border: 1px solid #dfe6ee; border-radius: 14px; background: #fff; }
+.gd-guess__ch > i { flex: none; width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; font-style: normal; font-family: var(--font-display); font-size: 20px; font-weight: 800; background: #e7ede9; color: var(--green-700); }
+.gd-guess__ch > div > b { font-size: 18px; }
+.gd-guess__ch p { margin: 4px 0 8px; font-size: 16px; line-height: 1.45; }
+.gd-guess__ch ul { margin: 0; padding-left: 18px; font-size: 15.5px; line-height: 1.5; }
+.gd-guess__ch.is-ours { border-color: var(--green-700); box-shadow: inset 0 0 0 1px var(--green-700); }
+.gd-guess__ch.is-ours > i { background: var(--green-700); color: #fff; }
+.gd-guess .gd-pick button { min-width: 72px; }
+.gd-guess__end button { display: inline-flex; align-items: center; min-height: 44px; border: 0; background: none; padding: 0 4px; font: inherit; font-weight: 700; color: var(--green-700); text-decoration: underline; cursor: pointer; }
