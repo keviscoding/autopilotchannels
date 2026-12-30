@@ -239,8 +239,8 @@ export type GuideSpec = {
    *  The page says "You commented <word>" only for `keyword` or one of these, never text from the URL. */
   alsoWords?: string[];
   /** A posted reel that SAYS an older guide's word gets its own page: that word's DM points here now (owner 12-21,
-   *  MONETIZE on dn9). Names the slug whose keyword this page takes over, so guide:check allows the shared word. */
-  takesKeywordFrom?: string;
+   *  MONETIZE on dn9). Names the slug (or slugs) whose keyword this page takes over, so guide:check allows the shared word. */
+  takesKeywordFrom?: string | string[];
   /** A paid follower ad's page (Meta ads): guide:check refuses money words, dollar signs and any proof but AD_PROOF. */
   ad?: boolean;
   source?: string;
