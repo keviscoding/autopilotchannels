@@ -19,8 +19,8 @@
     "sub": "Pick what you were going to start. **Get the swap, the reason, and where to look.**",
     "fan": [
       {
-        "src": "/guide/never-start/img/fan-wild.jpg",
-        "alt": "Wildisme on YouTube: 6.27K subscribers",
+        "src": "/guide/never-start/img/fan-latens.jpg",
+        "alt": "Latens on YouTube: 1.52K subscribers",
         "frame": "phone"
       },
       {
@@ -69,7 +69,7 @@
             {
               "not": "AI animal fights",
               "make": "One real question about one animal",
-              "like": "Like: \"Why are Nile crocodiles deadlier than saltwater ones?\"",
+              "like": "Like: \"Why do zebras have stripes?\"",
               "line": "The page lists the same situation again and again, with the same ending.",
               "look": "Studies you can read for free. Zoos and wildlife charities, if you email them."
             },
@@ -379,10 +379,10 @@
     },
     {
       "id": "three",
-      "title": "The three *from the reel*",
-      "nav": "The three from the reel",
+      "title": "Small channels *that did it*",
+      "nav": "Small channels that did it",
       "tone": "sand",
-      "lead": "Small channels, and each one went and found something. **Tap one to look for yourself.**",
+      "lead": "They both went and found something. **Tap one to look for yourself.**",
       "blocks": [
         {
           "type": "figure",
@@ -405,18 +405,8 @@
           }
         },
         {
-          "type": "figure",
-          "img": {
-            "src": "/guide/never-start/img/wild.jpg",
-            "alt": "Wildisme on YouTube: 6.27K subscribers. Why Nile Crocodiles Are Far Deadlier Than Saltwater Crocs has 605K views, Why Jaguars Are So Much More Dangerous Than Leopards has 278K",
-            "frame": "phone",
-            "caption": "Instead of AI animal fights. 6.27K subscribers, 605K on one video.",
-            "href": "https://www.youtube.com/@Wildisme/videos"
-          }
-        },
-        {
           "type": "p",
-          "text": "**Those are their big ones.** The first two have both got videos under a thousand views as well."
+          "text": "**Those are their big ones.** They've both got videos under a thousand views as well."
         }
       ]
     },
@@ -503,7 +493,7 @@
   },
   "sources": [
     "What can and can't be monetized: support.google.com/youtube/answer/1311392, read 30 December 2026.",
-    "Latens, The Forgotten Shift and Wildisme: their own YouTube pages, read 30 December 2026.",
+    "Latens and The Forgotten Shift: their own YouTube pages, read 30 December 2026.",
     "The ten swaps and their example titles are ours."
   ]
 }

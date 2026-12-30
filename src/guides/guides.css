@@ -736,3 +736,21 @@
 .gd-nap__dm blockquote { margin: 0 0 12px; padding: 12px 14px; border-radius: 10px; background: #eef3f0; font-weight: 700; overflow-wrap: anywhere; }
 .gd-oldjob__list li > * { min-width: 0; overflow-wrap: anywhere; }
 .gd-oldjob .gd-go { max-width: 100%; }
+.gd-month__top { display: flex; justify-content: space-between; margin: 10px 0 6px; font-size: 15.5px; }
+.gd-month__fill { margin: 14px 0; padding: 12px 14px; border: 1px solid var(--line); border-radius: 14px; background: #fff; }
+.gd-month__fill summary { min-height: 32px; font-weight: 700; cursor: pointer; }
+.gd-month__days { list-style: none; margin: 14px 0; padding: 0; display: grid; gap: 8px; }
+.gd-month__days > li { min-width: 0; border: 1px solid var(--line); border-radius: 14px; background: #fff; overflow: hidden; }
+.gd-month__days > li.is-open { border-color: var(--green-700); }
+.gd .gd-month__head { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 60px; padding: 10px 14px; border: 0; border-radius: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.gd-month__head i { flex: none; width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; font-style: normal; font-family: var(--font-display); font-weight: 800; background: #e7ede9; color: var(--green-700); }
+.gd-month__days > li.is-video .gd-month__head i { background: var(--green-700); color: #fff; }
+.gd-month__days > li.is-done .gd-month__head { opacity: .6; }
+.gd-month__head b { display: block; font-size: 16.5px; line-height: 1.3; }
+.gd-month__head small { font-size: 14px; color: var(--fg-muted); }
+.gd-month__body { padding: 2px 14px 16px; }
+.gd-month__body p { margin: 0 0 10px; font-size: 16px; line-height: 1.5; }
+.gd-month__say { font-weight: 700; }
+.gd-month__body blockquote { margin: 0; padding: 12px 14px; border-radius: 10px; background: #eef3f0; font-size: 15px; line-height: 1.5; white-space: pre-wrap; overflow-wrap: anywhere; }
+.gd-month__body .gd-month__have { margin-top: 14px; }
+.gd .gd-month__tick { min-height: 48px; width: 100%; border: 1px solid var(--green-700); border-radius: 99px; background: var(--green-700); color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
