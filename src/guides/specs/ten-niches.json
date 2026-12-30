@@ -1,0 +1,809 @@
+{
+  "slug": "ten-niches",
+  "keyword": "WALNUT",
+  "video": {
+    "job": "ten-of-ten-1230",
+    "title": "10/10 YouTube niches to start before Feb 1st",
+    "ref": "my ten niches reel"
+  },
+  "promise": "All ten niches with two channels to study in each, a first video, whether somebody has just made it, what is hard about it, and one planned from start to finish.",
+  "asOf": "30 December 2026",
+  "meta": {
+    "title": "Ten YouTube niches, with a first video for each | HeadStart Channels",
+    "description": "Ten niches, two channels to study in each, a first video title, what's hard about it, and one video planned all the way through.",
+    "ogImage": "/guide/ten-niches/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free, all on this page",
+    "title": "Ten niches. *Ten first videos.*",
+    "sub": "Two channels to study in each one, and what's hard about it. **Pick one tonight.**",
+    "fan": [
+      {
+        "src": "/guide/ten-niches/img/fan-hamster.jpg",
+        "alt": "Existential Hamster on YouTube: 5.88K subscribers",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/ten-niches/img/fan-truck.jpg",
+        "alt": "Truckiosity on YouTube: 1.64K subscribers",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/ten-niches/img/fan-nemo.jpg",
+        "alt": "Nemo Explainer on YouTube: 965 subscribers",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Two channels each",
+      "A first video each",
+      "One planned for you"
+    ]
+  },
+  "sections": [
+    {
+      "id": "ten",
+      "title": "All *ten*",
+      "nav": "All ten",
+      "lead": "The first channel in each has **under 6,000 subscribers and a video past 50,000 views.** We read them on 30 December.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**These are their good ones.** Most of these channels have videos that did a lot less, so look at all of them before you pick."
+        },
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "Prison life",
+              "img": {
+                "src": "/guide/ten-niches/img/life.jpg",
+                "alt": "Life Traced on YouTube: 2.42K subscribers. What Do Death Row Inmates Actually Do on Their Last Day?, 109K views",
+                "frame": "phone",
+                "href": "https://www.youtube.com/watch?v=qkqZdFkirJM"
+              },
+              "rows": [
+                {
+                  "label": "Study this one",
+                  "text": "Life Traced, 2.42K subscribers. **109K views** on \"What Do Death Row Inmates Actually Do on Their Last Day?\""
+                },
+                {
+                  "label": "And this one",
+                  "text": "Through the Torii, 442 subscribers. **198K views** on \"Japan's Death Row: They Tell You One Hour Before You Die\""
+                },
+                {
+                  "label": "Your first video",
+                  "text": "What Really Happens When a Doctor Goes to Prison",
+                  "accent": true
+                },
+                {
+                  "label": "When we searched it",
+                  "text": "We didn't see the same one."
+                },
+                {
+                  "label": "What's hard",
+                  "text": "Getting the facts right. These are real people."
+                }
+              ],
+              "links": [
+                {
+                  "label": "Life Traced",
+                  "href": "https://www.youtube.com/@LifeTraced/videos",
+                  "icon": "arrow-right"
+                },
+                {
+                  "label": "Through the Torii",
+                  "href": "https://www.youtube.com/@ThroughTheTorii/videos",
+                  "icon": "arrow-right"
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "title": "Dying towns",
+              "img": {
+                "src": "/guide/ten-niches/img/hollow.jpg",
+                "alt": "Hollow Britain on YouTube: 742 subscribers. 12 Yorkshire Pit Villages Britain Left Behind, 87K views",
+                "frame": "phone",
+                "href": "https://www.youtube.com/watch?v=Dm0GinL6eyA"
+              },
+              "rows": [
+                {
+                  "label": "Study this one",
+                  "text": "Hollow Britain, 742 subscribers. **87K views** on \"12 Yorkshire Pit Villages Britain Left Behind\""
+                },
+                {
+                  "label": "And this one",
+                  "text": "Johnny Roads, 10.1K subscribers. **105K views** on \"Why Nobody Can Enter This Abandoned Town on a Colorado Cliff\""
+                },
+                {
+                  "label": "Your first video",
+                  "text": "What Happened to Utica, New York?",
+                  "accent": true
+                },
+                {
+                  "label": "When we searched it",
+                  "text": "Mostly local news. We didn't see the same one."
+                },
+                {
+                  "label": "What's hard",
+                  "text": "Finding free pictures of one town. And people still live there, so be fair to them."
+                }
+              ],
+              "links": [
+                {
+                  "label": "Hollow Britain",
+                  "href": "https://www.youtube.com/@HollowBritain/videos",
+                  "icon": "arrow-right"
+                },
+                {
+                  "label": "Johnny Roads",
+                  "href": "https://www.youtube.com/@Johnny-Roads/videos",
+                  "icon": "arrow-right"
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "title": "Toxic parents",
+              "img": {
+                "src": "/guide/ten-niches/img/fam.jpg",
+                "alt": "FamPsyche on YouTube: 3.76K subscribers. Parents Who Hit vs Parents Who Talk, 693K views",
+                "frame": "phone",
+                "href": "https://www.youtube.com/watch?v=LBOLRZ8DqHc"
+              },
+              "rows": [
+                {
+                  "label": "Study this one",
+                  "text": "FamPsyche, 3.76K subscribers. **693K views** on \"Parents Who Hit vs Parents Who Talk\""
+                },
+                {
+                  "label": "And this one",
+                  "text": "Raised Two Ways, 7.3K subscribers. **170K views** on \"Same Childhood. One Became Strict, One Became Calm. (Age 6 to 65)\""
+                },
+                {
+                  "label": "Your first video",
+                  "text": "Why Toxic Parents Are So Nice in Public",
+                  "accent": true
+                },
+                {
+                  "label": "When we searched it",
+                  "text": "One close to it, with 10 views."
+                },
+                {
+                  "label": "What's hard",
+                  "text": "It's crowded. We looked at 32 of these channels on 27 December, and 19 were failing or had stopped."
+                }
+              ],
+              "links": [
+                {
+                  "label": "FamPsyche",
+                  "href": "https://www.youtube.com/@FamPsyche/videos",
+                  "icon": "arrow-right"
+                },
+                {
+                  "label": "Raised Two Ways",
+                  "href": "https://www.youtube.com/@raisedtwowayss/videos",
+                  "icon": "arrow-right"
+                }
+              ]
+            },
+            {
+              "n": 4,
+              "title": "Old computers",
+              "img": {
+                "src": "/guide/ten-niches/img/cheese.jpg",
+                "alt": "IWantMoreCheese on YouTube: 5.07K subscribers. This $25 OS Claims To Beat Windows 11 (It Doesn't), 289K views",
+                "frame": "phone",
+                "href": "https://www.youtube.com/watch?v=sED0GYkevMk"
+              },
+              "rows": [
+                {
+                  "label": "Study this one",
+                  "text": "IWantMoreCheese, 5.07K subscribers. **289K views** on \"This $25 OS Claims To Beat Windows 11 (It Doesn't)\""
+                },
+                {
+                  "label": "And this one",
+                  "text": "NCX Tech, 4.46K subscribers. **37K views** on \"Revive Your Old Laptop with This Lightweight Linux OS (Full Review)\""
+                },
+                {
+                  "label": "Your first video",
+                  "text": "Can Linux Mint Run on Almost No Memory?",
+                  "accent": true
+                },
+                {
+                  "label": "When we searched it",
+                  "text": "**Two people just did it,** with 2 GB (4K views) and 1 GB (31 views). Go lower than they did, or change it."
+                },
+                {
+                  "label": "What's hard",
+                  "text": "You've got to run the test yourself, and record the screen."
+                }
+              ],
+              "links": [
+                {
+                  "label": "IWantMoreCheese",
+                  "href": "https://www.youtube.com/@IWantMoreCheeses/videos",
+                  "icon": "arrow-right"
+                },
+                {
+                  "label": "NCX Tech",
+                  "href": "https://www.youtube.com/@NCXTech/videos",
+                  "icon": "arrow-right"
+                }
+              ]
+            },
+            {
+              "n": 5,
+              "title": "Strange places",
+              "img": {
+                "src": "/guide/ten-niches/img/coord.jpg",
+                "alt": "Coordinate X on YouTube: 1.64K subscribers. Why Almost NOBODY Lives In Texas' Big Bend, 122K views",
+                "frame": "phone",
+                "href": "https://www.youtube.com/watch?v=yi4_gEk009Q"
+              },
+              "rows": [
+                {
+                  "label": "Study this one",
+                  "text": "Coordinate X, 1.64K subscribers. **122K views** on \"Why Almost NOBODY Lives In Texas' Big Bend\""
+                },
+                {
+                  "label": "And this one",
+                  "text": "City Anatomy, 2.47K subscribers. **193K views** on \"Why Pittsburgh Is The MOST Unusual City In America!\""
+                },
+                {
+                  "label": "Your first video",
+                  "text": "Why Cleveland Is the Strangest City in America",
+                  "accent": true
+                },
+                {
+                  "label": "When we searched it",
+                  "text": "Not the same title, but one telling Cleveland's story had 29K views in a month."
+                },
+                {
+                  "label": "What's hard",
+                  "text": "It needs a clear map, and a real reason to say \"strangest\"."
+                }
+              ],
+              "links": [
+                {
+                  "label": "Coordinate X",
+                  "href": "https://www.youtube.com/@CoordinateX-v8r/videos",
+                  "icon": "arrow-right"
+                },
+                {
+                  "label": "City Anatomy",
+                  "href": "https://www.youtube.com/@CityAnatomy2027/videos",
+                  "icon": "arrow-right"
+                }
+              ]
+            },
+            {
+              "n": 6,
+              "title": "Video game stories",
+              "img": {
+                "src": "/guide/ten-niches/img/cart.jpg",
+                "alt": "Behind the Cartridge on YouTube: 2.2K subscribers. Alien: Isolation Took 12 Years to Get a Sequel. Here's Why., 104K views",
+                "frame": "phone",
+                "href": "https://www.youtube.com/watch?v=mYRUmp3qYBk"
+              },
+              "rows": [
+                {
+                  "label": "Study this one",
+                  "text": "Behind the Cartridge, 2.2K subscribers. **104K views** on \"Alien: Isolation Took 12 Years to Get a Sequel. Here's Why.\""
+                },
+                {
+                  "label": "And this one",
+                  "text": "Appocrypha, 402 subscribers. **43K views** on \"What Happened to EVERY Hungry Shark Game?\""
+                },
+                {
+                  "label": "Your first video",
+                  "text": "How the Atari Jaguar Lost the Console War",
+                  "accent": true
+                },
+                {
+                  "label": "When we searched it",
+                  "text": "**One like it** had 30K views in eight days. So people want it, but bring something new."
+                },
+                {
+                  "label": "What's hard",
+                  "text": "The footage belongs to somebody else. Don't just play the game with a voice on top."
+                }
+              ],
+              "links": [
+                {
+                  "label": "Behind the Cartridge",
+                  "href": "https://www.youtube.com/@BehindtheCartridge/videos",
+                  "icon": "arrow-right"
+                },
+                {
+                  "label": "Appocrypha",
+                  "href": "https://www.youtube.com/@Appocrypha/videos",
+                  "icon": "arrow-right"
+                }
+              ]
+            },
+            {
+              "n": 7,
+              "title": "Space disasters",
+              "img": {
+                "src": "/guide/ten-niches/img/hamster.jpg",
+                "alt": "Existential Hamster on YouTube: 5.88K subscribers. Life in a City That Floats on Saturn, 612K views",
+                "frame": "phone",
+                "href": "https://www.youtube.com/watch?v=1kAOJlQuUPo"
+              },
+              "rows": [
+                {
+                  "label": "Study this one",
+                  "text": "Existential Hamster, 5.88K subscribers. **612K views** on \"Life in a City That Floats on Saturn\""
+                },
+                {
+                  "label": "And this one",
+                  "text": "Far Signal, 454 subscribers. **158K views** on \"What If Earth Was a Super Earth? (You'd Never Leave)\""
+                },
+                {
+                  "label": "Your first video",
+                  "text": "The Day a City Fell Into Jupiter",
+                  "accent": true
+                },
+                {
+                  "label": "When we searched it",
+                  "text": "**This one's close.** YouTube showed us two titles for theirs, and the other was The Day a City Fell Into Saturn. Tell a different story, not just a different planet."
+                },
+                {
+                  "label": "What's hard",
+                  "text": "The animation has to be very good. And say it's made up."
+                }
+              ],
+              "links": [
+                {
+                  "label": "Existential Hamster",
+                  "href": "https://www.youtube.com/@ExistentialHamster/videos",
+                  "icon": "arrow-right"
+                },
+                {
+                  "label": "Far Signal",
+                  "href": "https://www.youtube.com/@FarSignalDocs/videos",
+                  "icon": "arrow-right"
+                }
+              ]
+            },
+            {
+              "n": 8,
+              "title": "Trucks",
+              "img": {
+                "src": "/guide/ten-niches/img/truck.jpg",
+                "alt": "Truckiosity on YouTube: 1.64K subscribers. Every Type of Semi Truck Trailer Explained, 129K views",
+                "frame": "phone",
+                "href": "https://www.youtube.com/watch?v=sTBz9FrM4Ug"
+              },
+              "rows": [
+                {
+                  "label": "Study this one",
+                  "text": "Truckiosity, 1.64K subscribers. **129K views** on \"Every Type of Semi Truck Trailer Explained\""
+                },
+                {
+                  "label": "And this one",
+                  "text": "Design Limits, 835 subscribers. **311K views** on \"Why One Semi-Truck Destroys Roads Like 9,600 Cars (3D Animation)\""
+                },
+                {
+                  "label": "Your first video",
+                  "text": "Every Type of Dump Truck Explained",
+                  "accent": true
+                },
+                {
+                  "label": "When we searched it",
+                  "text": "Lots about trucks. We didn't see one just about dump trucks that did this."
+                },
+                {
+                  "label": "What's hard",
+                  "text": "Every picture has to be the right truck. These viewers know."
+                }
+              ],
+              "links": [
+                {
+                  "label": "Truckiosity",
+                  "href": "https://www.youtube.com/@Truckiosity/videos",
+                  "icon": "arrow-right"
+                },
+                {
+                  "label": "Design Limits",
+                  "href": "https://www.youtube.com/@DesignLimits8/videos",
+                  "icon": "arrow-right"
+                }
+              ]
+            },
+            {
+              "n": 9,
+              "title": "Old jobs",
+              "img": {
+                "src": "/guide/ten-niches/img/shift.jpg",
+                "alt": "The Day Shift Years on YouTube: 119 subscribers. 22 Things 1970s Coal Miners Knew That Nobody Above Ground Believed, 58K views",
+                "frame": "phone",
+                "href": "https://www.youtube.com/watch?v=BAmB4K40BFY"
+              },
+              "rows": [
+                {
+                  "label": "Study this one",
+                  "text": "The Day Shift Years, 119 subscribers. **58K views** on \"22 Things 1970s Coal Miners Knew That Nobody Above Ground Believed\""
+                },
+                {
+                  "label": "And this one",
+                  "text": "The Forgotten Shift, 721 subscribers. **63K views** on \"He Shoveled 16 Tons a Day — Here's His Pay Slip (1946)\""
+                },
+                {
+                  "label": "Your first video",
+                  "text": "20 Things 1970s Milkmen Never Told Their Customers",
+                  "accent": true
+                },
+                {
+                  "label": "When we searched it",
+                  "text": "One about what happened to the milkman, with 37 views. Not the same."
+                },
+                {
+                  "label": "What's hard",
+                  "text": "The stories have to be true. Don't let Claude make up what they said."
+                }
+              ],
+              "links": [
+                {
+                  "label": "The Day Shift Years",
+                  "href": "https://www.youtube.com/@TheDayShiftYears/videos",
+                  "icon": "arrow-right"
+                },
+                {
+                  "label": "The Forgotten Shift",
+                  "href": "https://www.youtube.com/@ForgottenShiftDocs/videos",
+                  "icon": "arrow-right"
+                }
+              ]
+            },
+            {
+              "n": 10,
+              "title": "Surviving the cold",
+              "img": {
+                "src": "/guide/ten-niches/img/nemo.jpg",
+                "alt": "Nemo Explainer on YouTube: 965 subscribers. How Truckers Sleep at -40°F With the Engine Off, 120K views",
+                "frame": "phone",
+                "href": "https://www.youtube.com/watch?v=1dzRJA-0n0M"
+              },
+              "rows": [
+                {
+                  "label": "Study this one",
+                  "text": "Nemo Explainer, 965 subscribers. **120K views** on \"How Truckers Sleep at -40°F With the Engine Off\""
+                },
+                {
+                  "label": "And this one",
+                  "text": "The Shelter Log, 13.6K subscribers. **2.9M views** on \"How People Survived Winter Before Electricity\""
+                },
+                {
+                  "label": "Your first video",
+                  "text": "How Did Reindeer Herders Sleep at -50?",
+                  "accent": true
+                },
+                {
+                  "label": "When we searched it",
+                  "text": "A few small ones, all under 50 views."
+                },
+                {
+                  "label": "What's hard",
+                  "text": "There are lots of copies of the soldier version. Stay away from that one."
+                }
+              ],
+              "links": [
+                {
+                  "label": "Nemo Explainer",
+                  "href": "https://www.youtube.com/@NemoExplainer/videos",
+                  "icon": "arrow-right"
+                },
+                {
+                  "label": "The Shelter Log",
+                  "href": "https://www.youtube.com/@TheShelterLog/videos",
+                  "icon": "arrow-right"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "title": "Now *pick yours*",
+      "nav": "Pick yours",
+      "tone": "sand",
+      "lead": "One niche, one title, one search. **It takes about ten minutes.**",
+      "blocks": [
+        {
+          "type": "tenpick",
+          "title": "My first video",
+          "note": "It's saved on this phone. We haven't searched the other titles it gives you, so search them.",
+          "niches": [
+            {
+              "name": "Prison life",
+              "titles": [
+                "What Really Happens When a Doctor Goes to Prison",
+                "What Really Happens When a Pilot Goes to Prison",
+                "What Really Happens When a Police Officer Goes to Prison"
+              ],
+              "hard": "Getting the facts right. These are real people.",
+              "read": "a court record, and a prison inspection report"
+            },
+            {
+              "name": "Dying towns",
+              "titles": [
+                "What Happened to Utica, New York?",
+                "What Happened to Johnstown, Pennsylvania?",
+                "What Happened to Gary, Indiana?"
+              ],
+              "hard": "Finding free pictures of one town. And people still live there, so be fair to them.",
+              "read": "the town library, and the census"
+            },
+            {
+              "name": "Toxic parents",
+              "titles": [
+                "Why Toxic Parents Are So Nice in Public",
+                "Why Toxic Parents Compare You to Your Cousins",
+                "Why Toxic Parents Read Your Messages"
+              ],
+              "hard": "It's crowded. We looked at 32 of these channels on 27 December, and 19 were failing or had stopped.",
+              "read": "a book by a family therapist, and a university page"
+            },
+            {
+              "name": "Old computers",
+              "titles": [
+                "Can Linux Mint Run on Almost No Memory?",
+                "Can ChromeOS Flex Save an Old Laptop?",
+                "Can Puppy Linux Bring Back a Dead Laptop?"
+              ],
+              "hard": "You've got to run the test yourself, and record the screen.",
+              "read": "your own test, and the system's own requirements page"
+            },
+            {
+              "name": "Strange places",
+              "titles": [
+                "Why Cleveland Is the Strangest City in America",
+                "Why Buffalo Is the Strangest City in America",
+                "Why Duluth Is the Strangest City in America"
+              ],
+              "hard": "It needs a clear map, and a real reason to say \"strangest\".",
+              "read": "the city website, and a local history page"
+            },
+            {
+              "name": "Video game stories",
+              "titles": [
+                "How the Atari Jaguar Lost the Console War",
+                "How the Sega Saturn Lost the Console War",
+                "How the 3DO Lost the Console War"
+              ],
+              "hard": "The footage belongs to somebody else. Don't just play the game with a voice on top.",
+              "read": "an old magazine scan, and an interview with somebody who worked there"
+            },
+            {
+              "name": "Space disasters",
+              "titles": [
+                "The Day a City Fell Into Jupiter",
+                "The Day the Lights Went Out Under Europa's Ice",
+                "The Last Night of a City on Mercury"
+              ],
+              "hard": "The animation has to be very good. And say it's made up.",
+              "read": "NASA on Jupiter, and a university page on what is under the clouds"
+            },
+            {
+              "name": "Trucks",
+              "titles": [
+                "Every Type of Dump Truck Explained",
+                "Every Type of Crane Explained",
+                "Every Type of Fire Truck Explained"
+              ],
+              "hard": "Every picture has to be the right truck. These viewers know.",
+              "read": "a truck maker, and the Wikipedia page"
+            },
+            {
+              "name": "Old jobs",
+              "titles": [
+                "20 Things 1970s Milkmen Never Told Their Customers",
+                "20 Things 1960s Phone Operators Never Told Anybody",
+                "20 Things 1970s Mail Carriers Never Told Their Boss"
+              ],
+              "hard": "The stories have to be true. Don't let Claude make up what they said.",
+              "read": "a recorded interview at a local museum, and a book by somebody who did the job"
+            },
+            {
+              "name": "Surviving the cold",
+              "titles": [
+                "How Did Reindeer Herders Sleep at -50?",
+                "How Did Arctic Fishermen Sleep at Sea?",
+                "How Did Lighthouse Keepers Get Through Winter?"
+              ],
+              "hard": "There are lots of copies of the soldier version. Stay away from that one.",
+              "read": "a museum page, and a book by somebody who lived it"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "done",
+      "title": "One *all the way through*",
+      "nav": "One all the way through",
+      "lead": "This is number 8, Trucks. **Copy how it's done, then do yours.**",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "The title",
+              "text": "Every Type of Dump Truck Explained. Truckiosity did trailers and sleeper cabs. It hadn't done this one."
+            },
+            {
+              "title": "The strangest true thing",
+              "text": "We read the [Wikipedia page on dump trucks](https://en.wikipedia.org/wiki/Dump_truck). One kind gets very unstable **while it's doing its job.** So that goes first."
+            },
+            {
+              "title": "The first 20 seconds",
+              "text": "Say this over a picture of the trailer up in the air.",
+              "copy": {
+                "label": "The opening",
+                "text": "This truck can fall over doing the one thing it was built to do.\n\nIt's called an end dump. When that trailer's up in the air, it's very unstable. There's another one that tips sideways instead. And there's one so big it never goes on the road at all.\n\nHere are eight kinds of dump truck, and what makes each one different."
+              }
+            },
+            {
+              "title": "The eight parts",
+              "text": "They're in the table under this. About 120 words each, so around seven minutes."
+            },
+            {
+              "title": "The thumbnail",
+              "text": "The trailer all the way up, leaning a bit. Three words: IT CAN FALL."
+            },
+            {
+              "title": "The pictures",
+              "text": "Search each truck's name on [Wikimedia Commons](https://commons.wikimedia.org/). Click the picture and read its license. Some want you to name the photographer."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "The truck",
+            "What people won't know"
+          ],
+          "rows": [
+            [
+              "1. End dump",
+              "Carries a lot, but very unstable with the trailer up"
+            ],
+            [
+              "2. Side dump",
+              "Tips sideways, so it hardly ever falls. Unless you stop halfway"
+            ],
+            [
+              "3. Standard",
+              "Shorter, so it often turns more easily than the big trailers"
+            ],
+            [
+              "4. Belly dump",
+              "Opens underneath and leaves the load in a long line"
+            ],
+            [
+              "5. Transfer",
+              "The second box rolls along rails into the first one"
+            ],
+            [
+              "6. Superdump",
+              "Has an extra axle that swings down behind it, so it can carry more"
+            ],
+            [
+              "7. Roll-off",
+              "Leaves its box behind and comes back for it"
+            ],
+            [
+              "8. Haul truck",
+              "Mines and quarries only. The BelAZ 75710 carries 450 metric tons"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**One page isn't enough.** Check each truck with somebody who makes it before you record. We only read the one."
+        },
+        {
+          "type": "p",
+          "text": "The words are ours, and **we haven't made this video.** If trucks are your thing, you can have it. Search it first, because everybody on this page has seen it too."
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "title": "Before you *go to bed*",
+      "nav": "Before you go to bed",
+      "tone": "sand",
+      "lead": "Tick these off tonight.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "walnut-end",
+          "title": "You now have",
+          "items": [
+            {
+              "title": "One niche",
+              "text": "Not three. You can change it later."
+            },
+            {
+              "title": "Two channels to study",
+              "text": "Sort them by Popular, then by Latest."
+            },
+            {
+              "title": "A title nobody's just made",
+              "text": "You searched it, This month."
+            },
+            {
+              "title": "Two places to read about it",
+              "text": "And you know which facts came from where."
+            },
+            {
+              "title": "Your first 20 seconds",
+              "text": "Read it out loud. If you get bored, start with something stranger."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "title": "What changes on *February 1st*",
+      "nav": "What changes on February 1st",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**Only if you're not monetized yet.** To earn from ads you need 1,000 subscribers and 4,000 hours watched in a year (or 10 million Shorts views in 90 days). **From February 1, 2027 it's 8,000 hours**, or 20 million Shorts views. [YouTube's rules](https://support.google.com/youtube/answer/12843009).",
+          "after": "**Only if you're not monetized yet.** To earn from ads you need 1,000 subscribers and 8,000 hours watched in a year (or 20 million Shorts views in 90 days). It was 4,000 hours until February 1, 2027. [YouTube's rules](https://support.google.com/youtube/answer/12843009)."
+        },
+        {
+          "type": "p",
+          "text": "**One video won't get you there,** and we can't promise you'll make it by any date. But you can't start counting hours until there's a video up."
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What 10/10 doesn't mean",
+          "tone": "sand",
+          "paras": [
+            "**It isn't a promise.** Some people will try these and nobody will watch.",
+            "**One big video can be luck.** That's why there are two channels in each. It still isn't proof.",
+            "**The numbers move.** We read them on 30 December 2026. Some of these channels will be bigger by now, and some will have stopped.",
+            "**Everybody who commented got the same ten.** So change the title. Don't make ours word for word."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people we worked with",
+    "lead": "These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "leandro_views",
+      "fahad"
+    ]
+  },
+  "vsl": {
+    "title": "Picked one? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "All twenty channels: their own YouTube pages, read 30 December 2026.",
+    "Each first title searched on YouTube, This month, 30 December 2026.",
+    "The trucks: en.wikipedia.org/wiki/Dump_truck, read 30 December 2026.",
+    "The watch hours: support.google.com/youtube/answer/12843009."
+  ]
+}
