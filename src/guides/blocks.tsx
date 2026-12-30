@@ -11,6 +11,7 @@ import { FileRank, IfWho, WhoSwitch } from './exporttools';
 import { MashDone, MashMix, MashPairs } from './mashuptools';
 import { FillSheet } from './studenttools';
 import { GuessPairs, LastThree } from './guesstool';
+import { OldJob } from './oldjobtool';
 import { FiftyAsk } from './fiftytool';
 import { FiveRows, GoList, NapkinSheet, SixVideos, KettleSheet, OwnTitles, SwapPick } from './followtools';
 import { EndSheet, TenEnds } from './endingtool';
@@ -941,6 +942,8 @@ function BlockView({ b }: { b: Block }) {
       return <GuessPairs b={b} />;
     case 'lastthree':
       return <LastThree b={b} />;
+    case 'oldjob':
+      return <OldJob b={b} />;
     case 'fifty':
       return <FiftyAsk b={b} />;
     case 'napkin':

@@ -161,6 +161,7 @@ export type Block =
   | { type: 'swappick'; title: string; note?: string; swaps: { not: string; make: string; like: string; line: string; look: string }[] }
   | { type: 'guesspairs'; pairs: { title: string; a: { name: string; how: string; titles: string[] }; b: { name: string; how: string; titles: string[] }; answer: 'A' | 'B'; why: string; line: string }[] }
   | { type: 'lastthree'; title: string; note?: string }
+  | { type: 'oldjob'; title: string; note?: string }
   | { type: 'fifty'; title: string; note?: string }
   | { type: 'napkin'; title: string; note?: string; dm: { label: string; href: string; handle: string } }
   | { type: 'sixvideos'; title: string; note?: string }

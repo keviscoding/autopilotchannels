@@ -1,0 +1,333 @@
+{
+  "slug": "one-old-job",
+  "keyword": "POSTCARD",
+  "video": {
+    "job": "follow-ideas-1230-8",
+    "title": "You've got fifty dollars and a full-time job",
+    "ref": "my $50 and a full-time job reel"
+  },
+  "promise": "Five first titles for one old job, the $50 split, the week day by day, six questions to ask, and where to find old photos.",
+  "asOf": "30 December 2026",
+  "meta": {
+    "title": "$50 and a full-time job: one old job, five first titles | HeadStart Channels",
+    "description": "Type one old job and get five video titles with a search for each. Then the $50, the week as a tick list, six questions, and photos you can use.",
+    "ogImage": "/guide/one-old-job/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free, all on this page",
+    "title": "One old job. *One week.*",
+    "sub": "$50, and the evenings after work. **Start with a job somebody in your family did.**",
+    "fan": [
+      {
+        "src": "/guide/one-old-job/img/fan-shift.jpg",
+        "alt": "The Day Shift Years on YouTube: 119 subscribers, 3 videos",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/one-old-job/img/fan-mail.jpg",
+        "alt": "A YouTube search for 1970s mailman, this month",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Five titles for your job",
+      "The week, day by day",
+      "Six questions to ask"
+    ]
+  },
+  "sections": [
+    {
+      "id": "job",
+      "title": "Pick *the job*",
+      "nav": "Pick the job",
+      "lead": "Your dad's, your grandad's, your aunt's. **You need somebody you can ring.**",
+      "blocks": [
+        {
+          "type": "oldjob",
+          "title": "My old job",
+          "note": "It's saved on this phone."
+        }
+      ]
+    },
+    {
+      "id": "week",
+      "title": "The week, *day by day*",
+      "nav": "The week",
+      "tone": "sand",
+      "lead": "An hour or so after work. **Tick it off as you go.**",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "postcard-week",
+          "title": "My first video",
+          "note": "It's saved on this phone. **Took you two weeks? Fine.** It's your first one.",
+          "items": [
+            {
+              "title": "Monday: ring your family",
+              "text": "Ask who did the job, and what people got away with. [The six questions](#ask) are below."
+            },
+            {
+              "title": "Tuesday: check it's true, find the photos",
+              "text": "One story's a memory. Find a second person, an old newspaper or a museum page that says the same. [Where to look for photos](#photos)."
+            },
+            {
+              "title": "Wednesday: write the script",
+              "text": "Give Claude your notes, and only your notes. Tell it to ask you when something's missing, and not to make it up."
+            },
+            {
+              "title": "Thursday: do the voice",
+              "text": "Yours is free. If you use an AI one, listen to it all the way through."
+            },
+            {
+              "title": "Friday: have the night off",
+              "text": "Or catch up on whatever slipped."
+            },
+            {
+              "title": "Weekend: edit it, then post it",
+              "text": "Watch it once with the sound off, and once with your eyes shut. Then put it up."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "title": "Where the *$50 goes*",
+      "nav": "Where the $50 goes",
+      "lead": "Read the prices again before you pay. **Tax can go on top.**",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "What",
+            "Cost"
+          ],
+          "rows": [
+            [
+              "**Claude, one month**",
+              "$20, so $30 left"
+            ],
+            [
+              "**A voice, one month**",
+              "$6, so $24 left"
+            ],
+            [
+              "**Next month's Claude**, in a drawer",
+              "$20, so $4 left"
+            ],
+            [
+              "**A coffee** with somebody who did the job",
+              "$4"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/one-old-job/img/voice.jpg",
+            "alt": "The Starter plan on ElevenLabs: $1 for the first month, then $6 per month",
+            "frame": "phone",
+            "caption": "ElevenLabs Starter on December 30th. The $1 offer said it ends January 12.",
+            "href": "https://elevenlabs.io/pricing"
+          }
+        },
+        {
+          "type": "p",
+          "text": "**$20 is Claude Pro if you pay by the month,** and Claude Code comes with it. Outside the US it might be a different number."
+        },
+        {
+          "type": "p",
+          "text": "**Cancel the voice straight away if you're only testing it.** Otherwise it's another $6 next month, and that isn't in the $50."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Claude's prices",
+              "href": "https://claude.com/pricing",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "ElevenLabs' prices",
+              "href": "https://elevenlabs.io/pricing",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "title": "Six questions *to ask them*",
+      "nav": "Six questions",
+      "tone": "sand",
+      "lead": "Ask, then stop talking. **The good stuff comes after the quiet bit.**",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "postcard-ask",
+          "title": "Ask these",
+          "note": "**Ask if you can record it, and if you can use it.** Leave out names of people who can't say yes.",
+          "items": [
+            {
+              "title": "What did you do that the boss never found out about?"
+            },
+            {
+              "title": "What was the worst part of the day?"
+            },
+            {
+              "title": "What did you carry, wear or use that nobody uses now?"
+            },
+            {
+              "title": "What did new people always get wrong?"
+            },
+            {
+              "title": "What would get somebody fired now, and nobody cared about then?"
+            },
+            {
+              "title": "Who else should I ask?"
+            }
+          ]
+        },
+        {
+          "type": "copy",
+          "label": "Copy the six",
+          "text": "1. What did you do that the boss never found out about?\n2. What was the worst part of the day?\n3. What did you carry, wear or use that nobody uses now?\n4. What did new people always get wrong?\n5. What would get somebody fired now, and nobody cared about then?\n6. Who else should I ask?"
+        }
+      ]
+    },
+    {
+      "id": "photos",
+      "title": "Old photos *you can use*",
+      "nav": "Old photos",
+      "lead": "Start with your own family's. **Ask whoever took them.** Then try these.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Library of Congress, Free to Use",
+              "text": "More than 100 sets of old photos picked for people to reuse. Lots of them are jobs and places. [Open it](https://www.loc.gov/free-to-use/)."
+            },
+            {
+              "title": "Flickr Commons",
+              "text": "Museums and archives put photos here when they don't know of any copyright on them. They don't promise it, so read the note on each one. [Read their rules](https://www.flickr.com/commons/usage/)."
+            },
+            {
+              "title": "Wikimedia Commons",
+              "text": "Each photo's got its own rules. Some want the photographer's name on it. [How to reuse them](https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia)."
+            },
+            {
+              "title": "US National Archives",
+              "text": "Photos taken by US government staff as part of their job aren't copyrighted in the US. Not everything in there was. [Read their page](https://www.archives.gov/research/still-pictures/permissions)."
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "id": "postcard-photo",
+          "title": "Before you use a photo",
+          "items": [
+            {
+              "title": "I've opened the photo's own page",
+              "text": "Not Google Images, and not Pinterest. The place that owns it."
+            },
+            {
+              "title": "I've read what it says about rights",
+              "text": "If it doesn't say, don't use it."
+            },
+            {
+              "title": "It's really that job, in those years",
+              "text": "A photo from 1935 isn't the 1970s."
+            },
+            {
+              "title": "I've saved the link",
+              "text": "If anybody asks later, you can show them."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Saying \"credit to the owner\" doesn't make it OK.** And an AI picture that looks like a real old photo has to be marked as AI when you upload. [Read YouTube's page](https://support.google.com/youtube/answer/14328491)."
+        }
+      ]
+    },
+    {
+      "id": "reel",
+      "title": "The channel *from the reel*",
+      "nav": "The channel from the reel",
+      "tone": "sand",
+      "lead": "One kind of video, three different jobs.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/one-old-job/img/shift.jpg",
+            "alt": "The Day Shift Years on YouTube: 119 subscribers and 3 videos. Coal miners 58K views, auto workers 35K, freight crews 34K",
+            "frame": "phone",
+            "caption": "119 subscribers and three videos, on December 30th.",
+            "href": "https://www.youtube.com/@TheDayShiftYears/videos"
+          }
+        },
+        {
+          "type": "p",
+          "text": "**So what about the postman?** We searched it a few ways. There were some this month, and they were small. This one's called \"35 Things I Saw on My Mail Route\", and it had 212 views."
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/one-old-job/img/mail.jpg",
+            "alt": "YouTube search for 1970s mailman, this month: The 1970s Were Crazy, 35 Things I Saw on My Mail Route has 212 views, He Delivered Your Mail in 1970 has 61",
+            "frame": "phone",
+            "caption": "Two of the ones that came up. Small, both of them.",
+            "href": "https://www.youtube.com/results?search_query=1970s+mailman&sp=EgIIBA%253D%253D"
+          }
+        },
+        {
+          "type": "p",
+          "text": "So it's an idea, not a safe bet. **Search yours before you spend your week on it.**"
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this can't promise",
+          "tone": "sand",
+          "paras": [
+            "**Most videos like this stay small.** We showed you one channel that didn't.",
+            "**$50 gets you a first video and a second month.** It doesn't get you views, and we can't tell you when you'd make it back.",
+            "**We don't know who runs that channel, how it's made, or if it earns anything.**",
+            "**We haven't made these five titles.** If you can't find twenty true things, make it ten."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people we worked with",
+    "lead": "These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "fahad",
+      "leandro_views"
+    ]
+  },
+  "vsl": {
+    "title": "Got your old job? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The Day Shift Years: its own YouTube page, read 30 December 2026.",
+    "The search for \"1970s mailman\", this month: YouTube, 30 December 2026.",
+    "Prices: claude.com/pricing and elevenlabs.io/pricing, read 30 December 2026.",
+    "Photo rules: the Library of Congress, Flickr Commons, Wikimedia Commons and the US National Archives, read 30 December 2026.",
+    "AI pictures: support.google.com/youtube/answer/14328491, read 30 December 2026."
+  ]
+}

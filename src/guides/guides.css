@@ -734,3 +734,5 @@
 .gd-nap__dm { margin-top: 16px; }
 .gd-nap__dm p { margin: 0 0 10px; font-size: 16.5px; line-height: 1.45; }
 .gd-nap__dm blockquote { margin: 0 0 12px; padding: 12px 14px; border-radius: 10px; background: #eef3f0; font-weight: 700; overflow-wrap: anywhere; }
+.gd-oldjob__list li > * { min-width: 0; overflow-wrap: anywhere; }
+.gd-oldjob .gd-go { max-width: 100%; }
