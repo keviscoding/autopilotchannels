@@ -763,3 +763,9 @@
 .gd-post__lines p.is-bad { padding-left: 12px; border-left: 4px solid #c2410c; }
 .gd-post__lines details { margin: 14px 0; }
 .gd-post__lines summary { min-height: 32px; font-weight: 700; cursor: pointer; }
+.gd-mango__levels { list-style: none; margin: 14px 0; padding: 0; display: grid; gap: 8px; }
+.gd-mango__levels li { min-width: 0; padding: 10px 14px; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+.gd-mango__levels small { display: block; font-size: 13.5px; color: var(--fg-muted); }
+.gd-mango__levels b { display: block; font-size: 17px; line-height: 1.35; overflow-wrap: anywhere; }
+.gd-mango__levels.is-example b { font-weight: 500; color: var(--fg-muted); }
+.gd-mango__levels li.is-top { border-color: var(--green-700); }
