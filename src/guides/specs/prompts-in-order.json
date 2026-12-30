@@ -1,0 +1,486 @@
+{
+  "slug": "prompts-in-order",
+  "keyword": "PANCAKE",
+  "video": {
+    "job": "claude-again-1230",
+    "title": "The new way to do YouTube automation",
+    "ref": "my Claude reel"
+  },
+  "promise": "Every prompt in order, what Claude really said back, and one whole video: the script, the pictures and a link for every fact.",
+  "asOf": "30 December 2026",
+  "meta": {
+    "title": "Every Claude prompt, in order | HeadStart Channels",
+    "description": "Three prompts to copy, what Claude said when we ran them, and one finished script with its pictures and a link for every fact.",
+    "ogImage": "/guide/prompts-in-order/og.jpg"
+  },
+  "hero": {
+    "kicker": "Three prompts to copy",
+    "title": "Every prompt, in order. *And what Claude said back.*",
+    "sub": "We ran these three in Claude on 30 December 2026. **At the bottom there's a finished script you can take.**",
+    "fan": [
+      {
+        "src": "/guide/prompts-in-order/img/fan-search.jpg",
+        "alt": "YouTube search for Denver airport, this month",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/prompts-in-order/img/fan-anat.jpg",
+        "alt": "City Anatomy on YouTube: 2.47K subscribers",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Copy and paste",
+      "A real run",
+      "One finished script"
+    ]
+  },
+  "sections": [
+    {
+      "id": "prompts",
+      "title": "The *three prompts*",
+      "nav": "The three prompts",
+      "lead": "Use them in this order, in the same chat. The free plan's fine to start with.",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "Fill these in, then copy",
+          "note": "Leave them empty and you'll get our example.",
+          "fields": [
+            {
+              "key": "old",
+              "label": "What are their videos about?",
+              "placeholder": "cities"
+            },
+            {
+              "key": "new",
+              "label": "What'll yours be about?",
+              "placeholder": "airports"
+            },
+            {
+              "key": "title",
+              "label": "The title you picked",
+              "placeholder": "Why Denver Is The Most Unusual Airport In America"
+            }
+          ],
+          "items": [
+            {
+              "title": "What do the winners have?",
+              "where": "Paste a small channel's titles into it",
+              "text": "These are all the titles and views from one small YouTube channel. It's got [how many] subscribers.\n\n[paste every title with its views]\n\nWhat do the winners have that the others don't? Keep it short. If you're not sure, say so."
+            },
+            {
+              "title": "Ten titles",
+              "where": "Same chat",
+              "text": "Keep that question. Change {old} to {new}. Give me ten titles. For each one, tell me in one line why somebody would click it. You can't see YouTube, so don't tell me if they're taken. I'll search them."
+            },
+            {
+              "title": "Script, pictures and facts",
+              "where": "Same chat, after you've searched the title",
+              "text": "I searched, and I'm making this one: {title}. Write the script, list every picture I need, and list every fact I should check. Write it like you're telling a friend. Don't make anything up. If you're not sure of a fact, mark it. Keep the script to about 600 words."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "channel",
+      "title": "First, find *one small channel*",
+      "nav": "Find one small channel",
+      "tone": "sand",
+      "lead": "You want under 10,000 subscribers, with one huge video this month or last. **That's what you paste into the first prompt.**",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/prompts-in-order/img/anat.jpg",
+            "alt": "City Anatomy on YouTube, 2.47K subscribers: Pittsburgh 193K, Chicago 155K, Houston 5.9K",
+            "frame": "phone",
+            "caption": "2,470 subscribers. 193K on one video.",
+            "href": "https://www.youtube.com/@CityAnatomy2027/videos"
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Search something you like",
+              "text": "On YouTube, tap the filter button, then This month."
+            },
+            {
+              "title": "Open the names you've never heard of",
+              "text": "Under 10,000 subscribers? Stay. Our line, not YouTube's."
+            },
+            {
+              "title": "Copy every title and its views",
+              "text": "All of them, not just the big ones. **Claude needs the bad ones too.**"
+            },
+            {
+              "title": "Say which ones are only a few days old",
+              "text": "They haven't had time yet."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "said",
+      "title": "What Claude *said back*",
+      "nav": "What Claude said back",
+      "lead": "One run, 30 December 2026. We've made it shorter. **Yours will be different.**",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "What do the winners have?",
+              "rows": [
+                {
+                  "label": "Claude",
+                  "text": "They make one big, surprising claim about a whole city, and they name the city."
+                },
+                {
+                  "label": "Why",
+                  "text": "Chicago as the opposite of every other city got 155K. Chicago's badly placed airport got 17K."
+                },
+                {
+                  "label": "What it couldn't tell",
+                  "text": "Los Angeles traffic got 98K and Houston traffic got 5.9K. It said it didn't know why. **Good. You want it to say that.**",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "title": "Change cities to airports",
+              "rows": [
+                {
+                  "label": "Claude",
+                  "text": "Ten titles, and it said to search three of them first: Denver, San Diego, and the one in Japan that's sinking."
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "title": "The script",
+              "rows": [
+                {
+                  "label": "Claude",
+                  "text": "About 600 words, 22 pictures and 22 facts to check. It marked the ones it wasn't sure about.",
+                  "accent": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "search",
+      "title": "Now *you* search",
+      "nav": "Now you search",
+      "tone": "sand",
+      "lead": "Claude can't see what's been posted this week. **This is the part people skip.**",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Claude's title",
+            "What we found this month"
+          ],
+          "rows": [
+            [
+              "Why Japan Built An Airport That's Sinking Into The Sea",
+              "**Made three times.** [Leave it](https://www.youtube.com/results?search_query=why+japan+built+an+airport+that+is+sinking+into+the+sea&sp=EgIIBA%253D%253D)."
+            ],
+            [
+              "Why Denver Is The Most Unusual Airport In America",
+              "**Nobody's made that title.** There are others about Denver's airport, so make yours about why it's so different. [Look](https://www.youtube.com/results?search_query=why+is+denver+the+most+unusual+airport+in+america&sp=EgIIBA%253D%253D)."
+            ],
+            [
+              "Why San Diego Is The Opposite Of Every Other Big American Airport",
+              "**Nobody we could see.** Have it if you want it. [Look](https://www.youtube.com/results?search_query=why+san+diego+is+the+opposite+of+every+other+american+airport&sp=EgIIBA%253D%253D)."
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/prompts-in-order/img/kansai.jpg",
+            "alt": "Two videos about the sinking airport in Japan, posted this month: 135 and 35 views",
+            "frame": "phone",
+            "caption": "Somebody's just made it. So leave it.",
+            "href": "https://www.youtube.com/results?search_query=why+japan+built+an+airport+that+is+sinking+into+the+sea&sp=EgIIBA%253D%253D"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/prompts-in-order/img/denver.jpg",
+            "alt": "Two videos about Denver airport, posted this month: 72K views on its new gates and 7.9K on its three-mile runway",
+            "frame": "phone",
+            "caption": "People do click on Denver's airport. 72K on one, 7.9K on another.",
+            "href": "https://www.youtube.com/results?search_query=why+is+denver+the+most+unusual+airport+in+america&sp=EgIIBA%253D%253D"
+          }
+        }
+      ]
+    },
+    {
+      "id": "check",
+      "title": "Check *every fact*",
+      "nav": "Check every fact",
+      "lead": "Claude wrote this from memory. **So we looked up every line we kept.** Most of it was right. One was wrong, and some we couldn't find.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "What Claude wrote",
+            "What we did"
+          ],
+          "rows": [
+            [
+              "Almost no American city has built a new airport like this since",
+              "**Cut it.** [Austin moved its airport](https://en.wikipedia.org/wiki/Austin–Bergstrom_International_Airport) in 1999."
+            ],
+            [
+              "Built for 50 million people, and now it gets over 80 million",
+              "**Cut it.** We couldn't find both numbers."
+            ],
+            [
+              "Room for twelve runways",
+              "**Cut it.** We didn't find it on the page we read."
+            ],
+            [
+              "Bags got chewed up at the press test",
+              "**Cut that part.** We only found that reporters were invited."
+            ],
+            [
+              "You could fit Manhattan inside it twice",
+              "**Swapped it.** It's true, but four airports fitting inside is better."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**That's why you ask for the list.** You'd never have spotted the Austin one just by reading it."
+        }
+      ]
+    },
+    {
+      "id": "script",
+      "title": "The *finished script*",
+      "nav": "The finished script",
+      "tone": "sand",
+      "lead": "Claude wrote the first one. We cut it, checked it, and changed the opening. **Take it, but say it your way.**",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "Script",
+          "text": "Denver's airport is so big, you could fit Atlanta, Dallas Fort Worth, Chicago O'Hare and Los Angeles inside it. All four. And you'd still have land left over.\n\nIt's got a giant blue horse out front with glowing red eyes. And that horse killed the man who made it.\n\nBut the strangest part is all that land. Why would anyone need an airport that big?\n\nTo get it, you've got to go back to Denver's old airport, Stapleton.\n\nStapleton had a problem. Its runways were too close together. So when the weather got bad, everything slowed down. And when a big airport slows down, people all over the country get stuck.\n\nSo Denver started again. It went way out, away from the houses, and took 54 square miles.\n\nAnd they built one runway that's 16,000 feet long. That's three miles. Denver's about a mile up, and big, heavy planes need more room to take off when it's high and it's hot.\n\nSo the land wasn't crazy. It was the whole idea.\n\nThen they tried to open it.\n\nThey had a baggage system that was supposed to run itself. In April 1994 they invited reporters to come and watch the first test. The airport didn't open until February 1995. That's 16 months late, and nearly two billion dollars over.\n\nTen years later, they gave up on the system, and people went back to moving the bags by hand.\n\nSo picture it. A huge airport, a long way from anything. It's late, it cost too much, and there are tunnels underneath. What do people start saying?\n\nThat it's hiding something.\n\nThere's a stone in there with a Freemason symbol on it, and the words \"New World Airport Commission.\" There's never been a group called that.\n\nAnd the tunnels are real. They're for the bags.\n\nThen came the horse. It's 32 feet tall. In 2006, a piece of it fell on the artist, Luis Jiménez, and killed him. It went up in 2008. And the red eyes? They're for his dad, who had a neon sign shop.\n\nAnd the airport didn't fight any of it. It put up posters joking that it was building a place for gargoyles to breed.\n\nSo is that why it's the most unusual airport in America?\n\nI don't think so. Everybody looks at the horse. I think it's the empty land."
+        },
+        {
+          "type": "p",
+          "text": "**Every fact in it has a link.**"
+        },
+        {
+          "type": "table",
+          "head": [
+            "The fact",
+            "Where it's from"
+          ],
+          "rows": [
+            [
+              "Four big airports fit inside, runway, baggage, opening date, cost, tunnels, the stone, the posters",
+              "[Denver International Airport](https://en.wikipedia.org/wiki/Denver_International_Airport)"
+            ],
+            [
+              "The old runways were too close together",
+              "[Stapleton International Airport](https://en.wikipedia.org/wiki/Stapleton_International_Airport)"
+            ],
+            [
+              "The horse, the artist and the red eyes",
+              "[Blue Mustang](https://en.wikipedia.org/wiki/Blue_Mustang)"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Those are Wikipedia pages. They're a good place to start, so open the links at the bottom of them before you record."
+        },
+        {
+          "type": "details",
+          "summary": "The pictures you need, in order",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "title": "The whole airport from above"
+                },
+                {
+                  "title": "The four other airports drawn inside it, same scale"
+                },
+                {
+                  "title": "The blue horse, day and night"
+                },
+                {
+                  "title": "Stapleton, with its runways close together"
+                },
+                {
+                  "title": "Snow, and a board full of late flights"
+                },
+                {
+                  "title": "A map of the old airport and the new one"
+                },
+                {
+                  "title": "Empty land, or the airport being built"
+                },
+                {
+                  "title": "The three-mile runway"
+                },
+                {
+                  "title": "The baggage carts and track"
+                },
+                {
+                  "title": "A newspaper from February 1995"
+                },
+                {
+                  "title": "The stone, close up"
+                },
+                {
+                  "title": "A tunnel"
+                },
+                {
+                  "title": "One of the joke posters"
+                },
+                {
+                  "title": "The empty grass, for the last line"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Check you're allowed to use each one.** News footage, the horse and the photos all belong to somebody. If you're not sure, draw it."
+        }
+      ]
+    },
+    {
+      "id": "stuck",
+      "title": "If it gives you *something boring*",
+      "nav": "If it gives you something boring",
+      "lead": "Send one of these in the same chat. We haven't tested these two.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "The titles are flat",
+              "text": "It's gone too general.",
+              "copy": {
+                "label": "Send this",
+                "text": "These are too general. Look at the two biggest titles again. Each one names a real place and says it's nothing like the others. Give me ten more that do both."
+              }
+            },
+            {
+              "title": "The script sounds like a robot",
+              "text": "Give it something you said.",
+              "copy": {
+                "label": "Send this",
+                "text": "Here's how I talk: [paste a voice note you've typed out, or a few messages you sent a friend]\n\nWrite the first 30 seconds again so it sounds like me. Shorter sentences. Don't add any new facts."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "title": "Before you *close this*",
+      "nav": "Before you close this",
+      "tone": "sand",
+      "lead": "One evening. One chat.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "pancake-end",
+          "title": "You now have",
+          "items": [
+            {
+              "title": "One small channel with a huge video"
+            },
+            {
+              "title": "The thing its winners have in common"
+            },
+            {
+              "title": "A title nobody's just made",
+              "text": "Because you searched it."
+            },
+            {
+              "title": "A script with every fact checked"
+            },
+            {
+              "title": "A list of pictures"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Want help with yours?** Send me the word CHANNEL and tell me where you're at."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Message me CHANNEL",
+              "href": "https://ig.me/m/kevis.marr",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this can't tell you",
+          "tone": "sand",
+          "paras": [
+            "**We haven't made this Denver video.** We don't know how it'd do.",
+            "**It's one run of the prompts.** You'll get different titles, and some will be worse.",
+            "**A pattern isn't proof.** It's 14 videos from one channel.",
+            "**Don't post Claude's first try.** Channels full of videos that all feel the same can get turned down for ads, so put yourself in it.",
+            "**The numbers move.** We read them on 30 December 2026."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people we worked with",
+    "lead": "These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "leandro_views",
+      "fahad"
+    ]
+  },
+  "vsl": {
+    "title": "Got your title? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "City Anatomy on YouTube, read 30 December 2026.",
+    "The three prompts: run once in Claude, 30 December 2026.",
+    "Denver: the Wikipedia pages linked beside the script, read 30 December 2026.",
+    "The searches: YouTube, This month, 30 December 2026."
+  ]
+}
