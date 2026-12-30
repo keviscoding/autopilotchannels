@@ -754,3 +754,7 @@
 .gd-month__body blockquote { margin: 0; padding: 12px 14px; border-radius: 10px; background: #eef3f0; font-size: 15px; line-height: 1.5; white-space: pre-wrap; overflow-wrap: anywhere; }
 .gd-month__body .gd-month__have { margin-top: 14px; }
 .gd .gd-month__tick { min-height: 48px; width: 100%; border: 1px solid var(--green-700); border-radius: 99px; background: var(--green-700); color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+.gd-night__chan { margin: 12px 0; padding: 12px 14px 14px; border: 1px solid var(--line); border-radius: 14px; background: #fff; }
+.gd-night__say { margin: 10px 0 0; font-size: 15.5px; }
+.gd-night__say.is-ok { color: var(--green-700); }
+.gd-night__say.is-bad, .gd-night__say.is-mind { color: #9a3412; }

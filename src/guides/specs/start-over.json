@@ -1,0 +1,583 @@
+{
+  "slug": "start-over",
+  "keyword": "HELMET",
+  "video": {
+    "job": "start-over-Dhira-1230",
+    "title": "If I started over before February 1st",
+    "ref": "my starting over reel"
+  },
+  "promise": "The whole first night, step by step: the words for the custom feed, a way in without it, the two-channel check, one video worked out in full, and 15 dates to post on.",
+  "asOf": "30 December 2026",
+  "meta": {
+    "title": "If I started over: the whole first night, step by step | HeadStart Channels",
+    "description": "Pick a person, find two small channels, change the question, search it, and write your first video. With one worked out in full, and 15 dates to February 1st.",
+    "ogImage": "/guide/start-over/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free, all on this page",
+    "title": "Your first night. *Step by step.*",
+    "sub": "By the end you'll have a title nobody's just made, and a plan for the video. **Give it about two hours.**",
+    "fan": [
+      {
+        "src": "/guide/start-over/img/fan-moto.jpg",
+        "alt": "MotoDecrypt on YouTube: 1.26K subscribers",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/start-over/img/fan-bob.jpg",
+        "alt": "Bob on Wheels on YouTube: 417 subscribers",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/start-over/img/fan-tool.jpg",
+        "alt": "Tool & Why on YouTube: 3.15K subscribers",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "What to type",
+      "One done in full",
+      "15 dates"
+    ]
+  },
+  "sections": [
+    {
+      "id": "feed",
+      "title": "First, *type a person*",
+      "nav": "Type a person",
+      "lead": "20 minutes. On YouTube, go to Home, then **+ Custom feed**. [Haven't got it?](#without)",
+      "blocks": [
+        {
+          "type": "prompts",
+          "title": "My custom feed",
+          "note": "Fill in the box, copy one, paste it in.",
+          "fields": [
+            {
+              "key": "who",
+              "label": "Who are they?",
+              "placeholder": "a retired biker"
+            }
+          ],
+          "groups": [
+            {
+              "name": "Start with this",
+              "items": [
+                {
+                  "title": "The one from the reel",
+                  "text": "Long videos {who} would watch.",
+                  "star": true
+                }
+              ]
+            },
+            {
+              "name": "If it comes back weak",
+              "items": [
+                {
+                  "title": "Ask for questions",
+                  "text": "Videos that explain why things are the way they are, for {who}. Over eight minutes."
+                },
+                {
+                  "title": "Ask for the past",
+                  "text": "Long videos about how things used to be done, that {who} would remember."
+                },
+                {
+                  "title": "Leave people out",
+                  "text": "Long videos {who} would watch in the evening. Nobody talking to the camera. No news."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Skip the big channels.** Open the ones you've never heard of."
+        }
+      ]
+    },
+    {
+      "id": "without",
+      "title": "No Custom feed? *Do it this way*",
+      "nav": "No Custom feed?",
+      "tone": "sand",
+      "lead": "Not everybody has it yet. It has to be in English, with your watch and search history on, and it isn't on tablets. **This works on the YouTube you've already got.**",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Get 20 subjects",
+              "text": "Paste this into ChatGPT or Claude. Change the person to yours.",
+              "copy": {
+                "label": "Prompt",
+                "text": "Give me 20 things a retired biker has used for years and never knew the reason for. Short, like something you'd type into YouTube."
+              }
+            },
+            {
+              "title": "Search them one at a time",
+              "text": "Straight into YouTube search."
+            },
+            {
+              "title": "Click the ones with nobody on camera",
+              "text": "Skip everything else. You're showing YouTube what you want."
+            },
+            {
+              "title": "Go back to Home",
+              "text": "You should start seeing more channels like them. It takes longer than a custom feed."
+            },
+            {
+              "title": "Then carry on here",
+              "text": "[Find two small channels](#count), the same way."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Check if you can get Custom feed",
+              "href": "/guide/niche-radar?source=guide-start-over#have",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "title": "Then do *this sheet*",
+      "nav": "The sheet",
+      "lead": "An hour or so. **Don't write anything until it's green.**",
+      "blocks": [
+        {
+          "type": "nightone",
+          "title": "My first night",
+          "note": "It's saved on this phone. The 20,000s are our own lines, not YouTube's.",
+          "example": [
+            {
+              "n": "like: Bob on Wheels",
+              "s": "417",
+              "b": "157K"
+            },
+            {
+              "n": "like: MotoDecrypt",
+              "s": "1.26K",
+              "b": "225K"
+            }
+          ]
+        },
+        {
+          "type": "copy",
+          "label": "Stuck on the new question?",
+          "text": "This title did well on YouTube: [paste their title]\nIt's for: [their person]\n\nAsk the same kind of question for [your new person]. Give me ten, about things they've used for years and never knew the reason for. Only real things. Tell me which ones you're not sure about."
+        }
+      ]
+    },
+    {
+      "id": "ours",
+      "title": "The one *from the reel*",
+      "nav": "The one from the reel",
+      "tone": "sand",
+      "lead": "Here's the sheet, filled in. **Tap a channel to look for yourself.**",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/start-over/img/bob.jpg",
+            "alt": "Bob on Wheels on YouTube: 417 subscribers and 8 videos. Why Modern Motorcycles Don't Trust You Anymore has 157K views, Why Every Brand Is Killing the Motorcycle Clutch has 43K",
+            "frame": "phone",
+            "caption": "417 subscribers. 157K, and 43K on another.",
+            "href": "https://www.youtube.com/@bobonwheels/videos"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/start-over/img/moto.jpg",
+            "alt": "MotoDecrypt on YouTube: 1.26K subscribers and 51 videos. Why Neutral Is Between 1st and 2nd has 225K views, Clutch In. Bike Still Clunks Into First. Why? has 94K",
+            "frame": "phone",
+            "caption": "1,260 subscribers. 225K, and 94K on the clunk.",
+            "href": "https://www.youtube.com/@MotoDecrypt/videos"
+          }
+        },
+        {
+          "type": "p",
+          "text": "**Bikers want to know why.** So would farmers? This channel made videos about clothes brands. Then it tried old tractors, this week:"
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/start-over/img/tool.jpg",
+            "alt": "Tool & Why on YouTube: 3.15K subscribers and 17 videos. Why Old John Deere Tractors Fire Twice, Then Go Quiet has 25K views, Why Does This Old Ford Tractor Have a Little Lever Under the Seat has 6.8K",
+            "frame": "phone",
+            "caption": "3,150 subscribers. 25K in four days, and 6.8K in a day.",
+            "href": "https://www.youtube.com/@toolandwhy/videos"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Then we searched our title. This month there was nothing like it, just one tiny video with 4 views. There's [an older one from a tractor dealer](https://www.youtube.com/watch?v=7U7iE1Ql4n0) with 35K. **So people have wanted to know, and nobody's just answered it.**"
+        }
+      ]
+    },
+    {
+      "id": "video",
+      "title": "The whole video, *worked out*",
+      "nav": "The whole video, worked out",
+      "lead": "**Why's a Tractor Got Two Brake Pedals?** About six minutes. Copy how it's built.",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "The first 30 seconds",
+          "text": "Climb up on an old tractor and look down by your right foot. There are two brake pedals, side by side.\n\nSo which one do you press?\n\nOne's for the left back wheel, and one's for the right. And if you've only ever driven a car, that sounds like a terrible idea.\n\nIn a field, it's brilliant. On a road, it can tip you right over. And there's one little latch that decides which."
+        },
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "In the field",
+              "rows": [
+                {
+                  "label": "Say",
+                  "text": "You get to the end of a row and you've got to come back the other way. Turn the wheel, press one pedal. That back wheel slows, the other keeps going, and the tractor swings round tight."
+                },
+                {
+                  "label": "Show",
+                  "text": "Your own drawing from above. One back wheel stopped, one turning.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "title": "Why the steering isn't enough",
+              "rows": [
+                {
+                  "label": "Say",
+                  "text": "A lot of the weight's on the back wheels. In soft ground, the front ones can just slide."
+                },
+                {
+                  "label": "Show",
+                  "text": "Front wheels turned in mud.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "title": "The latch",
+              "rows": [
+                {
+                  "label": "Say",
+                  "text": "Flip it over, and two pedals turn into one. Now both back wheels brake together."
+                },
+                {
+                  "label": "Show",
+                  "text": "The latch, close up, open and then shut.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 4,
+              "title": "What happens if you forget",
+              "rows": [
+                {
+                  "label": "Say",
+                  "text": "At road speed, one wheel grabs and the other doesn't. The tractor can swerve, or go right over."
+                },
+                {
+                  "label": "Show",
+                  "text": "The warning page in the tractor's own manual.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 5,
+              "title": "The end",
+              "rows": [
+                {
+                  "label": "Say",
+                  "text": "So it was never two brakes. It's a second way to steer. Now, have you ever wondered why the back wheels are so much bigger?"
+                },
+                {
+                  "label": "Show",
+                  "text": "The big back wheel. That's your next video.",
+                  "accent": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "id": "helmet-facts",
+          "title": "Check these before you record",
+          "items": [
+            {
+              "title": "One pedal for each back wheel",
+              "text": "[This Kubota manual](https://www.manualslib.com/manual/3136556/Kubota-M6060.html?page=14) says one pedal is for sharp turns, slowly, in a field."
+            },
+            {
+              "title": "Braking one wheel at speed can tip it",
+              "text": "Same page of the same manual."
+            },
+            {
+              "title": "Lock them together on the road",
+              "text": "[Canada's work safety site](https://www.ccohs.ca/oshanswers/safety_haz/tractors/road.html)."
+            },
+            {
+              "title": "The front wheels sliding",
+              "text": "**We haven't checked this one.** Ask a farmer, or leave it out."
+            },
+            {
+              "title": "It isn't every tractor",
+              "text": "Say \"a lot of tractors\", and name the one you're showing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yours",
+      "title": "Now *do yours*",
+      "nav": "Now do yours",
+      "lead": "Same five parts, with your title. **This is the last job tonight.**",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "Get your plan",
+          "text": "My YouTube video is called: [your title]\nIt's for: [your person]\n\nGive me:\n1. The answer, in two sentences.\n2. The first 30 seconds. Start with something they'd recognize, then make them want the answer.\n3. Five parts after that. For each one, what to say and what to show.\n4. Every fact I need to check, and where I could check it.\n\nWrite it like you're telling a friend. Don't invent stories, names or numbers. If you're not sure about something, say so."
+        },
+        {
+          "type": "p",
+          "text": "Read the first 30 seconds out loud. **Change anything you'd never say.**"
+        }
+      ]
+    },
+    {
+      "id": "leave",
+      "title": "One we'd *leave*",
+      "nav": "One we'd leave",
+      "tone": "sand",
+      "lead": "The same trick doesn't work on everybody. **We tried it with sewing machines.**",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "What we did",
+            "What came up"
+          ],
+          "rows": [
+            [
+              "The question",
+              "Why do sewing machines have...?"
+            ],
+            [
+              "Searched",
+              "This month"
+            ],
+            [
+              "The big videos",
+              "How to sew stretchy fabric, 361K. Sewing hacks for older hands, 71K."
+            ],
+            [
+              "Asking **why?**",
+              "**None of the ones we saw**"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "They want to know **how**, not why. That's a different video. So leave it, or go and find two small channels that teach how."
+        }
+      ]
+    },
+    {
+      "id": "dates",
+      "title": "15 videos, *15 dates*",
+      "nav": "15 videos, 15 dates",
+      "lead": "One every other day. **These are tractor questions, to show you how far one idea goes.**",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Post it",
+            "The question"
+          ],
+          "rows": [
+            [
+              "Jan 3",
+              "Why's a Tractor Got Two Brake Pedals?"
+            ],
+            [
+              "Jan 5",
+              "Why Are the Back Wheels So Much Bigger?"
+            ],
+            [
+              "Jan 7",
+              "Why Do Farmers Put Water in Tractor Tires?"
+            ],
+            [
+              "Jan 9",
+              "Why Do Old Tractor Seats Have Holes in Them?"
+            ],
+            [
+              "Jan 11",
+              "Why Are Tractor Tires Covered in Arrows?"
+            ],
+            [
+              "Jan 13",
+              "Why Did Old Tractors Have Two Front Wheels Side by Side?"
+            ],
+            [
+              "Jan 15",
+              "Why Does the Exhaust Point Straight Up?"
+            ],
+            [
+              "Jan 17",
+              "Why Are Hay Bales Round Now?"
+            ],
+            [
+              "Jan 19",
+              "Why's There a Spinning Shaft on the Back?"
+            ],
+            [
+              "Jan 21",
+              "Why Do Tractors Have So Many Gears?"
+            ],
+            [
+              "Jan 23",
+              "Why Did Tractors Start on Gas and Run on Kerosene?"
+            ],
+            [
+              "Jan 25",
+              "Why Do Farmers Hang Weights on the Front?"
+            ],
+            [
+              "Jan 27",
+              "Why Does the Throttle Stay Where You Leave It?"
+            ],
+            [
+              "Jan 29",
+              "Why Do Some Tractors Have Tracks?"
+            ],
+            [
+              "Jan 31",
+              "Why Are So Many Barns Red?"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Only the first one's been searched and checked.** Do both the day before you write each one. Starting late? Keep the gaps, and change the dates."
+        },
+        {
+          "type": "copy",
+          "label": "Get 15 of your own",
+          "text": "My first YouTube video is: [your title]\nThe people watching are: [your person]\n\nGive me 14 more that ask the same kind of question, about things they've used for years. Put the ones most people have seen with their own eyes first. Only real things. Next to each one, tell me what I'd have to check and where."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "What to do every single day, all 31",
+              "href": "/guide/31-days?source=guide-start-over",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "title": "What changes on *February 1st*",
+      "nav": "What changes on February 1st",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**Only if you're not monetized yet.** To earn from ads you need 1,000 subscribers and 4,000 hours watched in a year (or 10 million Shorts views in 90 days). **From February 1, 2027 it's 8,000 hours**, or 20 million Shorts views. [YouTube's rules](https://support.google.com/youtube/answer/12843009).",
+          "after": "**Only if you're not monetized yet.** To earn from ads you need 1,000 subscribers and 8,000 hours watched in a year (or 20 million Shorts views in 90 days). It was 4,000 hours until February 1, 2027. [YouTube's rules](https://support.google.com/youtube/answer/12843009)."
+        },
+        {
+          "type": "p",
+          "text": "**One video won't get you there,** and we can't promise you'll make it by any date. But you can't start counting hours until there's a video up."
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "title": "What you've got *by bedtime*",
+      "nav": "What you've got by bedtime",
+      "tone": "sand",
+      "lead": "If the sheet's green, all of this is yours.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "helmet-end",
+          "title": "You now have",
+          "items": [
+            {
+              "title": "One person to make videos for"
+            },
+            {
+              "title": "Two small channels they already watch"
+            },
+            {
+              "title": "A title nobody's made this month"
+            },
+            {
+              "title": "The first 30 seconds, and five parts after it"
+            },
+            {
+              "title": "15 dates in your phone"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Tomorrow: check the facts and record it on your phone.** You don't need to buy anything first."
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this can't tell you",
+          "tone": "sand",
+          "paras": [
+            "**We haven't run the custom feed prompts.** They're somewhere to start. Change the words if your feed comes back weak.",
+            "**We found these channels by searching,** and we picked ones that worked. Lots of small channels never get a video like that.",
+            "**We haven't made the tractor video.** It could get 40 views. That's why you make 15.",
+            "**The numbers move.** We read them on 30 December 2026."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people we worked with",
+    "lead": "These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "leandro_views",
+      "fahad"
+    ]
+  },
+  "vsl": {
+    "title": "Got your title? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Bob on Wheels, MotoDecrypt and Tool & Why: their own YouTube pages, read 30 December 2026.",
+    "Tractor brakes: a Kubota M6060 manual on manualslib.com, and ccohs.ca, read 30 December 2026.",
+    "Custom feed: support.google.com/youtube/answer/17081258. The watch hours: support.google.com/youtube/answer/12843009."
+  ]
+}
