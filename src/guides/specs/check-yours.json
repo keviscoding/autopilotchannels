@@ -1,0 +1,269 @@
+{
+  "slug": "check-yours",
+  "keyword": "TURBO",
+  "video": {
+    "job": "follow-ideas-1230-5",
+    "title": "Twelve days ago, this channel didn't exist",
+    "ref": "my twelve days old reel"
+  },
+  "promise": "Twenty titles that make people check their own house, five more with your own subject in them, and a search button for each.",
+  "asOf": "30 December 2026",
+  "meta": {
+    "title": "Twenty titles that make people check their own house | HeadStart Channels",
+    "description": "Type something people already own and get five titles for it. Then twenty finished ones, each with a YouTube search for this month.",
+    "ogImage": "/guide/check-yours/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free, all on this page",
+    "title": "*\"Is mine on there?\"*",
+    "sub": "Titles that make somebody **check their own house**. Make five with your idea, or start from our twenty.",
+    "fan": [
+      {
+        "src": "/guide/check-yours/img/fan-pist.jpg",
+        "alt": "Pistonomics on YouTube: 281 subscribers, 9 videos",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/check-yours/img/fan-search.jpg",
+        "alt": "A YouTube search for unreliable engines, this month, most views first",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Five from your idea",
+      "Twenty to start from",
+      "A search for each"
+    ]
+  },
+  "sections": [
+    {
+      "id": "make",
+      "title": "Make *five of your own*",
+      "nav": "Make five of your own",
+      "lead": "**Look around the room you're in.** Pick anything in it.",
+      "blocks": [
+        {
+          "type": "owntitles",
+          "title": "What do they own?",
+          "note": "It's saved on this phone."
+        }
+      ]
+    },
+    {
+      "id": "twenty",
+      "title": "Twenty *to start from*",
+      "nav": "Twenty to start from",
+      "tone": "sand",
+      "lead": "Search one before you make it. **Some of these will be taken.**",
+      "blocks": [
+        {
+          "type": "golist",
+          "button": "Search this month",
+          "items": [
+            {
+              "title": "10 Mattresses That Fall Apart First",
+              "q": "worst mattresses",
+              "flag": "Show the test it came from."
+            },
+            {
+              "title": "10 Car Tires That Wear Out First",
+              "q": "worst car tires",
+              "flag": "Show the test it came from."
+            },
+            {
+              "title": "7 Signs Your Boiler Is About to Give Up",
+              "q": "signs your boiler is failing"
+            },
+            {
+              "title": "What's Really Inside Your Mattress?",
+              "q": "what's inside a mattress"
+            },
+            {
+              "title": "10 Kitchen Knives That Go Blunt First",
+              "q": "worst kitchen knives",
+              "flag": "Show the test it came from."
+            },
+            {
+              "title": "How Old Is Your Smoke Alarm? Check the Back",
+              "q": "when to replace a smoke alarm"
+            },
+            {
+              "title": "10 Old Tools in Your Garage People Pay Good Money For",
+              "q": "old tools worth money"
+            },
+            {
+              "title": "Which Toilet Have You Got? Every Type Explained",
+              "q": "types of toilet explained"
+            },
+            {
+              "title": "What Every Button on Your Washing Machine Does",
+              "q": "washing machine settings explained"
+            },
+            {
+              "title": "10 Phone Chargers That Get Too Hot",
+              "q": "unsafe phone chargers",
+              "flag": "Show the test it came from."
+            },
+            {
+              "title": "Why Your Fridge Gets Louder Every Year",
+              "q": "why is my fridge so loud"
+            },
+            {
+              "title": "8 Air Fryers People Send Back",
+              "q": "worst air fryers",
+              "flag": "Show the test it came from."
+            },
+            {
+              "title": "Got One of These Coins? Look at the Date",
+              "q": "rare coins in your change"
+            },
+            {
+              "title": "Front Door Locks, From Weakest to Strongest",
+              "q": "front door locks explained",
+              "flag": "Show the test it came from."
+            },
+            {
+              "title": "10 Sofas That Sag First",
+              "q": "worst sofas",
+              "flag": "Show the test it came from."
+            },
+            {
+              "title": "Which Plug Is in Your Wall? Every Type Explained",
+              "q": "every plug type explained"
+            },
+            {
+              "title": "10 Garden Plants You'll Wish You Never Planted",
+              "q": "plants to never plant in your garden"
+            },
+            {
+              "title": "10 Suitcases That Crack First",
+              "q": "worst suitcases",
+              "flag": "Show the test it came from."
+            },
+            {
+              "title": "Why Your Wi-Fi Dies in That One Room",
+              "q": "why is wifi bad in one room"
+            },
+            {
+              "title": "What That Light on Your Dashboard Means",
+              "q": "dashboard warning lights explained"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Never call a product bad because it sounds good in a title.** Find a real test, say who did it, and put it on screen. If you can't find one, don't make that video."
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "title": "The one that did well, *and the one that didn't*",
+      "nav": "Why one did better",
+      "lead": "Same channel. **The two videos came out four days apart.**",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/check-yours/img/pist.jpg",
+            "alt": "Pistonomics on YouTube, Popular tab: 281 subscribers and 9 videos. 10 Most Unreliable Engines Ever Made has 58K views, The Engine That Won Le Mans Then Got Banned has 320",
+            "frame": "phone",
+            "caption": "58K on one, 320 on the other. Tap to open the channel.",
+            "href": "https://www.youtube.com/@Pistonomics/videos"
+          }
+        },
+        {
+          "type": "p",
+          "text": "You might have an engine that's on that list. You haven't got a Le Mans car. **That's our guess at why, and it's only a guess.** One's twice as long, too."
+        },
+        {
+          "type": "p",
+          "text": "Its next two best explain every type of turbo and every type of gearbox. **You could have one of those in your car as well.**"
+        }
+      ]
+    },
+    {
+      "id": "search",
+      "title": "What a good search *looks like*",
+      "nav": "What a good search looks like",
+      "tone": "sand",
+      "lead": "We searched \"unreliable engines\", this month, most views first.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/check-yours/img/search.jpg",
+            "alt": "YouTube search for unreliable engines, this month, sorted by views: videos with 246K, 227K, 80K and 58K views",
+            "frame": "phone",
+            "caption": "The 58K one is the channel from the reel.",
+            "href": "https://www.youtube.com/results?search_query=unreliable+engines&sp=CAMSAggE"
+          }
+        },
+        {
+          "type": "p",
+          "text": "**Open the small ones.** If a channel nobody's heard of got views with it this month, people want it. Then read its other titles and find what's missing."
+        }
+      ]
+    },
+    {
+      "id": "age",
+      "title": "How to see *how old a channel is*",
+      "nav": "How old is a channel?",
+      "lead": "Tap the channel's description, then scroll down to **More info**.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/check-yours/img/about.jpg",
+            "alt": "The More info box on Pistonomics: joined Dec 18, 2026, 281 subscribers, 9 videos, 103,840 views",
+            "frame": "phone",
+            "caption": "It joined on December 18th. We looked on December 30th.",
+            "href": "https://www.youtube.com/@Pistonomics"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Check the date on its first video as well. **Some channels were opened years before they posted anything.**"
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this can't promise",
+          "tone": "sand",
+          "paras": [
+            "**Most new channels don't start like that one.** We picked it because it did well. It was 12 days old when we looked, and it might not last.",
+            "**More than half its views came from one video.** So don't read too much into it.",
+            "**We haven't made these twenty.** They're ideas. Search first, and check every fact.",
+            "**We don't know what the channel earns, or if it earns anything.** You can only see views from the outside."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people we worked with",
+    "lead": "These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "leandro_views",
+      "fahad"
+    ]
+  },
+  "vsl": {
+    "title": "Got your title? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Pistonomics: its own YouTube page and About box, read 30 December 2026.",
+    "The search for \"unreliable engines\", this month, by views: YouTube, 30 December 2026.",
+    "The twenty titles are ours."
+  ]
+}

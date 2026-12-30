@@ -1,0 +1,31 @@
+/** Logic for the follow-ideas pages (TURBO, CROCODILE, KETTLE...). No React here, so it can be tested alone. */
+export type Say = { state: 'wait' | 'bad' | 'mind' | 'ok'; head: string; say: string };
+export const S = (state: Say['state'], head: string, say: string): Say => ({ state, head, say });
+export const clean = (t: string) => t.trim().replace(/\s+/g, ' ');
+/** YouTube search, uploaded this month, most views first. */
+export const monthUrl = (q: string) => `https://www.youtube.com/results?search_query=${encodeURIComponent(clean(q))}&sp=CAMSAggE`;
+
+/** TURBO: what people own, put into five titles. `bad` = it calls a product bad, so it needs a test to show. */
+export const thing = (t: string) => clean(t).replace(/^(a|an|the|my|your|some)\s+/i, '').replace(/[.!?,]+$/, '');
+const caps = (t: string) => t.replace(/(^|[\s-])([a-z])/g, (_, a, b) => a + b.toUpperCase());
+export const SHAPES: { title: (x: string) => string; q: (x: string) => string; bad: boolean }[] = [
+  { title: (x) => `10 ${x} That Break First`, q: (x) => `worst ${x}`, bad: true },
+  { title: (x) => `10 ${x} People Regret Buying. Is Yours Here?`, q: (x) => `${x} to avoid`, bad: true },
+  { title: (x) => `What's Really Inside Your ${x}?`, q: (x) => `what's inside ${x}`, bad: false },
+  { title: (x) => `7 Signs Your ${x} Won't Last Another Year`, q: (x) => `signs you need new ${x}`, bad: false },
+  { title: (x) => `${x}: Every Type Explained, and Which You've Got`, q: (x) => `types of ${x} explained`, bad: false },
+];
+export const shape = (i: number, x: string) => ({ title: SHAPES[i].title(caps(thing(x))), q: SHAPES[i].q(thing(x).toLowerCase()), bad: SHAPES[i].bad });
+export const oneOnly = (x: string) => !!thing(x) && !/[^s]s$/i.test(thing(x)) && !/^(jeans|people|children|teeth|dice)$/i.test(thing(x));
+export type Own = { x: string; pick: string; found: '' | 'small' | 'big' | 'none'; miss: string };
+export const NO_OWN: Own = { x: '', pick: '', found: '', miss: '' };
+export function readFound(o: Own): Say {
+  if (o.found === 'small') return S('ok', "Good. Now find the one they missed", "Read every title on that channel, then write one it hasn't made. **Same kind of video, not the same video.**");
+  if (o.found === 'big') return S('mind', 'Keep looking', 'Big channels get views on nearly anything. **Scroll until you find a small one that did well.** If there isn\'t one, try another title.');
+  if (o.found === 'none') return S('bad', 'Try another title', "Maybe you're first. It's more likely people aren't looking for it.");
+  return S('wait', 'Search it first', 'It opens on this month, most views first.');
+}
+export const ownNotes = (o: Own) => {
+  const t = o.pick === '' ? null : shape(Number(o.pick), o.x);
+  return [`WHAT THEY OWN: ${thing(o.x)}`, t && `TITLE: ${t.title}`, t && `SEARCH: ${t.q}, this month`, o.found && `WHAT I FOUND: ${readFound(o).head}`, clean(o.miss) && `THE ONE THEY MISSED: ${clean(o.miss)}`, t?.bad && 'BEFORE I MAKE IT: find the test that shows it, and put it on screen.'].filter(Boolean).join('\n');
+};
