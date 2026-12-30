@@ -162,6 +162,26 @@ export default function Prep() {
             </p>
           </Reveal>
 
+          <Reveal now className="proof-card" style={{ maxWidth: 380, margin: '32px auto 0' }}>
+            <div style={{ borderBottom: '1px solid var(--line)' }}>
+              <video
+                src="/ryan-story.mp4"
+                poster="/ryan-poster.jpg"
+                controls
+                playsInline
+                preload="none"
+                aria-label="Ryan talks about the first weeks on YouTube"
+                style={{ width: '100%', height: 'auto', aspectRatio: '9 / 16', display: 'block', background: '#111' }}
+              />
+            </div>
+            <div className="proof-card__body">
+              <span className="proof-card__label"><Icon name="badge-check" /> Client result</span>
+              <h4>Ryan, Australia</h4>
+              <p>First three videos got 92 impressions. Then one got 335,000 views.</p>
+              <p style={{ fontSize: 13, marginTop: 8 }}>Not typical. Most people take longer, and some never earn anything.</p>
+            </div>
+          </Reveal>
+
           <div className="yt-grid">
             {videoStories.map((v) => (
               <Reveal now className="proof-card" key={v.id}>
