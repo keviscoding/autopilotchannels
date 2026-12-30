@@ -159,6 +159,8 @@ export type Block =
   /** SAILOR and RAILROAD pages (feed.ts): two small channels that did well, then five subjects searched and counted. */
   | { type: 'twosmall'; id: string; title: string; note?: string; example: { c: { name: string; vids: string; subs: string; best: string; when: 'new' | 'mid' }[]; why: string } }
   | { type: 'fivesubjects'; title: string; note?: string; example: { s: string; n: string }[] }
+  /** GLASSES page: three small channels checked five ways. Never says or hints that views were bought. */
+  | { type: 'threelooks'; title: string; note?: string; example: { name: string; subs: string; when: 'new' | 'mid'; best: string; more: string; likes: string; talk: string }[] }
   | { type: 'keepchange'; title: string; note?: string; example: { copies: string; keep: string; story: string; found: string; title: string } }
   /** LESSON page (first-call). */
   | { type: 'feedperson'; title: string; note?: string; people: { label: string; who: string }[] }

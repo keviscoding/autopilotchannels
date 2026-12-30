@@ -93,3 +93,43 @@ export function readKeep(k: Keep): Read {
   return R('ok', 'Picked', `**${tidy(k.title)}.** That's your first video. ${f === 0 ? 'Nobody in the first ten has done it like that.' : `Watch the ${f === 1 ? 'one' : f} already there before you start.`}`);
 }
 export const keepNotes = (k: Keep) => `MY FIRST VIDEO\nTitle: ${tidy(k.title)}\nThe story: ${tidy(k.story)}\nHow it's made: ${tidy(k.keep)}\nOther channels making this kind of video: ${tidy(k.copies)}\nAlready told this way: ${tidy(k.found)} of the first ten`;
+
+/** GLASSES page: three small channels, checked by size, date, views, their other videos, and likes and comments. Nothing here ever says views were bought. */
+export type Look = { name: string; subs: string; when: '' | 'new' | 'mid' | 'old'; best: string; more: string; likes: string; talk: string };
+export const NO_LOOK: Look = { name: '', subs: '', when: '', best: '', more: '', likes: '', talk: '' };
+/** Our own line, not YouTube's: fewer than 5 likes for every 1,000 views. */
+export const LOW_LIKES = 5;
+export function likesSay(l: Look): string {
+  const v = num(l.best); const n = num(l.likes); const c = num(l.talk);
+  if (Number.isNaN(v) || v < 1 || Number.isNaN(n)) return '';
+  const per = (n / v) * 1000;
+  const got = per < 1 ? 'Fewer than 1 like' : `About ${Math.round(per)} ${Math.round(per) === 1 ? 'like' : 'likes'}`;
+  if (per < LOW_LIKES) return `**${got} for every 1,000 views. Look closer.** There can be plenty of reasons for that, so read the comments and see if people are talking about the video.`;
+  return `${got} for every 1,000 views.${c === 0 ? " No comments, though. They might be turned off." : ''}`;
+}
+export function readLook(l: Look): Read {
+  const s = num(l.subs); const v = num(l.best); const m = num(l.more);
+  if (!Object.values(l).some((x) => x.trim())) return R('wait', '', '');
+  if (Number.isNaN(s)) return R('wait', 'How big is it?', 'Subscribers, at the top of the channel.');
+  if (s >= 20000) return R('bad', "That's not a small one", "You're checking if **somebody small** can do it. Find one under 20,000 subscribers.");
+  if (!l.when) return R('wait', 'When did the big one go up?', "It's next to the views.");
+  if (l.when === 'old') return R('bad', "That's too long ago", "It doesn't tell you much about now. Find one from the last three months.");
+  if (Number.isNaN(v)) return R('wait', 'How many views has it got?', 'Their biggest one.');
+  if (v < MIN_BEST) return R('bad', 'Nothing big yet', `Their best one's under ${MIN_BEST.toLocaleString('en-US')} views. Try another channel.`);
+  if (Number.isNaN(m)) return R('wait', "Now the one people skip", `**How many of their other videos passed ${MIN_BEST.toLocaleString('en-US')}?** Put 0 if none did.`);
+  if (m === 0) return R('mind', 'One hit. Keep looking', "It's hard to know if it'll happen again.");
+  return R('ok', 'Two or more did well', 'Worth a closer look.');
+}
+export function readThree(p: Look[]): Read {
+  const r = p.map(readLook);
+  const done = r.filter((x) => x.state !== 'wait');
+  const names = p.map((l) => tidy(l.name).toLowerCase().replace(/^@/, '')).filter(Boolean);
+  if (new Set(names).size < names.length) return R('wait', "One of them's there twice", 'You need three different channels.');
+  if (done.length < 3) return R('wait', done.length ? `${3 - done.length} to go` : 'Check three', done.length ? 'Do all three before you decide anything.' : "Small ones. **Don't stop at the first good one.**");
+  const ok = r.filter((x) => x.state === 'ok').length;
+  if (ok === 3) return R('ok', 'All three did it more than once', "**So small channels are getting views with this kind of video.** That doesn't mean yours will. Nobody can promise you that.");
+  if (ok) return R('mind', `${ok} out of 3 did it more than once`, "**It can be done, and it's not a sure thing.** Look at a few more before you decide.");
+  return R('bad', 'None of them did it twice', 'Try another kind of video, and check three more.');
+}
+const WHEN = { '': '?', new: 'under a month ago', mid: '1 to 3 months ago', old: 'longer ago' };
+export const lookNotes = (p: Look[]) => p.map((l, i) => `CHANNEL ${i + 1}: ${tidy(l.name) || '?'}\nSubscribers: ${l.subs.trim() || '?'}\nBiggest video: ${l.best.trim() || '?'} views, ${WHEN[l.when]}\nOther videos over 20,000: ${l.more.trim() || '?'}\nLikes: ${l.likes.trim() || '?'}. Comments: ${l.talk.trim() || '?'}\nWhat it says: ${readLook(l).head || '?'}`).join('\n\n');

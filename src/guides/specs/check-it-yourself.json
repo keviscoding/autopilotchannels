@@ -1,0 +1,389 @@
+{
+  "slug": "check-it-yourself",
+  "keyword": "GLASSES",
+  "video": {
+    "job": "blackhat-feed-1230-2",
+    "title": "Don't trust any of us",
+    "ref": "my don't trust coaches reel"
+  },
+  "promise": "The sheet for checking three small channels yourself, YouTube's own page on the February rule, and five questions for any coach, us included.",
+  "asOf": "30 December 2026",
+  "meta": {
+    "title": "Don't trust a YouTube coach. Check it yourself | HeadStart Channels",
+    "description": "Check three small channels with one sheet, read the February 1st rule on YouTube's own page, and ask any coach five questions before you pay.",
+    "ogImage": "/guide/check-it-yourself/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free, all on this page",
+    "title": "Don't trust us. *Check.*",
+    "sub": "Three small channels, five things to look at. **Do it before you give anybody your money.**",
+    "fan": [
+      {
+        "src": "/guide/check-it-yourself/img/fan-easy.jpg",
+        "alt": "Before Easy on YouTube: 418 subscribers",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/check-it-yourself/img/fan-echoes.jpg",
+        "alt": "EchoesYesterdayUSA on YouTube: 1.92K subscribers",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/check-it-yourself/img/fan-archive.jpg",
+        "alt": "The Usa Archive on YouTube: 2.35K subscribers",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "A sheet to fill in",
+      "YouTube's own page",
+      "Five questions, for us too"
+    ]
+  },
+  "sections": [
+    {
+      "id": "rule",
+      "title": "First, *is the date real?*",
+      "nav": "Is the date real?",
+      "lead": "Yes. **This is YouTube's own page.**",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/check-it-yourself/img/rule.jpg",
+            "alt": "YouTube Help: Starting Feb. 1, 2027, YPP entry thresholds for new creators are changing to 8,000 qualified watch hours in the last 365 days, or 20M qualified Shorts views in the last 90 days, in addition to still needing 1k subscribers. If you are already in YPP, your status is not impacted",
+            "frame": "plain",
+            "caption": "Read it on YouTube, not here. Tap to open it.",
+            "href": "https://support.google.com/youtube/answer/12843009"
+          }
+        },
+        {
+          "type": "p",
+          "text": "It's 4,000 hours until then. **If you're already monetized, it doesn't touch you.**",
+          "after": "It was 4,000 hours until then. **If you were already monetized, it doesn't touch you.**"
+        },
+        {
+          "type": "p",
+          "text": "So if somebody tells you that you'll lose your channel on February 1st, that isn't what this says."
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "title": "Then check *three small channels*",
+      "nav": "Check three small channels",
+      "tone": "sand",
+      "lead": "Can somebody small still get views? **Don't ask a coach. Look.**",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "The prompt from the reel",
+          "text": "Long history videos retired Americans would watch in the evening. Nobody talking to the camera."
+        },
+        {
+          "type": "p",
+          "text": "On YouTube, go to Home, then **+ Custom feed**, and paste it in. [Haven't got it?](#without) If nothing good comes up, change \"history\" to \"how people used to live\"."
+        },
+        {
+          "type": "p",
+          "text": "Then open the small channels and fill this in."
+        },
+        {
+          "type": "threelooks",
+          "title": "My three channels",
+          "note": "It's saved on this phone. The 20,000 and the likes are our own lines, not YouTube's.",
+          "example": [
+            {
+              "name": "Before Easy",
+              "subs": "418",
+              "when": "mid",
+              "best": "174K",
+              "more": "3",
+              "likes": "1,676",
+              "talk": "231"
+            },
+            {
+              "name": "EchoesYesterdayUSA",
+              "subs": "1.92K",
+              "when": "new",
+              "best": "236K",
+              "more": "3",
+              "likes": "1,533",
+              "talk": "102"
+            },
+            {
+              "name": "The Usa Archive",
+              "subs": "2.35K",
+              "when": "new",
+              "best": "115K",
+              "more": "3",
+              "likes": "1,706",
+              "talk": "99"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ours",
+      "title": "The three *we checked*",
+      "nav": "The three we checked",
+      "lead": "We found these by searching, not in a custom feed. **Tap one and see if we've told you the truth.**",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/check-it-yourself/img/easy.jpg",
+            "alt": "Before Easy on YouTube, Popular tab: 418 subscribers and 35 videos. What Winter Was Actually Like for Poor Families During the Great Depression has 174K views, Before Food Stamps has 49K",
+            "frame": "phone",
+            "caption": "418 subscribers. 174K, then 49K. It also has one with 235.",
+            "href": "https://www.youtube.com/@beforeeasy/videos"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/check-it-yourself/img/echoes.jpg",
+            "alt": "EchoesYesterdayUSA on YouTube: 1.92K subscribers and 7 videos. Christmas Eve 1862 has 866 views, America in 1826 vs Today has 236K",
+            "frame": "phone",
+            "caption": "1.92K subscribers. One video got 236K, and one got 866.",
+            "href": "https://www.youtube.com/@EchoesYesterdayUSA/videos"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/check-it-yourself/img/archive.jpg",
+            "alt": "The Usa Archive on YouTube: 2.35K subscribers and 17 videos. 24 Hours Inside a 1930s CCC Camp has 460 views, Winter Life in 1936 has 115K",
+            "frame": "phone",
+            "caption": "2.35K subscribers. One video got 115K, and one got 460.",
+            "href": "https://www.youtube.com/@TheUsaarchive19/videos"
+          }
+        },
+        {
+          "type": "p",
+          "text": "**So it's real, and it isn't guaranteed.** These three are doing well, and they've all still got videos under a thousand. We've only picked ones that worked, too. Plenty of small channels never get one like this."
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "title": "Five questions *before you pay*",
+      "nav": "Five questions before you pay",
+      "tone": "sand",
+      "lead": "Ask any coach these. **Ask us, too.**",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "What happened to most of your clients?",
+              "rows": [
+                {
+                  "label": "Why",
+                  "text": "Not the best one. **Most of them.**"
+                },
+                {
+                  "label": "Good",
+                  "text": "They tell you some did badly, and why.",
+                  "accent": true
+                },
+                {
+                  "label": "Be careful",
+                  "text": "They only talk about their best one."
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "title": "Do you promise me a result?",
+              "rows": [
+                {
+                  "label": "Why",
+                  "text": "Ask them to write the answer down."
+                },
+                {
+                  "label": "Good",
+                  "text": "\"No. Here's what we do if it isn't working.\"",
+                  "accent": true
+                },
+                {
+                  "label": "Be careful",
+                  "text": "They guarantee views or money. **Nobody can.**"
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "title": "What do I do each week, and what do you do?",
+              "rows": [
+                {
+                  "label": "Why",
+                  "text": "So you know how many hours it takes from you."
+                },
+                {
+                  "label": "Good",
+                  "text": "A clear list for both of you.",
+                  "accent": true
+                },
+                {
+                  "label": "Be careful",
+                  "text": "\"Don't worry about that yet.\""
+                }
+              ]
+            },
+            {
+              "n": 4,
+              "title": "What will I have spent after six months?",
+              "rows": [
+                {
+                  "label": "Why",
+                  "text": "Their price, plus the tools and anybody you have to pay."
+                },
+                {
+                  "label": "Good",
+                  "text": "One number, with what's in it.",
+                  "accent": true
+                },
+                {
+                  "label": "Be careful",
+                  "text": "You only hear about the tools after you've paid."
+                }
+              ]
+            },
+            {
+              "n": 5,
+              "title": "If I stop, who keeps the channel?",
+              "rows": [
+                {
+                  "label": "Why",
+                  "text": "And who has the login?"
+                },
+                {
+                  "label": "Good",
+                  "text": "You do, for both.",
+                  "accent": true
+                },
+                {
+                  "label": "Be careful",
+                  "text": "It's on their account."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "copy",
+          "label": "All five, ready to send",
+          "text": "Hey, before I pay I've got five questions:\n1. What happened to most of your clients?\n2. Do you promise me a result?\n3. What do I do each week, and what do you do?\n4. What will I have spent after six months?\n5. If I stop, who keeps the channel?\nCan you write the answers down for me?"
+        },
+        {
+          "type": "p",
+          "text": "If they won't write it down, **wait**. It'll still be there next week."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Send them to me on Instagram",
+              "href": "https://www.instagram.com/kevis.marr/",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "Check if their results are real",
+              "href": "/guide/spot-a-fake?source=guide-check-it-yourself",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "without",
+      "title": "No Custom feed? *Do it this way*",
+      "nav": "No Custom feed?",
+      "tone": "sand",
+      "lead": "Not everybody has it yet. It has to be in English, with your watch and search history on, and it isn't on tablets. **This works on the YouTube you've already got.**",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Get 20 subjects",
+              "text": "Paste this into ChatGPT or Claude. Change the person to yours.",
+              "copy": {
+                "label": "Prompt",
+                "text": "Give me 20 history subjects that a retired American would happily watch in the evening. No news, no politics."
+              }
+            },
+            {
+              "title": "Search them one at a time",
+              "text": "Straight into YouTube search."
+            },
+            {
+              "title": "Click the ones with nobody on camera",
+              "text": "Skip everything else. You're showing YouTube what you want."
+            },
+            {
+              "title": "Go back to Home",
+              "text": "You should start seeing more channels like them. It takes longer than a custom feed."
+            },
+            {
+              "title": "Then carry on here",
+              "text": "[Check three channels](#count), the same way."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Check if you can get Custom feed",
+              "href": "/guide/niche-radar?source=guide-check-it-yourself#have",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this can't tell you",
+          "tone": "sand",
+          "paras": [
+            "**We haven't tested the custom feed prompt.** It's a place to start. Change the words if your feed comes back weak.",
+            "**It can't tell you what a channel earns.** You can only see views from the outside.",
+            "**It can't tell you if a coach is any good.** It only means you'll know more than they expect you to.",
+            "**The numbers move.** We read them on 30 December 2026."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people we worked with",
+    "lead": "These are examples, not promises. Most people's results are smaller. **A screenshot isn't enough by itself, and that includes ours.**",
+    "ids": [
+      "leandro_views",
+      "fahad"
+    ]
+  },
+  "vsl": {
+    "title": "Still here? *Here's how we do it.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Before Easy, EchoesYesterdayUSA and The Usa Archive: their own YouTube pages, read 30 December 2026.",
+    "The rule: support.google.com/youtube/answer/12843009, photographed 28 December 2026.",
+    "Custom feed: support.google.com/youtube/answer/17081258."
+  ]
+}
