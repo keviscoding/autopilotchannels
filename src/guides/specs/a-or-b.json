@@ -1,0 +1,270 @@
+{
+  "slug": "a-or-b",
+  "keyword": "TEAPOT",
+  "video": {
+    "job": "follow-ideas-1230-10",
+    "title": "Guess which channel gets paid",
+    "ref": "my A or B teapot reel"
+  },
+  "promise": "Three more pairs to guess, the line on YouTube's page behind each one, and then your own last three titles.",
+  "asOf": "30 December 2026",
+  "meta": {
+    "title": "A or B? Three more channels to guess | HeadStart Channels",
+    "description": "Three pairs of made-up channels. Guess which one should get paid, see why, then try it on your own last three videos.",
+    "ogImage": "/guide/a-or-b/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free, all on this page",
+    "title": "Three more. *A or B?*",
+    "sub": "We made all six channels up. **Guess first, then see what we'd say.**",
+    "fan": [
+      {
+        "src": "/guide/a-or-b/img/fan-reused.jpg",
+        "alt": "YouTube Help, reused content that's not allowed to monetize, including short videos compiled from other social media and content that only features readings of materials you did not create",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/a-or-b/img/fan-rule.jpg",
+        "alt": "YouTube Help: channels where content feels interchangeable from video to video are not allowed to monetize",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/a-or-b/img/fan-disclose.jpg",
+        "alt": "YouTube Help: creators must disclose GenAI content that makes a real person appear to say or do something they didn't, alters footage of a real event or place, or generates a realistic scene that didn't occur",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Three pairs to guess",
+      "Why, for each one",
+      "Then try yours"
+    ]
+  },
+  "sections": [
+    {
+      "id": "guess",
+      "title": "Which one *should get paid?*",
+      "nav": "Guess the three",
+      "lead": "Don't overthink it. **Tap the one you'd pick.**",
+      "blocks": [
+        {
+          "type": "guesspairs",
+          "pairs": [
+            {
+              "title": "Umbrellas",
+              "a": {
+                "name": "The Umbrella Repair Bench",
+                "how": "Same man, same bench, same song at the start. Every single week.",
+                "titles": [
+                  "The Umbrella That Went Through a Hurricane",
+                  "Why Cheap Ones Turn Inside Out",
+                  "I Fixed the Same Handle Three Times"
+                ]
+              },
+              "b": {
+                "name": "Umbrellas Around the World Slowly",
+                "how": "A different city every week, and beautiful pictures. Music, and nobody talks.",
+                "titles": [
+                  "Red Umbrella in Rome",
+                  "Blue Umbrella in Paris",
+                  "Yellow Umbrella in London"
+                ]
+              },
+              "answer": "A",
+              "why": "A looks the same every week, but you find out something different each time. B goes somewhere new, and **it's still the same video**.",
+              "line": "A series is fine if each video has its own story or idea. Videos that feel the same one after another aren't. [Read it](https://support.google.com/youtube/answer/1311392)"
+            },
+            {
+              "title": "Doorbells",
+              "a": {
+                "name": "The Doorbell Reader",
+                "how": "A real person, with a lovely voice. They read out articles from other people's websites.",
+                "titles": [
+                  "The History of the Doorbell",
+                  "Doorbell Facts, Part 2",
+                  "Doorbell Facts, Part 3"
+                ]
+              },
+              "b": {
+                "name": "Why Doorbells Ring",
+                "how": "An AI voice. The person behind it goes and finds the story, and writes every word.",
+                "titles": [
+                  "The Doorbell That Rang for Nobody",
+                  "Who Decided on Ding Dong?",
+                  "The Street Where Every Bell Broke"
+                ]
+              },
+              "answer": "B",
+              "why": "A real voice doesn't help if **the words are somebody else's**. B did the work, and an AI voice reads it out.",
+              "line": "Channels that only read out things they didn't write, like websites or the news, are on the list that can't earn. [Read it](https://support.google.com/youtube/answer/1311392)"
+            },
+            {
+              "title": "Geese",
+              "a": {
+                "name": "What That Goose Wants",
+                "how": "Uses other people's goose clips. Stops them, and explains what the goose is about to do and why.",
+                "titles": [
+                  "He Isn't Angry, He's Guarding Something",
+                  "Watch the Neck, Not the Beak",
+                  "Why This One Followed the Mailman"
+                ]
+              },
+              "b": {
+                "name": "The Goose Clip Pile",
+                "how": "Funny goose clips from TikTok, one after another. They asked every owner first.",
+                "titles": [
+                  "Funny Geese #41",
+                  "Funny Geese #42",
+                  "Funny Geese #43"
+                ]
+              },
+              "answer": "A",
+              "why": "They both use somebody else's clips. **A adds something. B only collects them.** And asking first was the right thing to do, but it doesn't change this rule.",
+              "line": "Short videos put together from other sites are on the list, and it applies even with permission. Adding your own story and comments can be fine. [Read it](https://support.google.com/youtube/answer/1311392)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mine",
+      "title": "Now *do yours*",
+      "nav": "Now do yours",
+      "tone": "sand",
+      "lead": "Your last three videos. **Read the titles out loud first.**",
+      "blocks": [
+        {
+          "type": "lastthree",
+          "title": "My last three",
+          "note": "It's saved on this phone. It only compares the words you type, so be honest with it."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Want to check more than three? Do six",
+              "href": "/guide/six-videos?source=guide-a-or-b",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "title": "The rule *behind all of them*",
+      "nav": "The rule behind it",
+      "lead": "It's on YouTube's page about what can and can't earn. **It isn't about which camera you used.**",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/a-or-b/img/rule.jpg",
+            "alt": "YouTube Help: channels where content feels interchangeable from video to video are not allowed to monetize",
+            "frame": "plain",
+            "caption": "The part about videos that feel the same. Tap to read it all.",
+            "href": "https://support.google.com/youtube/answer/1311392"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/a-or-b/img/reused.jpg",
+            "alt": "YouTube Help, reused content that's not allowed to monetize, including short videos compiled from other social media and content that only features readings of materials you did not create",
+            "frame": "plain",
+            "caption": "And the list the doorbell and goose ones come from.",
+            "href": "https://support.google.com/youtube/answer/1311392"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "Using AI pictures? *There's one more thing*",
+      "nav": "Using AI pictures?",
+      "tone": "sand",
+      "lead": "If they look real, **you have to tell people**.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/a-or-b/img/disclose.jpg",
+            "alt": "YouTube Help: creators must disclose GenAI content that makes a real person appear to say or do something they didn't, alters footage of a real event or place, or generates a realistic scene that didn't occur",
+            "frame": "plain",
+            "caption": "What you have to tell people about.",
+            "href": "https://support.google.com/youtube/answer/14328491"
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "When you upload",
+              "text": "In YouTube Studio, look under Attributes for **AI use**."
+            },
+            {
+              "title": "Looks real? Say yes",
+              "text": "Like a scene that never happened, or a real person doing something they didn't do."
+            },
+            {
+              "title": "Clearly a cartoon? You don't have to",
+              "text": "Same for small fixes, or using AI to help with a title or an outline."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "YouTube says **telling people doesn't stop a video earning**. Not telling them, again and again, can get your videos taken down or your channel removed from the Partner Program."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Read YouTube's AI page",
+              "href": "https://support.google.com/youtube/answer/14328491",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this can't tell you",
+          "tone": "sand",
+          "paras": [
+            "**Nobody but YouTube can say who gets paid.** The ones we picked could still get turned down. They look at the whole channel.",
+            "**This is only one kind of rule.** Copyright's a different one. The goose channel could still get a claim for using somebody's clip.",
+            "**All the channels here are made up,** and so are the stories in their titles.",
+            "**Rules change.** We read both pages on 30 December 2026."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people we worked with",
+    "lead": "These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "leandro_views",
+      "fahad"
+    ]
+  },
+  "vsl": {
+    "title": "Know which one you are? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "What can and can't be monetized: support.google.com/youtube/answer/1311392, read 30 December 2026.",
+    "Telling viewers about AI: support.google.com/youtube/answer/14328491, read 30 December 2026.",
+    "The six channels are made up. We searched YouTube for each name on 30 December 2026 and didn't find one called that."
+  ]
+}
