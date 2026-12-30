@@ -1,0 +1,582 @@
+{
+  "slug": "from-scratch",
+  "keyword": "PARACHUTE",
+  "video": {
+    "job": "from-scratch-1230",
+    "title": "If I started again from scratch",
+    "ref": "my reel with the bot"
+  },
+  "promise": "Every step in order, by hand and free first, then what a bot can do for you, and one video finished to the last line.",
+  "asOf": "30 December 2026",
+  "meta": {
+    "title": "Starting a YouTube channel from scratch, in five steps | HeadStart Channels",
+    "description": "All five steps by hand for free, what to type at each one, a finished script, and the parts a bot can do for you.",
+    "ogImage": "/guide/from-scratch/og.jpg"
+  },
+  "hero": {
+    "kicker": "By hand and free",
+    "title": "Starting from scratch. *All five steps.*",
+    "sub": "You can do every one yourself, for nothing. **The bot part's near the end, and you don't need it.**",
+    "fan": [
+      {
+        "src": "/guide/from-scratch/img/fan-fam.jpg",
+        "alt": "FamPsyche on YouTube: 3.76K subscribers",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/from-scratch/img/fan-two.jpg",
+        "alt": "Raised Two Ways on YouTube: 7.31K subscribers",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Free, by hand",
+      "What to type",
+      "One finished script"
+    ]
+  },
+  "sections": [
+    {
+      "id": "two",
+      "title": "1. Find *two small channels*",
+      "nav": "Find two small channels",
+      "lead": "Doing well with **the same kind of video.** One could be luck.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Search something people argue about",
+              "text": "On YouTube, tap the filter button, then This month."
+            },
+            {
+              "title": "Open the names you've never heard of",
+              "text": "Under 10,000 subscribers is small. That's our own line, not YouTube's."
+            },
+            {
+              "title": "Tap Videos, then Popular",
+              "text": "Does one of them have 100,000 views or more from the last month or two?"
+            },
+            {
+              "title": "Now find a second channel doing it",
+              "text": "Can't? Leave it and search something else."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/from-scratch/img/two.jpg",
+            "alt": "Raised Two Ways on YouTube, 7.31K subscribers: Same Kid, Two Dads 407K, Same Childhood 170K",
+            "frame": "phone",
+            "caption": "7,310 subscribers. 407K on one video.",
+            "href": "https://www.youtube.com/@raisedtwowayss/videos"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/from-scratch/img/fam.jpg",
+            "alt": "FamPsyche on YouTube, 3.76K subscribers: Parents Who Hit vs Parents Who Talk 693K, Why Toxic Parents Act Innocent 370K",
+            "frame": "phone",
+            "caption": "3,760 subscribers. 693K on one video.",
+            "href": "https://www.youtube.com/@FamPsyche/videos"
+          }
+        },
+        {
+          "type": "p",
+          "text": "**Both of them compare two kinds of parents.** So that's the kind of video that's working."
+        }
+      ]
+    },
+    {
+      "id": "swap",
+      "title": "2. Keep the question, *change the people*",
+      "nav": "Keep the question, change the people",
+      "tone": "sand",
+      "lead": "**Don't make another parents one.** We looked at 32 of those channels on 27 December, and 19 were failing or had stopped.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "",
+            "What we did"
+          ],
+          "rows": [
+            [
+              "Their question",
+              "What happens to the same person with two different dads?"
+            ],
+            [
+              "Keep",
+              "The same person, twice. Two people in charge of them. Who do they turn into?"
+            ],
+            [
+              "Change",
+              "The dads."
+            ],
+            [
+              "Ours",
+              "**Same Worker, Two Bosses: Who Is He at 45?**"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Now do yours.** Who else is in charge of somebody? Write down five. A coach, a nurse, a landlord, a sergeant, a head chef."
+        }
+      ]
+    },
+    {
+      "id": "search",
+      "title": "3. *Search it*",
+      "nav": "Search it",
+      "lead": "Has anybody made it this month? **If they have, change it again.**",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "The idea",
+            "What we found on 30 December"
+          ],
+          "rows": [
+            [
+              "Same worker, two bosses",
+              "**Nobody we could see.** Boss stories get big views, but they're about getting your own back. [Look](https://www.youtube.com/results?search_query=same+worker+two+bosses&sp=EgIIBA%253D%253D)."
+            ],
+            [
+              "Same patient, two nurses",
+              "**Nobody we could see.** [Look](https://www.youtube.com/results?search_query=same+patient+two+nurses&sp=EgIIBA%253D%253D)."
+            ],
+            [
+              "Same player, two coaches",
+              "**Nobody we could see.** [Look](https://www.youtube.com/results?search_query=same+player+two+coaches&sp=EgIIBA%253D%253D)."
+            ],
+            [
+              "Same student, two teachers",
+              "Two tiny ones, with 6 and 13 views. You could still do it better. [Look](https://www.youtube.com/results?search_query=same+student+two+teachers&sp=EgIIBA%253D%253D)."
+            ],
+            [
+              "Same kid, two dads",
+              "**Leave it.** We saw eight other channels doing it. [Look](https://www.youtube.com/results?search_query=same+kid+two+dads&sp=EgIIBA%253D%253D)."
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/from-scratch/img/dads.jpg",
+            "alt": "Two videos called Same Kid, Two Dads from other channels, posted this month: 98 and 2K views",
+            "frame": "phone",
+            "caption": "Two of the eight. 98 views and 2K.",
+            "href": "https://www.youtube.com/results?search_query=same+kid+two+dads&sp=EgIIBA%253D%253D"
+          }
+        },
+        {
+          "type": "p",
+          "text": "**We've told everybody on this page about the bosses.** So search it again on the day you start."
+        }
+      ]
+    },
+    {
+      "id": "write",
+      "title": "4. Get it written, *then send it back*",
+      "nav": "Get it written, then send it back",
+      "tone": "sand",
+      "lead": "Free Claude can do this. **The second message is the one people skip.**",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "Fill these in, then copy",
+          "note": "Leave them empty and you'll get our example.",
+          "fields": [
+            {
+              "key": "title",
+              "label": "Your title",
+              "placeholder": "Same Worker, Two Bosses: Who Is He at 45?"
+            },
+            {
+              "key": "who",
+              "label": "Who's watching?",
+              "placeholder": "somebody who once had a boss they still think about"
+            },
+            {
+              "key": "a",
+              "label": "The first one",
+              "placeholder": "a strict boss"
+            },
+            {
+              "key": "b",
+              "label": "The second one",
+              "placeholder": "a calm boss"
+            },
+            {
+              "key": "five",
+              "label": "Five moments",
+              "placeholder": "his first mistake, asking for a day off, a better job offer, a really bad day, and who he is at 45"
+            }
+          ],
+          "items": [
+            {
+              "title": "Get the first draft",
+              "where": "Start a new chat",
+              "text": "I'm making a YouTube video. Simple drawings and one voice, nobody on camera.\n\nTitle: {title}\nWho's watching: {who}\n\nIt's a made-up story, told twice. Same person, same first day. One gets {a}. One gets {b}. Show the same five moments for both, so people can compare them: {five}.\n\nBe fair. The first one gets one thing right, and the second one gets one thing wrong. Use words I'd say out loud. Don't use any studies or numbers about people in general. Write about 700 words."
+            },
+            {
+              "title": "Send it back",
+              "where": "Same chat, after you've read it",
+              "text": "I'm sending this one back. Fix these, then write the whole thing again:\n\n1. Start in the middle of the first mistake. I don't need anybody's name and age first.\n2. Put the moments in the order they'd really happen.\n3. Cut every line that explains the point. I'll get it.\n4. Put the two people's words right next to each other each time, so I can compare them.\n5. 700 words, no more."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Read the first draft before you send that.** Change the five notes to what's wrong with yours. Those were ours."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Draft one",
+            "After we sent it back"
+          ],
+          "rows": [
+            [
+              "\"This is Danny. He's 22, and it's his first day at a shop that paints signs.\"",
+              "**\"Fresh Bred Daily.\"** It starts on the sign he got wrong."
+            ],
+            [
+              "\"Two Dannys, same answer. One was ready and nobody told him.\"",
+              "**Gone.** You work it out yourself."
+            ],
+            [
+              "He was 29, then it went back to when he was 26",
+              "It goes in order"
+            ],
+            [
+              "About 800 words",
+              "About 700"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "We ran it once with the bosses in it, on 30 December 2026, in nearly the same words. **Yours will come out different.**"
+        },
+        {
+          "type": "p",
+          "text": "**Here's the second draft, word for word.** Take it if you want it, but change it so it sounds like you."
+        },
+        {
+          "type": "copy",
+          "label": "Script",
+          "text": "Same Worker, Two Bosses: Who Is He at 45?\n\n\"Fresh Bred Daily.\"\n\nThat's the sign. It's for a bakery, it's four feet wide, and the paint's already dry.\n\nThe new guy made it. It's his second week. We'll tell this twice, and the only thing we'll change is his boss.\n\nFrank is strict. Joan is calm.\n\nONE: THE FIRST MISTAKE\n\nFrank holds the sign up in front of the whole shop. \"Can anybody here spell bread? Because Danny can't.\"\n\nJoan looks at the same sign. \"Okay. What happened?\"\n\nWith Frank, everybody laughs. Danny laughs too, with his ears burning. Then Frank shows him a trick: read every sign backwards, one letter at a time. Danny does it that day, and on every sign after. He never spells one wrong again.\n\nWith Joan, he says, \"I was rushing.\" She hands him a brush and they fix it together. He goes home feeling fine.\n\nHe keeps rushing. A crooked line here, a bad edge there. Joan fixes them after he leaves. She doesn't tell him.\n\nTWO: THE DAY OFF\n\nDanny's dad needs an operation. It's on a Thursday. He practices asking the whole drive in.\n\nFrank says, \"Are you the one doing the operation?\"\n\nJoan says, \"Go. Take Friday too.\"\n\nFrank's Danny spends Thursday painting a sign for a car wash. At lunch he sits in his truck and calls the hospital. His dad says, \"Don't worry about it. I know you're busy.\"\n\nJoan's Danny is in the chair by the bed when his dad wakes up. His dad says, \"You didn't have to come.\" He's smiling when he says it.\n\nTHREE: THE REALLY BAD DAY\n\nDanny's 26. He's up on a ladder, halfway through a word, and his phone rings.\n\nIt's about his dad. This time, he's gone.\n\nFrank says, \"Finish that one, then you can go.\"\n\nJoan says, \"Give me the brush.\"\n\nFrank stands at the bottom of the ladder the whole time. He doesn't know what to do with his hands. Danny finishes the word. Every letter is perfect.\n\nJoan drives Danny home in his own truck, and takes the bus back. That sign stays half done for two weeks. Nobody touches it.\n\nFOUR: THE BETTER OFFER\n\nDanny's 29. A bigger shop across town wants him to run their paint room. More money, too. He goes in to tell his boss.\n\nFrank says, \"You? They'll send you back in a month.\"\n\nJoan says, \"You should know something first. I've been fixing your work. For years.\"\n\nFrank's Danny is the best painter in the building. He goes out to his truck, calls the other shop, and says no thanks.\n\nJoan's Danny just stands there. \"Why didn't you tell me?\"\n\n\"I didn't want to make you feel bad.\"\n\nHe calls the other shop too. No thanks.\n\nThe next morning, Joan has his last ten signs laid out on the table. She shows him every mistake. He doesn't talk to her until lunch.\n\nIt takes him a year to fix his habits. When another shop calls, he says yes. Joan helps carry his boxes.\n\nFrank's Danny gets another call too. He lets it ring.\n\nFIVE: 45\n\nDanny's 45. Frank retired, and Danny runs the place now. In the other story, he has his own shop across town.\n\nBoth shops have a new kid. Both kids are holding a sign with a letter missing.\n\nFrank's Danny says, \"Can anybody here spell?\"\n\nJoan's Danny says, \"Okay. What happened?\"\n\nIn Frank's old shop, the kid laughs, with his ears burning. Danny looks at him for a while. Then he puts the sign down.\n\n\"Come here,\" he says. \"Somebody showed me a trick once. You read it backwards.\"\n\nAcross town, the kid says, \"I was rushing.\"\n\n\"Yeah, you do that,\" Danny says. \"You did it Tuesday, too. Grab a brush.\"\n\nAt five o'clock, both kids come back with the same question. Can I have Thursday off? It's my mom. She's having an operation.\n\nJoan's Danny says, \"Go. Take Friday too.\"\n\nFrank's Danny says, \"Are you the one...\"\n\nAnd he stops.\n\nThe kid waits.\n\n\"Go,\" he says. \"Go on. I'll finish your sign.\"\n\nHe stays late that night. He reads it backwards, one letter at a time. Then he turns off the lights, and sits in his truck for a while before he drives home."
+        },
+        {
+          "type": "p",
+          "text": "**It's made up, so say that in your description.** Nobody should think Danny's real."
+        },
+        {
+          "type": "details",
+          "summary": "The pictures you need, in order",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "title": "The sign: FRESH BRED DAILY"
+                },
+                {
+                  "title": "Frank and Joan, side by side"
+                },
+                {
+                  "title": "Frank holding the sign up, everybody laughing"
+                },
+                {
+                  "title": "Joan and Danny with a brush each"
+                },
+                {
+                  "title": "Joan fixing a sign on her own at night"
+                },
+                {
+                  "title": "Danny in his truck, on the phone"
+                },
+                {
+                  "title": "Danny in the chair by his dad's bed"
+                },
+                {
+                  "title": "Danny on the ladder, phone ringing"
+                },
+                {
+                  "title": "Frank at the bottom of the ladder. Joan reaching up for the brush"
+                },
+                {
+                  "title": "The half-done sign"
+                },
+                {
+                  "title": "Ten signs laid out on a table"
+                },
+                {
+                  "title": "Joan carrying a box"
+                },
+                {
+                  "title": "Two shops, two new kids, two bad signs"
+                },
+                {
+                  "title": "Danny on his own, finishing the sign at night"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Draw everybody the same way every time.** One color for Frank's side and one for Joan's, so people always know where they are."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Now make the video. Say it first",
+              "text": "Read it into your phone's voice recorder, in a small quiet room. Got a line wrong? Leave a gap and say it again."
+            },
+            {
+              "title": "Draw the pictures",
+              "text": "Stick people are fine. Draw them on paper and take a photo in daylight, or use any drawing app you've got."
+            },
+            {
+              "title": "Put your voice in first",
+              "text": "Any free video editor will do. Cut out the bad tries and the long gaps."
+            },
+            {
+              "title": "Lay each picture on its line",
+              "text": "It should come up as you say it, and stay until the next one. Then save the video."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "private",
+      "title": "5. Upload it *on private*",
+      "nav": "Upload it on private",
+      "lead": "**Then watch it before anybody else does.**",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Upload it",
+              "text": "In YouTube Studio, tap Create, then Upload videos. [YouTube's own steps](https://support.google.com/youtube/answer/57407)."
+            },
+            {
+              "title": "Pick Private at the end",
+              "text": "It's under Visibility. [Private means](https://support.google.com/youtube/answer/157177) it isn't on your channel and it doesn't come up in search."
+            },
+            {
+              "title": "Do you need the AI label?",
+              "text": "Not for simple drawings. If it looks real and AI made it, [YouTube says you have to tell people](https://support.google.com/youtube/answer/14328491)."
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "id": "parachute-watch",
+          "title": "Watch it on your phone, with the sound on",
+          "items": [
+            {
+              "title": "The first five seconds",
+              "text": "Would you keep watching?"
+            },
+            {
+              "title": "Do the title and the first line match?"
+            },
+            {
+              "title": "Any long silence, or a word said wrong?"
+            },
+            {
+              "title": "Is the right picture up when you say it?"
+            },
+            {
+              "title": "Any line you'd never say?",
+              "text": "Cut it."
+            },
+            {
+              "title": "Did you get bored?",
+              "text": "Write down the second it happened. That's what you fix."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**All good?** Change Private to Public. Then go back to step 2 and make the next one."
+        }
+      ]
+    },
+    {
+      "id": "bot",
+      "title": "What a *bot* can do",
+      "nav": "What a bot can do",
+      "tone": "sand",
+      "lead": "The one in the reel is called Grok Bot. **It isn't free.** It works on its own computer in the cloud, so it carries on when yours is shut.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "The step",
+            "Who does it"
+          ],
+          "rows": [
+            [
+              "1. Find two channels",
+              "**You.**"
+            ],
+            [
+              "2. Change the people",
+              "**The bot,** and you pick."
+            ],
+            [
+              "3. Search it",
+              "**You.**"
+            ],
+            [
+              "4. Write it, send it back",
+              "**The bot,** and you read it."
+            ],
+            [
+              "5. Upload it and watch it",
+              "**You.**"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Why not let it do all five?** [YouTube's terms](https://www.youtube.com/t/terms) don't allow automated tools on YouTube without its permission. It's your channel, so don't risk it."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Tell it the job once",
+              "text": "Paste in what you found in step 1.",
+              "copy": {
+                "label": "Send this to the bot",
+                "text": "I make YouTube videos with drawings and one voice.\nThese two small channels are doing well: [names]\nTheir big videos: [titles and views]\n\nEvery night:\n1. Give me five new titles. Keep their question and change the people. Don't use a title you've already given me.\n2. Don't open YouTube, and don't upload or post anything. I'll do that.\n3. Leave the five in one note called TITLES, with one line on why somebody would click each one."
+              }
+            },
+            {
+              "title": "In the morning, search the five",
+              "text": "Pick the one nobody's made this month."
+            },
+            {
+              "title": "Then give it the script",
+              "text": "It can do the whole back and forth while you're at work.",
+              "copy": {
+                "label": "Then send this",
+                "text": "I'm making this one: [title]\n\nWrite a 700-word script. Then read it like you're the viewer, write down five things wrong with it, and write it again with those fixed.\n\nGive me both drafts, the five things, and a list of every picture I need. Don't make up facts. If something needs checking, mark it."
+              }
+            },
+            {
+              "title": "Read both drafts",
+              "text": "**Don't skip this one.** Change what you'd never say."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "We haven't run those two messages in Grok Bot yet, so check what it gives you. [Its own help page](https://docs.x.ai/grok-bot/faq) says it comes with the Premium, Super and Ultra plans, and not with the free one. Look at the price before you sign up."
+        },
+        {
+          "type": "p",
+          "text": "**No money for that?** Send the same two messages to free Claude yourself. You'll just have to be awake."
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "title": "Before you *close this*",
+      "nav": "Before you close this",
+      "lead": "Get your title and your script done tonight. Draw it this week, then upload it.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "parachute-end",
+          "title": "You now have",
+          "items": [
+            {
+              "title": "Two small channels doing the same thing"
+            },
+            {
+              "title": "Their question, with your people in it"
+            },
+            {
+              "title": "A title nobody's made this month"
+            },
+            {
+              "title": "A script you've sent back once"
+            },
+            {
+              "title": "A list of pictures"
+            },
+            {
+              "title": "A check to do before it goes public"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Want help with yours?** Send me the word CHANNEL and tell me where you're at."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Message me CHANNEL",
+              "href": "https://ig.me/m/kevis.marr",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this can't tell you",
+          "tone": "sand",
+          "paras": [
+            "**The reel's a sketch.** It shows the order we'd do things in. It isn't a result.",
+            "**We haven't made the bosses video.** We don't know how it'd do.",
+            "**We picked two channels that worked.** Lots of small ones never get a video like that, and most of the parents ones are struggling.",
+            "**A bot doesn't make a video good.** You still have to read it and watch it.",
+            "**The numbers move.** We read them on 30 December 2026."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people we worked with",
+    "lead": "These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "leandro_views",
+      "fahad"
+    ]
+  },
+  "vsl": {
+    "title": "Got your title? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Raised Two Ways and FamPsyche: their own YouTube pages, read 30 December 2026.",
+    "The searches: YouTube, This month, 30 December 2026.",
+    "Uploading, private videos and the AI label: support.google.com/youtube/answer/57407, 157177 and 14328491. Automated tools: youtube.com/t/terms. All read 30 December 2026.",
+    "Grok Bot: docs.x.ai/grok-bot, read 30 December 2026."
+  ]
+}
