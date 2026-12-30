@@ -29,3 +29,19 @@ export const ownNotes = (o: Own) => {
   const t = o.pick === '' ? null : shape(Number(o.pick), o.x);
   return [`WHAT THEY OWN: ${thing(o.x)}`, t && `TITLE: ${t.title}`, t && `SEARCH: ${t.q}, this month`, o.found && `WHAT I FOUND: ${readFound(o).head}`, clean(o.miss) && `THE ONE THEY MISSED: ${clean(o.miss)}`, t?.bad && 'BEFORE I MAKE IT: find the test that shows it, and put it on screen.'].filter(Boolean).join('\n');
 };
+
+/** CROCODILE: a niche he wouldn't start, what to make for the same viewer, and one real thing to go and find. */
+export type Swap = { not: string; make: string; like: string; line: string; look: string };
+export type Find = { pick: string; own: string; what: string; got: '' | 'yes' | 'know' | 'no' };
+export const NO_FIND: Find = { pick: '', own: '', what: '', got: '' };
+export function readFind(f: Find): Say {
+  if (!clean(f.what)) return S('wait', 'What could you go and find?', 'One real thing. **A letter, a court case, a question.**');
+  if (f.got === 'yes') return S('ok', "That's your first video", 'Say what you found, and put it on screen so people can see it\'s real.');
+  if (f.got === 'know') return S('mind', 'Go and get it first', "Give it an evening. If it isn't there, pick something else.");
+  if (f.got === 'no') return S('bad', "I wouldn't start it yet", "If you can't find one, the next video's going to be even harder.");
+  return S('wait', 'Have you found it?', 'Pick one above.');
+}
+export const findNotes = (f: Find, swaps: Swap[]) => {
+  const s = f.pick === 'own' || f.pick === '' ? null : swaps[Number(f.pick)];
+  return [`NOT THIS: ${s ? s.not : clean(f.own) || '?'}`, s && `THIS: ${s.make}`, `THE REAL THING I COULD GO AND FIND: ${clean(f.what)}`, readFind(f).head].filter(Boolean).join('\n');
+};
