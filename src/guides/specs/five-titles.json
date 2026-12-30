@@ -1,0 +1,435 @@
+{
+  "slug": "five-titles",
+  "keyword": "MANGO",
+  "video": {
+    "job": "title-levels-1230",
+    "title": "One title, five levels",
+    "ref": "my five titles reel"
+  },
+  "promise": "Take your own title through all five levels, with the Claude prompts, two big videos and three small channels worked through, and how to borrow a title without copying it.",
+  "asOf": "30 December 2026",
+  "meta": {
+    "title": "Take your YouTube title through five levels | HeadStart Channels",
+    "description": "Type in your subject and build five versions of your title, from just the name to the one that makes people want the answer. With the Claude prompts and five real examples.",
+    "ogImage": "/guide/five-titles/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free, all on this page",
+    "title": "One title. *Five levels.*",
+    "sub": "Type in what your video's about, and take it all the way up. **You'll have a title in about ten minutes.**",
+    "fan": [
+      {
+        "src": "/guide/five-titles/img/fan-latens.jpg",
+        "alt": "Latens on YouTube: 1.52K subscribers",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/five-titles/img/fan-war.jpg",
+        "alt": "Why the Shortest War in History Lasted 38 Minutes on YouTube, 2.4M views",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/five-titles/img/fan-moto.jpg",
+        "alt": "MotoDecrypt on YouTube: 1.26K subscribers",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Your title, five ways",
+      "Every prompt",
+      "Five real ones"
+    ]
+  },
+  "sections": [
+    {
+      "id": "yours",
+      "title": "Now *do yours*",
+      "nav": "Do yours",
+      "lead": "Fill in the boxes and watch it change. **The third one's the hard one.**",
+      "blocks": [
+        {
+          "type": "fivelevels",
+          "title": "My title",
+          "note": "It's saved on this phone. The 60 letters is our own line, not YouTube's.",
+          "example": {
+            "name": "The Anglo-Zanzibar War",
+            "date": "1896",
+            "thing": "the shortest war in history",
+            "num": "lasted 38 minutes",
+            "where": "like: a museum page, or an old newspaper"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prompts",
+      "title": "The Claude *prompts*",
+      "nav": "The prompts",
+      "lead": "Free Claude's fine, and so is ChatGPT. **Find your strange true thing first.** That's what makes it work.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Find the strangest true thing",
+              "text": "Skip this if you've already got one.",
+              "copy": {
+                "label": "Prompt 1",
+                "text": "My YouTube video is about: [your subject]\nPaste of what I've read about it: [paste a page or two]\n\nGive me the ten strangest things in there. Only things that are written in what I pasted, and show me the sentence each one came from. Put the ones a stranger would understand first."
+              }
+            },
+            {
+              "title": "Take it through the levels",
+              "text": "This is the main one.",
+              "copy": {
+                "label": "Prompt 2",
+                "text": "My YouTube video is about: [your subject]\nThe strangest true thing I've found about it: [your fact, and where you read it]\n\nTake my title through five levels:\n1. Just the name.\n2. The name, with the date.\n3. Take the name out. Put in the strangest true thing, so somebody who's never heard of it gets it.\n4. Add one real number to that.\n5. Turn it into a why, so they want the answer.\n\nThen give me three more versions of level 5. Keep them short enough to read on a phone. Plain words, no \"shocking\" or \"insane\".\n\nOnly use facts I've given you. If you need a number I haven't got, ask me for it. Don't guess."
+              }
+            },
+            {
+              "title": "Try to break it",
+              "text": "Don't take the first answer.",
+              "copy": {
+                "label": "Prompt 3",
+                "text": "Here's my title: [your title]\n\nPretend you've never heard of the subject. What do you think the video's about? What do you want to know? Is there any word you'd have to look up?\n\nNow tell me if the title promises anything my video doesn't answer: [what your video says, in three lines]"
+              }
+            },
+            {
+              "title": "Borrow a shape",
+              "text": "For when you've seen a title you wish you'd written.",
+              "copy": {
+                "label": "Prompt 4",
+                "text": "This title did well on YouTube: [paste it]\n\nDon't reuse its subject. Tell me, in one line, what it makes people wonder. Then give me ten titles about [your subject] that make them wonder the same kind of thing. Only true ones. Tell me what I'd have to check for each."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "big",
+      "title": "The one *from the reel*",
+      "nav": "The one from the reel",
+      "tone": "sand",
+      "lead": "Levels 1 to 4 are ours. **The last one's the real title.**",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Level",
+            "The title"
+          ],
+          "rows": [
+            [
+              "1. Just the name",
+              "The Anglo-Zanzibar War"
+            ],
+            [
+              "2. Add the date",
+              "The Anglo-Zanzibar War of 1896. **Worse. It sounds like homework.**"
+            ],
+            [
+              "3. The strangest true thing",
+              "The shortest war in history"
+            ],
+            [
+              "4. Add the number",
+              "The shortest war in history lasted 38 minutes"
+            ],
+            [
+              "5. Ask why",
+              "**Why the Shortest War in History Lasted 38 Minutes**"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/five-titles/img/war.jpg",
+            "alt": "Why the Shortest War in History Lasted 38 Minutes, by RealLifeLore, 7.93M subscribers: 2.4M views, 7 years ago",
+            "frame": "phone",
+            "caption": "2.4M views. Tap to watch it.",
+            "href": "https://www.youtube.com/watch?v=qUxs1tKiBFk"
+          }
+        },
+        {
+          "type": "p",
+          "text": "**It's a huge channel,** nearly 8 million subscribers now. So the title didn't do all of that."
+        },
+        {
+          "type": "p",
+          "text": "**You don't always need all five.** This one hasn't got a number:"
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/five-titles/img/aus.jpg",
+            "alt": "Why Almost NOBODY Lives On Australia's West Coast, by Geography By Geoff, 1.14M subscribers: 12M views, 3 months ago",
+            "frame": "phone",
+            "caption": "12M views, from a channel with 1.14M subscribers.",
+            "href": "https://www.youtube.com/watch?v=I5QMtbO-DNk"
+          }
+        },
+        {
+          "type": "p",
+          "text": "\"Western Australia\" is just the name. **Almost nobody lives there** is the strange bit. Then it asks why."
+        }
+      ]
+    },
+    {
+      "id": "small",
+      "title": "Three from *small channels*",
+      "nav": "Three from small channels",
+      "lead": "Under 4,000 subscribers, all three. **The first two lines of each are ours.**",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "MotoDecrypt",
+              "rows": [
+                {
+                  "label": "Just the name",
+                  "text": "Motorcycle Gearboxes"
+                },
+                {
+                  "label": "Stranger",
+                  "text": "Neutral Is in a Weird Place"
+                },
+                {
+                  "label": "The real one",
+                  "text": "Why Neutral Is Between 1st and 2nd (And Who Decided It)",
+                  "accent": true
+                },
+                {
+                  "label": "Views",
+                  "text": "225K, with 1,260 subscribers"
+                },
+                {
+                  "label": "What it did",
+                  "text": "Took something every rider does, and asked why. **1st and 2nd are the numbers.**"
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "title": "Latens",
+              "rows": [
+                {
+                  "label": "Just the name",
+                  "text": "The Bernie Madoff Fraud"
+                },
+                {
+                  "label": "Stranger",
+                  "text": "One Man Saw It Coming"
+                },
+                {
+                  "label": "The real one",
+                  "text": "He Spotted a $50 Billion Fraud in 5 Minutes",
+                  "accent": true
+                },
+                {
+                  "label": "Views",
+                  "text": "826K, with 1,520 subscribers"
+                },
+                {
+                  "label": "What it did",
+                  "text": "Left the famous name out. **Two numbers that don't seem to go together.**"
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "title": "Tool & Why",
+              "rows": [
+                {
+                  "label": "Just the name",
+                  "text": "How Steel Tube Is Made"
+                },
+                {
+                  "label": "Stranger",
+                  "text": "There's a Plug Stuck in the Tube"
+                },
+                {
+                  "label": "The real one",
+                  "text": "A Loose Plug Sits Inside a Mile of Tube. What Holds It There?",
+                  "accent": true
+                },
+                {
+                  "label": "Views",
+                  "text": "163K in two days, with 3,150 subscribers"
+                },
+                {
+                  "label": "What it did",
+                  "text": "Said the strange thing first, then asked. **No \"why\" needed.**"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/five-titles/img/moto.jpg",
+            "alt": "MotoDecrypt on YouTube: 1.26K subscribers. Why Neutral Is Between 1st and 2nd (And Who Decided It), 225K views",
+            "frame": "phone",
+            "caption": "Tap to look at MotoDecrypt.",
+            "href": "https://www.youtube.com/@MotoDecrypt/videos"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/five-titles/img/latens.jpg",
+            "alt": "Latens on YouTube: 1.52K subscribers. He Spotted a $50 Billion Fraud in 5 Minutes, 826K views",
+            "frame": "phone",
+            "caption": "Tap to look at Latens.",
+            "href": "https://www.youtube.com/@LatensMedia/videos"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/five-titles/img/tool.jpg",
+            "alt": "Tool & Why on YouTube: 3.15K subscribers. A Loose Plug Sits Inside a Mile of Tube. What Holds It There? 163K views",
+            "frame": "phone",
+            "caption": "Tap to look at Tool & Why.",
+            "href": "https://www.youtube.com/@toolandwhy/videos"
+          }
+        },
+        {
+          "type": "p",
+          "text": "These are their big ones. **All three have got videos that did a lot less.**"
+        }
+      ]
+    },
+    {
+      "id": "shape",
+      "title": "Borrow the shape, *not the words*",
+      "nav": "Borrow the shape",
+      "tone": "sand",
+      "lead": "We searched both of the big titles, this month. **Look at the difference.**",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/five-titles/img/copies.jpg",
+            "alt": "Two videos about the 38-minute war posted this month, with 0 and 2 views. Channel names blurred",
+            "frame": "phone",
+            "caption": "Same war again. 0 views after two hours, and 2 after five days.",
+            "href": "https://www.youtube.com/watch?v=qUxs1tKiBFk"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/five-titles/img/shape.jpg",
+            "alt": "Three videos from this month that ask why almost nobody lives somewhere: 258K, 147K and 144K views. Channel names blurred",
+            "frame": "phone",
+            "caption": "Same question, a different place: 258K, 147K and 144K.",
+            "href": "https://www.youtube.com/watch?v=I5QMtbO-DNk"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            "Copying the words",
+            "Borrowing the shape"
+          ],
+          "rows": [
+            [
+              "The 38 Minute War, again",
+              "Why the World's Shortest Street Is Only 6 Feet Long"
+            ],
+            [
+              "Why Nobody Lives on Australia's West Coast, again",
+              "Why Almost Nobody Uses This Free Bridge"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Those two are ours,** to show you the idea. We haven't checked either of them, so don't use one until you have."
+        },
+        {
+          "type": "p",
+          "text": "And be careful with \"almost nobody lives\". **Lots of people are doing it right now.** Take the question to something that isn't a map."
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "title": "Before you *use it*",
+      "nav": "Before you use it",
+      "lead": "Five minutes, and it could save you the whole video.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "mango-end",
+          "title": "You now have a title that",
+          "items": [
+            {
+              "title": "A stranger understands",
+              "text": "Read it to somebody. Ask what they think it's about."
+            },
+            {
+              "title": "Says something true",
+              "text": "You know where you read it."
+            },
+            {
+              "title": "Your video answers",
+              "text": "In the video, not in the comments."
+            },
+            {
+              "title": "Nobody's just made",
+              "text": "Search it, This month."
+            },
+            {
+              "title": "Fits next to your picture",
+              "text": "Don't write the same words on the thumbnail."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this can't tell you",
+          "tone": "sand",
+          "paras": [
+            "**A title can't save a boring video.** It only gets them to click.",
+            "**We picked ones that worked.** Plenty of good titles never get seen.",
+            "**The five levels are our way of looking at it.** We don't know how any of these channels wrote theirs.",
+            "**The numbers move.** We read them on 30 December 2026."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people we worked with",
+    "lead": "These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "leandro_views",
+      "fahad"
+    ]
+  },
+  "vsl": {
+    "title": "Got your title? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "RealLifeLore, Geography By Geoff, MotoDecrypt, Latens and Tool & Why: their own YouTube pages, read 30 December 2026.",
+    "Two YouTube searches, This month, read 30 December 2026.",
+    "The levels and the prompts are ours."
+  ]
+}
