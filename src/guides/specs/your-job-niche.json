@@ -1,0 +1,324 @@
+{
+  "slug": "your-job-niche",
+  "keyword": "KETTLE",
+  "video": {
+    "job": "follow-ideas-1230-3",
+    "title": "Tell me your job, and I'll give you a YouTube niche",
+    "ref": "my tell me your job reel"
+  },
+  "promise": "Twenty jobs with a question for each, and a sheet that turns three questions from your own job into a niche to try.",
+  "asOf": "30 December 2026",
+  "meta": {
+    "title": "Twenty jobs, and the YouTube niche hiding in each one | HeadStart Channels",
+    "description": "Write down three things people always ask about your job, search them, and find the bigger question. Plus twenty jobs with a question for each.",
+    "ogImage": "/guide/your-job-niche/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free, all on this page",
+    "title": "What do they always *ask you?*",
+    "sub": "Three questions from your job, three searches, **one niche to try**.",
+    "fan": [
+      {
+        "src": "/guide/your-job-niche/img/fan-why.jpg",
+        "alt": "Why Life Changed on YouTube: 1.26K subscribers",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/your-job-niche/img/fan-host.jpg",
+        "alt": "Hidden Host on YouTube: 318 subscribers",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/your-job-niche/img/fan-corners.jpg",
+        "alt": "Living Lost Corners on YouTube: 338 subscribers",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Twenty jobs, twenty questions",
+      "A sheet for yours",
+      "A search for each"
+    ]
+  },
+  "sections": [
+    {
+      "id": "sheet",
+      "title": "Start with *your job*",
+      "nav": "Start with your job",
+      "lead": "Think about the kettle at work, or a family dinner. **What does somebody always ask?**",
+      "blocks": [
+        {
+          "type": "kettle",
+          "title": "My three questions",
+          "example": [
+            "like: Can I catch worms from my dog?",
+            "like: What's the worst thing you've seen?",
+            "like: Do people really do that?"
+          ],
+          "note": "It's saved on this phone."
+        }
+      ]
+    },
+    {
+      "id": "jobs",
+      "title": "Twenty jobs, *a question for each*",
+      "nav": "Twenty jobs",
+      "tone": "sand",
+      "lead": "Yours isn't here? **Pick the closest one and change it.** These are our ideas, so search before you make one.",
+      "blocks": [
+        {
+          "type": "golist",
+          "rel": true,
+          "button": "Search this month",
+          "items": [
+            {
+              "title": "Doctor",
+              "q": "does cracking your knuckles do anything",
+              "text": "\"Is cracking your knuckles bad for you?\" **Bigger: What your body does that nobody ever explained.**"
+            },
+            {
+              "title": "Coach",
+              "q": "what athletes ate 100 years ago",
+              "text": "\"What did athletes eat before protein shakes?\" **Bigger: How people trained a hundred years ago.**"
+            },
+            {
+              "title": "Builder",
+              "q": "why old houses were built better",
+              "text": "\"Why don't they build houses like this anymore?\" **Bigger: How old buildings were really put up.**"
+            },
+            {
+              "title": "Baker",
+              "q": "why store bread lasts so long",
+              "text": "\"Why does store bread stay soft for so long?\" **Bigger: What changed in food you've always eaten.**"
+            },
+            {
+              "title": "Gardener",
+              "q": "plant taking over gardens",
+              "text": "\"What's this plant that's taking over my garden?\" **Bigger: Plants that took over a whole country.**"
+            },
+            {
+              "title": "Factory worker",
+              "q": "how striped toothpaste is made",
+              "text": "\"How do they get the stripes in the toothpaste?\" **Bigger: How everyday things get made.**"
+            },
+            {
+              "title": "Trader",
+              "q": "who made money in the stock market crash",
+              "text": "\"Who gets rich when the market crashes?\" **Bigger: The people behind the biggest crashes.**"
+            },
+            {
+              "title": "Teaching assistant",
+              "q": "origin of playground rhymes",
+              "text": "\"Where does that playground rhyme come from?\" **Bigger: Where the games and songs we grew up with came from.**"
+            },
+            {
+              "title": "Mechanic",
+              "q": "old cars that last forever",
+              "text": "\"Why do some old cars never die?\" **Bigger: The machines that refused to break.**"
+            },
+            {
+              "title": "Electrician",
+              "q": "why countries have different plugs",
+              "text": "\"Why does every country have a different plug?\" **Bigger: Everyday things nobody could agree on.**"
+            },
+            {
+              "title": "Hairdresser",
+              "q": "1920s hair how they did it",
+              "text": "\"How did they get their hair like that in the 1920s?\" **Bigger: What people did to look good before you were born.**"
+            },
+            {
+              "title": "Chef",
+              "q": "what poor people ate 1930s",
+              "text": "\"What did poor people really eat back then?\" **Bigger: Meals nobody makes anymore.**"
+            },
+            {
+              "title": "Cleaner",
+              "q": "how people cleaned before bleach",
+              "text": "\"What did people clean with before bleach?\" **Bigger: How homes were kept clean before all this stuff.**"
+            },
+            {
+              "title": "Security guard",
+              "q": "abandoned building what happened",
+              "text": "\"What goes on in there at night?\" **Bigger: Big empty buildings, and why everybody left.**"
+            },
+            {
+              "title": "Bus driver",
+              "q": "why was this road built",
+              "text": "\"Who decided the road should go there?\" **Bigger: Roads and bridges that went wrong.**"
+            },
+            {
+              "title": "Store worker",
+              "q": "what happens to unsold supermarket food",
+              "text": "\"What happens to the food you don't sell?\" **Bigger: What stores do when nobody's looking.**"
+            },
+            {
+              "title": "Hotel receptionist",
+              "q": "hotel room nobody can book",
+              "text": "\"Is there a room you can't book?\" **Bigger: Famous hotels, and what happened inside.**"
+            },
+            {
+              "title": "Mail carrier",
+              "q": "where do lost letters go",
+              "text": "\"Where do lost letters end up?\" **Bigger: Lost things that turned up years later.**"
+            },
+            {
+              "title": "Dog groomer",
+              "q": "what dog breeds were originally bred for",
+              "text": "\"What was that dog bred to do?\" **Bigger: Animals people bred to do a job.**"
+            },
+            {
+              "title": "Carer",
+              "q": "before nursing homes how families lived",
+              "text": "\"How did families cope before care homes?\" **Bigger: What growing old was like a hundred years ago.**"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigger",
+      "title": "How a question *becomes a niche*",
+      "nav": "How it becomes a niche",
+      "lead": "This is the one from the reel.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "The question",
+            "The bigger one"
+          ],
+          "rows": [
+            [
+              "Can I catch worms from my dog?",
+              "What's living inside you?"
+            ],
+            [
+              "One video",
+              "Lots of videos"
+            ],
+            [
+              "Only dog owners care",
+              "**Everybody's got a body**"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/your-job-niche/img/host.jpg",
+            "alt": "Hidden Host on YouTube: 318 subscribers and 5 videos. Every Parasite That Can Live Inside Your Body has 164K views, 5 Parasites That Can Get Into Your Brain has 272",
+            "frame": "phone",
+            "caption": "318 subscribers. One video got 164K, and one got 272.",
+            "href": "https://www.youtube.com/@HiddenHostDocs/videos"
+          }
+        },
+        {
+          "type": "p",
+          "text": "**And it isn't about the job.** Nobody wants to watch your shift. They want what you know because of it."
+        }
+      ]
+    },
+    {
+      "id": "three",
+      "title": "The other three *from the reel*",
+      "nav": "The other three",
+      "tone": "sand",
+      "lead": "We don't know who runs these channels, or what their jobs are. **These are niches that would suit you if you did that job.**",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/your-job-niche/img/why.jpg",
+            "alt": "Why Life Changed on YouTube: 1.26K subscribers. You Did These 15 Things at School in 1955 has 407K views, a video about trailer parks has 689",
+            "frame": "phone",
+            "caption": "Teacher: what school was like in 1955. One got 407K, one got 689.",
+            "href": "https://www.youtube.com/@WhyLifeChanged/videos"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/your-job-niche/img/corners.jpg",
+            "alt": "Living Lost Corners on YouTube: 338 subscribers. Living in Slab City has 46K views, Living in Monowi has 2.3K",
+            "frame": "phone",
+            "caption": "Van driver: towns nobody stops in. One got 46K, one got 2.3K.",
+            "href": "https://www.youtube.com/@LivingLostCorners/videos"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/your-job-niche/img/math.jpg",
+            "alt": "Main Street Math on YouTube: 162 subscribers. The Real Reason 24-Hour Stores Disappeared in America has 127K views, another has 70",
+            "frame": "phone",
+            "caption": "Accountant: why stores stopped staying open all night. One got 127K, one got 70.",
+            "href": "https://www.youtube.com/@MainStreetMath04/videos"
+          }
+        },
+        {
+          "type": "p",
+          "text": "**Those are their biggest videos.** Most of the others are small. That's normal."
+        }
+      ]
+    },
+    {
+      "id": "people",
+      "title": "Leave real people *out of it*",
+      "nav": "Leave real people out",
+      "lead": "This one matters more than the views.",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "shield",
+          "title": "Never use somebody you met at work",
+          "paras": [
+            "**No patients, pupils, clients or customers.** Not even with the name changed. Somebody will know who it is.",
+            "**Nothing private from work either.** No photos, no emails, no documents.",
+            "Tell people what anybody could look up. You just know where to look."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Health, money or law?** Check every fact with a proper source, and don't tell anybody what they should do. YouTube also won't pay for AI \"experts\" giving that kind of advice. [Read the rule](https://support.google.com/youtube/answer/1311392)."
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this can't promise",
+          "tone": "sand",
+          "paras": [
+            "**A good question isn't a sure thing.** Lots of videos made this month have hardly any views, and yours might be one of them.",
+            "**We haven't tested these twenty.** They're there to get you started.",
+            "**Your search won't look like ours.** YouTube shows people different things."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people we worked with",
+    "lead": "These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "fahad",
+      "leandro_views"
+    ]
+  },
+  "vsl": {
+    "title": "Found your question? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Hidden Host, Why Life Changed, Living Lost Corners and Main Street Math: their own YouTube pages, read 30 December 2026.",
+    "AI personas and sensitive topics: support.google.com/youtube/answer/1311392, read 30 December 2026.",
+    "The twenty questions are ours."
+  ]
+}
