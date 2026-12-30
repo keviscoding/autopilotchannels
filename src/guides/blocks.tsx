@@ -12,6 +12,7 @@ import { MashDone, MashMix, MashPairs } from './mashuptools';
 import { FillSheet } from './studenttools';
 import { GuessPairs, LastThree } from './guesstool';
 import { OldJob } from './oldjobtool';
+import { FiveTimes, SundaySheet, TwentyList } from './pinstools';
 import { TenPick } from './tentool';
 import { FiveLevels } from './mangotool';
 import { PostCheck } from './parrottool';
@@ -949,6 +950,12 @@ function BlockView({ b }: { b: Block }) {
       return <LastThree b={b} />;
     case 'oldjob':
       return <OldJob b={b} />;
+    case 'twenty':
+      return <TwentyList b={b} />;
+    case 'sunday':
+      return <SundaySheet b={b} />;
+    case 'fivex':
+      return <FiveTimes b={b} />;
     case 'tenpick':
       return <TenPick b={b} />;
     case 'fivelevels':

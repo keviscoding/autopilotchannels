@@ -1,0 +1,482 @@
+{
+  "slug": "after-you-join",
+  "keyword": "ZEBRA",
+  "video": {
+    "job": "pins-1230-inside",
+    "title": "What happens after you pay me",
+    "ref": "my pinned reel"
+  },
+  "promise": "The whole programme in order, and beside every step the way to do it on your own for free: the 20-niche check, a script prompt, a thumbnail prompt and a Sunday review sheet.",
+  "asOf": "30 December 2026",
+  "meta": {
+    "title": "What happens after you join, and how to do it on your own | HeadStart Channels",
+    "description": "Every step of the first week, in order. Beside each one is how to do it yourself for free, with a 20-niche checker, two prompts and a Sunday review sheet.",
+    "ogImage": "/guide/after-you-join/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free, all on this page",
+    "title": "What happens after you join. *And how to do it alone.*",
+    "sub": "Every step, both ways. **You don't have to pay me to use any of this.**",
+    "fan": [
+      {
+        "src": "/guide/after-you-join/img/fan-group.jpg",
+        "alt": "One of our Sunday group calls on a computer screen, with names and faces blurred",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/after-you-join/img/fan-call.jpg",
+        "alt": "Kevis on a video call",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Every step in order",
+      "The free way beside it",
+      "A month planned out"
+    ]
+  },
+  "sections": [
+    {
+      "id": "week",
+      "title": "The whole thing, *both ways*",
+      "nav": "The whole thing",
+      "lead": "This is the order it happens in.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "Day one",
+              "rows": [
+                {
+                  "label": "With me",
+                  "text": "You get on a call with me, one to one. That's the first call. I look at your channel if you've got one, and I show you where everything is."
+                },
+                {
+                  "label": "On your own",
+                  "text": "Write down who you're making videos for, in one line. If you've got a channel, write down which video did best.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "title": "The same day",
+              "rows": [
+                {
+                  "label": "With me",
+                  "text": "You get a course, about two hours long. And you get your own chat with me. If you're stuck, you message me there, and I'll record my screen and show you."
+                },
+                {
+                  "label": "On your own",
+                  "text": "Watch the [free training](#training) at the bottom. When you're stuck, paste the problem into Claude and say exactly what you've tried.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "title": "Your niche",
+              "rows": [
+                {
+                  "label": "With me",
+                  "text": "I send you that day's list, and I've already checked every one on it. You send me back your top ten. I make the final pick."
+                },
+                {
+                  "label": "On your own",
+                  "text": "[Write down 20, and check them here](#twenty).",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 4,
+              "title": "Your system",
+              "rows": [
+                {
+                  "label": "With me",
+                  "text": "We set up Claude to write your scripts and make your thumbnails. You check it, you approve it, and you post it."
+                },
+                {
+                  "label": "On your own",
+                  "text": "Use [the two prompts](#prompts). They work in a normal Claude chat.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 5,
+              "title": "Before Sunday",
+              "rows": [
+                {
+                  "label": "With me",
+                  "text": "Your first one or two videos go up."
+                },
+                {
+                  "label": "On your own",
+                  "text": "The same. **Post one before you feel ready.**",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 6,
+              "title": "Sunday",
+              "rows": [
+                {
+                  "label": "With me",
+                  "text": "We all get on a call. You show me your channel and I tell you what to fix. It doesn't finish until everybody's question is answered."
+                },
+                {
+                  "label": "On your own",
+                  "text": "Fill in [the Sunday sheet](#sunday). It tells you one thing to fix.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 7,
+              "title": "Then again",
+              "rows": [
+                {
+                  "label": "With me",
+                  "text": "About four videos a week, and a call every Sunday."
+                },
+                {
+                  "label": "On your own",
+                  "text": "Four if you can. Two if you can't. [Here's a month of it](#month).",
+                  "accent": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/after-you-join/img/group.jpg",
+            "alt": "One of our Sunday group calls on a computer screen, with names and faces blurred",
+            "frame": "plain",
+            "caption": "A Sunday call. We blur the names and faces."
+          }
+        }
+      ]
+    },
+    {
+      "id": "twenty",
+      "title": "Check *20 niches*",
+      "nav": "Check 20 niches",
+      "tone": "sand",
+      "lead": "An evening. **Most of them should get crossed out.** That's the point.",
+      "blocks": [
+        {
+          "type": "twenty",
+          "title": "My 20 niches",
+          "example": "1970s jobs\nold lighthouses\nwhy cities look the way they do",
+          "note": "It's saved on this phone. The search opens on this month, most views first."
+        },
+        {
+          "type": "p",
+          "text": "**How to tell.** Open the videos and look at how many subscribers each channel's got. If the small ones are getting views, keep it. If it's only the big ones, cross it out."
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/after-you-join/img/cross.jpg",
+            "alt": "Two houseplant videos from small channels, posted this month: 415 and 168 views. Channel names blurred",
+            "frame": "plain",
+            "caption": "Houseplant care. Cross it out. Tap to search it.",
+            "href": "https://www.youtube.com/results?search_query=houseplant+care+tips&sp=CAMSAggE"
+          }
+        },
+        {
+          "type": "p",
+          "text": "The big plant videos this month came from channels with over 100,000 subscribers. These two have 220 and 29. **Four small ones we looked at got between 117 and 415 views.**"
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/after-you-join/img/keep.jpg",
+            "alt": "Two videos asking why almost nobody lives somewhere, posted this month: 258K and 147K views. Channel names blurred",
+            "frame": "plain",
+            "caption": "Why almost nobody lives somewhere. Keep it. Tap to watch the top one.",
+            "href": "https://www.youtube.com/watch?v=NMJ8_G2nN4M"
+          }
+        },
+        {
+          "type": "p",
+          "text": "The top one's from a channel with 416 subscribers. **So a small channel can do it.** It's getting crowded, though, so you'd need your own angle."
+        },
+        {
+          "type": "copy",
+          "label": "Stuck before 20?",
+          "text": "I want to start a YouTube channel where nobody's on camera.\nThings I know about: [your job, your hobbies, where you grew up]\nWho I'd make it for: [one person, and how old they are]\n\nGive me 20 niches. Make each one small and exact, like \"old lighthouses\", not \"history\". For each one, give me one video title and the words I should search on YouTube to check it.\n\nYou can't see today's views, so don't tell me which ones are popular. I'll check that myself."
+        }
+      ]
+    },
+    {
+      "id": "prompts",
+      "title": "Your two *prompts*",
+      "nav": "Your two prompts",
+      "lead": "Free Claude's enough to start. ChatGPT works too.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "The script",
+              "text": "Read about it first, and paste in what you read. **That's what stops it making things up.**",
+              "copy": {
+                "label": "Script prompt",
+                "text": "Write a YouTube script. One voice, nobody on camera.\n\nTitle: [your title]\nWho's watching: [one person]\nWhat I've read about it: [paste it here]\n\n1. First line: give them what the title promised. No hello, no \"in this video\".\n2. Ask one question near the start, and don't answer it fully until the end.\n3. Give them a smaller answer about once a minute on the way.\n4. Short sentences. Words I'd say out loud.\n5. Only use facts from what I pasted, and tell me which line each one came from. If something's missing, ask me.\n\nWrite 1,000 words. Then list every fact I should check myself."
+              }
+            },
+            {
+              "title": "The thumbnail",
+              "text": "It gives you three plans. Make them in whatever you already use.",
+              "copy": {
+                "label": "Thumbnail prompt",
+                "text": "My video's called: [your title]\nIt's for: [one person]\nThree thumbnails that did well for small channels in my niche: [attach the pictures]\n\nTell me what those three have in common. Then give me three different ideas for mine. For each one:\n- the one thing you'd look at first\n- the words on it, four at most, and not the same words as the title\n- the colors\n- a prompt I could paste into a picture maker\n\nDon't copy anybody's picture. It has to make sense when it's the size of a stamp."
+              }
+            },
+            {
+              "title": "Check it yourself",
+              "text": "Read the script out loud. Change every line you'd never say, and look up every fact on the list. **Your name's on it, not Claude's.**"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sunday",
+      "title": "Your *Sunday sheet*",
+      "nav": "Your Sunday sheet",
+      "tone": "sand",
+      "lead": "Ten minutes, every Sunday. **It gives you one thing to fix, not ten.**",
+      "blocks": [
+        {
+          "type": "sunday",
+          "title": "What happened this week?",
+          "note": "It's saved on this phone. Under 500 shown, 2% clicked and 60% at 30 seconds are our own lines, not YouTube's."
+        },
+        {
+          "type": "details",
+          "summary": "Where do I find these?",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "title": "Open YouTube Studio",
+                  "text": "On a computer or your phone. Pick the video, then open its numbers."
+                },
+                {
+                  "title": "Shown and Clicked",
+                  "text": "Look for impressions and impressions click-through rate."
+                },
+                {
+                  "title": "At 30 seconds",
+                  "text": "Look for the audience retention chart. [YouTube says](https://support.google.com/youtube/answer/9314415) its Intro number is how many people were still watching after the first 30 seconds."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Look at where the line drops, too.** Go to that second in your video. Whatever you were saying there, say less of it next time."
+        }
+      ]
+    },
+    {
+      "id": "month",
+      "title": "A month *on your own*",
+      "nav": "A month on your own",
+      "lead": "Two videos a week. If you can do four, do four.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Week",
+            "What you do"
+          ],
+          "rows": [
+            [
+              "Week 1",
+              "Check 20 niches and pick one. **Post your first video, and your second if you can.** Fill in the Sunday sheet."
+            ],
+            [
+              "Week 2",
+              "Two more, same niche. Fix the one thing the sheet told you."
+            ],
+            [
+              "Week 3",
+              "Two more. Take the one people clicked most and change the place, the person or the year."
+            ],
+            [
+              "Week 4",
+              "Two more. Then look at all of them side by side."
+            ],
+            [
+              "After that",
+              "**One did a lot better?** Make more like it. **None did, and they were shown to people?** Go back to your ten and take the next one."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "title": "What people *ask me*",
+      "nav": "What people ask",
+      "tone": "sand",
+      "lead": "Before they pay.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "title": "What do I pay for besides you?",
+              "rows": [
+                {
+                  "label": "Answer",
+                  "text": "Your own Claude plan. [Claude's own page](https://claude.com/pricing) showed Pro at £18 a month in the UK on 30 December 2026. Look at the price where you live, because it changes."
+                }
+              ]
+            },
+            {
+              "title": "What if I miss a Sunday call?",
+              "rows": [
+                {
+                  "label": "Answer",
+                  "text": "It's recorded. Watch it, and ask me in your chat."
+                }
+              ]
+            },
+            {
+              "title": "What if I get stuck?",
+              "rows": [
+                {
+                  "label": "Answer",
+                  "text": "Message me in your chat. I'll record my screen and show you."
+                }
+              ]
+            },
+            {
+              "title": "Is every call one to one?",
+              "rows": [
+                {
+                  "label": "Answer",
+                  "text": "No. **The first one is.** After that it's the Sunday call with everybody, and your chat with me."
+                }
+              ]
+            },
+            {
+              "title": "Do you promise results?",
+              "rows": [
+                {
+                  "label": "Answer",
+                  "text": "No. **I can't promise you views, and I can't post for you.** If you won't post, don't pay me."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/after-you-join/img/call.jpg",
+            "alt": "Kevis on a video call, with names blurred",
+            "frame": "plain",
+            "caption": "Me on a call, 13 December."
+          }
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "title": "Before you *close this*",
+      "nav": "Before you close this",
+      "lead": "If you do these on your own, you don't need me yet.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "zebra-end",
+          "title": "You now have",
+          "items": [
+            {
+              "title": "One niche, and nine to go back to"
+            },
+            {
+              "title": "A prompt for the script and one for the thumbnail"
+            },
+            {
+              "title": "A date for your first video",
+              "text": "Before this Sunday."
+            },
+            {
+              "title": "A Sunday sheet that gives you one job"
+            },
+            {
+              "title": "A month planned out"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Want to do it with me instead?** Send me the word CHANNEL and tell me where you're at."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Message me CHANNEL",
+              "href": "https://ig.me/m/kevis.marr",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this can't promise",
+          "tone": "sand",
+          "paras": [
+            "**Doing every step doesn't mean you'll get views.** With me or without me.",
+            "**We haven't tested the prompts on this page.** They're somewhere to start, so change them.",
+            "**The month is a plan, not a deadline.** Some people need longer. Some try and stop.",
+            "**Prices and numbers change.** We read these on 30 December 2026."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people we worked with",
+    "lead": "These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "leandro_views",
+      "fahad"
+    ]
+  },
+  "vsl": {
+    "title": "Doing it alone? *Start with this.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "What happens after you join: how Kevis runs it, December 2026.",
+    "Claude's prices: claude.com/pricing, read in the UK on 30 December 2026.",
+    "The first 30 seconds: support.google.com/youtube/answer/9314415, read 30 December 2026.",
+    "The niche searches: YouTube, This month, 30 December 2026."
+  ]
+}
