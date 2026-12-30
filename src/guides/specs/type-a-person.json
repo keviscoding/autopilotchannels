@@ -6,17 +6,17 @@
     "title": "Going for $10K a month on YouTube? Start here",
     "ref": "my custom feed reel"
   },
-  "promise": "What to type into custom feed, what to do without it, and one first video worked out to the end, with a link for every fact.",
+  "promise": "What to type into custom feed, what to do without it, and one first video worked out, then made with Claude, with every message we used.",
   "asOf": "30 December 2026",
   "meta": {
-    "title": "Type a person, not a niche: find your first video | HeadStart Channels",
-    "description": "What to type into YouTube custom feed, the other way in if you haven't got it, and one full video worked out with a link for every fact.",
+    "title": "Type a person, not a niche: find and make your first video | HeadStart Channels",
+    "description": "What to type into YouTube custom feed, the other way in if you haven't got it, and one full video made with Claude, with every message we used.",
     "ogImage": "/guide/type-a-person/og.jpg"
   },
   "hero": {
     "kicker": "Free, all on this page",
-    "title": "Type a person. *Find your first video.*",
-    "sub": "Every step from the reel, and one video worked out to the end. **This finds you a first video. It doesn't promise you any money.**",
+    "title": "Type a person. *Make your first video.*",
+    "sub": "Every step from the reel, and one video taken all the way to the end. **You'll finish with a video. It doesn't promise you any money.**",
     "fan": [
       {
         "src": "/guide/type-a-person/img/fan-nemo.jpg",
@@ -32,7 +32,7 @@
     "facts": [
       "What to type",
       "No custom feed? Still works",
-      "One full video"
+      "How to make the video"
     ]
   },
   "sections": [
@@ -281,7 +281,7 @@
       "id": "video",
       "title": "The whole video, *worked out*",
       "nav": "The whole video, worked out",
-      "lead": "**Every Type of Tow Truck Explained.** Ten types, about a minute on each. Take it if you want it.",
+      "lead": "**Every Type of Tow Truck Explained.** Ten types, and ours came out just over four minutes long. Take it if you want it.",
       "blocks": [
         {
           "type": "copy",
@@ -469,10 +469,195 @@
               "text": "The towing museum in Chattanooga is a good place to look."
             },
             {
-              "title": "Get pictures you're allowed to use",
-              "text": "Or draw them. Ten simple drawings would do it."
+              "title": "Search the title one more time",
+              "text": "This month. If somebody's just made it, change the truck."
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "make",
+      "title": "Now *make the video*",
+      "nav": "Make the video",
+      "lead": "**We made this one, with these messages.** Claude drew the pictures and edited it. You check it.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "What you need",
+            "What it costs"
+          ],
+          "rows": [
+            [
+              "Your phone, for your voice",
+              "Nothing"
+            ],
+            [
+              "Claude, to write the script",
+              "Free to start. The free one has a limit, so you might have to wait and carry on later"
+            ],
+            [
+              "Claude, to draw it and edit it",
+              "**This bit needs a paid plan.** Pro was £18 a month in the UK on 30 December. [See your price](https://claude.com/pricing)"
+            ],
+            [
+              "Not paying?",
+              "[Do it by hand](#byhand). Same script, same steps"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "We waited about 30 minutes for Claude in all. **Your recording's on top of that.**"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Get the script",
+              "text": "Start a new chat and paste this in. For your own video, change the title, the person and the facts.",
+              "copy": {
+                "label": "The script",
+                "text": "Write me a YouTube script. One voice, simple drawings, nobody on camera.\n\nTitle: Every Type of Tow Truck Explained\nWho's watching: a retired truck driver\n\nWrite it in 12 parts, numbered 01 to 12. Part 01 is the opening, 02 to 11 are the ten trucks, and 12 is the ending. I'm going to record each part on its own. About 60 words a part, short sentences, words I'd say out loud. Say what each truck's for and what's bad about it, if I've given you one. Only use the facts below. If something's missing, leave it out.\n\nTHE OPENING, use it as it is:\nThere's a tow truck built to lift 75 tons and swing it round like a crane. And there's one that can take your car without the driver ever getting out. But it all started with six men, some ropes, and a car stuck in a creek. That was in Tennessee. The man who had to get it out went and invented the tow truck, in 1916. So here's every type, from the one that scratches your paint to the one you never want to see on your street. And at the end, the one that comes when all the others can't do it.\n\nTHE TEN:\n1. Hook and chain. For junk cars, and cars on the way to the scrapyard. Bad part: the chains can damage the paint.\n2. Wheel lift. For short trips and tight city streets. It picks up two wheels. Bad part: it can damage an all-wheel-drive car if two wheels stay on the ground.\n3. Flatbed. For cars that can't roll, expensive cars, and long trips. Bad part: it's harder to get into a tight space.\n4. Boom truck. For getting a car out of a ditch, when the truck can't back up to it.\n5. Self-loader. For repossessions and badly parked cars. The driver works it from inside the cab.\n6. Lift flatbed. It lifts a parked car straight up and onto the bed. You'll see it a lot in Europe.\n7. Heavy-duty wrecker. For semis, buses and motor homes. Bad part: the job takes a lot longer, and the driveshaft's one reason why.\n8. Sliding trailer. For moving heavy machines. Some people do recovery work with one. Bad part: one hauler says the height and the weight would send them back for a lower trailer.\n9. Army wrecker. For rescuing stuck army trucks.\n10. Rotator. For the biggest crashes. The arm turns like a crane. Bad part: one person on a truckers' forum says some of them drive \"a bit squirrely\" with nothing on the back.\n\nTHE ENDING, use it as it is:\nSo that's the one that comes when nothing else can. It started with six men and some ropes, and now there's a truck that turns like a crane. Next time you see one go past, look at the back. You'll know exactly which one it is. Now, have you ever wondered how a tiny tugboat moves a giant ship?"
+              }
+            },
+            {
+              "title": "Record your voice",
+              "text": "Use your phone, in a small quiet room. **Do one recording for each part,** and name them 01 to 12. Got a line wrong? Leave a gap and say it again."
+            },
+            {
+              "title": "Put it all in one folder",
+              "text": "On your computer. Your 12 recordings, and the script saved as **script.txt**."
+            },
+            {
+              "title": "Open that folder in Claude",
+              "text": "Get [the Claude app for your computer](https://claude.com/download) and sign in. Click the **Code** tab, pick **Local**, then **Open folder**. You don't have to write any code. It'll ask before it changes things, so read what it's asking."
+            },
+            {
+              "title": "Get the pictures drawn",
+              "text": "Paste this. Ours took about 8 minutes and came back with 57.",
+              "copy": {
+                "label": "The pictures",
+                "text": "I want to make a YouTube video. This folder's got my script (script.txt) and my voice, one recording for each part, 01 to 12.\n\nPictures first. Draw one for every sentence or two. Simple shapes, seen from the side, all in the same style, and big enough to understand on a phone. Every truck has to look different, so show the part that makes it that type. No words in the pictures, except the truck's name.\n\nPut them in a folder called pictures, numbered in order. Then make one sheet with all of them on it, so I can check them. Stop there and wait for me."
+              }
+            },
+            {
+              "title": "Look at every one",
+              "text": "This is your job, not Claude's. In one of ours the chain wasn't hooked to anything. **Tell it the number and what's wrong.** And check the trucks against real photos, because it drew ours from memory."
+            },
+            {
+              "title": "Get it edited",
+              "text": "Paste this in the same chat. Got a picture to fix? Put that first, like we did. Said any lines twice? Add: **\"If I got a line wrong and said it again, keep the last try and cut the bad one.\"** Ours took about 16 minutes.",
+              "copy": {
+                "label": "The edit",
+                "text": "Now make the video:\n1. My voice first, 01 to 12 in order. Cut the silence at the start and end of each one, and any gap longer than half a second. Don't cut into a word.\n2. Put each picture up when I start saying its line, and keep it there until the next one.\n3. Make my voice the same loudness all the way through. No music.\n4. Save it as one video I can upload to YouTube, wide, 1080p.\n\nThen check your own work. Look at the video at ten different places, and tell me if any picture's on the wrong line, if any words got cut, and how long it is. Don't upload it anywhere."
+              }
+            },
+            {
+              "title": "Watch it all the way through",
+              "text": "Sound on. Claude can't hear it like you do. Is every word there? Is the right picture up? If one part sounds bad, record just that part again, give it the same name, and send this. We put a bad line and a long gap in ours to test it. It found both.",
+              "copy": {
+                "label": "The fix",
+                "text": "I've recorded 05 and 09 again. Use the new ones and make the video again.\n\nIf I got a line wrong and said it again, keep the last try and cut the bad one. Cut any gap longer than half a second. Keep every picture on its own line, because the times will have moved.\n\nThen check it again, and tell me what you cut."
+              }
+            },
+            {
+              "title": "Upload it on private",
+              "text": "In YouTube Studio, tap **Create**, then **Upload videos**. Pick [Private](https://support.google.com/youtube/answer/157177) at the end, so it isn't on your channel yet. Watch it on your phone. Then make it public."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/type-a-person/img/made.jpg",
+            "alt": "Six drawings from our tow truck video: hook and chain, a close-up of the chain, a car in a ditch, a lift flatbed, an army wrecker and a rotator",
+            "frame": "plain",
+            "caption": "Six of the 57. Claude drew all of them."
+          }
+        },
+        {
+          "type": "details",
+          "summary": "See how the pictures line up with the words",
+          "blocks": [
+            {
+              "type": "figure",
+              "img": {
+                "src": "/guide/type-a-person/img/sheet.jpg",
+                "alt": "The first four parts of the check sheet, with a drawing over each line of the script",
+                "frame": "plain",
+                "caption": "The first four parts. One drawing for every sentence or two."
+              }
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "Our whole script, all 12 parts",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Do the checks above first. And say it your way, because everybody on this page has got the same one."
+            },
+            {
+              "type": "copy",
+              "label": "The whole script",
+              "text": "01\nThere's a tow truck built to lift 75 tons and swing it round like a crane. And there's one that can take your car without the driver ever getting out. But it all started with six men, some ropes, and a car stuck in a creek. That was in Tennessee. The man who had to get it out went and invented the tow truck, in 1916. So here's every type, from the one that scratches your paint to the one you never want to see on your street. And at the end, the one that comes when all the others can't do it.\n\n02\nNumber one is the hook and chain. This is the one that scratches your paint. The chains can damage it while the car's being towed. So you don't want this truck for a car you care about. But a junk car's different. Nobody's worried about the paint on that. If it's on its way to the scrapyard, the hook and chain will do just fine.\n\n03\nNumber two is the wheel lift. It picks up two wheels, and the other two stay on the road. It's made for short trips and tight city streets. But be careful if your car's all-wheel drive. Tow it with two wheels still on the ground, and you can damage it. So if one of these turns up for you, tell the driver what you've got.\n\n04\nNumber three is the flatbed. Here the whole car rides on the back. So if your car can't roll, this is the one you want. It's also the one for expensive cars, and for long trips. The bad part is getting it in there. A flatbed's harder to get into a tight space. And if you've driven a truck for a living, you know all about that.\n\n05\nNumber four is the boom truck. Say a car's gone off the road, and now it's down in a ditch. The tow truck can't back up to it. So the truck stays where it is, and the boom does the reaching. It's a bit like that car in the creek. The car's down there, and you're up here. Only this time, you don't need six men and some ropes.\n\n06\nNumber five is the self-loader. This is the one you never want to see on your street. It's for repossessions, and for badly parked cars. The driver works the whole thing from inside the cab. They back up, they pick up the car, and they go. They never even have to get out. So if you look out the window and see one behind your car, you'd better be quick.\n\n07\nNumber six is the lift flatbed. Think of a car parked at the curb, with another car close in front and one close behind. You can't drive it out, and you can't drag it out. So this truck goes up instead. It lifts the car straight off the street and puts it down on the bed. You'll see this one a lot in Europe.\n\n08\nNumber seven is the heavy-duty wrecker. This one's for the big stuff. Semis, buses and motor homes. If you ever broke down in a semi, this is the truck you were waiting for. And you might've been waiting a while. The job takes a lot longer than towing a car. The driveshaft's one reason why. So if you're ever stuck behind one of these jobs, give them time.\n\n09\nNumber eight is the sliding trailer. It's for moving heavy machines, but some people do recovery work with one too. Not everybody's sold on it, though. One hauler looked at the height and the weight, and said that would send them back for a lower trailer. If you ever pulled a tall load, you'll know why. You start thinking about every bridge between you and home.\n\n10\nNumber nine is the army wrecker. Army trucks get stuck too. And when one does, you can't just call the tow company down the road. So the army has a wrecker of its own. It's got one job, and that's rescuing stuck army trucks. It's a truck that goes out to get other trucks. And you'd better hope that one doesn't get stuck as well.\n\n11\nNumber ten is the rotator. This is the one I told you about at the start. It's built to lift 75 tons, and the arm turns like a crane. It's for the biggest crashes. But it's not perfect. One person on a truckers' forum says some of them drive \"a bit squirrely\" with nothing on the back. If you've ever driven an empty truck, you can probably picture it.\n\n12\nSo that's the one that comes when nothing else can. It started with six men and some ropes, and now there's a truck that turns like a crane. Next time you see one go past, look at the back. You'll know exactly which one it is. Now, have you ever wondered how a tiny tugboat moves a giant ship?"
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "Captions, and the AI question",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "**Captions:** [YouTube makes them for you](https://support.google.com/youtube/answer/6373554) in a lot of languages. They can take a while, and they get words wrong. Read them before you make it public."
+            },
+            {
+              "type": "p",
+              "text": "**AI use:** simple drawings don't need it. If something looks real and AI made it, [YouTube says you have to tell people](https://support.google.com/youtube/answer/14328491). The page doesn't say if a made voice needs it on its own, and that's one more reason to use yours."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "byhand",
+      "title": "No paid plan? *Do it by hand*",
+      "nav": "Do it by hand, free",
+      "tone": "sand",
+      "lead": "Slower, but you end up with a video too. **You don't pay for anything.**",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Use the script above",
+              "text": "Record it the same way, one part at a time."
+            },
+            {
+              "title": "Draw 12 pictures to start with",
+              "text": "One for the opening, one for each truck, one for the ending. Side view, thick pen, on paper. Take the photos in daylight. **Draw the bit that makes each truck different,** like the hook or the arm."
+            },
+            {
+              "title": "Put your voice in first",
+              "text": "On a phone, use [YouTube Create](https://www.youtube.com/creators/create/youtube-create-app/). On a computer, use [Clipchamp](https://support.microsoft.com/en-us/clipchamp/what-are-the-clipchamp-paid-plans-and-how-do-they-work). Both are free. Cut the long gaps and the bad tries."
+            },
+            {
+              "title": "Put each picture on its part",
+              "text": "It comes up when you say the truck's name, and stays till the next one."
+            },
+            {
+              "title": "Save it, then upload it on private",
+              "text": "[Private](https://support.google.com/youtube/answer/157177) first. Watch it on your phone, then make it public."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**We didn't make ours this way.** We read what both editors do on their own pages. YouTube Create needs an iPhone XR or newer, or Android 10 with 4 GB of memory, and it isn't in every country. Clipchamp needs a Microsoft account."
         }
       ]
     },
@@ -497,7 +682,7 @@
       "title": "What *you've got now*",
       "nav": "What you've got now",
       "tone": "sand",
-      "lead": "A person, a title and a script. And you haven't paid for anything.",
+      "lead": "Do every step and you've got a finished video on YouTube.",
       "blocks": [
         {
           "type": "checklist",
@@ -514,10 +699,18 @@
               "title": "A title nobody's made this month"
             },
             {
-              "title": "Ten parts, with a link for each"
+              "title": "A script in 12 parts",
+              "text": "And you know where the facts came from."
             },
             {
-              "title": "The first 30 seconds"
+              "title": "Your own voice on it"
+            },
+            {
+              "title": "A picture for every part"
+            },
+            {
+              "title": "A finished video, on private",
+              "text": "Watch it once more, then make it public."
             }
           ]
         },
@@ -547,9 +740,11 @@
           "title": "What this can't promise",
           "tone": "sand",
           "paras": [
-            "**10K a month is what you might be going for. This page won't get you there on its own.** It finds you a first video, and that's all.",
+            "**10K a month is what you might be going for. This page won't get you there on its own.** It gets you a first video, and that's all.",
             "**We don't know what these channels earn.** Views don't tell you that.",
-            "**We haven't made the tow truck video.** It could get 40 views.",
+            "**We made the tow truck video, but we haven't put it on YouTube.** It could get 40 views.",
+            "**We tested it on one Mac, with a computer voice.** It already had the free tools Claude used, like ffmpeg, Python and Whisper. If yours hasn't, Claude'll ask to put them on, and that takes longer. We haven't tried it on Windows.",
+            "**We don't know how much of a Pro plan it uses up.** If you hit the limit, wait and carry on in the same chat.",
             "**We picked two channels that worked.** Lots of small ones never get a video like that.",
             "**The numbers move.** We read them on 30 December 2026."
           ]
@@ -576,6 +771,7 @@
     "Truckiosity and Nemo Explainer: their own YouTube pages, read 30 December 2026.",
     "The title searches: YouTube, This month, 30 December 2026.",
     "Tow trucks: the pages linked beside each type, read 30 December 2026.",
+    "Making the video: we ran it on 30 December 2026. Claude's prices: claude.com/pricing, read in the UK. The Code tab: code.claude.com/docs. YouTube Create, Clipchamp, and support.google.com/youtube/answer/6373554, 14328491 and 157177. All read 30 December 2026.",
     "Custom feed: support.google.com/youtube/answer/17081258. The watch hours: support.google.com/youtube/answer/12843009."
   ]
 }
