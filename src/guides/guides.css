@@ -697,3 +697,11 @@
 .gd-row5__say.is-ok { background: #e3f4ea; }
 .gd-row5__say.is-mind { background: #fff4d9; }
 .gd-row5__say.is-bad { background: #fdeceb; }
+.gd-nap__h { display: flex; align-items: center; gap: 10px; margin: 26px 0 4px; font-family: var(--font-display); font-size: 18px; font-weight: 800; }
+.gd-nap__h i { flex: none; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; font-style: normal; font-size: 14px; background: #e7ede9; color: var(--green-700); }
+.gd-nap__h.is-done i { background: var(--green-700); color: #fff; }
+.gd-nap__tick { display: flex !important; align-items: center; gap: 12px; min-height: 48px; cursor: pointer; }
+.gd-nap__tick input { flex: none; width: 24px !important; height: 24px; min-height: 0 !important; margin: 0; accent-color: var(--green-700); }
+.gd-nap__tick span { margin: 0 !important; font-size: 17px !important; }
+.gd-nap__t { margin-top: 16px; }
+.gd-nap__call { background: var(--green-700); color: #fff !important; }

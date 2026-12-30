@@ -1,7 +1,7 @@
 import type { Block } from './types';
 import { Rich } from './rich';
 import { CopyBtn, useSaved } from './sheets';
-import { clean, findNotes, readAllSix, readSix, sixRows, fiveRows, kettleNotes, monthRel, monthUrl, NO_FIND, NO_FIVE5, NO_KETTLE, NO_OWN, NO_SIX, oneOnly, ownNotes, readFind, readFive5, readFound, readKettle, readRow, shape, SHAPES, thing, type Find, type Five, type Kettle, type Own, type Say, type Six } from './follow';
+import { clean, findNotes, napDone, napNotes, napTitles, readNap, readAllSix, readSix, sixRows, fiveRows, kettleNotes, monthRel, monthUrl, NO_FIND, NO_FIVE5, NO_KETTLE, NO_NAP, NO_OWN, NO_SIX, oneOnly, ownNotes, readFind, readFive5, readFound, readKettle, readRow, shape, SHAPES, thing, type Find, type Five, type Kettle, type Nap, type Own, type Say, type Six } from './follow';
 
 const texts = (x: unknown, keys: string[]) => !!x && typeof x === 'object' && keys.every((k) => typeof (x as Record<string, unknown>)[k] === 'string');
 export const Out = ({ r }: { r: Say }) => (
@@ -206,6 +206,42 @@ export function SixVideos({ b }: { b: Extract<Block, { type: 'sixvideos' }> }) {
       <div className="gd-end__foot">
         {p.some((v) => clean(v.t)) && <CopyBtn label="Copy my list" text={() => sixRows(p)} />}
         <button type="button" onClick={() => save(none)}>Start again</button>
+      </div>
+      {b.note && <p className="gd-end__note"><Rich text={b.note} /></p>}
+    </div>
+  );
+}
+
+/** NAPKIN: the one sheet. No mention of a call until all three parts are done. */
+export function NapkinSheet({ b }: { b: Extract<Block, { type: 'napkin' }> }) {
+  const [n, save] = useSaved<Nap>('gd-napkin', NO_NAP, (x) => texts(x, ['chan', 'link', 'subs', 'best', 'rec']) && Array.isArray((x as Nap).t) && (x as Nap).t.length === 10 && (x as Nap).t.every((v) => typeof v === 'string'));
+  const done = napDone(n);
+  const head = (i: number, title: string) => <b className={`gd-nap__h${done[i] ? ' is-done' : ''}`}><i>{done[i] ? '✓' : i + 1}</i>{title}</b>;
+  const box = (k: 'chan' | 'link' | 'subs' | 'best', label: string, ph: string, max: number) => (
+    <label><span>{label}</span><input type="text" inputMode={k === 'link' ? 'url' : undefined} maxLength={max} value={n[k]} placeholder={ph} onChange={(e) => save({ ...n, [k]: e.target.value })} /></label>
+  );
+  return (
+    <div className="gd-end gd-nap">
+      <b className="gd-end__title">{b.title}</b>
+      {head(0, 'One channel')}
+      {box('chan', 'Its name', 'like: Break Theory', 60)}
+      {box('link', 'Its link', 'youtube.com/@...', 200)}
+      {box('subs', 'Subscribers', 'like: 1,730', 12)}
+      {box('best', 'Its biggest video, and the views', 'like: How Pool Balls Are Made, 127K', 140)}
+      {head(1, "Ten videos it hasn't made")}
+      {n.t.map((t, i) => (
+        <div key={i} className="gd-nap__t">
+          <label><span>Title {i + 1}</span><input type="text" maxLength={100} value={t} placeholder={i === 0 ? "like: How a Dartboard Is Made" : ''} onChange={(e) => save({ ...n, t: n.t.map((x, j) => (j === i ? e.target.value : x)) })} /></label>
+          {clean(t) && <Go q={clean(t)} label="Has somebody made it this month?" rel />}
+        </div>
+      ))}
+      {head(2, 'One minute')}
+      <label className="gd-nap__tick"><input type="checkbox" checked={n.rec === 'yes'} onChange={(e) => save({ ...n, rec: e.target.checked ? 'yes' : '' })} /><span>I recorded a minute</span></label>
+      <Out r={readNap(n)} />
+      {done.every(Boolean) && <a className="gd-go gd-nap__call" href={b.call.href} target="_blank" rel="noopener noreferrer">{b.call.label}</a>}
+      <div className="gd-end__foot">
+        {(clean(n.chan) || napTitles(n) > 0) && <CopyBtn label="Copy my sheet" text={() => napNotes(n)} />}
+        <button type="button" onClick={() => save(NO_NAP)}>Start again</button>
       </div>
       {b.note && <p className="gd-end__note"><Rich text={b.note} /></p>}
     </div>

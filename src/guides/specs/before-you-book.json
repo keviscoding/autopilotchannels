@@ -1,0 +1,270 @@
+{
+  "slug": "before-you-book",
+  "keyword": "NAPKIN",
+  "video": {
+    "job": "follow-ideas-1230-6",
+    "title": "Don't book a call with me yet",
+    "ref": "my don't book a call reel"
+  },
+  "promise": "One sheet for all three: the channel, the ten titles and the minute.",
+  "asOf": "30 December 2026",
+  "meta": {
+    "title": "Three free things to do before you book a call with anybody | HeadStart Channels",
+    "description": "One small channel, ten titles it hasn't made, and one minute of your own voice. A sheet for all three.",
+    "ogImage": "/guide/before-you-book/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free, all on this page",
+    "title": "One channel. Ten titles. *One minute.*",
+    "sub": "Do these three before you book a call with me, **or with anybody**.",
+    "fan": [
+      {
+        "src": "/guide/before-you-book/img/fan-dart.jpg",
+        "alt": "A YouTube search for how dartboards are made, this month",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/before-you-book/img/fan-break.jpg",
+        "alt": "Break Theory on YouTube: 1.73K subscribers",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "One sheet",
+      "Search buttons built in",
+      "It saves on your phone"
+    ]
+  },
+  "sections": [
+    {
+      "id": "sheet",
+      "title": "The napkin, *but it saves*",
+      "nav": "The sheet",
+      "lead": "You don't have to do it in one go. **Come back to it.**",
+      "blocks": [
+        {
+          "type": "napkin",
+          "title": "My sheet",
+          "call": {
+            "label": "Book a call",
+            "href": "https://calendly.com/d/cxsk-96h-3d5/headstart-content-strategy-call?utm_source=instagram&utm_campaign=napkin"
+          },
+          "note": "It's saved on this phone. Nobody sees it but you."
+        }
+      ]
+    },
+    {
+      "id": "channel",
+      "title": "One: *the channel*",
+      "nav": "One: the channel",
+      "lead": "Small, and something you'd be happy making fifty of. **Here's the one from the reel.**",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/before-you-book/img/break.jpg",
+            "alt": "Break Theory on YouTube: 1.73K subscribers, 13 videos. How Pool Balls Are Made has 127K views, How a Pool Table Is Made has 68K",
+            "frame": "phone",
+            "caption": "1.73K subscribers, 127K views on the pool balls.",
+            "href": "https://www.youtube.com/@BreakTheory-x6r/videos"
+          }
+        },
+        {
+          "type": "p",
+          "text": "**Why small?** A big channel gets views because it's big. If a small one gets them, it's probably the idea."
+        }
+      ]
+    },
+    {
+      "id": "ten",
+      "title": "Two: *ten it hasn't made*",
+      "nav": "Two: ten titles",
+      "tone": "sand",
+      "lead": "These are ours, for that channel. All 13 of its videos are about pool, so we went looking at **other games**.",
+      "blocks": [
+        {
+          "type": "golist",
+          "button": "Search this month",
+          "rel": true,
+          "items": [
+            {
+              "title": "How a Dartboard Is Made",
+              "q": "how dartboards are made"
+            },
+            {
+              "title": "How a Bowling Ball Is Made",
+              "q": "how bowling balls are made",
+              "flag": "Taken. We found lots of these this month, and most had under 400 views."
+            },
+            {
+              "title": "How Poker Chips Are Made",
+              "q": "how poker chips are made"
+            },
+            {
+              "title": "How Playing Cards Are Made",
+              "q": "how playing cards are made"
+            },
+            {
+              "title": "How Casino Dice Are Made",
+              "q": "how casino dice are made"
+            },
+            {
+              "title": "How a Foosball Table Is Made",
+              "q": "how foosball tables are made"
+            },
+            {
+              "title": "How Chess Pieces Are Carved",
+              "q": "how chess pieces are made"
+            },
+            {
+              "title": "How Table Tennis Balls Are Made",
+              "q": "how table tennis balls are made"
+            },
+            {
+              "title": "How a Pinball Machine Is Built",
+              "q": "how pinball machines are made"
+            },
+            {
+              "title": "How a Bowling Lane Is Built",
+              "q": "how bowling lanes are made"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/before-you-book/img/bowl.jpg",
+            "alt": "YouTube search for how bowling balls are made, this month: one video with 38K views, then 104, 229 and 135",
+            "frame": "phone",
+            "caption": "Bowling balls, this month. One did well. The rest didn't.",
+            "href": "https://www.youtube.com/results?search_query=how+bowling+balls+are+made&sp=EgIIBA%253D%253D"
+          }
+        },
+        {
+          "type": "p",
+          "text": "**That's why you search first.** It still counts as one of your ten. You just wouldn't make it first."
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/before-you-book/img/dart.jpg",
+            "alt": "YouTube search for how dartboards are made, this month: What's Inside a Dartboard has 344 views",
+            "frame": "phone",
+            "caption": "Dartboards, this month. There was one long video about what's inside, on 344 views. There are Shorts about it too.",
+            "href": "https://www.youtube.com/results?search_query=how+dartboards+are+made&sp=EgIIBA%253D%253D"
+          }
+        }
+      ]
+    },
+    {
+      "id": "minute",
+      "title": "Three: *the minute*",
+      "nav": "Three: the minute",
+      "lead": "Open the voice recorder on your phone. **You're not going to post it.**",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Say the strange part first",
+              "text": "Like: \"There's something hidden in the middle of a bowling ball.\" It has to be true, so go and find one."
+            },
+            {
+              "title": "Say what they'll know by the end",
+              "text": "One sentence."
+            },
+            {
+              "title": "Then just start telling it",
+              "text": "Don't stop when you get it wrong. Keep going till the minute's up."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "It'll sound bad. **Everybody's does.** What you want to know is if you ran out of things to say, or if you wanted to keep going."
+        }
+      ]
+    },
+    {
+      "id": "stuck",
+      "title": "Got stuck? *That's useful*",
+      "nav": "If you got stuck",
+      "tone": "sand",
+      "lead": "It tells you what to change.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Where you stopped",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "Couldn't find a channel you like",
+              "Start from something you already watch"
+            ],
+            [
+              "Couldn't get to ten",
+              "Wrong niche, or it's too small. Try the next one"
+            ],
+            [
+              "Didn't want to record it",
+              "You can have an AI voice. But if you didn't care about the subject, change the subject"
+            ]
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Get ideas from your own job",
+              "href": "/guide/your-job-niche?source=guide-before-you-book",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "Get five niches and check them",
+              "href": "/guide/ten-minute-niches?source=guide-before-you-book",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this can't promise",
+          "tone": "sand",
+          "paras": [
+            "**Ten titles don't make a channel.** You still have to make the videos, and some of them won't do anything.",
+            "**Already booked a call?** That's fine. Do as much of the sheet as you can before it, and bring it with you.",
+            "**Our ten are only ideas.** We haven't made any of them, so we don't know which would work."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people we worked with",
+    "lead": "These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "leandro_views",
+      "fahad"
+    ]
+  },
+  "vsl": {
+    "title": "Want to do it yourself? *Start here.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Break Theory: its own YouTube page, read 30 December 2026.",
+    "The dartboard and bowling ball searches: YouTube, signed out, uploads from this month, read 30 December 2026."
+  ]
+}
