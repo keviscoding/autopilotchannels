@@ -382,7 +382,7 @@
       "title": "Small channels *that did it*",
       "nav": "Small channels that did it",
       "tone": "sand",
-      "lead": "They both went and found something. **Tap one to look for yourself.**",
+      "lead": "All three went and found something. **Tap one to look for yourself.**",
       "blocks": [
         {
           "type": "figure",
@@ -405,8 +405,18 @@
           }
         },
         {
+          "type": "figure",
+          "img": {
+            "src": "/guide/never-start/img/fossil.jpg",
+            "alt": "FossilPark on YouTube: 3.34K subscribers. The Mammoth Had An Evil Twin And Nobody Knows About It has 178K views",
+            "frame": "phone",
+            "caption": "Instead of AI animal fights. 3.34K subscribers, 178K on one video.",
+            "href": "https://www.youtube.com/watch?v=pE5ZKyCnbww"
+          }
+        },
+        {
           "type": "p",
-          "text": "**Those are their big ones.** They've both got videos under a thousand views as well."
+          "text": "**Those are their big ones.** The first two have videos under a thousand views as well."
         }
       ]
     },
@@ -493,7 +503,7 @@
   },
   "sources": [
     "What can and can't be monetized: support.google.com/youtube/answer/1311392, read 30 December 2026.",
-    "Latens and The Forgotten Shift: their own YouTube pages, read 30 December 2026.",
+    "Latens, The Forgotten Shift and FossilPark: their own YouTube pages, read 30 December 2026.",
     "The ten swaps and their example titles are ours."
   ]
 }

@@ -19,8 +19,8 @@
     "sub": "They come from videos **that already worked**, in the niche next to yours.",
     "fan": [
       {
-        "src": "/guide/escape-view-jail/img/crew.jpg",
-        "alt": "How the Crew Lives on the World's Biggest Passenger Plane, by All Hands, 1.3M views, 4 days old, 28 December 2026",
+        "src": "/guide/escape-view-jail/img/winter.jpg",
+        "alt": "How People Survived Winter Before Electricity, by The Shelter Log, 2.9M views, 3 weeks old, 30 December 2026",
         "frame": "phone"
       },
       {
@@ -162,7 +162,7 @@
       "id": "real",
       "title": "Three *real ones*",
       "nav": "Three real ones",
-      "lead": "All three were **under a month old** on 28 December, when we read them. The second title is **our idea, and we haven't tested it**.",
+      "lead": "All three were **under a month old** when we read them, on 28 and 30 December. The second title is **our idea, and we haven't tested it**.",
       "blocks": [
         {
           "type": "figure",
@@ -198,11 +198,11 @@
         {
           "type": "figure",
           "img": {
-            "src": "/guide/escape-view-jail/img/crew.jpg",
-            "alt": "How the Crew Lives on the World's Biggest Passenger Plane, by All Hands, 1.3M views, 4 days old, 28 December 2026",
+            "src": "/guide/escape-view-jail/img/winter.jpg",
+            "alt": "How People Survived Winter Before Electricity, by The Shelter Log, 2.9M views, 3 weeks old, 30 December 2026",
             "frame": "plain",
-            "caption": "20 times their normal. Tap to watch it.",
-            "href": "https://www.youtube.com/watch?v=E-RhqN0KhtY"
+            "caption": "About 60 times their normal. Tap to watch it.",
+            "href": "https://www.youtube.com/watch?v=_xNGHqvsN6E"
           }
         },
         {
@@ -214,17 +214,17 @@
           "rows": [
             [
               "They made",
-              "How the Crew Lives on the World's Biggest **Passenger Plane**"
+              "How People Survived **Winter** Before **Electricity**"
             ],
             [
               "We'd try",
-              "How the Crew Lives on the World's Biggest **Cable-Laying Ship**"
+              "How People Survived **Summer** Before **Air Conditioning**"
             ]
           ]
         },
         {
           "type": "p",
-          "text": "Their normal is about **62.5K** views. That's the middle of their 8 videos."
+          "text": "Their normal is about **47K** views. That's the middle one of their 13 videos."
         },
         {
           "type": "figure",
@@ -365,7 +365,7 @@
     "button": "Watch the free training"
   },
   "sources": [
-    "The Building Atlas (12 videos), All Hands (8 videos), Xeno Anatomy (5 long videos): Videos tabs read signed out, 28 December 2026. Posted 11, 23 and 24 December 2026. Normal = the middle view count of all their long videos that day.",
+    "The Building Atlas (12 videos), Xeno Anatomy (5 long videos): Videos tabs read signed out, 28 December 2026. The Shelter Log (13 videos): read 30 December 2026. Normal = the middle view count of all their long videos that day.",
     "YouTube Help 7628154 (half of all channels and videos range between 2% and 10% CTR) and 9314355, read 28 December 2026.",
     "The five checks: Kevis's own teaching (requests/jail-DTBc-1228/SCRIPT.md); under a month is from the take, 28 December 2026.",
     "Next-door niches: our own picks."
