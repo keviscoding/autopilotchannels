@@ -159,6 +159,7 @@ export type Block =
   /** Follow-ideas pages (follow.ts, followtools.tsx). `golist`: finished lines, each with a YouTube search for this month. */
   | { type: 'owntitles'; title: string; note?: string }
   | { type: 'swappick'; title: string; note?: string; swaps: { not: string; make: string; like: string; line: string; look: string }[] }
+  | { type: 'fiverows'; title: string; note?: string; example: string[] }
   | { type: 'kettle'; title: string; note?: string; example: string[] }
   /** `rel` = YouTube's own order instead of most views first. */
   | { type: 'golist'; rel?: boolean; button: string; items: { title: string; q: string; text?: string; flag?: string }[] }

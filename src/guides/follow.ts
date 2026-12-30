@@ -71,3 +71,26 @@ export function readKettle(k: Kettle): Say {
   return S('wait', 'Can you get ten videos out of it?', 'Count them on your fingers. Then pick one above.');
 }
 export const kettleNotes = (k: Kettle) => [`MY JOB: ${clean(k.job) || '?'}`, ...k.q.map((x, i) => `${i + 1}. ${clean(x)}`), k.hit && k.hit !== 'none' && `THE ONE THAT WORKED: ${clean(k.q[Number(k.hit)])}`, clean(k.chan) && `CHANNEL: ${clean(k.chan)}, ${k.subs.trim()} subscribers, best video ${k.best.trim()}`, clean(k.big) && `THE BIGGER QUESTION: ${clean(k.big)}`, readKettle(k).head].filter(Boolean).join('\n');
+
+/** STOPWATCH: the five niches an AI gave them, checked on YouTube by hand. The 50,000 is the number in the prompt. */
+export type Five = { niche: string; after: '' | 'yes' | 'no'; q: string; chan: string; views: string; when: '' | 'new' | 'mid' | 'old' };
+export const NO_FIVE5: Five = { niche: '', after: '', q: '', chan: '', views: '', when: '' };
+export function readRow(f: Five): Say {
+  if (!clean(f.niche)) return S('wait', '', '');
+  if (!f.after) return S('wait', 'Could you make it after work?', '');
+  if (f.after === 'no') return S('bad', 'Throw it out', "It doesn't matter how good it is if you haven't got the time.");
+  if (!clean(f.chan)) return S('wait', 'Find one small channel yourself', '');
+  const v = count(f.views);
+  if (Number.isNaN(v) || !f.when) return S('wait', 'How many views, and when?', '');
+  if (f.when === 'old') return S('mind', 'Too long ago', 'Look for one from the last 60 days.');
+  if (v < 50000) return S('mind', 'Not enough yet', "We asked for 50,000 views. Try another question, then move on.");
+  return S('ok', 'This one passes', 'Open the channel and look at its other videos before you start.');
+}
+export function readFive5(p: Five[]): Say {
+  const r = p.map(readRow); const done = r.filter((x) => x.state !== 'wait').length; const ok = r.filter((x) => x.state === 'ok').length;
+  if (ok) return S('ok', `${ok} ${ok === 1 ? 'passes' : 'pass'}`, ok === 1 ? "**That's the one to look at tonight.** It's still not a promise." : "Pick the one you'd still like making in March.");
+  if (done === 5) return S('mind', 'None of them passed', "That's what happened to us. **Ask for five more, or make your best one smaller and search again.**");
+  return S('wait', done ? `${5 - done} still to check` : 'Paste in your five', done ? '' : 'Throw out the ones you haven\'t got time for first.');
+}
+const WHEN5 = { '': '?', new: 'under a month ago', mid: '1 to 2 months ago', old: 'longer ago' };
+export const fiveRows = (p: Five[]) => p.filter((f) => clean(f.niche)).map((f, i) => `${i + 1}. ${clean(f.niche)}\nAfter work: ${f.after || '?'}\nSearched: ${clean(f.q) || '?'}\nSmall channel: ${clean(f.chan) || '?'}, ${f.views.trim() || '?'} views, ${WHEN5[f.when]}\n${readRow(f).head}`).join('\n\n');

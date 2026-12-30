@@ -1,7 +1,7 @@
 import type { Block } from './types';
 import { Rich } from './rich';
 import { CopyBtn, useSaved } from './sheets';
-import { clean, findNotes, kettleNotes, monthRel, monthUrl, NO_FIND, NO_KETTLE, NO_OWN, oneOnly, ownNotes, readFind, readFound, readKettle, shape, SHAPES, thing, type Find, type Kettle, type Own, type Say } from './follow';
+import { clean, findNotes, fiveRows, kettleNotes, monthRel, monthUrl, NO_FIND, NO_FIVE5, NO_KETTLE, NO_OWN, oneOnly, ownNotes, readFind, readFive5, readFound, readKettle, readRow, shape, SHAPES, thing, type Find, type Five, type Kettle, type Own, type Say } from './follow';
 
 const texts = (x: unknown, keys: string[]) => !!x && typeof x === 'object' && keys.every((k) => typeof (x as Record<string, unknown>)[k] === 'string');
 export const Out = ({ r }: { r: Say }) => (
@@ -132,6 +132,45 @@ export function KettleSheet({ b }: { b: Extract<Block, { type: 'kettle' }> }) {
       <div className="gd-end__foot">
         {all && <CopyBtn label="Copy it" text={() => kettleNotes(k)} />}
         <button type="button" onClick={() => save(NO_KETTLE)}>Start again</button>
+      </div>
+      {b.note && <p className="gd-end__note"><Rich text={b.note} /></p>}
+    </div>
+  );
+}
+
+/** STOPWATCH: five niches, one row each. The boxes open up as they get further. */
+export function FiveRows({ b }: { b: Extract<Block, { type: 'fiverows' }> }) {
+  const none = [0, 1, 2, 3, 4].map(() => NO_FIVE5);
+  const [p, save] = useSaved<Five[]>('gd-fiverows', none, (x) => Array.isArray(x) && x.length === 5 && x.every((f) => texts(f, ['niche', 'after', 'q', 'chan', 'views', 'when'])));
+  const put = (i: number, o: Partial<Five>) => save(p.map((f, j) => (j === i ? { ...f, ...o } : f)));
+  const all = readFive5(p);
+  return (
+    <div className="gd-end gd-five5">
+      <b className="gd-end__title">{b.title}</b>
+      {p.map((f, i) => {
+        const r = readRow(f);
+        return (
+          <fieldset key={i} className="gd-row5">
+            <legend>Niche {i + 1}</legend>
+            <label><span>What is it?</span><input type="text" maxLength={80} value={f.niche} placeholder={b.example[i]} onChange={(e) => put(i, { niche: e.target.value })} /></label>
+            {clean(f.niche) && <Pick ask="Could you make it after work?" v={f.after} opts={[['yes', 'Yes'], ['no', 'No']]} onPick={(after) => put(i, { after })} />}
+            {clean(f.niche) && f.after === 'yes' && (
+              <>
+                <label><span>One small question from it</span><input type="text" maxLength={100} value={f.q} placeholder="like: how can restaurants afford unlimited food" onChange={(e) => put(i, { q: e.target.value })} /></label>
+                {clean(f.q) && <Go q={f.q} label="Search this month, most views first" />}
+                <label><span>The small channel I found</span><input type="text" maxLength={60} value={f.chan} placeholder="under 10,000 subscribers" onChange={(e) => put(i, { chan: e.target.value })} /></label>
+                <label><span>Views on that video</span><input type="text" maxLength={12} value={f.views} placeholder="161K" onChange={(e) => put(i, { views: e.target.value })} /></label>
+                <Pick ask="When did it go up?" v={f.when} opts={[['new', 'This month'], ['mid', '1 to 2 months'], ['old', 'Longer']]} onPick={(when) => put(i, { when })} />
+              </>
+            )}
+            {r.head && <p className={`gd-row5__say is-${r.state}`} aria-live="polite"><b>{r.head}{/\?$/.test(r.head) ? '' : '.'}</b> {r.say}</p>}
+          </fieldset>
+        );
+      })}
+      <Out r={all} />
+      <div className="gd-end__foot">
+        {p.some((f) => clean(f.niche)) && <CopyBtn label="Copy all five" text={() => fiveRows(p)} />}
+        <button type="button" onClick={() => save(none)}>Start again</button>
       </div>
       {b.note && <p className="gd-end__note"><Rich text={b.note} /></p>}
     </div>

@@ -1,0 +1,286 @@
+{
+  "slug": "ten-minute-niches",
+  "keyword": "STOPWATCH",
+  "video": {
+    "job": "follow-ideas-1230-4",
+    "title": "I gave Claude ten minutes to find me a YouTube niche",
+    "ref": "my ten minutes with Claude reel"
+  },
+  "promise": "What we typed, what Claude said back, and a sheet for checking all five niches on YouTube yourself.",
+  "asOf": "30 December 2026",
+  "meta": {
+    "title": "I gave Claude ten minutes to find me a niche. Here's what I typed | HeadStart Channels",
+    "description": "The prompt, the real answer, and a five-row sheet to check each niche on YouTube yourself, with the filters to use.",
+    "ogImage": "/guide/ten-minute-niches/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free, all on this page",
+    "title": "Claude finds it. *You check it.*",
+    "sub": "What we typed, what came back, and **a sheet to check all five on YouTube**.",
+    "fan": [
+      {
+        "src": "/guide/ten-minute-niches/img/fan-decoded.jpg",
+        "alt": "Business Decoded on YouTube: 8.19K subscribers",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/ten-minute-niches/img/fan-search.jpg",
+        "alt": "A YouTube search for how can restaurants afford unlimited food, this month, most views first",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "The prompt",
+      "The real answer",
+      "A sheet to check it"
+    ]
+  },
+  "sections": [
+    {
+      "id": "prompt",
+      "title": "Copy *what we typed*",
+      "nav": "What we typed",
+      "lead": "We ran it in Claude Code. **You can paste it into the Claude app or ChatGPT**, as long as it's allowed to search the web.",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "The prompt",
+          "text": "You've got ten minutes. Find me five faceless YouTube niches I could start this week. I work full time, so I can make one long video every other day. For each niche, show me one small channel, under 10,000 subscribers, that got over 50,000 views on a long video in the last 60 days. Give me the link, and tell me what you couldn't check."
+        },
+        {
+          "type": "p",
+          "text": "**Change one thing.** If you've only got weekends, say that instead. It should know how much time you've got."
+        },
+        {
+          "type": "p",
+          "text": "The last line's the important one. It makes it tell you **what it couldn't check**. Read that part first."
+        }
+      ]
+    },
+    {
+      "id": "check",
+      "title": "Now *check all five*",
+      "nav": "Check all five",
+      "tone": "sand",
+      "lead": "Paste your five in. **Throw out the ones you haven't got time for, then search the rest.**",
+      "blocks": [
+        {
+          "type": "fiverows",
+          "title": "My five niches",
+          "example": [
+            "like: how everyday businesses make money",
+            "like: old jobs",
+            "like: small towns",
+            "like: how things are made",
+            "like: true stories at sea"
+          ],
+          "note": "It's saved on this phone. The 50,000 views and the 60 days come from the prompt."
+        }
+      ]
+    },
+    {
+      "id": "filters",
+      "title": "How to set *the filters*",
+      "nav": "How to set the filters",
+      "lead": "The search buttons on the sheet do this for you. **This is how you do it by hand.**",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Search one small question",
+              "text": "Not \"business\". Something like \"how can restaurants afford unlimited food\"."
+            },
+            {
+              "title": "Tap Filters",
+              "text": "It's next to the row of buttons at the top. On the phone app, look under the three dots."
+            },
+            {
+              "title": "Upload date: This month",
+              "text": "And under Prioritize, tap **Popularity**. That puts the big ones near the top."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/ten-minute-niches/img/filters.jpg",
+            "alt": "YouTube search filters: Upload date set to This month, Prioritize set to Popularity",
+            "frame": "plain",
+            "caption": "The two to tap are the ones in black."
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/ten-minute-niches/img/search.jpg",
+            "alt": "YouTube search for how can restaurants afford unlimited food, this month, most views first: How Brazilian Steakhouses Can Afford to Serve Unlimited Steak, 161K views, then 48K and 9.7K",
+            "frame": "phone",
+            "caption": "This is what came up for us. Yours might be different.",
+            "href": "https://www.youtube.com/results?search_query=how+can+restaurants+afford+unlimited+food&sp=CAMSAggE"
+          }
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "title": "What Claude *really said*",
+      "nav": "What Claude really said",
+      "tone": "sand",
+      "lead": "It took **1 minute 56 seconds**. This is our saved answer. We took one row out and cut it shorter. **What's under each niche is word for word.**",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "*\"I couldn't find a channel that meets all your rules in any of the five niches.\"*",
+          "size": "lead"
+        },
+        {
+          "type": "p",
+          "text": "The main problem is that I couldn't read numbers from YouTube itself. So every number below comes from tracking sites (vidIQ and OutlierKit), not YouTube."
+        },
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "Row 1 is the one we removed",
+          "tone": "sand",
+          "paras": [
+            "The niche was **business case studies**. It was Claude's favorite, and it's the one we checked by hand in the reel. We've left out the channel it gave us."
+          ]
+        },
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 2,
+              "title": "History for sleep",
+              "rows": [
+                {
+                  "label": "It gave us",
+                  "text": "History Before Sleep"
+                },
+                {
+                  "label": "Where it falls short",
+                  "text": "Has 66.5K subscribers. It posts long videos often, but its recent ones average about 17K views each."
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "title": "Unsolved mysteries",
+              "rows": [
+                {
+                  "label": "It gave us",
+                  "text": "Mystery Archives"
+                },
+                {
+                  "label": "Where it falls short",
+                  "text": "Has 340K subscribers. A December video has about 110K views. Small channels I found had only around 100 views."
+                }
+              ]
+            },
+            {
+              "n": 4,
+              "title": "Space and science explainers",
+              "rows": [
+                {
+                  "label": "It gave us",
+                  "text": "Cosmic Lens"
+                },
+                {
+                  "label": "Where it falls short",
+                  "text": "Had about 99K subscribers in July. Its 6M-view video is too old for your window."
+                }
+              ]
+            },
+            {
+              "n": 5,
+              "title": "AI tool tutorials",
+              "rows": [
+                {
+                  "label": "It gave us",
+                  "text": "One video, with no channel name"
+                },
+                {
+                  "label": "Where it falls short",
+                  "text": "Posted about Dec 5, which is in your window. I couldn't see the channel, its views, its subscribers, or whether it's faceless."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "check",
+          "title": "The part everybody skips: what it couldn't check",
+          "paras": [
+            "No view count, upload date, video length or subscriber count was confirmed on YouTube.",
+            "I had no way to search for \"small channel, big recent video\".",
+            "I didn't check whether the channels in rows 1–4 show faces."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**That's a good answer.** It didn't make anything up to please us. If yours says all five are perfect, check it twice."
+        }
+      ]
+    },
+    {
+      "id": "found",
+      "title": "What we found *when we checked*",
+      "nav": "What we found",
+      "lead": "We took its favorite niche, made it one small question, and searched that.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/ten-minute-niches/img/decoded.jpg",
+            "alt": "Business Decoded on YouTube: 8.19K subscribers. How Brazilian Steakhouses Can Afford to Serve Unlimited Steak has 161K views, Hotels Want You to Fill Up on Free Breakfast has 71K",
+            "frame": "phone",
+            "caption": "8.19K subscribers, and 161K views in about two weeks.",
+            "href": "https://www.youtube.com/@businessdecodedmedia/videos"
+          }
+        },
+        {
+          "type": "p",
+          "text": "**It isn't a new channel.** It's been going for about a year, and it's had bigger videos than this one. So it tells you people want this. It doesn't tell you it's easy."
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this can't promise",
+          "tone": "sand",
+          "paras": [
+            "**You'll get a different answer.** Claude doesn't say the same thing twice, and it might take longer than ours did.",
+            "**A niche that passes can still flop.** This only stops you starting one that nobody's winning in.",
+            "**Don't trust a number you haven't seen on YouTube.** That goes for ours too. We read them on 30 December 2026."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people we worked with",
+    "lead": "These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "leandro_views",
+      "fahad"
+    ]
+  },
+  "vsl": {
+    "title": "One of them passed? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The prompt and the answer: our own run in Claude Code on 30 December 2026, 1 minute 56 seconds. One row removed.",
+    "The search and Business Decoded: YouTube, read 30 December 2026."
+  ]
+}
