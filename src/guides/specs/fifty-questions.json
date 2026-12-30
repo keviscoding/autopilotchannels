@@ -9,14 +9,14 @@
   "promise": "Fifty questions that get the memories out, one at a time, and your answers sorted into chapters for one video.",
   "asOf": "30 December 2026",
   "meta": {
-    "title": "Fifty questions that get your memories out of your head | HeadStart Channels",
+    "title": "Fifty questions, and the five niches from the reel | HeadStart Channels",
     "description": "Put in the year you were born and the street you grew up on. Answer what you can, and it sorts them into chapters for one video.",
     "ogImage": "/guide/fifty-questions/og.jpg"
   },
   "hero": {
     "kicker": "Free, all on this page",
     "title": "Your year. Your street. *Fifty questions.*",
-    "sub": "Answer the ones you can. **It sorts them into chapters for one video.**",
+    "sub": "Answer the ones you can, and it sorts them into chapters for one video. **The five niches from the reel are here too, with a title for each.**",
     "fan": [
       {
         "src": "/guide/fifty-questions/img/fan-australia.jpg",
@@ -30,9 +30,9 @@
       }
     ],
     "facts": [
-      "One question at a time",
-      "It saves as you go",
-      "A prompt for Claude at the end"
+      "Fifty questions",
+      "The five niches",
+      "A prompt for Claude"
     ]
   },
   "sections": [
@@ -50,10 +50,59 @@
       ]
     },
     {
+      "id": "niches",
+      "title": "The *five niches* from the reel",
+      "nav": "The five niches",
+      "tone": "sand",
+      "lead": "Same order as the reel. **Each one has a title you could make this week.**",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "The niche",
+            "A title you could make, and the channel"
+          ],
+          "rows": [
+            [
+              "5. How people used to travel",
+              "**The Overnight Bus Home in 1979: What You Packed and Who You Sat Next To.** [Search it](https://www.youtube.com/results?search_query=overnight+bus+home+in+the+1970s&sp=EgIIBA%253D%253D). In the reel: [Railroad History TV](https://www.youtube.com/@RailroadHistoryTV/videos), 533 subscribers, [92,017 views](https://www.youtube.com/watch?v=53HEW89cPrQ) on one video."
+            ],
+            [
+              "4. Songs everyone forgot",
+              "**The Last Slow Dance at the 1984 School Disco, and What Happened to the Singer.** Tell the story. Don't play the song. [Search it](https://www.youtube.com/results?search_query=last+slow+dance+1984+school+disco+what+happened+to+the+singer&sp=EgIIBA%253D%253D). In the reel: [Yesterday's Gold](https://www.youtube.com/@YesterdayUSA-229/videos), 1,320 subscribers, [388,159 views](https://www.youtube.com/watch?v=0O84x_X8lhY) on one video."
+            ],
+            [
+              "3. Life before central heating",
+              "**Getting Dressed for School in a House With No Heating, 1978.** [Search it](https://www.youtube.com/results?search_query=getting+dressed+for+school+with+no+heating+1978&sp=EgIIBA%253D%253D). In the reel: [Northern Rewind](https://www.youtube.com/@NorthernRewind/videos), 1,470 subscribers, [124,626 views](https://www.youtube.com/watch?v=zj14U6cM7lU) on one video."
+            ],
+            [
+              "2. What people got away with at work",
+              "**What We Got Away With in the Office in 1985.** [Search it](https://www.youtube.com/results?search_query=what+we+got+away+with+in+the+office+in+1985&sp=EgIIBA%253D%253D). In the reel: [When America Built](https://www.youtube.com/@whenamericabuilthings/videos), 105 subscribers, [42,856 views](https://www.youtube.com/watch?v=_FfulEcOMqs) on one video."
+            ],
+            [
+              "1. The year you were born",
+              "**If You Were Born in Scotland in 1964.** [Search it](https://www.youtube.com/results?search_query=if+you+were+born+in+scotland+in+1964&sp=EgIIBA%253D%253D). In the reel: [Britain As We Knew It](https://www.youtube.com/@BritainAsWeKnewIt/videos), 5,470 subscribers, [259,704 views](https://www.youtube.com/watch?v=5csZbDTBENc) on one video."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**These are small channels, and we picked them for one big video.** It isn't what every channel gets. Some of their own videos only got a few thousand."
+        },
+        {
+          "type": "p",
+          "text": "We searched all five titles on 30 December and didn't see anybody with the same one this month. Everybody on this page has them now, so **put your own year and place in**, then search again."
+        },
+        {
+          "type": "p",
+          "text": "**Then go back to your answers.** Which of the five did you say the most about? Start there."
+        }
+      ]
+    },
+    {
       "id": "good",
       "title": "What a *good answer* looks like",
       "nav": "What a good answer looks like",
-      "tone": "sand",
       "lead": "The small stuff is better than the big stuff. **Somebody who was there should go \"oh my God, yes\".**",
       "blocks": [
         {
@@ -95,6 +144,7 @@
       "id": "title",
       "title": "Your street *isn't the title*",
       "nav": "Pick the title",
+      "tone": "sand",
       "lead": "Your street is what makes the video good. But people search for **their country and their year**.",
       "blocks": [
         {
@@ -140,7 +190,6 @@
       "id": "make",
       "title": "From answers *to a video*",
       "nav": "Turn it into a video",
-      "tone": "sand",
       "lead": "One evening for each step is fine.",
       "blocks": [
         {
@@ -224,6 +273,7 @@
     "button": "Watch the free training"
   },
   "sources": [
+    "The five channels and their views: their own YouTube pages, read 30 December 2026. The five titles: YouTube, This month, the same day.",
     "The two searches: YouTube, signed out, uploads from this month, read 30 December 2026.",
     "The 146 titles: our own count of \"born in\" videos from this month, 30 December 2026.",
     "The watch hours: support.google.com/youtube/answer/12843009."
