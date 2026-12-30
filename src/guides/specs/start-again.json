@@ -1,7 +1,8 @@
 {
   "slug": "start-again",
   "keyword": "MONETIZE",
-  "takesKeywordFrom": "monetize-before-february",
+  "alsoWords": ["SWITCH"],
+  "takesKeywordFrom": ["monetize-before-february", "instagram-vs-youtube-pay"],
   "source": "ig-monetize2",
   "video": {
     "job": "3f0d",
