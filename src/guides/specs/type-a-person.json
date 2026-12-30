@@ -508,6 +508,10 @@
           ]
         },
         {
+          "type": "p",
+          "text": "We waited about 30 minutes for Claude in all. **Your recording's on top of that.**"
+        },
+        {
           "type": "steps",
           "items": [
             {
@@ -552,7 +556,7 @@
             },
             {
               "title": "Watch it all the way through",
-              "text": "Sound on. Claude can't hear it like you do. Is every word there? Is the right picture up? If one part sounds bad, record just that part again and send this.",
+              "text": "Sound on. Claude can't hear it like you do. Is every word there? Is the right picture up? If one part sounds bad, record just that part again, give it the same name, and send this. We put a bad line and a long gap in ours to test it. It found both.",
               "copy": {
                 "label": "The fix",
                 "text": "I've recorded 05 and 09 again. Use the new ones and make the video again.\n\nIf I got a line wrong and said it again, keep the last try and cut the bad one. Cut any gap longer than half a second. Keep every picture on its own line, because the times will have moved.\n\nThen check it again, and tell me what you cut."
@@ -695,7 +699,8 @@
               "title": "A title nobody's made this month"
             },
             {
-              "title": "A script in 12 parts, with a link for every fact"
+              "title": "A script in 12 parts",
+              "text": "And you know where the facts came from."
             },
             {
               "title": "Your own voice on it"
