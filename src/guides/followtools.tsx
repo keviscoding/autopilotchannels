@@ -1,7 +1,7 @@
 import type { Block } from './types';
 import { Rich } from './rich';
 import { CopyBtn, useSaved } from './sheets';
-import { clean, findNotes, fiveRows, kettleNotes, monthRel, monthUrl, NO_FIND, NO_FIVE5, NO_KETTLE, NO_OWN, oneOnly, ownNotes, readFind, readFive5, readFound, readKettle, readRow, shape, SHAPES, thing, type Find, type Five, type Kettle, type Own, type Say } from './follow';
+import { clean, findNotes, readAllSix, readSix, sixRows, fiveRows, kettleNotes, monthRel, monthUrl, NO_FIND, NO_FIVE5, NO_KETTLE, NO_OWN, NO_SIX, oneOnly, ownNotes, readFind, readFive5, readFound, readKettle, readRow, shape, SHAPES, thing, type Find, type Five, type Kettle, type Own, type Say, type Six } from './follow';
 
 const texts = (x: unknown, keys: string[]) => !!x && typeof x === 'object' && keys.every((k) => typeof (x as Record<string, unknown>)[k] === 'string');
 export const Out = ({ r }: { r: Say }) => (
@@ -170,6 +170,41 @@ export function FiveRows({ b }: { b: Extract<Block, { type: 'fiverows' }> }) {
       <Out r={all} />
       <div className="gd-end__foot">
         {p.some((f) => clean(f.niche)) && <CopyBtn label="Copy all five" text={() => fiveRows(p)} />}
+        <button type="button" onClick={() => save(none)}>Start again</button>
+      </div>
+      {b.note && <p className="gd-end__note"><Rich text={b.note} /></p>}
+    </div>
+  );
+}
+
+/** KITTEN: the three biggest and the three newest videos, each with the same three questions. */
+export function SixVideos({ b }: { b: Extract<Block, { type: 'sixvideos' }> }) {
+  const none = [0, 1, 2, 3, 4, 5].map(() => NO_SIX);
+  const [p, save] = useSaved<Six[]>('gd-sixvideos', none, (x) => Array.isArray(x) && x.length === 6 && x.every((v) => texts(v, ['t', 'same', 'mine', 'told'])));
+  const put = (i: number, o: Partial<Six>) => save(p.map((v, j) => (j === i ? { ...v, ...o } : v)));
+  return (
+    <div className="gd-end gd-six">
+      <b className="gd-end__title">{b.title}</b>
+      {p.map((v, i) => {
+        const r = readSix(v);
+        return (
+          <fieldset key={i} className="gd-row5">
+            <legend>{i < 3 ? 'Biggest' : 'Newest'} {(i % 3) + 1}</legend>
+            <label><span>Which video is it?</span><input type="text" maxLength={100} value={v.t} placeholder="the title, or just a few words" onChange={(e) => put(i, { t: e.target.value })} /></label>
+            {clean(v.t) && (
+              <>
+                <Pick ask="Is it the same thing happening again?" v={v.same} opts={[['yes', 'Yes'], ['no', 'No']]} onPick={(same) => put(i, { same })} />
+                <Pick ask="Are the clips yours?" v={v.mine} opts={[['yes', 'Yes'], ['no', 'No']]} onPick={(mine) => put(i, { mine })} />
+                <Pick ask="Is somebody telling a story?" v={v.told} opts={[['yes', 'Yes'], ['no', 'No']]} onPick={(told) => put(i, { told })} />
+              </>
+            )}
+            {r.head && <p className={`gd-row5__say is-${r.state}`} aria-live="polite"><b>{r.head}.</b> {r.say}</p>}
+          </fieldset>
+        );
+      })}
+      <Out r={readAllSix(p)} />
+      <div className="gd-end__foot">
+        {p.some((v) => clean(v.t)) && <CopyBtn label="Copy my list" text={() => sixRows(p)} />}
         <button type="button" onClick={() => save(none)}>Start again</button>
       </div>
       {b.note && <p className="gd-end__note"><Rich text={b.note} /></p>}

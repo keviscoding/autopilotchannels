@@ -94,3 +94,24 @@ export function readFive5(p: Five[]): Say {
 }
 const WHEN5 = { '': '?', new: 'under a month ago', mid: '1 to 2 months ago', old: 'longer ago' };
 export const fiveRows = (p: Five[]) => p.filter((f) => clean(f.niche)).map((f, i) => `${i + 1}. ${clean(f.niche)}\nAfter work: ${f.after || '?'}\nSearched: ${clean(f.q) || '?'}\nSmall channel: ${clean(f.chan) || '?'}, ${f.views.trim() || '?'} views, ${WHEN5[f.when]}\n${readRow(f).head}`).join('\n\n');
+
+/** KITTEN: three biggest and three newest, three questions each. Never says a channel will pass. */
+export type Six = { t: string; same: '' | 'yes' | 'no'; mine: '' | 'yes' | 'no'; told: '' | 'yes' | 'no' };
+export const NO_SIX: Six = { t: '', same: '', mine: '', told: '' };
+export function readSix(v: Six): Say {
+  if (!clean(v.t)) return S('wait', '', '');
+  if (!v.same || !v.mine || !v.told) return S('wait', '', '');
+  const why = [v.same === 'yes' && "It's the same thing happening again.", v.mine === 'no' && "The clips aren't yours.", v.told === 'no' && "Nobody's telling a story."].filter(Boolean);
+  return why.length ? S('mind', 'Look at this one', why.join(' ')) : S('ok', 'Fine', 'Your clips, your story, and something new happens.');
+}
+export function readAllSix(p: Six[]): Say {
+  const r = p.map(readSix).filter((x) => x.head); const n = r.filter((x) => x.state === 'mind').length; const left = p.length - r.length;
+  if (!r.length) return S('wait', 'Start with your biggest video', 'Three questions each. Be honest, nobody else sees this.');
+  if (left) return S('wait', `${left} still to do`, n ? `${n} to look at so far.` : '');
+  if (!n) return S('ok', 'Nothing jumped out', "**That isn't a yes from YouTube.** They look at your whole channel, and it's their call. Do these six again in a month.");
+  const c = { same: p.filter((v) => v.same === 'yes').length, mine: p.filter((v) => v.mine === 'no').length, told: p.filter((v) => v.told === 'no').length };
+  const top = (['mine', 'same', 'told'] as const).reduce((a, k) => (c[k] > c[a] ? k : a), 'mine' as 'mine' | 'same' | 'told');
+  const fix = { same: 'In your next video, make something happen that hasn\'t happened before.', mine: 'In your next video, use clips you filmed or made.', told: 'In your next video, tell people what happened, and why.' }[top];
+  return S('mind', `${n} to look at`, `**${fix}** Leave the old ones up for now.`);
+}
+export const sixRows = (p: Six[]) => p.map((v, i) => ({ v, l: `${i < 3 ? 'Biggest' : 'Newest'} ${(i % 3) + 1}` })).filter((x) => clean(x.v.t)).map(({ v, l }) => { const r = readSix(v); return `${l}: ${clean(v.t)}\n${r.head ? `${r.head}. ${r.say}` : 'Not finished'}`; }).join('\n\n');

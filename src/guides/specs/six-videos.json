@@ -1,0 +1,271 @@
+{
+  "slug": "six-videos",
+  "keyword": "KITTEN",
+  "video": {
+    "job": "follow-ideas-1230-1",
+    "title": "I'd demonetize this channel in ten seconds",
+    "ref": "my made-up kitten channel reel"
+  },
+  "promise": "The checklist: your three biggest and three newest videos, three questions each, and the lines on YouTube's page they come from.",
+  "asOf": "30 December 2026",
+  "meta": {
+    "title": "Check your channel: six videos, three questions each | HeadStart Channels",
+    "description": "Look at your three biggest and three newest videos the way a stranger would. Three yes or no questions each, with the lines from YouTube's page they come from.",
+    "ogImage": "/guide/six-videos/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free, all on this page",
+    "title": "Six videos. *Three questions each.*",
+    "sub": "Your three biggest and your three newest. **It tells you which ones to look at again.**",
+    "fan": [
+      {
+        "src": "/guide/six-videos/img/fan-again.jpg",
+        "alt": "YouTube Help, not allowed to monetize: similar or repetitive content, the same situation over and over again with the same outcome, and scrolling text with minimal or no narrative",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/six-videos/img/fan-reviewers.jpg",
+        "alt": "YouTube Help, what reviewers may focus on: main theme, most viewed videos, newest videos, biggest proportion of watch time, video metadata and the About section",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/six-videos/img/fan-reused.jpg",
+        "alt": "YouTube Help, reused content that's not allowed to monetize, including short videos compiled from other social media websites",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "The checklist",
+      "Where each question comes from",
+      "We don't work for YouTube"
+    ]
+  },
+  "sections": [
+    {
+      "id": "check",
+      "title": "Go through *your six*",
+      "nav": "Your six videos",
+      "lead": "Open your channel, tap Videos, then **Popular** for the biggest and **Latest** for the newest.",
+      "blocks": [
+        {
+          "type": "sixvideos",
+          "title": "My six videos",
+          "note": "It's saved on this phone. This is our checklist, not YouTube's."
+        }
+      ]
+    },
+    {
+      "id": "mean",
+      "title": "What the questions *really mean*",
+      "nav": "What the questions mean",
+      "tone": "sand",
+      "lead": "Stuck on one? **Be hard on yourself.** You'd rather catch it than they did.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "Is it the same thing happening again?",
+              "rows": [
+                {
+                  "label": "Try this",
+                  "text": "Say what happens in one sentence, without the title. If that sentence fits your other videos too, tap yes."
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "title": "Are the clips yours?",
+              "rows": [
+                {
+                  "label": "Yes",
+                  "text": "You filmed them, drew them, or made them for this video."
+                },
+                {
+                  "label": "No",
+                  "text": "They came off somebody's TikTok, a show, or another channel. **Asking first doesn't change that.**"
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "title": "Is somebody telling a story?",
+              "rows": [
+                {
+                  "label": "Yes",
+                  "text": "Somebody says what happened and why it matters."
+                },
+                {
+                  "label": "No",
+                  "text": "It's music with words going up the screen."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Then the big one, for the whole channel: **if you took your name off this, could it be anybody's?**"
+        }
+      ]
+    },
+    {
+      "id": "kitten",
+      "title": "The kitten channel, *before and after*",
+      "nav": "The kitten channel",
+      "lead": "**We made this channel up.** Soggy Kitten Rescues, same kitten, two ways to tell it.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Before",
+            "After"
+          ],
+          "rows": [
+            [
+              "Kitten in a drain. Kitten in a bin. Kitten in a box.",
+              "One kitten, and the four days it took to get her out"
+            ],
+            [
+              "A clip off somebody else's TikTok",
+              "You filmed it, on your phone, in the rain"
+            ],
+            [
+              "Sad music, words going up the screen",
+              "You tell us who heard her crying"
+            ],
+            [
+              "She gets out. The end.",
+              "Why she wouldn't come out, and what the vet found"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**You don't have to drop the idea.** It's still a kitten in a drain. Now it's a story only you could tell."
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "title": "Where the questions *come from*",
+      "nav": "Where they come from",
+      "tone": "sand",
+      "lead": "All three are on YouTube's own page about what can and can't earn. **Read it yourself, it takes ten minutes.**",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/six-videos/img/again.jpg",
+            "alt": "YouTube Help, not allowed to monetize: similar or repetitive content, the same situation over and over again with the same outcome, and scrolling text with minimal or no narrative",
+            "frame": "plain",
+            "caption": "Questions 1 and 3. Same situation, same outcome, and scrolling text.",
+            "href": "https://support.google.com/youtube/answer/1311392"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/six-videos/img/reused.jpg",
+            "alt": "YouTube Help, reused content that's not allowed to monetize, including short videos compiled from other social media websites",
+            "frame": "plain",
+            "caption": "Question 2. It's the second one on the list.",
+            "href": "https://support.google.com/youtube/answer/1311392"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/six-videos/img/reviewers.jpg",
+            "alt": "YouTube Help, what reviewers may focus on: main theme, most viewed videos, newest videos, biggest proportion of watch time, video metadata and the About section",
+            "frame": "plain",
+            "caption": "And this is why we said biggest and newest.",
+            "href": "https://support.google.com/youtube/answer/1311392"
+          }
+        },
+        {
+          "type": "p",
+          "text": "They can look at anything on your channel, not only these."
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "title": "One of them *needs a look?*",
+      "nav": "What to do next",
+      "lead": "Fix the next one first. **Don't start deleting.**",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Being reviewed right now?",
+              "text": "Leave everything where it is. YouTube says to avoid deleting videos or making big changes to your titles and settings while they're looking."
+            },
+            {
+              "title": "Make the next one different",
+              "text": "Pick the question that came up most, and fix just that in your next video."
+            },
+            {
+              "title": "Do these six again in a month",
+              "text": "Your newest three will have changed by then."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "They all end the same way? Get ten new endings",
+              "href": "/guide/same-ending?source=guide-six-videos",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "Already had a warning? Work out your dates",
+              "href": "/guide/adsense-ai-check?source=guide-six-videos",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this can't tell you",
+          "tone": "sand",
+          "paras": [
+            "**It can't tell you if YouTube will pay you.** Nobody outside YouTube can. It's their decision, and they look at the whole channel.",
+            "**There are more rules than these three.** Copyright and advertiser rules aren't on here.",
+            "**\"Fine\" only means nothing jumped out.** You answered the questions, so it's as honest as you were.",
+            "**Rules change.** We read the page on 30 December 2026."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people we worked with",
+    "lead": "These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "leandro_views",
+      "fahad"
+    ]
+  },
+  "vsl": {
+    "title": "Know what to fix? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The three questions, what reviewers look at, and not deleting during a review: support.google.com/youtube/answer/1311392, read 30 December 2026.",
+    "Soggy Kitten Rescues is made up, and so is everything that happens on it."
+  ]
+}
