@@ -1,0 +1,243 @@
+{
+  "slug": "same-ending",
+  "keyword": "ENDING",
+  "video": {
+    "job": "feb-four-1230-4",
+    "title": "Five titles, one video",
+    "ref": "my five endings reel"
+  },
+  "promise": "The sheet that shows if your last five videos end the same way, ten ways to end the next one, and what YouTube's rules say about it.",
+  "asOf": "30 December 2026",
+  "meta": {
+    "title": "Do your last five videos all end the same way? | HeadStart Channels",
+    "description": "Write down your last five videos and see if they end the same way. Then pick from ten new endings for the next one.",
+    "ogImage": "/guide/same-ending/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free, all on this page",
+    "title": "Five titles. *One video?*",
+    "sub": "Write down **how your last five videos end**. It takes about ten minutes.",
+    "fan": [
+      {
+        "src": "/guide/same-ending/img/fan-again.jpg",
+        "alt": "YouTube Help, not allowed to monetize: videos where characters are put in the same situation over and over again with the same outcome, and AI-generated content made with generic or unoriginal templates",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/same-ending/img/fan-series.jpg",
+        "alt": "YouTube Help, allowed to monetize: a series following a set of characters across episodes, in which each video has a distinct storyline, focus, or concept",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/same-ending/img/fan-reviewers.jpg",
+        "alt": "YouTube Help, what reviewers may focus on: main theme, most viewed videos, newest videos, biggest proportion of watch time, video metadata and the About section",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "The sheet from the reel",
+      "Ten endings to use",
+      "YouTube's own rule"
+    ]
+  },
+  "sections": [
+    {
+      "id": "sheet",
+      "title": "Write down *your last five*",
+      "nav": "Your last five",
+      "lead": "Do the last box first. **Skip the titles.**",
+      "blocks": [
+        {
+          "type": "endsheet",
+          "title": "My last five videos",
+          "note": "It's saved on this phone. It only compares the words, so read the last boxes yourself as well."
+        }
+      ]
+    },
+    {
+      "id": "ten",
+      "title": "Ten ways to *end the next one*",
+      "nav": "Ten new endings",
+      "tone": "sand",
+      "lead": "Same family, same house, same noise. **We made this channel up,** so you can see how much one ending changes.",
+      "blocks": [
+        {
+          "type": "tenends"
+        },
+        {
+          "type": "p",
+          "text": "**Don't use all ten the same way.** If somebody's behind the wardrobe every week, you're back where you started."
+        }
+      ]
+    },
+    {
+      "id": "real",
+      "title": "What if you *don't make up stories?*",
+      "nav": "If you don't tell stories",
+      "lead": "Then your ending is **the last thing they find out**.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "If you always end on this",
+            "End the next one on this"
+          ],
+          "rows": [
+            [
+              "The ship goes down",
+              "What they changed on every ship after it"
+            ],
+            [
+              "The company goes bust",
+              "Who walked away with the money"
+            ],
+            [
+              "The recipe works",
+              "The one that didn't, and what you'd do instead"
+            ],
+            [
+              "\"So that's how it works\"",
+              "The part that still can't be explained"
+            ],
+            [
+              "Number one on the list",
+              "The one you'd take off the list, and why"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "If it's a true story, **stick to what happened**. You're not changing the ending. You're choosing which part to finish on."
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "title": "What YouTube's rule *says*",
+      "nav": "What the rule says",
+      "tone": "sand",
+      "lead": "This is from the page about what can and can't earn. **The second one is the one from the reel.**",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/same-ending/img/again.jpg",
+            "alt": "YouTube Help, not allowed to monetize: videos where characters are put in the same situation over and over again with the same outcome, and AI-generated content made with generic or unoriginal templates",
+            "frame": "plain",
+            "caption": "What can't earn. Tap to read the whole page.",
+            "href": "https://support.google.com/youtube/answer/1311392"
+          }
+        },
+        {
+          "type": "p",
+          "text": "That line doesn't say anything about AI. You could draw it all by hand and it'd still count."
+        },
+        {
+          "type": "p",
+          "text": "**But look at the last one on the list. That one is about AI.** It's for AI videos made from a template anybody could use, with nothing of yours in them. So a new ending won't fix a video like that."
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/same-ending/img/series.jpg",
+            "alt": "YouTube Help, allowed to monetize: a series following a set of characters across episodes, in which each video has a distinct storyline, focus, or concept",
+            "frame": "plain",
+            "caption": "And what can.",
+            "href": "https://support.google.com/youtube/answer/1311392"
+          }
+        },
+        {
+          "type": "p",
+          "text": "So a series is fine. You can keep the same people, and the same intro. **Each one needs its own story.**"
+        }
+      ]
+    },
+    {
+      "id": "see",
+      "title": "Which videos *do they look at?*",
+      "nav": "Which videos they look at",
+      "lead": "They can't watch everything. **So they may start with these.**",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/same-ending/img/reviewers.jpg",
+            "alt": "YouTube Help, what reviewers may focus on: main theme, most viewed videos, newest videos, biggest proportion of watch time, video metadata and the About section",
+            "frame": "plain",
+            "caption": "Your newest and your most viewed are both on it.",
+            "href": "https://support.google.com/youtube/answer/1311392"
+          }
+        },
+        {
+          "type": "p",
+          "text": "That's why we said your last five. If you've got ten minutes more, **do your five biggest as well**."
+        },
+        {
+          "type": "p",
+          "text": "**Don't go and delete the old ones.** YouTube says not to delete videos while they're reviewing your channel. Just make the next one different."
+        }
+      ]
+    },
+    {
+      "id": "flagged",
+      "title": "Already *lost it, or got a warning?*",
+      "nav": "Already had a warning?",
+      "tone": "sand",
+      "lead": "Then don't start here. **There's a date you have to appeal by.**",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Work out your dates, and what to do first",
+              "href": "/guide/adsense-ai-check?source=guide-same-ending",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "Check if your titles are the same, too",
+              "href": "/guide/swap-test?source=guide-same-ending",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this can't do",
+          "tone": "sand",
+          "paras": [
+            "**It won't keep you monetized.** Nobody can promise that. YouTube looks at your whole channel, and there are other rules.",
+            "**Five different endings can still be five boring videos.** All this tells you is if you're repeating yourself.",
+            "**We haven't tested the Claude prompt on your niche.** Read what comes back, and check any facts."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people we worked with",
+    "lead": "These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "fahad",
+      "leandro_ypp"
+    ]
+  },
+  "vsl": {
+    "title": "Fixed the ending? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "What can and can't be monetized, a series, AI templates, what reviewers look at, and not deleting during a review: support.google.com/youtube/answer/1311392, read 30 December 2026.",
+    "The haunted house channel and its ten endings are made up.",
+    "Fahad's Short and Leandro's Partner Program notice: their own YouTube Studio screens."
+  ]
+}
