@@ -138,7 +138,7 @@ export function readX(f: FiveX): Say {
   const mid = rest.length % 2 ? rest[(rest.length - 1) / 2] : (rest[rest.length / 2 - 1] + rest[rest.length / 2]) / 2;
   const x = best / Math.max(1, mid);
   if (x < 5) return S('bad', `Only ${+x.toFixed(1)} times`, `Its best got ${short(best)}, and it normally gets about ${short(mid)}. **Try another channel.**`);
-  if (!clean(f.old)) return S('ok', `${Math.floor(x).toLocaleString('en-US')} times better`, `${short(best)}, when it normally gets about ${short(mid)}. **Now copy that title.**`);
+  if (!clean(f.old)) return S('ok', `${Math.floor(x).toLocaleString('en-US')} times better`, `${short(best)}, when it normally gets about ${short(mid)}. **Now type its title in.**`);
   if (!clean(f.mine)) return S('wait', 'Change one thing', 'The place, the person or the year. Leave the rest of the sentence.');
   if (clean(f.mine).toLowerCase() === clean(f.old).toLowerCase()) return S('bad', "That's their title", 'Change one thing in it.');
   return S('ok', 'Now search yours', "**If nobody's made it this month, that's your next video.** If they have, change the place, the person or the year again.");
