@@ -687,3 +687,5 @@
 .gd .gd-go { display: inline-flex; align-items: center; min-height: 44px; margin-top: 10px; padding: 8px 16px; box-sizing: border-box; border-radius: 99px; border: 1px solid var(--green-700); background: #fff; color: var(--green-800); font-size: 15px; font-weight: 700; line-height: 1.25; text-decoration: none; overflow-wrap: anywhere; }
 .gd .gd-go:focus-visible { outline: 3px solid var(--green-500); outline-offset: 2px; }
 .gd-golist__flag { color: #8a5a00 !important; font-weight: 700; }
+.gd-kettle__q { margin-top: 14px; }
+.gd-two2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; margin-top: 14px; }

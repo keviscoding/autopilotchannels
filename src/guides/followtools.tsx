@@ -1,14 +1,14 @@
 import type { Block } from './types';
 import { Rich } from './rich';
 import { CopyBtn, useSaved } from './sheets';
-import { clean, findNotes, monthUrl, NO_FIND, NO_OWN, oneOnly, ownNotes, readFind, readFound, shape, SHAPES, thing, type Find, type Own, type Say } from './follow';
+import { clean, findNotes, kettleNotes, monthRel, monthUrl, NO_FIND, NO_KETTLE, NO_OWN, oneOnly, ownNotes, readFind, readFound, readKettle, shape, SHAPES, thing, type Find, type Kettle, type Own, type Say } from './follow';
 
 const texts = (x: unknown, keys: string[]) => !!x && typeof x === 'object' && keys.every((k) => typeof (x as Record<string, unknown>)[k] === 'string');
 export const Out = ({ r }: { r: Say }) => (
   <div className={`gd-end__out is-${r.state}`} aria-live="polite"><strong>{r.head}</strong>{r.say && <p><Rich text={r.say} /></p>}</div>
 );
-export const Go = ({ q, label = 'Search YouTube' }: { q: string; label?: string }) => (
-  <a className="gd-go" href={monthUrl(q)} target="_blank" rel="noopener noreferrer">{label}</a>
+export const Go = ({ q, label = 'Search YouTube', rel }: { q: string; label?: string; rel?: boolean }) => (
+  <a className="gd-go" href={rel ? monthRel(q) : monthUrl(q)} target="_blank" rel="noopener noreferrer">{label}</a>
 );
 export function Pick<T extends string>({ ask, v, opts, onPick }: { ask: string; v: T | ''; opts: [T, string][]; onPick: (x: T) => void }) {
   return (
@@ -58,7 +58,7 @@ export function GoList({ b }: { b: Extract<Block, { type: 'golist' }> }) {
   return (
     <ol className="gd-ends gd-golist">
       {b.items.map((i, n) => (
-        <li key={i.title}><i>{n + 1}</i><b>{i.title}</b><div>{i.text && <p><Rich text={i.text} /></p>}{i.flag && <p className="gd-golist__flag">{i.flag}</p>}<Go q={clean(i.q)} label={b.button} /></div></li>
+        <li key={i.title}><i>{n + 1}</i><b>{i.title}</b><div>{i.text && <p><Rich text={i.text} /></p>}{i.flag && <p className="gd-golist__flag">{i.flag}</p>}<Go q={clean(i.q)} label={b.button} rel={b.rel} /></div></li>
       ))}
     </ol>
   );
@@ -93,6 +93,45 @@ export function SwapPick({ b }: { b: Extract<Block, { type: 'swappick' }> }) {
       <div className="gd-end__foot">
         {r.state !== 'wait' && f.pick !== '' && <CopyBtn label="Copy it" text={() => findNotes(f, b.swaps)} />}
         {f.pick !== '' && <button type="button" onClick={() => save(NO_FIND)}>Start again</button>}
+      </div>
+      {b.note && <p className="gd-end__note"><Rich text={b.note} /></p>}
+    </div>
+  );
+}
+
+/** KETTLE: three questions, one search each, the small channel it turned up, then the bigger question. */
+export function KettleSheet({ b }: { b: Extract<Block, { type: 'kettle' }> }) {
+  const [k, save] = useSaved<Kettle>('gd-kettle', NO_KETTLE, (x) => texts(x, ['job', 'hit', 'chan', 'subs', 'best', 'big', 'ten']) && Array.isArray((x as Kettle).q) && (x as Kettle).q.length === 3 && (x as Kettle).q.every((t) => typeof t === 'string'));
+  const put = (p: Partial<Kettle>) => save({ ...k, ...p });
+  const all = k.q.every((x) => clean(x));
+  const found = k.hit !== '' && k.hit !== 'none';
+  const r = readKettle(k);
+  return (
+    <div className="gd-end gd-kettle">
+      <b className="gd-end__title">{b.title}</b>
+      <label><span>My job</span><input type="text" maxLength={40} value={k.job} placeholder="like: nurse" onChange={(e) => put({ job: e.target.value })} /></label>
+      {k.q.map((x, i) => (
+        <div key={i}>
+          <label className="gd-kettle__q"><span>Question {i + 1}</span><input type="text" maxLength={100} value={x} placeholder={b.example[i]} onChange={(e) => put({ q: k.q.map((y, j) => (j === i ? e.target.value : y)) })} /></label>
+          {clean(x) && <Go rel q={x} label="Search this month" />}
+        </div>
+      ))}
+      {all && <Pick ask="Which one had a small channel with a big video?" v={k.hit} opts={[['0', 'Question 1'], ['1', 'Question 2'], ['2', 'Question 3'], ['none', 'None of them']]} onPick={(hit) => put({ hit })} />}
+      {all && found && (
+        <>
+          <label><span>The channel</span><input type="text" maxLength={60} value={k.chan} placeholder="like: Hidden Host" onChange={(e) => put({ chan: e.target.value })} /></label>
+          <div className="gd-two2">
+            <label><span>Subscribers</span><input type="text" maxLength={12} value={k.subs} placeholder="318" onChange={(e) => put({ subs: e.target.value })} /></label>
+            <label><span>Views on its best</span><input type="text" maxLength={12} value={k.best} placeholder="164K" onChange={(e) => put({ best: e.target.value })} /></label>
+          </div>
+          <label><span>The bigger question</span><textarea rows={2} maxLength={160} value={k.big} placeholder="like: What's living inside you?" onChange={(e) => put({ big: e.target.value })} /></label>
+          {clean(k.big) && <Pick ask="Could you get ten videos out of it?" v={k.ten} opts={[['yes', 'Yes, easily'], ['no', 'Not really']]} onPick={(ten) => put({ ten })} />}
+        </>
+      )}
+      <Out r={r} />
+      <div className="gd-end__foot">
+        {all && <CopyBtn label="Copy it" text={() => kettleNotes(k)} />}
+        <button type="button" onClick={() => save(NO_KETTLE)}>Start again</button>
       </div>
       {b.note && <p className="gd-end__note"><Rich text={b.note} /></p>}
     </div>

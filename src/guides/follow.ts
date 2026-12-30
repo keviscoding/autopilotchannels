@@ -45,3 +45,29 @@ export const findNotes = (f: Find, swaps: Swap[]) => {
   const s = f.pick === 'own' || f.pick === '' ? null : swaps[Number(f.pick)];
   return [`NOT THIS: ${s ? s.not : clean(f.own) || '?'}`, s && `THIS: ${s.make}`, `THE REAL THING I COULD GO AND FIND: ${clean(f.what)}`, readFind(f).head].filter(Boolean).join('\n');
 };
+
+/** YouTube search, uploaded this month, in YouTube's own order. */
+export const monthRel = (q: string) => `https://www.youtube.com/results?search_query=${encodeURIComponent(clean(q))}&sp=EgIIBA%253D%253D`;
+/** "164K", "1.2m", "1,260" */
+export const count = (t: string) => {
+  const m = t.replace(/[,\s]/g, '').match(/^(\d*\.?\d+)([kmb]?)/i);
+  return m ? Number(m[1]) * ({ k: 1e3, m: 1e6, b: 1e9 } as Record<string, number>)[m[2].toLowerCase()] || Number(m[1]) : NaN;
+};
+/** KETTLE: three questions people ask about your job, the small channel one of them turned up, and the bigger question. */
+export type Kettle = { job: string; q: string[]; hit: '' | '0' | '1' | '2' | 'none'; chan: string; subs: string; best: string; big: string; ten: '' | 'yes' | 'no' };
+export const NO_KETTLE: Kettle = { job: '', q: ['', '', ''], hit: '', chan: '', subs: '', best: '', big: '', ten: '' };
+export function readKettle(k: Kettle): Say {
+  const n = k.q.filter((x) => clean(x)).length;
+  if (n < 3) return S('wait', n ? `${3 - n} more to write` : 'Write down three', 'Things people ask you when they find out what you do.');
+  if (!k.hit) return S('wait', 'Search all three', 'Look for a small channel with one big video.');
+  if (k.hit === 'none') return S('bad', 'Ask somebody else', "Ask a friend what they've always wanted to know about your job. **Then write three more.**");
+  const s = count(k.subs); const b = count(k.best);
+  if (Number.isNaN(s) || Number.isNaN(b)) return S('wait', 'Open that channel', 'Write down its subscribers, and the views on its biggest video.');
+  if (s >= 20000) return S('mind', "That one's not small", 'Find one under 20,000 subscribers. Big channels get views on nearly anything.');
+  if (b < 20000) return S('mind', "It hasn't had a big one", 'Look for at least 20,000 views on one video.');
+  if (!clean(k.big)) return S('wait', "Now what's the bigger question?", '"Can I catch worms from my dog?" is one video. **"What\'s living inside you?" is a niche.**');
+  if (k.ten === 'yes') return S('ok', 'Try that one', '**Make the first video and see.** It\'s a good sign, not a sure thing.');
+  if (k.ten === 'no') return S('bad', 'Still too small', "Ask it again without your job in it. **What's the thing they really want to know?**");
+  return S('wait', 'Can you get ten videos out of it?', 'Count them on your fingers. Then pick one above.');
+}
+export const kettleNotes = (k: Kettle) => [`MY JOB: ${clean(k.job) || '?'}`, ...k.q.map((x, i) => `${i + 1}. ${clean(x)}`), k.hit && k.hit !== 'none' && `THE ONE THAT WORKED: ${clean(k.q[Number(k.hit)])}`, clean(k.chan) && `CHANNEL: ${clean(k.chan)}, ${k.subs.trim()} subscribers, best video ${k.best.trim()}`, clean(k.big) && `THE BIGGER QUESTION: ${clean(k.big)}`, readKettle(k).head].filter(Boolean).join('\n');
