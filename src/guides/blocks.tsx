@@ -12,6 +12,7 @@ import { MashDone, MashMix, MashPairs } from './mashuptools';
 import { FillSheet } from './studenttools';
 import { GuessPairs, LastThree } from './guesstool';
 import { OldJob } from './oldjobtool';
+import { MonthPlan } from './monthtool';
 import { FiftyAsk } from './fiftytool';
 import { FiveRows, GoList, NapkinSheet, SixVideos, KettleSheet, OwnTitles, SwapPick } from './followtools';
 import { EndSheet, TenEnds } from './endingtool';
@@ -944,6 +945,8 @@ function BlockView({ b }: { b: Block }) {
       return <LastThree b={b} />;
     case 'oldjob':
       return <OldJob b={b} />;
+    case 'month':
+      return <MonthPlan b={b} />;
     case 'fifty':
       return <FiftyAsk b={b} />;
     case 'napkin':

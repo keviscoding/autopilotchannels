@@ -1,0 +1,654 @@
+{
+  "slug": "31-days",
+  "keyword": "CALENDAR",
+  "video": {
+    "job": "days-feb1-1230",
+    "title": "31 days to February 1st",
+    "ref": "my 31 days reel"
+  },
+  "promise": "All 31 days written out: one job a day, how long it takes, what to type, and what you should have by the end of it. Free, and by hand.",
+  "asOf": "30 December 2026",
+  "meta": {
+    "title": "31 days, 15 videos: what to do on each one | HeadStart Channels",
+    "description": "One job a day for 31 days, with what to type and how long it takes. A video every other day, made free and by hand, with the first one worked out for you.",
+    "ogImage": "/guide/31-days/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free, all on this page",
+    "title": "31 days. *15 videos.*",
+    "sub": "One job a day, what to type, and how long it takes. **You don't have to pay for anything.**",
+    "fan": [
+      {
+        "src": "/guide/31-days/img/fan-moto.jpg",
+        "alt": "MotoDecrypt on YouTube: 1.26K subscribers",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/31-days/img/fan-bob.jpg",
+        "alt": "Bob on Wheels on YouTube: 417 subscribers",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "A video every other day",
+      "What to type",
+      "The first one done with you"
+    ]
+  },
+  "sections": [
+    {
+      "id": "days",
+      "title": "Your *31 days*",
+      "nav": "Your 31 days",
+      "lead": "Do today's, tick it, close the page. **Tomorrow's will be waiting.**",
+      "blocks": [
+        {
+          "type": "month",
+          "title": "My month",
+          "note": "It's saved on this phone. The times are our guess, and the first video always takes longest.",
+          "days": [
+            {
+              "d": 1,
+              "mins": "45 minutes",
+              "title": "Pick one person, find two small channels",
+              "todo": [
+                "Don't pick a niche. **Pick somebody you know,** and what they'd watch on a long evening.",
+                "Search what they'd type, like the words below. In Filters, pick **This month**. Open the small channels.",
+                "**Keep a channel if** it's under 20,000 subscribers and it's got a video over 20,000 views. You want two, making videos for the same person.",
+                "**Write them in the box above,** so they're there tomorrow."
+              ],
+              "have": "one person, and two small channels they already watch.",
+              "type": "why motorcycles"
+            },
+            {
+              "d": 2,
+              "mins": "90 minutes",
+              "title": "Find the question, write video 1",
+              "todo": [
+                "Copy both channels' titles and views. Paste them into Claude or ChatGPT. The free ones are fine.",
+                "**Search your favorite three titles** on YouTube, This month. If somebody's just made it, take the next one.",
+                "Then use the script words from [the next part](#words), and check every fact it lists."
+              ],
+              "have": "a title nobody's just made, and a script you've checked.",
+              "type": "Here are the titles and views from two small YouTube channels. The people watching are: {who}.\n\nCHANNEL 1: {c1}\n[paste its titles and views]\n\nCHANNEL 2: {c2}\n[paste its titles and views]\n\n1. What do the titles with the most views have that the others don't?\n2. Keep that, and change the subject to {subj}. Give me ten titles.\nOnly use things that are really true. Tell me which ones you're not sure about."
+            },
+            {
+              "d": 3,
+              "video": 1,
+              "mins": "3 hours",
+              "title": "Video 1 goes up",
+              "todo": [
+                "Read it into your phone, in a quiet room with the door shut. A bedroom's good.",
+                "Put the pictures in order over your voice. Any free editor will do.",
+                "**Upload it on Private. Watch it all the way through.** Then make it Public.",
+                "If a picture was made with AI and looks real, say yes to **AI use** when you upload."
+              ],
+              "have": "a video on YouTube. Most people never get this far."
+            },
+            {
+              "d": 4,
+              "mins": "60 minutes",
+              "title": "Write video 2, test the title",
+              "todo": [
+                "Read your next title out loud to somebody. **Ask what they think it's about.** If they're wrong, change it.",
+                "**Then write the next script,** the same way as day 2. Check its facts."
+              ],
+              "have": "script 2, and a title somebody understood."
+            },
+            {
+              "d": 5,
+              "video": 2,
+              "mins": "2 hours",
+              "title": "Video 2 goes up",
+              "todo": [
+                "Read it, add the pictures, upload it on Private, watch it once, then make it Public.",
+                "It'll be quicker than the first one."
+              ],
+              "have": "two videos up."
+            },
+            {
+              "d": 6,
+              "mins": "60 minutes",
+              "title": "Write video 3, fix your thumbnail",
+              "todo": [
+                "**One thing in the picture, three words at most.** Make it tiny on your phone. Can you still tell what it is?",
+                "Use your own drawing or photo. Don't use a famous cartoon, even if a channel you like does.",
+                "**Then write the next script,** the same way as day 2. Check its facts."
+              ],
+              "have": "script 3, and a thumbnail you can read when it's tiny."
+            },
+            {
+              "d": 7,
+              "video": 3,
+              "mins": "2 hours",
+              "title": "Video 3 goes up",
+              "todo": [
+                "Read it, add the pictures, upload it on Private, watch it once, then make it Public.",
+                "**Don't switch niche.** Three videos can't tell you anything yet."
+              ],
+              "have": "three videos up in a week."
+            },
+            {
+              "d": 8,
+              "mins": "50 minutes",
+              "title": "Answer every comment",
+              "todo": [
+                "No comments? Read the ones on your two channels instead.",
+                "**Write down one question somebody asked.** That's a title.",
+                "**Then write the next script,** the same way as day 2. Check its facts."
+              ],
+              "have": "script 4, and a title from a real person."
+            },
+            {
+              "d": 9,
+              "video": 4,
+              "mins": "2 hours",
+              "title": "Video 4 goes up",
+              "todo": [
+                "Read it, add the pictures, upload it on Private, watch it once, then make it Public."
+              ],
+              "have": "four videos up."
+            },
+            {
+              "d": 10,
+              "mins": "60 minutes",
+              "title": "Change one old title",
+              "todo": [
+                "Take your video with the fewest views. **Give it a new title and a new thumbnail.** Leave the video alone.",
+                "**Then write the next script,** the same way as day 2. Check its facts."
+              ],
+              "have": "script 5, and a second go at your slowest video.",
+              "type": "My video is called: [your title]\nIt's for: {who}. It's getting very few views.\nThis title did well for a small channel: {q}\n\nTell me what their title makes you wonder about, and what mine does. Then give me five new titles for my video. They have to be true."
+            },
+            {
+              "d": 11,
+              "video": 5,
+              "mins": "2 hours",
+              "title": "Video 5 goes up",
+              "todo": [
+                "Read it, add the pictures, upload it on Private, watch it once, then make it Public."
+              ],
+              "have": "five videos up."
+            },
+            {
+              "d": 12,
+              "mins": "70 minutes",
+              "title": "Collect pictures for two videos",
+              "todo": [
+                "Get them all in one go. Your own photos first.",
+                "Try the [Library of Congress](https://www.loc.gov/free-to-use/) and [Wikimedia Commons](https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia). **Read the rules on each picture's own page.**",
+                "**Then write the next script,** the same way as day 2. Check its facts."
+              ],
+              "have": "script 6, and a folder of pictures you're allowed to use."
+            },
+            {
+              "d": 13,
+              "video": 6,
+              "mins": "2 hours",
+              "title": "Video 6 goes up",
+              "todo": [
+                "Read it, add the pictures, upload it on Private, watch it once, then make it Public."
+              ],
+              "have": "six videos up."
+            },
+            {
+              "d": 14,
+              "mins": "60 minutes",
+              "title": "Find your best one",
+              "todo": [
+                "In YouTube Studio, look at all six. **Which one got the most views in its first two days?**",
+                "It might only have 40. That's fine, you're comparing it with your own.",
+                "Write three more like it. Same kind of question, new thing."
+              ],
+              "have": "three titles that come from your own best video.",
+              "type": "These are my YouTube videos, with the views each one got in its first two days:\n[paste your titles and views]\n\nThe people watching are: {who}.\nWhat's different about the best one? Give me ten more titles that ask the same kind of question about {subj}. Only true ones. Tell me what I'd need to check."
+            },
+            {
+              "d": 15,
+              "video": 7,
+              "mins": "2 hours",
+              "title": "Video 7 goes up",
+              "todo": [
+                "The first of your three.",
+                "Read it, add the pictures, upload it on Private, watch it once, then make it Public."
+              ],
+              "have": "seven videos up, and one built from what worked."
+            },
+            {
+              "d": 16,
+              "mins": "50 minutes",
+              "title": "Send people to your best video",
+              "todo": [
+                "Add your best video to the end of the others, as an **end screen** in YouTube Studio.",
+                "Say it at the end of the next script too: \"If you liked this, watch the one about...\"",
+                "**Then write the next script,** the same way as day 2. Check its facts."
+              ],
+              "have": "script 8, and your videos sending people to each other."
+            },
+            {
+              "d": 17,
+              "video": 8,
+              "mins": "2 hours",
+              "title": "Video 8 goes up",
+              "todo": [
+                "The second of your three.",
+                "Read it, add the pictures, upload it on Private, watch it once, then make it Public."
+              ],
+              "have": "eight videos up."
+            },
+            {
+              "d": 18,
+              "mins": "75 minutes",
+              "title": "Find one thing nobody else has",
+              "todo": [
+                "**Ask a real person, or look in an old manual or newspaper.** One detail is enough.",
+                "**Then write the next script,** the same way as day 2. Check its facts."
+              ],
+              "have": "script 9, with something in it that only you found."
+            },
+            {
+              "d": 19,
+              "video": 9,
+              "mins": "2 hours",
+              "title": "Video 9 goes up",
+              "todo": [
+                "The third of your three.",
+                "Read it, add the pictures, upload it on Private, watch it once, then make it Public."
+              ],
+              "have": "nine videos up."
+            },
+            {
+              "d": 20,
+              "mins": "60 minutes",
+              "title": "Cut your first 30 seconds",
+              "todo": [
+                "Read the start of your next script out loud. **Cut everything before the interesting bit.**",
+                "**Then write the next script,** the same way as day 2. Check its facts."
+              ],
+              "have": "script 10, with a start that gets going.",
+              "type": "Here are the first 30 seconds of my video, called [your title]:\n[paste it]\n\nWhich lines could I cut without anybody noticing? Rewrite it so the first line is something {who} would recognize, and the second one makes them want the answer. Don't add any facts."
+            },
+            {
+              "d": 21,
+              "video": 10,
+              "mins": "2 hours",
+              "title": "Video 10 goes up",
+              "todo": [
+                "Read it, add the pictures, upload it on Private, watch it once, then make it Public."
+              ],
+              "have": "ten videos up."
+            },
+            {
+              "d": 22,
+              "mins": "60 minutes",
+              "title": "See where people leave",
+              "todo": [
+                "In Studio, open your best video, then your worst. Look at the graph of who's still watching.",
+                "**Find the first big drop, and play that bit.** Write down what you were saying.",
+                "**Then write the next script,** the same way as day 2. Check its facts."
+              ],
+              "have": "script 11, and one thing to stop doing."
+            },
+            {
+              "d": 23,
+              "video": 11,
+              "mins": "2 hours",
+              "title": "Video 11 goes up",
+              "todo": [
+                "Leave out the thing you wrote down yesterday.",
+                "Read it, add the pictures, upload it on Private, watch it once, then make it Public."
+              ],
+              "have": "eleven videos up."
+            },
+            {
+              "d": 24,
+              "mins": "60 minutes",
+              "title": "Look at your two channels again",
+              "todo": [
+                "What have they put up since day 1? **Did any of it do well?**",
+                "Keep the question if it did. Change the subject to yours.",
+                "**Then write the next script,** the same way as day 2. Check its facts."
+              ],
+              "have": "script 12, and a fresh title.",
+              "type": "Here are the titles and views from two small YouTube channels. The people watching are: {who}.\n\nCHANNEL 1: {c1}\n[paste its titles and views]\n\nCHANNEL 2: {c2}\n[paste its titles and views]\n\n1. What do the titles with the most views have that the others don't?\n2. Keep that, and change the subject to {subj}. Give me ten titles.\nOnly use things that are really true. Tell me which ones you're not sure about."
+            },
+            {
+              "d": 25,
+              "video": 12,
+              "mins": "2 hours",
+              "title": "Video 12 goes up",
+              "todo": [
+                "Read it, add the pictures, upload it on Private, watch it once, then make it Public."
+              ],
+              "have": "twelve videos up."
+            },
+            {
+              "d": 26,
+              "mins": "60 minutes",
+              "title": "Are they all the same video?",
+              "todo": [
+                "Write your last three titles down. Next to each one, write the thing they'd only find out in that video.",
+                "**If two of them match, change the next one.** YouTube won't pay for videos that all feel the same.",
+                "**Then write the next script,** the same way as day 2. Check its facts."
+              ],
+              "have": "script 13, and three videos that are really different."
+            },
+            {
+              "d": 27,
+              "video": 13,
+              "mins": "2 hours",
+              "title": "Video 13 goes up",
+              "todo": [
+                "Read it, add the pictures, upload it on Private, watch it once, then make it Public."
+              ],
+              "have": "thirteen videos up."
+            },
+            {
+              "d": 28,
+              "mins": "60 minutes",
+              "title": "Pick your February titles",
+              "todo": [
+                "Ten titles, all like your best one. Search each one, This month.",
+                "**Then write the next script,** the same way as day 2. Check its facts."
+              ],
+              "have": "script 14, and ten titles ready for February."
+            },
+            {
+              "d": 29,
+              "video": 14,
+              "mins": "2 hours",
+              "title": "Video 14 goes up",
+              "todo": [
+                "Read it, add the pictures, upload it on Private, watch it once, then make it Public."
+              ],
+              "have": "fourteen videos up."
+            },
+            {
+              "d": 30,
+              "mins": "60 minutes",
+              "title": "Write the last one",
+              "todo": [
+                "Make it the one you're most excited about. **Ask somebody to watch it before you post it.**"
+              ],
+              "have": "script 15."
+            },
+            {
+              "d": 31,
+              "video": 15,
+              "mins": "2 hours",
+              "title": "Video 15 goes up",
+              "todo": [
+                "Read it, add the pictures, upload it on Private, watch it once, then make it Public.",
+                "Then write down three things: **your best video, your worst one, and the difference.** That's what you do more of in February."
+              ],
+              "have": "15 videos, and you know which kind works for you."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "need",
+      "title": "What you need, *all free*",
+      "nav": "What you need",
+      "tone": "sand",
+      "lead": "**Have these ready before day 3.**",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "calendar-need",
+          "title": "Before you start",
+          "items": [
+            {
+              "title": "A YouTube channel",
+              "text": "Any name you won't be embarrassed by. You can change it later."
+            },
+            {
+              "title": "Your phone, to record your voice",
+              "text": "The voice recorder that came with it."
+            },
+            {
+              "title": "The free Claude or ChatGPT",
+              "text": "If it says you've run out for today, carry on tomorrow."
+            },
+            {
+              "title": "A free video editor",
+              "text": "Check it doesn't put its own logo on your video."
+            },
+            {
+              "title": "An hour or two on most days",
+              "text": "Missed one? **Don't do two tomorrow.** Just do the next one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "words",
+      "title": "What to type *for a script*",
+      "nav": "What to type for a script",
+      "lead": "Use this on every writing day. **It makes Claude tell you what to check.**",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "The script words",
+          "text": "I'm making a YouTube video called: [your title]\nIt's for: [your person]. I'll read it out in my own voice. About 900 words.\n\nBefore you write it, give me:\n- the answer to the title, in two sentences\n- every fact I need to check, and where I could check it\n\nThen write it like you're telling a friend. Start with the thing they'd recognize, no \"welcome back\". Short sentences. Don't invent stories, names or numbers. After it, list every picture I need, in order."
+        },
+        {
+          "type": "p",
+          "text": "900 words is about six minutes out loud. The two channels below make videos that are five to ten minutes long."
+        },
+        {
+          "type": "p",
+          "text": "**Then make it yours.** Read it out loud, and change every line you'd never say."
+        }
+      ]
+    },
+    {
+      "id": "example",
+      "title": "Days 1 to 3, *done with you*",
+      "nav": "Days 1 to 3, done with you",
+      "tone": "sand",
+      "lead": "This is one we worked out. **Copy how it's done, not the video.**",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**Day 1. The person: somebody who's ridden motorcycles for years.** Two small channels they might watch:"
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/31-days/img/bob.jpg",
+            "alt": "Bob on Wheels on YouTube: 417 subscribers and 8 videos. Why Modern Motorcycles Don't Trust You Anymore has 157K views, Why Every Brand Is Killing the Motorcycle Clutch has 43K",
+            "frame": "phone",
+            "caption": "417 subscribers. One got 157K, one got 43K.",
+            "href": "https://www.youtube.com/@bobonwheels/videos"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/31-days/img/moto.jpg",
+            "alt": "MotoDecrypt on YouTube: 1.26K subscribers and 51 videos. Why Neutral Is Between 1st and 2nd has 225K views, Why Your Bike's Brake Disc Has Holes has 94K",
+            "frame": "phone",
+            "caption": "1,260 subscribers. One got 225K, one got 94K.",
+            "href": "https://www.youtube.com/@MotoDecrypt/videos"
+          }
+        },
+        {
+          "type": "p",
+          "text": "They both ask **why something you've used for years is like that**. One could be luck. Two's worth a go."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Day 2",
+            "What we wrote"
+          ],
+          "rows": [
+            [
+              "New person",
+              "A farmer"
+            ],
+            [
+              "New subject",
+              "Tractors"
+            ],
+            [
+              "Their title",
+              "Why Neutral Is Between 1st and 2nd"
+            ],
+            [
+              "**Our title**",
+              "**Why's a Tractor Got Two Brake Pedals?**"
+            ],
+            [
+              "Search it",
+              "A few tiny videos this month. An older one had 35K, so people do ask."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Day 3. This is how it starts:**"
+        },
+        {
+          "type": "copy",
+          "label": "The first 30 seconds",
+          "text": "Climb up on an old tractor and look down by your right foot. There are two brake pedals, side by side.\n\nSo which one do you press?\n\nOne's for the left back wheel, and one's for the right. In a field, that's really useful. You get to the end of a row, you turn the wheel, and you press just one. That back wheel slows down, the other one keeps going, and the tractor swings round in a much smaller space.\n\nBut there's a little latch that joins them together. And on the road, forgetting it can tip the whole thing over."
+        },
+        {
+          "type": "checklist",
+          "id": "calendar-pics",
+          "title": "The pictures it needs",
+          "items": [
+            {
+              "title": "An old tractor from the driver's side"
+            },
+            {
+              "title": "The two pedals, close up"
+            },
+            {
+              "title": "Your own drawing: the back wheels, one stopped, one turning"
+            },
+            {
+              "title": "A tractor turning at the end of a row"
+            },
+            {
+              "title": "The latch that joins the pedals"
+            },
+            {
+              "title": "A tractor on a road"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "id": "calendar-facts",
+          "title": "The facts to check",
+          "items": [
+            {
+              "title": "Each pedal works one back wheel",
+              "text": "It's in the tractor's manual. [This Kubota one](https://www.manualslib.com/manual/3136556/Kubota-M6060.html?page=14) says to use one only for sharp turns, slowly, in a field."
+            },
+            {
+              "title": "They have to be joined on the road",
+              "text": "[Canada's work safety site](https://www.ccohs.ca/oshanswers/safety_haz/tractors/road.html) says to lock them together."
+            },
+            {
+              "title": "It isn't every tractor",
+              "text": "So say \"a lot of tractors\", and name the one you're showing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "title": "Why *February 1st?*",
+      "nav": "Why February 1st?",
+      "lead": "**It only matters if you're not monetized yet.** This is YouTube's own page.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/31-days/img/rule.jpg",
+            "alt": "YouTube Help: from Feb. 1, 2027, new creators need 8,000 qualified watch hours in the last 365 days, or 20M qualified Shorts views in the last 90 days, and still 1k subscribers",
+            "frame": "phone",
+            "caption": "Tap to read it on YouTube.",
+            "href": "https://support.google.com/youtube/answer/12843009"
+          }
+        },
+        {
+          "type": "p",
+          "text": "It's 4,000 hours before then. **A month probably won't get you there, and we're not going to tell you it will.** But you'll have 15 videos up, and hours only count once there's something to watch."
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "title": "What you'll have *on day 31*",
+      "nav": "What you'll have",
+      "tone": "sand",
+      "lead": "Tick all 31 and this is yours.",
+      "blocks": [
+        {
+          "type": "cards",
+          "items": [
+            {
+              "title": "15 videos up",
+              "text": "All made by you, for one kind of person."
+            },
+            {
+              "title": "One that did best",
+              "text": "And three more made because of it."
+            },
+            {
+              "title": "Ten titles for February",
+              "text": "Searched, and ready to write."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this can't promise",
+          "tone": "sand",
+          "paras": [
+            "**15 videos doesn't mean 15 good ones.** Some will get 12 views. You need those too, to see which one didn't.",
+            "**We can't tell you you'll be monetized by any date.** Only YouTube decides that.",
+            "**We picked two channels that are doing well.** Lots of small ones never get a video like that.",
+            "**We haven't made the tractor video.** It's there to show you how the first three days go."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people we worked with",
+    "lead": "These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "fahad",
+      "leandro_views"
+    ]
+  },
+  "vsl": {
+    "title": "Day 1 done? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Bob on Wheels and MotoDecrypt: their own YouTube pages, read 30 December 2026.",
+    "The hours: support.google.com/youtube/answer/12843009.",
+    "Tractor brakes: a Kubota M6060 manual on manualslib.com, and ccohs.ca, read 30 December 2026.",
+    "The 31 days and the times are ours."
+  ]
+}
