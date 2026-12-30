@@ -504,13 +504,63 @@
             ],
             [
               "Search it",
-              "A few tiny videos this month. An older one had 35K, so people do ask."
+              "**Somebody's just made it.** A 13-minute one went up on 30 December. A Short on it got 58K in about two weeks, so people do want to know."
             ]
           ]
         },
         {
           "type": "p",
-          "text": "**Day 3. This is how it starts:**"
+          "text": "**So we changed one thing and searched again.** You'll have to do this a lot:"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Still day 2",
+            "What we did"
+          ],
+          "rows": [
+            [
+              "We kept",
+              "An old tractor, and why it's like that"
+            ],
+            [
+              "We changed",
+              "The pedals. Now it's the front wheels"
+            ],
+            [
+              "**The new title**",
+              "**Why Did Old Tractors Have Their Front Wheels So Close Together?**"
+            ],
+            [
+              "Search it",
+              "Nobody's used it this month that we could see. The closest was about three-wheeled tractors, and it had 12 views. [Look for yourself](https://www.youtube.com/results?search_query=why+did+old+tractors+have+their+front+wheels+so+close+together&sp=EgIIBA%253D%253D)"
+            ],
+            [
+              "Will people watch?",
+              "Maybe. [One about these tractors](https://www.youtube.com/watch?v=xnlAT2k5sug) got 23K. It went up about a month ago"
+            ],
+            [
+              "The answer",
+              "The front wheels ran between two rows of crops. [Where it says so](https://en.wikipedia.org/wiki/Farmall_Regular)"
+            ],
+            [
+              "The bad part",
+              "They were easier to roll over, and farmers died on steep slopes. [Where it says so](https://en.wikipedia.org/wiki/Tractor)"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Day 3. This is how the new one starts:**"
+        },
+        {
+          "type": "copy",
+          "label": "The new one",
+          "text": "Have you ever seen an old tractor with its two front wheels almost touching? From far away, it looks like it's only got three wheels.\n\nThat wasn't a mistake.\n\nThose front wheels had to run between two rows of crops. The big back wheels went between the next rows out. So a farmer could drive over the field without squashing what was growing in it.\n\nIn a flat field, it was brilliant. On a steep hill, it could roll over and kill you."
+        },
+        {
+          "type": "p",
+          "text": "**And here's the pedals one, with everything it needs.** Do the same list for yours. Copy how it's done, not the title."
         },
         {
           "type": "copy",
@@ -647,6 +697,7 @@
   },
   "sources": [
     "Bob on Wheels and MotoDecrypt: their own YouTube pages, read 30 December 2026.",
+    "The tractor titles: searched on YouTube, This month, 30 December 2026. The front wheels: Wikipedia's pages on the Farmall Regular and on tractors, read the same day.",
     "The hours: support.google.com/youtube/answer/12843009.",
     "Tractor brakes: a Kubota M6060 manual on manualslib.com, and ccohs.ca, read 30 December 2026.",
     "The 31 days and the times are ours."
