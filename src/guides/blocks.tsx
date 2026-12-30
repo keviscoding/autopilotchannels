@@ -25,7 +25,7 @@ import { DeadCount, DropCheck, FeedPerson, ShownCheck } from './firsttools';
 import { NicheBoard } from './markertool';
 import { EightPlan, IsFull, PickOne, ViewsNeed } from './seedtools';
 import { Mover, Plants, StoryMap, TooLate } from './movietools';
-import { Rich, jump } from './rich';
+import { Rich, jump, hrefOf } from './rich';
 import { PROOF, PROOF_NOTE } from './proof';
 
 /** Lucide icon (the site loads lucide's UMD build in index.html). */
@@ -92,7 +92,7 @@ export function Shot({ img, eager }: { img: Img; eager?: boolean }) {
   return (
     <figure className="gd-fig">
       {img.href ? (
-        <a href={img.href} {...ext(img.href)} className="gd-fig__link">
+        <a href={hrefOf(img.href)} {...ext(img.href)} className="gd-fig__link">
           {body}
         </a>
       ) : (
@@ -109,7 +109,7 @@ export function Shot({ img, eager }: { img: Img; eager?: boolean }) {
 
 function LinkBtn({ l, slim }: { l: Link; slim?: boolean }) {
   return (
-    <a className={'gd-btn' + (slim ? ' gd-btn--slim' : '')} href={l.href} {...ext(l.href)}>
+    <a className={'gd-btn' + (slim ? ' gd-btn--slim' : '')} href={hrefOf(l.href)} {...ext(l.href)}>
       {l.icon && <Icon name={l.icon} />} {l.label}
     </a>
   );
@@ -232,7 +232,7 @@ function Tiers({ b }: { b: Extract<Block, { type: 'tiers' }> }) {
         {cur.rows.map((r) => (
           <p key={r.label}><strong>{r.label}</strong> <Rich text={r.text} /></p>
         ))}
-        {cur.link && <a className="gd-tiers__link" href={cur.link.href} {...ext(cur.link.href)}>{cur.link.label}</a>}
+        {cur.link && <a className="gd-tiers__link" href={hrefOf(cur.link.href)} {...ext(cur.link.href)}>{cur.link.label}</a>}
       </div>
       {b.note && <p className="gd-board__note"><Rich text={b.note} /></p>}
     </div>
@@ -1079,7 +1079,7 @@ function BlockView({ b }: { b: Block }) {
                       {e.more.links.map((l, j) => (
                         <span key={l.href}>
                           {j > 0 && ', '}
-                          <a href={l.href} {...ext(l.href)}>{l.label}</a>
+                          <a href={hrefOf(l.href)} {...ext(l.href)}>{l.label}</a>
                         </span>
                       ))}
                     </p>
