@@ -162,7 +162,7 @@ export type Block =
   | { type: 'guesspairs'; pairs: { title: string; a: { name: string; how: string; titles: string[] }; b: { name: string; how: string; titles: string[] }; answer: 'A' | 'B'; why: string; line: string }[] }
   | { type: 'lastthree'; title: string; note?: string }
   | { type: 'fifty'; title: string; note?: string }
-  | { type: 'napkin'; title: string; note?: string; call: { label: string; href: string } }
+  | { type: 'napkin'; title: string; note?: string; dm: { label: string; href: string; handle: string } }
   | { type: 'sixvideos'; title: string; note?: string }
   | { type: 'fiverows'; title: string; note?: string; example: string[] }
   | { type: 'kettle'; title: string; note?: string; example: string[] }

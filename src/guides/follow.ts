@@ -116,7 +116,7 @@ export function readAllSix(p: Six[]): Say {
 }
 export const sixRows = (p: Six[]) => p.map((v, i) => ({ v, l: `${i < 3 ? 'Biggest' : 'Newest'} ${(i % 3) + 1}` })).filter((x) => clean(x.v.t)).map(({ v, l }) => { const r = readSix(v); return `${l}: ${clean(v.t)}\n${r.head ? `${r.head}. ${r.say}` : 'Not finished'}`; }).join('\n\n');
 
-/** NAPKIN: a channel, ten titles, one recorded minute. The booking link only shows once all three are done. */
+/** NAPKIN: a channel, ten titles, one recorded minute. The DM button only shows once all three are done. Never a booking link here: one question gets asked in the DMs first. */
 export type Nap = { chan: string; link: string; subs: string; best: string; t: string[]; rec: '' | 'yes' };
 export const NO_NAP: Nap = { chan: '', link: '', subs: '', best: '', t: Array(10).fill(''), rec: '' };
 export const napTitles = (n: Nap) => new Set(n.t.map((x) => clean(x).toLowerCase()).filter(Boolean)).size;
@@ -128,4 +128,5 @@ export function readNap(n: Nap): Say {
   if (!b) return S('wait', `${10 - t} more ${10 - t === 1 ? 'title' : 'titles'}`, t >= 5 ? "Stuck? Leave it till tomorrow. **If you still can't get to ten, try another niche.** It hasn't cost you anything." : "Things that channel hasn't made yet.");
   return S('wait', 'Now record one minute', "Pick one title. Just your voice, on your phone.");
 }
+export const napDm = (n: Nap) => `CHANNEL. The one I picked is ${clean(n.chan)}`;
 export const napNotes = (n: Nap) => `THE CHANNEL: ${clean(n.chan) || '?'}, ${clean(n.subs) || '?'} subscribers\n${n.link.trim() || '?'}\nBest video: ${clean(n.best) || '?'}\n\nMY TEN\n${n.t.map((x, i) => `${i + 1}. ${clean(x)}`).join('\n')}\n\nRecorded a minute: ${n.rec ? 'yes' : 'not yet'}`;

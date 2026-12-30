@@ -45,9 +45,10 @@
         {
           "type": "napkin",
           "title": "My sheet",
-          "call": {
-            "label": "Book a call",
-            "href": "https://calendly.com/d/cxsk-96h-3d5/headstart-content-strategy-call?utm_source=instagram&utm_campaign=napkin"
+          "dm": {
+            "label": "Open Instagram",
+            "href": "https://ig.me/m/kevis.marr",
+            "handle": "@kevis.marr"
           },
           "note": "It's saved on this phone. Nobody sees it but you."
         }

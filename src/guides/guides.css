@@ -704,7 +704,7 @@
 .gd-nap__tick input { flex: none; width: 24px !important; height: 24px; min-height: 0 !important; margin: 0; accent-color: var(--green-700); }
 .gd-nap__tick span { margin: 0 !important; font-size: 17px !important; }
 .gd-nap__t { margin-top: 16px; }
-.gd-nap__call { background: var(--green-700); color: #fff !important; }
+.gd .gd-nap__call { background: var(--green-700); color: #fff !important; }
 .gd-fifty__q { margin-top: 20px; padding: 16px; border-radius: 14px; background: #eef3f0; }
 .gd-fifty__q small { font-size: 14px; font-weight: 700; color: var(--green-700); }
 .gd-fifty__q label { margin-top: 6px !important; }
@@ -731,3 +731,6 @@
 .gd-guess__ch.is-ours > i { background: var(--green-700); color: #fff; }
 .gd-guess .gd-pick button { min-width: 72px; }
 .gd-guess__end button { display: inline-flex; align-items: center; min-height: 44px; border: 0; background: none; padding: 0 4px; font: inherit; font-weight: 700; color: var(--green-700); text-decoration: underline; cursor: pointer; }
+.gd-nap__dm { margin-top: 16px; }
+.gd-nap__dm p { margin: 0 0 10px; font-size: 16.5px; line-height: 1.45; }
+.gd-nap__dm blockquote { margin: 0 0 12px; padding: 12px 14px; border-radius: 10px; background: #eef3f0; font-weight: 700; overflow-wrap: anywhere; }

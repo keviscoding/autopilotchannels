@@ -1,7 +1,7 @@
 import type { Block } from './types';
 import { Rich } from './rich';
 import { CopyBtn, useSaved } from './sheets';
-import { clean, findNotes, napDone, napNotes, napTitles, readNap, readAllSix, readSix, sixRows, fiveRows, kettleNotes, monthRel, monthUrl, NO_FIND, NO_FIVE5, NO_KETTLE, NO_NAP, NO_OWN, NO_SIX, oneOnly, ownNotes, readFind, readFive5, readFound, readKettle, readRow, shape, SHAPES, thing, type Find, type Five, type Kettle, type Nap, type Own, type Say, type Six } from './follow';
+import { clean, findNotes, napDm, napDone, napNotes, napTitles, readNap, readAllSix, readSix, sixRows, fiveRows, kettleNotes, monthRel, monthUrl, NO_FIND, NO_FIVE5, NO_KETTLE, NO_NAP, NO_OWN, NO_SIX, oneOnly, ownNotes, readFind, readFive5, readFound, readKettle, readRow, shape, SHAPES, thing, type Find, type Five, type Kettle, type Nap, type Own, type Say, type Six } from './follow';
 
 const texts = (x: unknown, keys: string[]) => !!x && typeof x === 'object' && keys.every((k) => typeof (x as Record<string, unknown>)[k] === 'string');
 export const Out = ({ r }: { r: Say }) => (
@@ -27,8 +27,8 @@ export function OwnTitles({ b }: { b: Extract<Block, { type: 'owntitles' }> }) {
   return (
     <div className="gd-end gd-own">
       <b className="gd-end__title">{b.title}</b>
-      <label><span>Something people already own</span><input type="text" maxLength={40} value={o.x} placeholder="like: mattresses" onChange={(e) => save({ ...NO_OWN, x: e.target.value })} /></label>
-      {oneOnly(o.x) && <p className="gd-end__note">Is that just one? Write it like "mattresses", so the titles read right.</p>}
+      <label><span>Something people already own</span><input type="text" maxLength={40} value={o.x} placeholder="like: fridges" onChange={(e) => save({ ...NO_OWN, x: e.target.value })} /></label>
+      {oneOnly(o.x) && <p className="gd-end__note">Is that just one? Write it like "fridges", so the titles read right.</p>}
       {x && (
         <div className="gd-pick gd-pick--col" role="group" aria-label="Pick a title">
           <b>Pick a title</b>
@@ -238,7 +238,14 @@ export function NapkinSheet({ b }: { b: Extract<Block, { type: 'napkin' }> }) {
       {head(2, 'One minute')}
       <label className="gd-nap__tick"><input type="checkbox" checked={n.rec === 'yes'} onChange={(e) => save({ ...n, rec: e.target.checked ? 'yes' : '' })} /><span>I recorded a minute</span></label>
       <Out r={readNap(n)} />
-      {done.every(Boolean) && <a className="gd-go gd-nap__call" href={b.call.href} target="_blank" rel="noopener noreferrer">{b.call.label}</a>}
+      {done.every(Boolean) && (
+        <div className="gd-nap__dm">
+          <p>Want one with us? <b>Message {b.dm.handle} on Instagram.</b> Send this:</p>
+          <blockquote>{napDm(n)}</blockquote>
+          <CopyBtn label="Copy the message" text={() => napDm(n)} done="Copied. Paste it in the chat." />
+          <a className="gd-go gd-nap__call" href={b.dm.href} target="_blank" rel="noopener noreferrer">{b.dm.label}</a>
+        </div>
+      )}
       <div className="gd-end__foot">
         {(clean(n.chan) || napTitles(n) > 0) && <CopyBtn label="Copy my sheet" text={() => napNotes(n)} />}
         <button type="button" onClick={() => save(NO_NAP)}>Start again</button>

@@ -4,7 +4,7 @@
   "video": {
     "job": "follow-ideas-1230-5",
     "title": "Twelve days ago, this channel didn't exist",
-    "ref": "my twelve days old reel"
+    "ref": "my days old channel reel"
   },
   "promise": "Twenty titles that make people check their own house, five more with your own subject in them, and a search button for each.",
   "asOf": "30 December 2026",
@@ -61,8 +61,8 @@
           "button": "Search this month",
           "items": [
             {
-              "title": "10 Mattresses That Fall Apart First",
-              "q": "worst mattresses",
+              "title": "10 Fridges That Die First",
+              "q": "worst fridges",
               "flag": "Show the test it came from."
             },
             {
@@ -75,8 +75,8 @@
               "q": "signs your boiler is failing"
             },
             {
-              "title": "What's Really Inside Your Mattress?",
-              "q": "what's inside a mattress"
+              "title": "What's Really Inside Your Pillow?",
+              "q": "what's inside a pillow"
             },
             {
               "title": "10 Kitchen Knives That Go Blunt First",
