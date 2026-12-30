@@ -158,6 +158,7 @@ export type Block =
   | { type: 'tenends' }
   /** Follow-ideas pages (follow.ts, followtools.tsx). `golist`: finished lines, each with a YouTube search for this month. */
   | { type: 'owntitles'; title: string; note?: string }
+  | { type: 'swappick'; title: string; note?: string; swaps: { not: string; make: string; like: string; line: string; look: string }[] }
   | { type: 'golist'; button: string; items: { title: string; q: string; text?: string; flag?: string }[] }
   /** LESSON page (first-call). */
   | { type: 'feedperson'; title: string; note?: string; people: { label: string; who: string }[] }

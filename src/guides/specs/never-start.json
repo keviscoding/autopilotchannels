@@ -1,0 +1,509 @@
+{
+  "slug": "never-start",
+  "keyword": "CROCODILE",
+  "video": {
+    "job": "follow-ideas-1230-2",
+    "title": "Three niches I'd never start",
+    "ref": "my niches I'd never start reel"
+  },
+  "promise": "Ten more swaps, each with the line on YouTube's page it comes from, and one box for the real thing you could go and find.",
+  "asOf": "30 December 2026",
+  "meta": {
+    "title": "Ten more niches I'd never start, and what I'd make instead | HeadStart Channels",
+    "description": "Pick the niche you were going to start and get the swap, why, and where to look. Every one comes from a line on YouTube's own page.",
+    "ogImage": "/guide/never-start/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free, all on this page",
+    "title": "Same viewer. *A video only you could make.*",
+    "sub": "Pick what you were going to start. **Get the swap, the reason, and where to look.**",
+    "fan": [
+      {
+        "src": "/guide/never-start/img/fan-wild.jpg",
+        "alt": "Wildisme on YouTube: 6.27K subscribers",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/never-start/img/fan-reused.jpg",
+        "alt": "YouTube Help: examples of reused content that can't be monetized",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/never-start/img/fan-shift.jpg",
+        "alt": "The Forgotten Shift on YouTube: 721 subscribers",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Ten more swaps",
+      "The line behind each one",
+      "Free places to look"
+    ]
+  },
+  "sections": [
+    {
+      "id": "pick",
+      "title": "What were you *going to start?*",
+      "nav": "Pick your niche",
+      "lead": "Tap it. **Then write down one real thing you could go and find.**",
+      "blocks": [
+        {
+          "type": "swappick",
+          "title": "My swap",
+          "note": "It's saved on this phone.",
+          "swaps": [
+            {
+              "not": "Movie clips",
+              "make": "The real story behind the movie",
+              "like": "Like: the man who spotted the fraud, not the film about it.",
+              "line": "Clips from a show stuck together, with hardly any story, are on the page's list.",
+              "look": "Court papers, old interviews, the newspaper from that week."
+            },
+            {
+              "not": "Reading Reddit stories",
+              "make": "Something you went and looked up",
+              "like": "Like: what it was really like to work on a Great Lakes freighter.",
+              "line": "The page lists videos that only read out things you didn't write.",
+              "look": "People who did the job. Old pay slips, union papers, local museums."
+            },
+            {
+              "not": "AI animal fights",
+              "make": "One real question about one animal",
+              "like": "Like: \"Why are Nile crocodiles deadlier than saltwater ones?\"",
+              "line": "The page lists the same situation again and again, with the same ending.",
+              "look": "Studies you can read for free. Zoos and wildlife charities, if you email them."
+            },
+            {
+              "not": "Quotes over sad music",
+              "make": "One person's worst year",
+              "like": "Like: \"The Year She Lost the Shop, in Her Own Letters\"",
+              "line": "It lists scrolling text with hardly any story or comment.",
+              "look": "Letters, diaries and interviews in an archive."
+            },
+            {
+              "not": "Ten facts off a website",
+              "make": "One fact, followed all the way back",
+              "like": "Like: \"Who First Said We Use 10% of Our Brain?\"",
+              "line": "It lists videos that only read out things you didn't write.",
+              "look": "The oldest book or paper that says it."
+            },
+            {
+              "not": "AI doctor tips",
+              "make": "How one treatment was discovered",
+              "like": "Like: \"The Mold on the Dish That Nobody Threw Away.\" Tell the story. Don't give advice.",
+              "line": "Channels don't get paid for AI \"experts\" giving advice on health, law, money or politics.",
+              "look": "Medical museums, and the first paper about it."
+            },
+            {
+              "not": "Sad AI animal rescues",
+              "make": "One real rescue, from the people who did it",
+              "like": "Like: \"Three Days to Get a Horse Out of a Well\"",
+              "line": "It lists the same animals in exaggerated distress, over and over.",
+              "look": "Ask a rescue center near you. Ask before you use their photos."
+            },
+            {
+              "not": "Song compilations",
+              "make": "The story of one song",
+              "like": "Like: \"He Wrote It in a Parking Lot and Sold It for Nothing.\" Don't play the song.",
+              "line": "It lists collections of other artists' songs, even if they said yes.",
+              "look": "Old interviews, and the credits on the record."
+            },
+            {
+              "not": "TikTok fail compilations",
+              "make": "Why one thing went wrong",
+              "like": "Like: \"Why This Crane Fell Over, Step by Step\"",
+              "line": "It lists short videos put together from other social media.",
+              "look": "Accident reports. Lots of them are public."
+            },
+            {
+              "not": "Silent reaction videos",
+              "make": "What you noticed that they didn't",
+              "like": "Like: \"Watch His Left Hand. That's the Whole Trick.\"",
+              "line": "It lists videos that are mostly somebody reacting without talking.",
+              "look": "Watch it five times and write down what you missed the first time."
+            },
+            {
+              "not": "Reading out the news",
+              "make": "One decision, and who it hits",
+              "like": "Like: \"They Closed One Bridge. Here's Who Can't Get to Work.\"",
+              "line": "News feeds are in the same line as reading out websites.",
+              "look": "The council papers or the ruling itself, not the story about it."
+            },
+            {
+              "not": "AI disaster clips",
+              "make": "One real storm, hour by hour",
+              "like": "Like: \"The Last Radio Call Before the Wave\"",
+              "line": "It lists AI clips that don't belong together, there to shock you.",
+              "look": "The official report, and the local paper from the next day."
+            },
+            {
+              "not": "Sports highlights",
+              "make": "One move, explained",
+              "like": "Like: \"Why Nobody Could Stop This Serve\"",
+              "line": "It lists clips with hardly any story. It also says replays are fine if you explain the moves.",
+              "look": "The match stats, and what the players said after. Clips can still get a copyright claim."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ten",
+      "title": "All ten, *one after another*",
+      "nav": "Ten more swaps",
+      "tone": "sand",
+      "lead": "**We made up the example titles.** Don't use one unless you find the real story.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "Quotes over sad music",
+              "rows": [
+                {
+                  "label": "Make this",
+                  "text": "**One person's worst year.** Like: \"The Year She Lost the Shop, in Her Own Letters\"",
+                  "accent": true
+                },
+                {
+                  "label": "YouTube's page",
+                  "text": "It lists scrolling text with hardly any story or comment. [Read it](https://support.google.com/youtube/answer/1311392)"
+                },
+                {
+                  "label": "Look here",
+                  "text": "Letters, diaries and interviews in an archive."
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "title": "Ten facts off a website",
+              "rows": [
+                {
+                  "label": "Make this",
+                  "text": "**One fact, followed all the way back.** Like: \"Who First Said We Use 10% of Our Brain?\"",
+                  "accent": true
+                },
+                {
+                  "label": "YouTube's page",
+                  "text": "It lists videos that only read out things you didn't write. [Read it](https://support.google.com/youtube/answer/1311392)"
+                },
+                {
+                  "label": "Look here",
+                  "text": "The oldest book or paper that says it."
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "title": "AI doctor tips",
+              "rows": [
+                {
+                  "label": "Make this",
+                  "text": "**How one treatment was discovered.** Like: \"The Mold on the Dish That Nobody Threw Away.\" Tell the story. Don't give advice.",
+                  "accent": true
+                },
+                {
+                  "label": "YouTube's page",
+                  "text": "Channels don't get paid for AI \"experts\" giving advice on health, law, money or politics. [Read it](https://support.google.com/youtube/answer/1311392)"
+                },
+                {
+                  "label": "Look here",
+                  "text": "Medical museums, and the first paper about it."
+                }
+              ]
+            },
+            {
+              "n": 4,
+              "title": "Sad AI animal rescues",
+              "rows": [
+                {
+                  "label": "Make this",
+                  "text": "**One real rescue, from the people who did it.** Like: \"Three Days to Get a Horse Out of a Well\"",
+                  "accent": true
+                },
+                {
+                  "label": "YouTube's page",
+                  "text": "It lists the same animals in exaggerated distress, over and over. [Read it](https://support.google.com/youtube/answer/1311392)"
+                },
+                {
+                  "label": "Look here",
+                  "text": "Ask a rescue center near you. Ask before you use their photos."
+                }
+              ]
+            },
+            {
+              "n": 5,
+              "title": "Song compilations",
+              "rows": [
+                {
+                  "label": "Make this",
+                  "text": "**The story of one song.** Like: \"He Wrote It in a Parking Lot and Sold It for Nothing.\" Don't play the song.",
+                  "accent": true
+                },
+                {
+                  "label": "YouTube's page",
+                  "text": "It lists collections of other artists' songs, even if they said yes. [Read it](https://support.google.com/youtube/answer/1311392)"
+                },
+                {
+                  "label": "Look here",
+                  "text": "Old interviews, and the credits on the record."
+                }
+              ]
+            },
+            {
+              "n": 6,
+              "title": "TikTok fail compilations",
+              "rows": [
+                {
+                  "label": "Make this",
+                  "text": "**Why one thing went wrong.** Like: \"Why This Crane Fell Over, Step by Step\"",
+                  "accent": true
+                },
+                {
+                  "label": "YouTube's page",
+                  "text": "It lists short videos put together from other social media. [Read it](https://support.google.com/youtube/answer/1311392)"
+                },
+                {
+                  "label": "Look here",
+                  "text": "Accident reports. Lots of them are public."
+                }
+              ]
+            },
+            {
+              "n": 7,
+              "title": "Silent reaction videos",
+              "rows": [
+                {
+                  "label": "Make this",
+                  "text": "**What you noticed that they didn't.** Like: \"Watch His Left Hand. That's the Whole Trick.\"",
+                  "accent": true
+                },
+                {
+                  "label": "YouTube's page",
+                  "text": "It lists videos that are mostly somebody reacting without talking. [Read it](https://support.google.com/youtube/answer/1311392)"
+                },
+                {
+                  "label": "Look here",
+                  "text": "Watch it five times and write down what you missed the first time."
+                }
+              ]
+            },
+            {
+              "n": 8,
+              "title": "Reading out the news",
+              "rows": [
+                {
+                  "label": "Make this",
+                  "text": "**One decision, and who it hits.** Like: \"They Closed One Bridge. Here's Who Can't Get to Work.\"",
+                  "accent": true
+                },
+                {
+                  "label": "YouTube's page",
+                  "text": "News feeds are in the same line as reading out websites. [Read it](https://support.google.com/youtube/answer/1311392)"
+                },
+                {
+                  "label": "Look here",
+                  "text": "The council papers or the ruling itself, not the story about it."
+                }
+              ]
+            },
+            {
+              "n": 9,
+              "title": "AI disaster clips",
+              "rows": [
+                {
+                  "label": "Make this",
+                  "text": "**One real storm, hour by hour.** Like: \"The Last Radio Call Before the Wave\"",
+                  "accent": true
+                },
+                {
+                  "label": "YouTube's page",
+                  "text": "It lists AI clips that don't belong together, there to shock you. [Read it](https://support.google.com/youtube/answer/1311392)"
+                },
+                {
+                  "label": "Look here",
+                  "text": "The official report, and the local paper from the next day."
+                }
+              ]
+            },
+            {
+              "n": 10,
+              "title": "Sports highlights",
+              "rows": [
+                {
+                  "label": "Make this",
+                  "text": "**One move, explained.** Like: \"Why Nobody Could Stop This Serve\"",
+                  "accent": true
+                },
+                {
+                  "label": "YouTube's page",
+                  "text": "It lists clips with hardly any story. It also says replays are fine if you explain the moves. [Read it](https://support.google.com/youtube/answer/1311392)"
+                },
+                {
+                  "label": "Look here",
+                  "text": "The match stats, and what the players said after. Clips can still get a copyright claim."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "title": "Where these *come from*",
+      "nav": "Where these come from",
+      "lead": "This is one part of YouTube's page about what can and can't earn. **Read it before you start anything.**",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/never-start/img/reused.jpg",
+            "alt": "YouTube Help, more examples of what's not allowed to monetize: clips of moments from your favorite show with little or no narrative, short videos compiled from other social media, collections of songs, content that only features readings of materials you did not create",
+            "frame": "plain",
+            "caption": "One of the lists. Tap to read the whole page.",
+            "href": "https://support.google.com/youtube/answer/1311392"
+          }
+        },
+        {
+          "type": "p",
+          "text": "**These aren't banned.** You can still post them. They just might not earn, and that's why I wouldn't start there."
+        },
+        {
+          "type": "p",
+          "text": "The same page says you can use somebody else's clip if you add something real to it, like a proper review."
+        }
+      ]
+    },
+    {
+      "id": "three",
+      "title": "The three *from the reel*",
+      "nav": "The three from the reel",
+      "tone": "sand",
+      "lead": "Small channels, and each one went and found something. **Tap one to look for yourself.**",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/never-start/img/latens.jpg",
+            "alt": "Latens on YouTube: 1.52K subscribers. He Spotted a $50 Billion Fraud in 5 Minutes has 826K views, A 2-Minute Call Could Have Stopped This $53M Fraud has 1.2K",
+            "frame": "phone",
+            "caption": "Instead of movie clips. 1.52K subscribers, 826K on one video.",
+            "href": "https://www.youtube.com/@LatensMedia/videos"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/never-start/img/shift.jpg",
+            "alt": "The Forgotten Shift on YouTube: 721 subscribers. Inside a 1960s-70s Great Lakes Freighter has 145K views, Before the Caboose Disappeared has 6.6K",
+            "frame": "phone",
+            "caption": "Instead of reading Reddit out loud. 721 subscribers, 145K on one video.",
+            "href": "https://www.youtube.com/@ForgottenShiftDocs/videos"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/never-start/img/wild.jpg",
+            "alt": "Wildisme on YouTube: 6.27K subscribers. Why Nile Crocodiles Are Far Deadlier Than Saltwater Crocs has 605K views, Why Jaguars Are So Much More Dangerous Than Leopards has 278K",
+            "frame": "phone",
+            "caption": "Instead of AI animal fights. 6.27K subscribers, 605K on one video.",
+            "href": "https://www.youtube.com/@Wildisme/videos"
+          }
+        },
+        {
+          "type": "p",
+          "text": "**Those are their big ones.** The first two have both got videos under a thousand views as well."
+        }
+      ]
+    },
+    {
+      "id": "look",
+      "title": "Free places *to go looking*",
+      "nav": "Free places to look",
+      "lead": "You can search all of these from your sofa.",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Internet Archive: old books, films and magazines",
+              "href": "https://archive.org/",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "US National Archives: letters, records and photos",
+              "href": "https://catalog.archives.gov/",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "UK National Archives",
+              "href": "https://www.nationalarchives.gov.uk/",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "Trove: old Australian newspapers",
+              "href": "https://trove.nla.gov.au/",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "Europeana: museums all over Europe",
+              "href": "https://www.europeana.eu/en",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "PubMed: medical and animal studies",
+              "href": "https://pubmed.ncbi.nlm.nih.gov/",
+              "icon": "arrow-right"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Free to read doesn't mean free to use.** Check who owns a photo before you put it in a video."
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this can't promise",
+          "tone": "sand",
+          "paras": [
+            "**A swap won't get you monetized.** YouTube looks at your whole channel, and it's their decision.",
+            "**We don't know if the three channels earn anything.** You can only see views from the outside.",
+            "**A true story can still be boring.** Finding it is only the first half.",
+            "**Rules change.** We read YouTube's page on 30 December 2026."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people we worked with",
+    "lead": "These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "leandro_ypp",
+      "fahad"
+    ]
+  },
+  "vsl": {
+    "title": "Got your swap? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "What can and can't be monetized: support.google.com/youtube/answer/1311392, read 30 December 2026.",
+    "Latens, The Forgotten Shift and Wildisme: their own YouTube pages, read 30 December 2026.",
+    "The ten swaps and their example titles are ours."
+  ]
+}

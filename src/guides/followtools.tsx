@@ -1,7 +1,7 @@
 import type { Block } from './types';
 import { Rich } from './rich';
 import { CopyBtn, useSaved } from './sheets';
-import { clean, monthUrl, NO_OWN, oneOnly, ownNotes, readFound, shape, SHAPES, thing, type Own, type Say } from './follow';
+import { clean, findNotes, monthUrl, NO_FIND, NO_OWN, oneOnly, ownNotes, readFind, readFound, shape, SHAPES, thing, type Find, type Own, type Say } from './follow';
 
 const texts = (x: unknown, keys: string[]) => !!x && typeof x === 'object' && keys.every((k) => typeof (x as Record<string, unknown>)[k] === 'string');
 export const Out = ({ r }: { r: Say }) => (
@@ -61,5 +61,40 @@ export function GoList({ b }: { b: Extract<Block, { type: 'golist' }> }) {
         <li key={i.title}><i>{n + 1}</i><b>{i.title}</b><div>{i.text && <p><Rich text={i.text} /></p>}{i.flag && <p className="gd-golist__flag">{i.flag}</p>}<Go q={clean(i.q)} label={b.button} /></div></li>
       ))}
     </ol>
+  );
+}
+
+/** CROCODILE: tap the niche you were going to start, get the swap, then write the real thing you could go and find. */
+export function SwapPick({ b }: { b: Extract<Block, { type: 'swappick' }> }) {
+  const [f, save] = useSaved<Find>('gd-swappick', NO_FIND, (x) => texts(x, ['pick', 'own', 'what', 'got']) && ((x as Find).pick === '' || (x as Find).pick === 'own' || !!b.swaps[Number((x as Find).pick)]));
+  const s = f.pick === '' || f.pick === 'own' ? null : b.swaps[Number(f.pick)];
+  const r = readFind(f);
+  return (
+    <div className="gd-end gd-swap">
+      <b className="gd-end__title">{b.title}</b>
+      <Pick ask="What were you going to start?" v={f.pick} opts={[...b.swaps.map((x, i): [string, string] => [String(i), x.not]), ['own', 'Something else']]} onPick={(pick) => save({ ...f, pick })} />
+      {f.pick === 'own' && <label><span>What is it?</span><input type="text" maxLength={80} value={f.own} placeholder="like: old ship videos" onChange={(e) => save({ ...f, own: e.target.value })} /></label>}
+      {f.pick === 'own' && <p className="gd-end__idea">Then ask yourself this. <b>What's in it that only you went and found?</b> If it's nothing, that's what to change.</p>}
+      {s && (
+        <div className="gd-end__next">
+          <b>{s.make}</b>
+          <p>{s.like}</p>
+          <p className="gd-end__say"><b>YouTube's page:</b> {s.line}</p>
+          <p className="gd-end__say"><b>Where to look:</b> {s.look}</p>
+        </div>
+      )}
+      {f.pick !== '' && (
+        <>
+          <label><span>The real thing I could go and find</span><textarea rows={2} maxLength={200} value={f.what} placeholder="like: the letter he wrote the week before it closed" onChange={(e) => save({ ...f, what: e.target.value })} /></label>
+          <Pick ask="Have you got it?" v={f.got} opts={[['yes', "Yes, I've found it"], ['know', 'I know where to look'], ['no', 'No idea']]} onPick={(got) => save({ ...f, got })} />
+          <Out r={r} />
+        </>
+      )}
+      <div className="gd-end__foot">
+        {r.state !== 'wait' && f.pick !== '' && <CopyBtn label="Copy it" text={() => findNotes(f, b.swaps)} />}
+        {f.pick !== '' && <button type="button" onClick={() => save(NO_FIND)}>Start again</button>}
+      </div>
+      {b.note && <p className="gd-end__note"><Rich text={b.note} /></p>}
+    </div>
   );
 }
