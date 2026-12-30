@@ -291,6 +291,53 @@
             {
               "title": "Check it yourself",
               "text": "Read the script out loud. Change every line you'd never say, and look up every fact on the list. **Your name's on it, not Claude's.**"
+            },
+            {
+              "title": "Record the voice",
+              "text": "Read it into your phone, in a small quiet room. **That's free, and nobody else sounds like you.** Want a made voice? Get one you're allowed to earn money with. [ElevenLabs](https://elevenlabs.io/pricing) lets you from $6 a month, but not on its free plan. Then listen back. Any word said wrong? Does it sound like a movie trailer? Do it again. [What people are sick of hearing](/guide/no-ai-voiceover?source=guide-after-you-join#yours)."
+            },
+            {
+              "title": "Get the pictures",
+              "text": "About one for every line. Your own screen, your own photos, or [Wikimedia Commons](https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia). **Open each file's page there and read its license.** Public domain is fine to use. Creative Commons usually means you have to credit them. [Where to look, line by line](/guide/b-roll-every-line?source=guide-after-you-join#find).",
+              "copy": {
+                "label": "Picture list prompt",
+                "text": "Here's my finished script:\n[paste it here]\n\nMake me a list of what to show, one picture or clip for each line. For each one, give me:\n- the line\n- what we should see. Make it the actual thing, not something close to it\n- where to get it: my own screen, Wikimedia Commons, or something I can film or draw\n- the exact words to search\n\nMark every line that has a number, a date or a name in it. Those need the real thing on screen. Don't tell me a picture's free to use. I'll check that myself."
+              }
+            },
+            {
+              "title": "Put it together",
+              "text": "On a phone, use [YouTube Create](https://www.youtube.com/creators/create/youtube-create-app/). On a computer, use [Clipchamp](https://support.microsoft.com/en-us/clipchamp/what-are-the-clipchamp-paid-plans-and-how-do-they-work). Both are free, and both make captions for you. **Go in this order:** voice first, cut the gaps and the bad tries, put each picture on its words, then add the captions and fix the wrong ones. Watch it once with the sound on and once with it off."
+            },
+            {
+              "title": "Upload it on private",
+              "text": "[Private](https://support.google.com/youtube/answer/157177) means it isn't on your channel yet. Watch it on your phone, all the way through. **You've now got a finished video.** Next, you make it public."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Did AI make any of it?** If it looks real and AI made it or changed it, [YouTube says you have to tell people](https://support.google.com/youtube/answer/14328491). Tick Yes under AI use when you upload. That's things like a real person saying something they never said, made-up footage of a real place, or music. Simple drawings don't need it. The page doesn't say if a made voice needs it on its own."
+        },
+        {
+          "type": "details",
+          "summary": "Will those two free editors work for me?",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Editor",
+                "What you need"
+              ],
+              "rows": [
+                [
+                  "YouTube Create",
+                  "An iPhone XR or newer on iOS 17, or an Android phone on Android 10 with 4 GB of memory. It isn't in every country, and captions only work in some languages."
+                ],
+                [
+                  "Clipchamp",
+                  "Edge or Chrome on a computer, or its Windows app, and a Microsoft account. The free plan saves in 1080p with no watermark. It can make a voice too, but we couldn't find Microsoft saying you can earn money with it."
+                ]
+              ]
             }
           ]
         },
@@ -609,10 +656,11 @@
               "title": "A title nobody's just made"
             },
             {
-              "title": "A prompt for the script and one for the thumbnail"
+              "title": "A finished video, on private",
+              "text": "Script, voice, pictures and captions."
             },
             {
-              "title": "A date for your first video",
+              "title": "A date to make it public",
               "text": "Before this Sunday."
             },
             {
@@ -676,6 +724,7 @@
     "Getting paid: support.google.com/youtube/answer/12843009, 72851, 1311392 and 154235, read 30 December 2026.",
     "Claude's prices: claude.com/pricing, read in the UK on 30 December 2026.",
     "The first 30 seconds: support.google.com/youtube/answer/9314415, read 30 December 2026.",
+    "Making the video: youtube.com/creators (YouTube Create), its App Store and Google Play pages, support.microsoft.com (Clipchamp), elevenlabs.io/pricing, commons.wikimedia.org, and support.google.com/youtube/answer/14328491 and 157177, all read 30 December 2026.",
     "The channels and searches: YouTube, This month, 30 December 2026.",
     "The two-channel rule, and fixing only one thing, are our own."
   ]
