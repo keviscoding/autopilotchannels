@@ -1,0 +1,231 @@
+{
+  "slug": "fifty-questions",
+  "keyword": "RADIATOR",
+  "video": {
+    "job": "follow-ideas-1230-7",
+    "title": "Over 40? Stop copying 20 year olds",
+    "ref": "my over 40 reel"
+  },
+  "promise": "Fifty questions that get the memories out, one at a time, and your answers sorted into chapters for one video.",
+  "asOf": "30 December 2026",
+  "meta": {
+    "title": "Fifty questions that get your memories out of your head | HeadStart Channels",
+    "description": "Put in the year you were born and the street you grew up on. Answer what you can, and it sorts them into chapters for one video.",
+    "ogImage": "/guide/fifty-questions/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free, all on this page",
+    "title": "Your year. Your street. *Fifty questions.*",
+    "sub": "Answer the ones you can. **It sorts them into chapters for one video.**",
+    "fan": [
+      {
+        "src": "/guide/fifty-questions/img/fan-australia.jpg",
+        "alt": "A YouTube search for if you were born in Australia in 1960, this month",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/fifty-questions/img/fan-canada.jpg",
+        "alt": "A YouTube search for if you were born in Canada in 1970, this month",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "One question at a time",
+      "It saves as you go",
+      "A prompt for Claude at the end"
+    ]
+  },
+  "sections": [
+    {
+      "id": "ask",
+      "title": "Start with *the year and the street*",
+      "nav": "The fifty questions",
+      "lead": "You don't need all fifty. **Twenty good ones is plenty for one video.**",
+      "blocks": [
+        {
+          "type": "fifty",
+          "title": "Where I grew up",
+          "note": "It's saved on this phone and nowhere else. Leave out people's full names."
+        }
+      ]
+    },
+    {
+      "id": "good",
+      "title": "What a *good answer* looks like",
+      "nav": "What a good answer looks like",
+      "tone": "sand",
+      "lead": "The small stuff is better than the big stuff. **Somebody who was there should go \"oh my God, yes\".**",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "This could be anybody",
+            "This could only be you"
+          ],
+          "rows": [
+            [
+              "We had a warm kitchen",
+              "We got dressed in front of the oven with the door open"
+            ],
+            [
+              "Money was tight",
+              "Mum put the electric money in a jam jar, and we weren't to go near it"
+            ],
+            [
+              "We played outside",
+              "The goal was the garage door at number nine, until he came out"
+            ],
+            [
+              "School was strict",
+              "He threw the chalk, and he never missed"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**We made those up** to show you the difference. Yours have to be real."
+        },
+        {
+          "type": "p",
+          "text": "Can't remember? **Ring somebody who was there.** Ask them the same question and write down what they say. Ask before you use their name."
+        }
+      ]
+    },
+    {
+      "id": "title",
+      "title": "Your street *isn't the title*",
+      "nav": "Pick the title",
+      "lead": "Your street is what makes the video good. But people search for **their country and their year**.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/fifty-questions/img/canada.jpg",
+            "alt": "YouTube search for if you were born in Canada in 1970, this month: the top two have 1.1K and 296 views",
+            "frame": "phone",
+            "caption": "Canada, this month. The top two had 1.1K and 296 views.",
+            "href": "https://www.youtube.com/results?search_query=if+you+were+born+in+canada+in+1970&sp=EgIIBA%253D%253D"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/fifty-questions/img/australia.jpg",
+            "alt": "YouTube search for if you were born in Australia in 1960, this month: one video with 143K views, and one with nearly the same title on 1.1K",
+            "frame": "phone",
+            "caption": "Australia 1960. Nearly the same title twice. One got 143K, the other got 1.1K.",
+            "href": "https://www.youtube.com/results?search_query=if+you+were+born+in+australia+in+1960&sp=EgIIBA%253D%253D"
+          }
+        },
+        {
+          "type": "p",
+          "text": "**So a free title doesn't mean you'll get views.** We looked at 146 of these from this month. 18 had over 10,000 views, and 104 had under 1,000."
+        },
+        {
+          "type": "p",
+          "text": "Is your year taken? Look at the one that did well, and write down what it didn't talk about. You've got fifty answers it hasn't got."
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/fifty-questions/img/filters.jpg",
+            "alt": "YouTube search filters: Upload date set to This month, Prioritize set to Popularity",
+            "frame": "plain",
+            "caption": "Searching by hand? Tap Filters, then This month."
+          }
+        }
+      ]
+    },
+    {
+      "id": "make",
+      "title": "From answers *to a video*",
+      "nav": "Turn it into a video",
+      "tone": "sand",
+      "lead": "One evening for each step is fine.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Get twenty answers",
+              "text": "Skip around. Start with the kitchen if you're stuck."
+            },
+            {
+              "title": "Copy it for Claude",
+              "text": "The button's under your answers. It tells Claude to ask you when something sounds wrong, and not to make up memories you didn't give it."
+            },
+            {
+              "title": "Answer what it asks",
+              "text": "Then read it out loud. If you wouldn't say it like that, change it."
+            },
+            {
+              "title": "Check the facts",
+              "text": "Prices, dates and shop names. Somebody in the comments was there too."
+            },
+            {
+              "title": "Find the pictures",
+              "text": "Your own photos are best. For anything else, check you're allowed to use it."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "We haven't tested that prompt on your answers. **Read what comes back before you use it.**"
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "title": "What changes on *February 1st*",
+      "nav": "What changes on February 1st",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**Only if you're not monetized yet.** To earn from ads you need 1,000 subscribers and 4,000 hours watched in a year (or 10 million Shorts views in 90 days). **From February 1, 2027 it's 8,000 hours**, or 20 million Shorts views. [YouTube's rules](https://support.google.com/youtube/answer/12843009).",
+          "after": "**Only if you're not monetized yet.** To earn from ads you need 1,000 subscribers and 8,000 hours watched in a year (or 20 million Shorts views in 90 days). It was 4,000 hours until February 1, 2027. [YouTube's rules](https://support.google.com/youtube/answer/12843009)."
+        },
+        {
+          "type": "p",
+          "text": "**One video won't get you there,** and we can't promise you'll make it by any date. But you can't start counting hours until there's a video up."
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this can't promise",
+          "tone": "sand",
+          "paras": [
+            "**Most of these videos don't get many views.** You saw the numbers. The ones that do well are a small part of them.",
+            "**One video's only a start.** Do another year, or another chapter, and make it about something new each time.",
+            "**Don't let it make things up.** If you didn't live it and nobody told you, leave it out."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people we worked with",
+    "lead": "These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "leandro_views",
+      "fahad"
+    ]
+  },
+  "vsl": {
+    "title": "Got your chapters? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The two searches: YouTube, signed out, uploads from this month, read 30 December 2026.",
+    "The 146 titles: our own count of \"born in\" videos from this month, 30 December 2026.",
+    "The watch hours: support.google.com/youtube/answer/12843009."
+  ]
+}
