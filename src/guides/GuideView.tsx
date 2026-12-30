@@ -53,6 +53,11 @@ export default function GuideView({ spec }: { spec: GuideSpec }) {
     document.title = spec.meta.title;
     captureAttribution(); // first/latest touch now records this guide and its ?source=
     window.scrollTo(0, 0);
+    // A link from another guide to one part of this one: ?part=<section id>.
+    const part = new URLSearchParams(window.location.hash.split('?')[1] || window.location.search).get('part');
+    if (!part) return;
+    const wait = window.setTimeout(() => scrollToId(part), 300);
+    return () => window.clearTimeout(wait);
   }, [spec]);
 
   const goto = (id: string) => (e: React.MouseEvent) => {

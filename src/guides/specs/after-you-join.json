@@ -3,20 +3,20 @@
   "keyword": "ZEBRA",
   "video": {
     "job": "pins-1230-inside",
-    "title": "What happens after you pay me",
+    "title": "The full blueprint to start a faceless YouTube business in 2027",
     "ref": "my pinned reel"
   },
-  "promise": "The whole programme in order, and beside every step the way to do it on your own for free: the 20-niche check, a script prompt, a thumbnail prompt and a Sunday review sheet.",
+  "promise": "The whole blueprint written out: four levels, eight steps, the prompts, a 20-niche checker, a Sunday sheet, a month plan and how channels get paid.",
   "asOf": "30 December 2026",
   "meta": {
-    "title": "What happens after you join, and how to do it on your own | HeadStart Channels",
-    "description": "Every step of the first week, in order. Beside each one is how to do it yourself for free, with a 20-niche checker, two prompts and a Sunday review sheet.",
+    "title": "The full blueprint to start a faceless YouTube business in 2027 | HeadStart Channels",
+    "description": "Four levels and eight steps, written out. With a 20-niche checker, the prompts to copy, a Sunday sheet, a month plan and how getting paid works.",
     "ogImage": "/guide/after-you-join/og.jpg"
   },
   "hero": {
     "kicker": "Free, all on this page",
-    "title": "What happens after you join. *And how to do it alone.*",
-    "sub": "Every step, both ways. **You don't have to pay me to use any of this.**",
+    "title": "The full blueprint to start a faceless YouTube business in 2027. *Written out.*",
+    "sub": "Four levels, eight steps, and everything you need to do each one. **You don't have to pay me to use any of it.**",
     "fan": [
       {
         "src": "/guide/after-you-join/img/fan-group.jpg",
@@ -24,151 +24,97 @@
         "frame": "phone"
       },
       {
-        "src": "/guide/after-you-join/img/fan-call.jpg",
-        "alt": "Kevis on a video call",
+        "src": "/guide/after-you-join/img/fan-truck.jpg",
+        "alt": "Truckiosity on YouTube: 1.64K subscribers",
         "frame": "phone"
       }
     ],
     "facts": [
-      "Every step in order",
-      "The free way beside it",
-      "A month planned out"
+      "Eight steps, in order",
+      "Prompts to copy",
+      "One example all the way through"
     ]
   },
   "sections": [
     {
-      "id": "week",
-      "title": "The whole thing, *both ways*",
-      "nav": "The whole thing",
-      "lead": "This is the order it happens in.",
+      "id": "map",
+      "title": "The *whole thing*",
+      "nav": "The whole blueprint",
+      "lead": "Tick each one off as you do it. **It's saved on this phone.**",
       "blocks": [
         {
-          "type": "entries",
+          "type": "checklist",
+          "id": "zebra-map",
+          "title": "The blueprint",
           "items": [
             {
-              "n": 1,
-              "title": "Day one",
-              "rows": [
-                {
-                  "label": "With me",
-                  "text": "You get on a call with me, one to one. That's the first call. I look at your channel if you've got one, and I show you where everything is."
-                },
-                {
-                  "label": "On your own",
-                  "text": "Write down who you're making videos for, in one line. If you've got a channel, write down which video did best.",
-                  "accent": true
-                }
-              ]
+              "title": "1. Pick one viewer",
+              "text": "Level 1. [Do it](#viewer)"
             },
             {
-              "n": 2,
-              "title": "The same day",
-              "rows": [
-                {
-                  "label": "With me",
-                  "text": "You get a course, about two hours long. And you get your own chat with me. If you're stuck, you message me there, and I'll record my screen and show you."
-                },
-                {
-                  "label": "On your own",
-                  "text": "Watch the [free training](#training) at the bottom. When you're stuck, paste the problem into Claude and say exactly what you've tried.",
-                  "accent": true
-                }
-              ]
+              "title": "2. Pick your niche",
+              "text": "Level 1. [Do it](#twenty)"
             },
             {
-              "n": 3,
-              "title": "Your niche",
-              "rows": [
-                {
-                  "label": "With me",
-                  "text": "I send you that day's list, and I've already checked every one on it. You send me back your top ten. I make the final pick."
-                },
-                {
-                  "label": "On your own",
-                  "text": "[Write down 20, and check them here](#twenty).",
-                  "accent": true
-                }
-              ]
+              "title": "3. Find two small channels",
+              "text": "Level 1. [Do it](#two)"
             },
             {
-              "n": 4,
-              "title": "Your system",
-              "rows": [
-                {
-                  "label": "With me",
-                  "text": "We set up Claude to write your scripts and make your thumbnails. You check it, you approve it, and you post it."
-                },
-                {
-                  "label": "On your own",
-                  "text": "Use [the two prompts](#prompts). They work in a normal Claude chat.",
-                  "accent": true
-                }
-              ]
+              "title": "4. Get your title",
+              "text": "Level 2. [Do it](#title)"
             },
             {
-              "n": 5,
-              "title": "Before Sunday",
-              "rows": [
-                {
-                  "label": "With me",
-                  "text": "Your first one or two videos go up."
-                },
-                {
-                  "label": "On your own",
-                  "text": "The same. **Post one before you feel ready.**",
-                  "accent": true
-                }
-              ]
+              "title": "5. Make the video",
+              "text": "Level 2. [Do it](#prompts)"
             },
             {
-              "n": 6,
-              "title": "Sunday",
-              "rows": [
-                {
-                  "label": "With me",
-                  "text": "We all get on a call. You show me your channel and I tell you what to fix. It doesn't finish until everybody's question is answered."
-                },
-                {
-                  "label": "On your own",
-                  "text": "Fill in [the Sunday sheet](#sunday). It tells you one thing to fix.",
-                  "accent": true
-                }
-              ]
+              "title": "6. Post it, then keep going",
+              "text": "Level 3. [Do it](#month)"
             },
             {
-              "n": 7,
-              "title": "Then again",
-              "rows": [
-                {
-                  "label": "With me",
-                  "text": "About four videos a week, and a call every Sunday."
-                },
-                {
-                  "label": "On your own",
-                  "text": "Four if you can. Two if you can't. [Here's a month of it](#month).",
-                  "accent": true
-                }
-              ]
+              "title": "7. Fix one thing every Sunday",
+              "text": "Level 3. [Do it](#sunday)"
+            },
+            {
+              "title": "8. Make the winner again",
+              "text": "Level 3. [Do it](#again)"
+            },
+            {
+              "title": "Get paid",
+              "text": "Level 4. [Do it](#paid)"
             }
           ]
         },
         {
-          "type": "figure",
-          "img": {
-            "src": "/guide/after-you-join/img/group.jpg",
-            "alt": "One of our Sunday group calls on a computer screen, with names and faces blurred",
-            "frame": "plain",
-            "caption": "A Sunday call. We blur the names and faces."
-          }
+          "type": "p",
+          "text": "**There's one example all the way down.** It's about trucks. The viewer's made up, but the channels and their views are real. Do each step for yours as you go."
         }
       ]
     },
     {
+      "id": "viewer",
+      "title": "Pick *one viewer*",
+      "nav": "Pick one viewer",
+      "lead": "Not \"people who like history\". **One person.** Like your grandad, who watches old train videos every night.",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "Fill this in",
+          "text": "I make videos for: [one person you could picture]\nThey're about: [how old] years old\nThey used to: [their job, or what they loved doing]\nThey watch YouTube: [when, and where they're sitting]\nThey already watch: [two things you've seen them watch]"
+        },
+        {
+          "type": "p",
+          "text": "**Our example.** A retired truck driver, about 68. Watches YouTube every night after dinner, and still notices every truck on the road."
+        }
+      ],
+      "kicker": "Level 1: foundation · Step 1"
+    },
+    {
       "id": "twenty",
-      "title": "Check *20 niches*",
-      "nav": "Check 20 niches",
+      "title": "Pick *your niche*",
+      "nav": "Pick your niche",
       "tone": "sand",
-      "lead": "An evening. **Most of them should get crossed out.** That's the point.",
+      "lead": "Write down 20 and search each one, only videos from this month. **Most of them should get crossed out.**",
       "blocks": [
         {
           "type": "twenty",
@@ -212,14 +158,116 @@
           "type": "copy",
           "label": "Stuck before 20?",
           "text": "I want to start a YouTube channel where nobody's on camera.\nThings I know about: [your job, your hobbies, where you grew up]\nWho I'd make it for: [one person, and how old they are]\n\nGive me 20 niches. Make each one small and exact, like \"old lighthouses\", not \"history\". For each one, give me one video title and the words I should search on YouTube to check it.\n\nYou can't see today's views, so don't tell me which ones are popular. I'll check that myself."
+        },
+        {
+          "type": "p",
+          "text": "**Our example.** Trucks. Small channels are getting big views on them, so we'd keep it. They're in the next step."
         }
-      ]
+      ],
+      "kicker": "Level 1: foundation · Step 2"
+    },
+    {
+      "id": "two",
+      "title": "Find *two small channels*",
+      "nav": "Find two small channels",
+      "lead": "You want the same kind of video doing well on both. **One could be luck. Two's worth a go.**",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Search your niche again",
+              "text": "This month only."
+            },
+            {
+              "title": "Tap the names you've never heard of",
+              "text": "Under 10,000 subscribers is small. That's our own line, not YouTube's."
+            },
+            {
+              "title": "Tap Videos, then Popular",
+              "text": "Is there one that did far better than the rest? Is it from the last month or two?"
+            },
+            {
+              "title": "Now find a second one",
+              "text": "Can't find two? Go back to your list and take the next niche."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Our example.** These two are small, and they both make videos for people who love trucks."
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/after-you-join/img/truck.jpg",
+            "alt": "Truckiosity on YouTube, 1.64K subscribers: sleeper cabs 103K, semi truck trailers 129K",
+            "frame": "phone",
+            "caption": "1,640 subscribers. 103K and 129K.",
+            "href": "https://www.youtube.com/@Truckiosity/videos"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/after-you-join/img/nemo.jpg",
+            "alt": "Nemo Explainer on YouTube, 966 subscribers: 381K on Siberian truckers sleeping at -67, 120K on truckers sleeping at -40",
+            "frame": "phone",
+            "caption": "966 subscribers. 381K and 120K.",
+            "href": "https://www.youtube.com/@NemoExplainer/videos"
+          }
+        }
+      ],
+      "kicker": "Level 1: foundation · Step 3"
+    },
+    {
+      "id": "title",
+      "title": "Get *your title*",
+      "nav": "Get your title",
+      "tone": "sand",
+      "lead": "Free Claude's enough to start. Send these two in the same chat.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Ask what the winners have",
+              "text": "Copy every title from one of your small channels, with its views. The bad ones too.",
+              "copy": {
+                "label": "Send this first",
+                "text": "These are all the titles and views from one small YouTube channel. It's got [how many] subscribers.\n\n[paste every title with its views]\n\nWhat do the winners have that the others don't? Keep it short. If you're not sure, say so."
+              }
+            },
+            {
+              "title": "Keep that, change the subject",
+              "text": "Swap in your own words.",
+              "copy": {
+                "label": "Then send this",
+                "text": "Keep that. Change [what their videos are about] to [what yours will be about]. Give me ten titles. For each one, tell me in one line why somebody would click it. You can't see YouTube, so don't tell me if they're taken. I'll search them."
+              }
+            },
+            {
+              "title": "Search the one you like",
+              "text": "This month only. **Somebody's just made it? Leave it** and take the next one."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "We ran those on a channel about cities. [Here's what Claude said back](/guide/prompts-in-order?source=guide-after-you-join#said)."
+        },
+        {
+          "type": "p",
+          "text": "**Our example.** Every Type of Semi Truck Trailer Explained becomes **Every Type of Tow Truck Explained.** We searched it on 30 December and didn't see one from this month. Fire trucks had been made five times, so we left that."
+        }
+      ],
+      "kicker": "Level 2: system · Step 4"
     },
     {
       "id": "prompts",
-      "title": "Your two *prompts*",
-      "nav": "Your two prompts",
-      "lead": "Free Claude's enough to start. ChatGPT works too.",
+      "title": "Make *the video*",
+      "nav": "Make the video",
+      "lead": "Claude writes it. You check it, you approve it, and you post it. **The worst mistake you can make is posting the first thing it gives you.**",
       "blocks": [
         {
           "type": "steps",
@@ -245,15 +293,58 @@
               "text": "Read the script out loud. Change every line you'd never say, and look up every fact on the list. **Your name's on it, not Claude's.**"
             }
           ]
+        },
+        {
+          "type": "p",
+          "text": "**Our example.** [The whole tow truck video](/guide/type-a-person?source=guide-after-you-join#video): the opening, all ten parts, and a link for each one. [And here's a finished script](/guide/prompts-in-order?source=guide-after-you-join#script) on Denver's airport, with every fact we checked and the one Claude got wrong."
         }
-      ]
+      ],
+      "kicker": "Level 2: system · Step 5"
+    },
+    {
+      "id": "month",
+      "title": "Post it, *then keep going*",
+      "nav": "Post, then keep going",
+      "tone": "sand",
+      "lead": "One or two videos in your first week. Then about four a week. **Can't do four? Do two, every week.**",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Week",
+            "What you do"
+          ],
+          "rows": [
+            [
+              "Week 1",
+              "Steps 1 to 5. **Post your first video, and your second if you can.** Post it before you feel ready."
+            ],
+            [
+              "Week 2",
+              "Two to four more, same niche. Fix the one thing your Sunday sheet told you."
+            ],
+            [
+              "Week 3",
+              "Same again. Take the one people clicked most and change the place, the person or the year."
+            ],
+            [
+              "Week 4",
+              "Same again. Then look at all of them side by side."
+            ],
+            [
+              "After that",
+              "**One did a lot better?** Go to [step 8](#again). **None did, and they were shown to people?** Go back to your 20 and take the next one."
+            ]
+          ]
+        }
+      ],
+      "kicker": "Level 3: post and fix · Step 6"
     },
     {
       "id": "sunday",
-      "title": "Your *Sunday sheet*",
-      "nav": "Your Sunday sheet",
-      "tone": "sand",
-      "lead": "Ten minutes, every Sunday. **It gives you one thing to fix, not ten.**",
+      "title": "Fix *one thing* every Sunday",
+      "nav": "Fix one thing every Sunday",
+      "lead": "Did they click? Were they still there after 30 seconds? How long did they stay? **Fix the worst one. Only that one.**",
       "blocks": [
         {
           "type": "sunday",
@@ -287,52 +378,152 @@
           "type": "p",
           "text": "**Look at where the line drops, too.** Go to that second in your video. Whatever you were saying there, say less of it next time."
         }
-      ]
+      ],
+      "kicker": "Level 3: post and fix · Step 7"
     },
     {
-      "id": "month",
-      "title": "A month *on your own*",
-      "nav": "A month on your own",
-      "lead": "Two videos a week. If you can do four, do four.",
+      "id": "again",
+      "title": "Make the *winner* again",
+      "nav": "Make the winner again",
+      "tone": "sand",
+      "lead": "When one beats all your others, stop looking for ideas. **Same video, with a new place, a new person or a new year.**",
       "blocks": [
         {
           "type": "table",
           "head": [
-            "Week",
-            "What you do"
+            "Our example",
+            "What we'd do"
           ],
           "rows": [
             [
-              "Week 1",
-              "Check 20 niches and pick one. **Post your first video, and your second if you can.** Fill in the Sunday sheet."
+              "Every Type of Tow Truck Explained",
+              "Say this one wins. We haven't made it, so we don't know."
             ],
             [
-              "Week 2",
-              "Two more, same niche. Fix the one thing the sheet told you."
+              "Every Type of Tugboat Explained",
+              "Next. We didn't see one this month."
             ],
             [
-              "Week 3",
-              "Two more. Take the one people clicked most and change the place, the person or the year."
+              "Every Type of Garbage Truck Explained",
+              "After that. We didn't see one this month."
             ],
             [
-              "Week 4",
-              "Two more. Then look at all of them side by side."
-            ],
-            [
-              "After that",
-              "**One did a lot better?** Make more like it. **None did, and they were shown to people?** Go back to your ten and take the next one."
+              "Every Type of Fire Truck Explained",
+              "**Leave it.** We saw five."
             ]
           ]
+        },
+        {
+          "type": "p",
+          "text": "**Search every one again on the day you start it.** And when they stop working, go back to step 4."
+        },
+        {
+          "type": "p",
+          "text": "**Don't start a second channel until the first one's working.** You'd be doing all of this twice, with half the time for each."
+        }
+      ],
+      "kicker": "Level 3: post and fix · Step 8"
+    },
+    {
+      "id": "paid",
+      "kicker": "Level 4",
+      "title": "Get *paid*",
+      "nav": "Get paid",
+      "lead": "Three things, in this order. **None of them can happen until you've posted.**",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**First, you need 1,000 subscribers.** Then 4,000 hours watched in a year, or 10 million Shorts views in 90 days. **From February 1, 2027 it's 8,000 hours**, or 20 million Shorts views. If you're already in, that doesn't change. [YouTube's rules](https://support.google.com/youtube/answer/12843009).",
+          "after": "**First, you need 1,000 subscribers.** Then 8,000 hours watched in a year, or 20 million Shorts views in 90 days. It was 4,000 hours until February 1, 2027. [YouTube's rules](https://support.google.com/youtube/answer/12843009)."
+        },
+        {
+          "type": "p",
+          "text": "Hours from Shorts don't count towards the hours. Neither do private videos, deleted ones, or views you paid for."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Apply",
+              "text": "In YouTube Studio, tap Earn, then Apply Now. You'll need 2-Step Verification on, and an AdSense for YouTube account. [YouTube says](https://support.google.com/youtube/answer/72851) they check your whole channel, and it's usually about a month."
+            },
+            {
+              "title": "Turn on ads",
+              "text": "Once you're in, go back to Earn. Accept the terms for ads on your videos, then switch ads on for the ones you've already posted."
+            },
+            {
+              "title": "Then add one link",
+              "text": "One, under every video, to something your viewers already buy. For our truck driver, that could be model trucks. **Buy it or try it yourself first.** Would you tell your grandad to get it?"
+            },
+            {
+              "title": "Say it's an affiliate link",
+              "text": "That's a link that pays you when somebody buys. **Say so right next to it**, not at the bottom.",
+              "copy": {
+                "label": "Put this above the link",
+                "text": "This is an affiliate link. If you buy something through it, I get paid a little."
+              }
+            },
+            {
+              "title": "Tick the paid promotion box when it applies",
+              "text": "If a company's paying you, or you've got a deal with them, [YouTube wants you to tell them](https://support.google.com/youtube/answer/154235). It's in your video's details, and it puts a label at the start of the video. Not sure? Tick it. The law where you live might want more than that, so look it up."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Meeting the numbers doesn't get you in on its own.** YouTube [won't pay for videos](https://support.google.com/youtube/answer/1311392) that are mass-produced or all the same. That's another reason to check every script and put yourself in it."
         }
       ]
     },
     {
-      "id": "ask",
-      "title": "What people *ask me*",
-      "nav": "What people ask",
+      "id": "me",
+      "title": "What it looks like *with me*",
+      "nav": "What it looks like with me",
       "tone": "sand",
-      "lead": "Before they pay.",
+      "lead": "It's the same blueprint. **The difference is you're not doing it on your own.**",
       "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "When",
+            "What happens"
+          ],
+          "rows": [
+            [
+              "Day one",
+              "You get on a call with me, one to one. That's the first call. I look at your channel if you've got one. You also get a course, about two hours long, and your own chat with me."
+            ],
+            [
+              "Level 1",
+              "I send you that day's list of niches, and I've already checked every one on it. You send me back your top ten. **I make the final pick.**"
+            ],
+            [
+              "Level 2",
+              "We set up Claude together, to write your scripts and make your thumbnails. You check it, you approve it, and you post it."
+            ],
+            [
+              "Level 3",
+              "Your first one or two go up before Sunday. Then every Sunday we all get on a call and fix what isn't working. It doesn't finish until everybody's question is answered."
+            ],
+            [
+              "Any time",
+              "Stuck? Message me in your chat, and I'll record my screen and show you."
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/after-you-join/img/group.jpg",
+            "alt": "One of our Sunday group calls on a computer screen, with names and faces blurred",
+            "frame": "plain",
+            "caption": "A Sunday call. We blur the names and faces."
+          }
+        },
+        {
+          "type": "p",
+          "text": "**What people ask me before they pay:**"
+        },
         {
           "type": "entries",
           "items": [
@@ -406,7 +597,16 @@
           "title": "You now have",
           "items": [
             {
-              "title": "One niche, and nine to go back to"
+              "title": "One person to make videos for"
+            },
+            {
+              "title": "One niche, and nineteen you've checked"
+            },
+            {
+              "title": "Two small channels to learn from"
+            },
+            {
+              "title": "A title nobody's just made"
             },
             {
               "title": "A prompt for the script and one for the thumbnail"
@@ -417,9 +617,6 @@
             },
             {
               "title": "A Sunday sheet that gives you one job"
-            },
-            {
-              "title": "A month planned out"
             }
           ]
         },
@@ -450,9 +647,10 @@
           "tone": "sand",
           "paras": [
             "**Doing every step doesn't mean you'll get views.** With me or without me.",
-            "**We haven't tested the prompts on this page.** They're somewhere to start, so change them.",
+            "**It doesn't mean you'll get paid, either.** Lots of channels never reach the numbers.",
+            "**We only ran the title prompts, and only once.** The others on this page are somewhere to start, so change them.",
             "**The month is a plan, not a deadline.** Some people need longer. Some try and stop.",
-            "**Prices and numbers change.** We read these on 30 December 2026."
+            "**Prices, rules and numbers change.** We read these on 30 December 2026."
           ]
         }
       ]
@@ -474,9 +672,11 @@
     "button": "Watch the free training"
   },
   "sources": [
-    "What happens after you join: how Kevis runs it, December 2026.",
+    "What it looks like with Kevis: how he runs it, December 2026.",
+    "Getting paid: support.google.com/youtube/answer/12843009, 72851, 1311392 and 154235, read 30 December 2026.",
     "Claude's prices: claude.com/pricing, read in the UK on 30 December 2026.",
     "The first 30 seconds: support.google.com/youtube/answer/9314415, read 30 December 2026.",
-    "The niche searches: YouTube, This month, 30 December 2026."
+    "The channels and searches: YouTube, This month, 30 December 2026.",
+    "The two-channel rule, and fixing only one thing, are our own."
   ]
 }

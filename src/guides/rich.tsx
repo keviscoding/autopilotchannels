@@ -8,6 +8,11 @@ function isExternal(href: string) {
   return /^https?:\/\//.test(href);
 }
 
+/** The way into a guide drops the #part, so a link to one part of another guide carries it as &part= instead. */
+export function hrefOf(href: string) {
+  return href.replace(/^(\/guide\/[\w-]+)\/?(\?[^#]*)?#([\w-]+)$/, (_, page: string, q: string | undefined, part: string) => `${page}${q ? `${q}&` : '?'}part=${part}`);
+}
+
 /** Hash routing owns location.hash, so a #anchor link scrolls by hand instead of leaving the page. */
 export function jump(e: MouseEvent<HTMLAnchorElement>, id: string) {
   e.preventDefault();
@@ -51,7 +56,7 @@ export function Rich({ text }: { text: string }) {
             const ext = isExternal(m[2]);
             node = (
               <a
-                href={m[2]}
+                href={hrefOf(m[2])}
                 target={ext ? '_blank' : undefined}
                 rel={ext ? 'noreferrer' : undefined}
                 onClick={m[2].startsWith('#') ? (e) => jump(e, m[2].slice(1)) : undefined}
