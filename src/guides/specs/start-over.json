@@ -215,7 +215,57 @@
         },
         {
           "type": "p",
-          "text": "Then we searched our title. This month there was nothing like it, just one tiny video with 4 views. There's [an older one from a tractor dealer](https://www.youtube.com/watch?v=7U7iE1Ql4n0) with 35K. **So people have wanted to know, and nobody's just answered it.**"
+          "text": "Then we searched our title, This month. **It's just gone.** On 30 December somebody put up [a 13-minute video with nearly the same title](https://www.youtube.com/watch?v=QdNuhfYZ6og). There are Shorts on it too, and [one got 58K views](https://www.youtube.com/shorts/NS9XkriNuYg) in about two weeks. **So people want the answer. Somebody just got there first.**"
+        },
+        {
+          "type": "p",
+          "text": "This'll happen to you too. Don't start again. **Change one thing, then search again:**"
+        },
+        {
+          "type": "table",
+          "head": [
+            "What to do",
+            "What we did"
+          ],
+          "rows": [
+            [
+              "We kept",
+              "An old tractor, and why it's like that"
+            ],
+            [
+              "We changed",
+              "The pedals. Now it's the front wheels"
+            ],
+            [
+              "**The new title**",
+              "**Why Did Old Tractors Have Their Front Wheels So Close Together?**"
+            ],
+            [
+              "Search it",
+              "Nobody's used it this month that we could see. The closest was about three-wheeled tractors, and it had 12 views. [Look for yourself](https://www.youtube.com/results?search_query=why+did+old+tractors+have+their+front+wheels+so+close+together&sp=EgIIBA%253D%253D)"
+            ],
+            [
+              "Will people watch?",
+              "Maybe. [One about these tractors](https://www.youtube.com/watch?v=xnlAT2k5sug) got 23K. It went up about a month ago"
+            ],
+            [
+              "The answer",
+              "The front wheels ran between two rows of crops. [Where it says so](https://en.wikipedia.org/wiki/Farmall_Regular)"
+            ],
+            [
+              "The bad part",
+              "They were easier to roll over, and farmers died on steep slopes. [Where it says so](https://en.wikipedia.org/wiki/Tractor)"
+            ]
+          ]
+        },
+        {
+          "type": "copy",
+          "label": "How the new one starts",
+          "text": "Have you ever seen an old tractor with its two front wheels almost touching? From far away, it looks like it's only got three wheels.\n\nThat wasn't a mistake.\n\nThose front wheels had to run between two rows of crops. The big back wheels went between the next rows out. So a farmer could drive over the field without squashing what was growing in it.\n\nIn a flat field, it was brilliant. On a steep hill, it could roll over and kill you."
+        },
+        {
+          "type": "p",
+          "text": "**Use one page to start, never to finish.** Check both facts with a museum or an old manual before you record."
         }
       ]
     },
@@ -223,7 +273,7 @@
       "id": "video",
       "title": "The whole video, *worked out*",
       "nav": "The whole video, worked out",
-      "lead": "**Why's a Tractor Got Two Brake Pedals?** About six minutes. Copy how it's built.",
+      "lead": "**Why's a Tractor Got Two Brake Pedals?** Somebody's just made this one, so **copy how it's built, not the title.** It's about six minutes.",
       "blocks": [
         {
           "type": "copy",
@@ -409,7 +459,7 @@
           "rows": [
             [
               "Jan 3",
-              "Why's a Tractor Got Two Brake Pedals?"
+              "Why Did Old Tractors Have Their Front Wheels So Close Together?"
             ],
             [
               "Jan 5",
@@ -429,7 +479,7 @@
             ],
             [
               "Jan 13",
-              "Why Did Old Tractors Have Two Front Wheels Side by Side?"
+              "Why Did Old Tractors Have a Crank on the Front?"
             ],
             [
               "Jan 15",
@@ -471,7 +521,7 @@
         },
         {
           "type": "p",
-          "text": "**Only the first one's been searched and checked.** Do both the day before you write each one. Starting late? Keep the gaps, and change the dates."
+          "text": "**We've only searched the first one.** Search and check each one the day before you write it. Starting late? Keep the gaps, and change the dates."
         },
         {
           "type": "copy",
@@ -577,6 +627,7 @@
   },
   "sources": [
     "Bob on Wheels, MotoDecrypt and Tool & Why: their own YouTube pages, read 30 December 2026.",
+    "The tractor titles: searched on YouTube, This month, 30 December 2026. The front wheels: Wikipedia's pages on the Farmall Regular and on tractors, read the same day.",
     "Tractor brakes: a Kubota M6060 manual on manualslib.com, and ccohs.ca, read 30 December 2026.",
     "Custom feed: support.google.com/youtube/answer/17081258. The watch hours: support.google.com/youtube/answer/12843009."
   ]
