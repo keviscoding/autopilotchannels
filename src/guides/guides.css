@@ -758,3 +758,8 @@
 .gd-night__say { margin: 10px 0 0; font-size: 15.5px; }
 .gd-night__say.is-ok { color: var(--green-700); }
 .gd-night__say.is-bad, .gd-night__say.is-mind { color: #9a3412; }
+.gd-post__lines { margin: 12px 0; padding: 14px; border: 1px solid var(--line); border-radius: 14px; background: #fff; }
+.gd-post__lines p { margin: 8px 0 0; font-size: 15.5px; line-height: 1.45; overflow-wrap: anywhere; }
+.gd-post__lines p.is-bad { padding-left: 12px; border-left: 4px solid #c2410c; }
+.gd-post__lines details { margin: 14px 0; }
+.gd-post__lines summary { min-height: 32px; font-weight: 700; cursor: pointer; }

@@ -1,0 +1,330 @@
+{
+  "slug": "before-you-post",
+  "keyword": "PARROT",
+  "video": {
+    "job": "worst-mistake-1230",
+    "title": "The worst mistake you can make on YouTube",
+    "ref": "my worst mistake reel"
+  },
+  "promise": "The full check before you post: the eyes-shut test, one real thing, the lines that could be in anybody's video, and whether it's the same video again. With every prompt, a before and after, and YouTube's own rules.",
+  "asOf": "30 December 2026",
+  "meta": {
+    "title": "Check your next video before you post it | HeadStart Channels",
+    "description": "Paste your script in and see which lines could be in anybody's video. Four checks, the prompts that fix them, a before and after, and YouTube's own rules on lookalike videos.",
+    "ogImage": "/guide/before-you-post/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free, all on this page",
+    "title": "Don't post *the first answer.*",
+    "sub": "Four checks for your next video. **Paste your script in and it'll show you the lazy lines.**",
+    "fan": [
+      {
+        "src": "/guide/before-you-post/img/fan-lose.jpg",
+        "alt": "YouTube Help: what happens if content breaks the spam policy",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/before-you-post/img/fan-spam.jpg",
+        "alt": "YouTube Help: the rule on mass-produced videos",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/before-you-post/img/fan-mass.jpg",
+        "alt": "YouTube Help: AI content made with generic templates",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Four checks",
+      "Every prompt",
+      "A before and after"
+    ]
+  },
+  "sections": [
+    {
+      "id": "check",
+      "title": "Check *your next video*",
+      "nav": "Check your next video",
+      "lead": "Have the video and the script open. **It takes about 15 minutes.**",
+      "blocks": [
+        {
+          "type": "postcheck",
+          "title": "Before I post",
+          "note": "Your script stays on this phone. **It only knows 49 worn-out phrases,** so read it out loud as well.",
+          "example": {
+            "thing": "like: this tractor's got two brake pedals, so one back wheel can stop while the other keeps going",
+            "script": "Tractors changed farming forever. For centuries, farmers worked the land with horses, and life was hard. Then a new machine arrived, and nothing would ever be the same. But there's one feature that most people never notice. It's more than just a pedal. It's a symbol of how clever farmers really are. Have you ever wondered why tractors have two brake pedals? The answer may surprise you. Let's dive in.",
+            "only": "like: why you have to lock the two pedals together on the road"
+          }
+        }
+      ]
+    },
+    {
+      "id": "after",
+      "title": "Before and *after*",
+      "nav": "Before and after",
+      "tone": "sand",
+      "lead": "We wrote both of these. **Same video.** The bold one's before, and the one under it's after.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Before",
+            "After"
+          ],
+          "rows": [
+            [
+              "Tractors changed farming forever.",
+              "Climb up on an old tractor and look down by your right foot."
+            ],
+            [
+              "There's one feature that most people never notice.",
+              "There are two brake pedals."
+            ],
+            [
+              "It's a symbol of how clever farmers really are.",
+              "One's for the left back wheel, and one's for the right."
+            ],
+            [
+              "The answer may surprise you.",
+              "On the road, you've got to lock them together. If you don't, the whole thing can tip."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Read the bold ones again, but say \"cameras\" instead of \"farming\". **They could be about anything.** You can't do that with the lines underneath."
+        },
+        {
+          "type": "copy",
+          "label": "The after, all of it",
+          "text": "Climb up on an old tractor and look down by your right foot. There are two brake pedals. One's for the left back wheel, and one's for the right. Press just one at the end of a row, and that wheel slows down while the other keeps going, so you swing round in a much smaller space. On the road, you've got to lock them together. If you don't, the whole thing can tip."
+        },
+        {
+          "type": "p",
+          "text": "What changed? **One real thing went in,** from [a tractor manual](https://www.manualslib.com/manual/3136556/Kubota-M6060.html?page=14). That's all it took."
+        }
+      ]
+    },
+    {
+      "id": "prompts",
+      "title": "Every prompt, *in order*",
+      "nav": "Every prompt",
+      "lead": "Do them in one chat, one after another. **Claude or ChatGPT, the free one's fine.**",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Find the lazy lines",
+              "text": "The one from the reel. The tool above fills it in for you.",
+              "copy": {
+                "label": "Prompt 1",
+                "text": "Here's my script:\n[paste it]\n\nHere's one real thing I found: [your real thing]\n\nWhich lines could be in anybody's video? Rewrite them with what I gave you.\n\nShow me the old line, then the new one. If you'd need a fact I haven't given you, don't make it up. Ask me for it."
+              }
+            },
+            {
+              "title": "Make it answer back",
+              "text": "Don't take that first answer either.",
+              "copy": {
+                "label": "Prompt 2",
+                "text": "Read it again like somebody who clicked by accident. Where would you leave? Tell me the exact line, and why. Then fix just that line."
+              }
+            },
+            {
+              "title": "Find what needs checking",
+              "text": "You check them, not Claude.",
+              "copy": {
+                "label": "Prompt 3",
+                "text": "List every fact, name, date and number in the script. For each one, tell me if I gave it to you or if you added it. Tell me where I could check it."
+              }
+            },
+            {
+              "title": "Make it sound like you",
+              "text": "Talk for a minute into your phone first, about anything. Use the words you said.",
+              "copy": {
+                "label": "Prompt 4",
+                "text": "This is how I really talk:\n[paste a minute of you talking]\n\nChange any line in the script I'd never say. Keep every fact the same."
+              }
+            },
+            {
+              "title": "Is it the same video again?",
+              "text": "Do this one every few videos.",
+              "copy": {
+                "label": "Prompt 5",
+                "text": "Here are my last three scripts and my new one:\n[paste them]\n\nWhat's the same in all four? Look at the opening, the order things happen in, and the ending. Then tell me what somebody would only find out in the new one. If there's nothing, say so."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "real",
+      "title": "Stuck for *one real thing?*",
+      "nav": "One real thing",
+      "tone": "sand",
+      "lead": "It's the hard part, and it's the bit that makes it yours. **Give it 20 minutes.**",
+      "blocks": [
+        {
+          "type": "cards",
+          "items": [
+            {
+              "title": "Ask somebody who did it",
+              "text": "\"What did people always get wrong about your job?\" Write down their exact words."
+            },
+            {
+              "title": "Look in the manual",
+              "text": "Old ones are all over the internet. The warnings page is the good bit."
+            },
+            {
+              "title": "Read an old newspaper",
+              "text": "Search the year and the town. Use something small that nobody repeats."
+            },
+            {
+              "title": "Go and look at one",
+              "text": "Take your own photo. Now you've got a picture nobody else has, too."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Internet Archive",
+              "href": "https://archive.org/",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "Library of Congress newspapers",
+              "href": "https://www.loc.gov/collections/chronicling-america/about-this-collection/",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "title": "What *YouTube* says",
+      "nav": "What YouTube says",
+      "lead": "Read it yourself. **Tap a picture to open the real page.**",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/before-you-post/img/spam.jpg",
+            "alt": "YouTube Help, spam policy: using automated tools or AI to churn out high volumes of similar content with minimal changes isn't allowed. The example is channels with the same background music and repetitive AI pictures, each reading out an AI-generated script",
+            "frame": "phone",
+            "caption": "Lots of nearly the same video. Testing a few is fine.",
+            "href": "https://support.google.com/youtube/answer/2801973"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/before-you-post/img/lose.jpg",
+            "alt": "YouTube Help, spam policy: if content breaks this policy, YouTube may suspend monetization or terminate the channel or account",
+            "frame": "phone",
+            "caption": "What they can do about it.",
+            "href": "https://support.google.com/youtube/answer/2801973"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/before-you-post/img/mass.jpg",
+            "alt": "YouTube Help, monetization policies: a list that includes slideshows with hardly any story, and AI content made with generic templates that gives the impression of mass production",
+            "frame": "phone",
+            "caption": "What can't earn.",
+            "href": "https://support.google.com/youtube/answer/1311392"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/before-you-post/img/report.jpg",
+            "alt": "YouTube Help: when content is reported, it isn't automatically taken down. It's reviewed",
+            "frame": "phone",
+            "caption": "Somebody reported you? They look at it first.",
+            "href": "https://support.google.com/youtube/answer/2802027"
+          }
+        },
+        {
+          "type": "p",
+          "text": "**If you haven't broken a rule, more reports don't change that.** The same page says so."
+        },
+        {
+          "type": "p",
+          "text": "**You're allowed to use AI.** If you've made something look real when it isn't, [you've got to say so when you upload](https://support.google.com/youtube/answer/14328491)."
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "title": "Before you *press post*",
+      "nav": "Before you press post",
+      "tone": "sand",
+      "lead": "Screenshot this and use it every time.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "parrot-end",
+          "title": "You now have",
+          "items": [
+            {
+              "title": "A voice somebody thinks is a person"
+            },
+            {
+              "title": "One real thing nobody else has got"
+            },
+            {
+              "title": "No lines that could be in anybody's video"
+            },
+            {
+              "title": "Something they'll only find out in this one"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this can't promise",
+          "tone": "sand",
+          "paras": [
+            "**It can't tell you your channel's safe.** Only YouTube decides that.",
+            "**We've never seen YouTube say a robot voice gets you banned.** People click off it, and that's enough reason to change it.",
+            "**YouTube doesn't give a number** for how many lookalike videos is too many. The 40 in the reel was only an example.",
+            "**The checker's simple.** It looks for phrases it knows. A line can pass and still be boring."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people we worked with",
+    "lead": "These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "fahad",
+      "leandro_views"
+    ]
+  },
+  "vsl": {
+    "title": "Script fixed? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "YouTube Help, read 30 December 2026: 2801973 (spam), 1311392 (what can earn), 2802027 (reports), 14328491 (AI use).",
+    "Tractor brakes: a Kubota M6060 manual on manualslib.com, and ccohs.ca, read 30 December 2026.",
+    "The four checks and the prompts are ours."
+  ]
+}
