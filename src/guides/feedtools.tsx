@@ -2,7 +2,7 @@
 import type { Block } from './types';
 import { Rich } from './rich';
 import { CopyBtn, useSaved } from './sheets';
-import { fiveNotes, NO_FIVE, NO_SMALL, readClick, readFive, readSmall, readTwo, searchUrl, type Small, type Subject } from './feed';
+import { fiveNotes, keepNotes, keepSearch, NO_FIVE, NO_KEEP, NO_SMALL, readClick, readCopies, readFive, readKeep, readSmall, readTwo, searchUrl, type Keep, type Small, type Subject } from './feed';
 
 const texts = (x: unknown, keys: string[]) => !!x && keys.every((k) => typeof (x as Record<string, unknown>)[k] === 'string');
 const Out = ({ r }: { r: { state: string; head: string; say: string } }) => (
@@ -84,6 +84,35 @@ export function FiveSubjects({ b }: { b: Extract<Block, { type: 'fivesubjects' }
         {r.pick.length > 0 && <CopyBtn label="Copy for my notes" text={() => fiveNotes(rows)} />}
         <button type="button" onClick={() => save(b.example)}>Show me our five</button>
         <button type="button" onClick={() => save(NO_FIVE)}>Clear</button>
+      </div>
+      {b.note && <p className="gd-end__note"><Rich text={b.note} /></p>}
+    </div>
+  );
+}
+
+export function KeepChange({ b }: { b: Extract<Block, { type: 'keepchange' }> }) {
+  const [k, save] = useSaved<Keep>('gd-keepchange', NO_KEEP, (x) => texts(x, Object.keys(NO_KEEP)));
+  const put = (f: keyof Keep) => (e: { target: { value: string } }) => save({ ...k, [f]: e.target.value });
+  const c = readCopies(k);
+  const r = readKeep(k);
+  const both = !!k.keep.trim() && !!k.story.trim();
+  return (
+    <div className="gd-end gd-keep">
+      <b className="gd-end__title">{b.title}</b>
+      <label><span>How many others make this kind of video?</span><input type="text" inputMode="numeric" maxLength={4} value={k.copies} placeholder={b.example.copies} onChange={put('copies')} /></label>
+      {c.say && <p className={`gd-two__say is-${c.state}`} aria-live="polite"><Rich text={c.say} /></p>}
+      <label><span>What I keep</span><input type="text" maxLength={80} value={k.keep} placeholder={b.example.keep} onChange={put('keep')} /></label>
+      <label><span>What I change</span><input type="text" maxLength={90} value={k.story} placeholder={b.example.story} onChange={put('story')} /></label>
+      <div className="gd-keep__two">
+        {both ? <a className="gd-subj__go" href={searchUrl(keepSearch(k))} target="_blank" rel="noreferrer" aria-label={`Search YouTube for ${keepSearch(k)}`}>Search the two together</a> : <span className="gd-subj__go is-off">Search the two together</span>}
+        <label><span>Out of 10</span><input type="text" inputMode="numeric" maxLength={2} value={k.found} onChange={put('found')} /></label>
+      </div>
+      <label><span>My title</span><textarea rows={2} maxLength={120} value={k.title} placeholder={b.example.title} onChange={put('title')} /></label>
+      <Out r={r} />
+      <div className="gd-end__foot">
+        {r.state === 'ok' && <CopyBtn label="Copy for my notes" text={() => keepNotes(k)} />}
+        <button type="button" onClick={() => save(b.example)}>Show me the train</button>
+        <button type="button" onClick={() => save(NO_KEEP)}>Clear</button>
       </div>
       {b.note && <p className="gd-end__note"><Rich text={b.note} /></p>}
     </div>

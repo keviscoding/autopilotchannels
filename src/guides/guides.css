@@ -692,3 +692,5 @@
 .gd-subj__go.is-off { background: #e6ebe8; color: #6c7a73 !important; }
 .gd-subj li.is-pick .gd-subj__s input { border: 2.5px solid var(--green-600); background: #e3f4ea; font-weight: 700; }
 .gd-end__foot .gd-days__copy { background: var(--green-700); color: #fff; margin: 0; width: auto; }
+.gd-keep > label, .gd-keep > p.gd-two__say, .gd-keep__two { margin-top: 12px; }
+.gd-keep__two { display: grid; grid-template-columns: minmax(0, 1fr) 84px; gap: 8px; align-items: end; }

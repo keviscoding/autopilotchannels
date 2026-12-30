@@ -68,3 +68,28 @@ export function readFive(rows: Subject[]): Read & { pick: number[] } {
   return F(R('ok', `Make ${names[0]}`, `**Only ${min} of the first ten ${min === 1 ? 'is' : 'are'} about it.** Watch ${min === 1 ? 'it' : 'them'} first, so you know what's missing.`), pick);
 }
 export const fiveNotes = (rows: Subject[]) => `My five subjects, and how many of the first ten YouTube results are about each one:\n${rows.map((r, i) => `${i + 1}. ${tidy(r.s) || '-'}: ${r.n.trim() || '?'}`).join('\n')}`;
+
+/** RAILROAD page: how many already copy it, what to keep, the new story, and one title at the end. */
+export type Keep = { copies: string; keep: string; story: string; found: string; title: string };
+export const NO_KEEP: Keep = { copies: '', keep: '', story: '', found: '', title: '' };
+const words = (s: string) => s.match(/[\p{L}\p{N}']+/gu) || [];
+export const keepSearch = (k: Keep) => tidy(`${k.story} ${k.keep}`);
+export function readCopies(k: Keep): Read {
+  const n = num(k.copies);
+  if (!k.copies.trim()) return R('wait', '', '');
+  if (Number.isNaN(n)) return R('wait', '', 'Just the number.');
+  if (n === 0) return R('mind', '', "**None at all?** Search it another way. If two channels are doing well, somebody's usually copying them.");
+  return R('ok', '', `**${n === 1 ? 'One other channel is' : `${n} other channels are`} at it already.** So the same video again won't stand out.`);
+}
+export function readKeep(k: Keep): Read {
+  if (!k.copies.trim() || Number.isNaN(num(k.copies))) return R('wait', 'Count the copies first', 'Search the kind of video the two channels make. **How many others are doing it?**');
+  if (!has(k.keep)) return R('wait', 'What will you keep?', "The way it's made. **It's what the two channels have in common.**");
+  if (!has(k.story)) return R('wait', 'What will you change?', 'The story. **Pick one you\'d happily read about for an hour.**');
+  if (same(k.keep, k.story)) return R('bad', "That's the same thing twice", 'Keep the way it looks. **Change what it\'s about.**');
+  const f = outOfTen(k.found);
+  if (Number.isNaN(f)) return R('wait', 'Now search the two together', `**How many of the first ten tell that story in that way?** It's a number from 0 to 10.`);
+  if (f >= 5) return R('bad', 'Try another story', `${f} of the first ten have done it already. **Keep the style and change the story again.**`);
+  if (words(k.title).length < 3) return R('wait', 'Write the title', 'Just one. **Say what happened, in words you\'d use out loud.**');
+  return R('ok', 'Picked', `**${tidy(k.title)}.** That's your first video. ${f === 0 ? 'Nobody in the first ten has done it like that.' : `Watch the ${f === 1 ? 'one' : f} already there before you start.`}`);
+}
+export const keepNotes = (k: Keep) => `MY FIRST VIDEO\nTitle: ${tidy(k.title)}\nThe story: ${tidy(k.story)}\nHow it's made: ${tidy(k.keep)}\nOther channels making this kind of video: ${tidy(k.copies)}\nAlready told this way: ${tidy(k.found)} of the first ten`;
