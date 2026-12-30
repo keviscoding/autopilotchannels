@@ -675,3 +675,20 @@
 .gd-ends b { font-size: 17px; line-height: 1.3; }
 .gd-ends p { margin: 2px 0 0; font-size: 15.5px; line-height: 1.45; color: var(--fg-muted); }
 @media (min-width: 760px) { .gd-ends { grid-template-columns: 1fr 1fr; } }
+/* SAILOR and RAILROAD tools (feedtools.tsx), on the same paper as .gd-end */
+.gd-end select { font: inherit; font-size: 16px; font-weight: 500; color: var(--ink-900); background: #fff; border: 1px solid #cfd8d3; border-radius: 10px; padding: 10px 8px; width: 100%; min-width: 0; min-height: 44px; box-sizing: border-box; }
+.gd-end select:focus-visible, .gd-end a:focus-visible { outline: 3px solid var(--green-500); outline-offset: 2px; }
+.gd-two__c { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; margin: 14px 0 0; padding: 0 0 16px; border: 0; border-bottom: 1px solid #dfe6ee; min-width: 0; }
+.gd-two__c legend { font-weight: 800; font-size: 17px; color: var(--green-700); padding: 0 0 8px; }
+.gd-two__w { grid-column: 1 / 3; }
+.gd-two__say { grid-column: 1 / 3; margin: 0; padding: 10px 12px; border-radius: 10px; background: #eef3f0; font-size: 15.5px; line-height: 1.45; }
+.gd-two__say.is-ok { background: #e3f4ea; }
+.gd-two__say.is-bad { background: #fdeceb; }
+.gd-two__say.is-mind { background: #fff4d9; }
+.gd-subj .gd-end__rows li { grid-template-columns: 22px minmax(0, 1fr) 84px; align-items: end; }
+.gd-subj .gd-end__rows i { padding-top: 0; align-self: start; padding-top: 28px; }
+.gd-subj__s { grid-column: 2 / 4; }
+.gd-subj__go { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 99px; background: var(--green-700); color: #fff !important; font-size: 15px; font-weight: 700; text-decoration: none; box-sizing: border-box; }
+.gd-subj__go.is-off { background: #e6ebe8; color: #6c7a73 !important; }
+.gd-subj li.is-pick .gd-subj__s input { border: 2.5px solid var(--green-600); background: #e3f4ea; font-weight: 700; }
+.gd-end__foot .gd-days__copy { background: var(--green-700); color: #fff; margin: 0; width: auto; }

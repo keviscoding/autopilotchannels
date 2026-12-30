@@ -1,0 +1,354 @@
+{
+  "slug": "first-night",
+  "keyword": "SAILOR",
+  "video": {
+    "job": "blackhat-feed-1230-1",
+    "title": "If I lost every channel tonight",
+    "ref": "my first night reel"
+  },
+  "promise": "The whole first night in order: who to type in, two small channels to find, and the sheet that picks your first video.",
+  "asOf": "30 December 2026",
+  "meta": {
+    "title": "Starting a channel again: the first night, step by step | HeadStart Channels",
+    "description": "Type in a person, find two small channels with one big video, then list five subjects and make the one with the fewest videos.",
+    "ogImage": "/guide/first-night/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free, all on this page",
+    "title": "Your *first night,* in order",
+    "sub": "You'll finish with **one video to make**. Give it an evening.",
+    "fan": [
+      {
+        "src": "/guide/first-night/img/fan-leadline.jpg",
+        "alt": "Leadline on YouTube: 69 subscribers, 3 videos",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/first-night/img/fan-keel.jpg",
+        "alt": "Keel Official on YouTube: 373 subscribers, 11 videos",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/first-night/img/fan-search.jpg",
+        "alt": "YouTube search results for the Khian Sea garbage ship",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "No camera",
+      "Two sheets to fill in",
+      "Works without Custom feed"
+    ]
+  },
+  "sections": [
+    {
+      "id": "type",
+      "title": "First, *type in a person*",
+      "nav": "Type in a person",
+      "lead": "Not a niche. **Think of one person, and what they'd watch tonight.**",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "The one from the reel",
+          "text": "Long videos a retired sailor would watch in the evening. Nobody talking to the camera."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Open Custom feed",
+              "text": "**Phone:** on Home, tap the **+** at the top left. **Computer:** on Home, click **Custom feed**. [Haven't got it?](#without)"
+            },
+            {
+              "title": "Paste it in and press Enter",
+              "text": "Then change the sailor to somebody you know. A nurse on nights, or your uncle who fixes tractors."
+            },
+            {
+              "title": "Wrong kind of videos?",
+              "text": "Say what they love instead: \"a man who loves stories about ships and storms\"."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Your feed won't look like ours.** YouTube picks it for your account. We found the two channels below by searching, not in a custom feed."
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "title": "Then *count the videos*",
+      "nav": "Count the videos",
+      "tone": "sand",
+      "lead": "Open the small channels and look at the number next to the subscribers. **You want under 20 videos, and one that got big.**",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/first-night/img/leadline.jpg",
+            "alt": "Leadline on YouTube: 69 subscribers and 3 videos. The Perfect Storm video has 77K views in 2 days, the others 116 and 5.3K",
+            "frame": "phone",
+            "caption": "3 videos. One got 77K views in about three days, and one got 116. Tap to look.",
+            "href": "https://www.youtube.com/@LeadlineTV/videos"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Look at the other two, though. **That's normal.** Most videos on a new channel don't do much, and most new channels don't get one like this."
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/first-night/img/keel.jpg",
+            "alt": "Keel Official on YouTube: 373 subscribers and 11 videos. Why Car Carriers Keep Catching Fire has 222K views, Why Ships Stopped Using the Suez Canal has 14K",
+            "frame": "phone",
+            "caption": "11 videos, and one got 222K. This shows two of them. Tap for the rest.",
+            "href": "https://www.youtube.com/@keel-official/videos"
+          }
+        },
+        {
+          "type": "twosmall",
+          "id": "sailor",
+          "title": "My two channels",
+          "note": "It's saved on this phone.",
+          "example": {
+            "c": [
+              {
+                "name": "Leadline",
+                "vids": "3",
+                "subs": "69",
+                "best": "77K",
+                "when": "new"
+              },
+              {
+                "name": "Keel Official",
+                "vids": "11",
+                "subs": "373",
+                "best": "222K",
+                "when": "mid"
+              }
+            ],
+            "why": "A ship, and what went wrong"
+          }
+        }
+      ]
+    },
+    {
+      "id": "five",
+      "title": "Now write *five subjects*",
+      "nav": "Write five subjects",
+      "lead": "Don't copy their videos. **Think of five more things that same person would click on.** Then search each one and count how many of the first ten videos are really about it. Skip the row of Shorts.",
+      "blocks": [
+        {
+          "type": "fivesubjects",
+          "title": "My five subjects",
+          "note": "Only the first ten, so it's quick, and it's the same for all five.",
+          "example": [
+            {
+              "s": "Tricolor, and its 2,862 cars",
+              "n": "7"
+            },
+            {
+              "s": "Khian Sea, the garbage ship",
+              "n": "5"
+            },
+            {
+              "s": "MSC Napoli, left on a beach",
+              "n": "10"
+            },
+            {
+              "s": "MV Treasure and the penguins",
+              "n": "7"
+            },
+            {
+              "s": "Selendang Ayu, split in half",
+              "n": "10"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**We did it with ships.** First we wrote down the ones we already knew, like the Edmund Fitzgerald and El Faro. Every first page was full. So we had to dig for these five."
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/first-night/img/search.jpg",
+            "alt": "YouTube search for the Khian Sea garbage ship: only some of the results are about that ship",
+            "frame": "phone",
+            "caption": "The top of the search, with the Shorts cut out. Tap to see it all.",
+            "href": "https://www.youtube.com/results?search_query=Khian+Sea+garbage+ship"
+          }
+        },
+        {
+          "type": "p",
+          "text": "**Five of the first ten were about the Khian Sea.** There were plenty of Shorts about it too, but we're after long videos, because those are where the watch hours come from."
+        },
+        {
+          "type": "p",
+          "text": "**Don't make that one, though.** Everybody on this page has just seen it. And leave the Andrea Gail alone, because lots of channels have told that story already."
+        },
+        {
+          "type": "details",
+          "summary": "Stuck? Ask Claude for ideas",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Change the first line to your own. **It can get things wrong,** so look up every one before you use it."
+            },
+            {
+              "type": "copy",
+              "label": "Prompt",
+              "text": "My viewer clicks on this: a ship, and what went wrong.\n\nGive me 20 true stories like that. Leave out the famous ones that everybody has already made a video about.\n\nFor each one, tell me in one line what happened, the year, and where I can read about it. If you're not sure it's real, leave it out."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "make",
+      "title": "Before you *go to bed*",
+      "nav": "Before you go to bed",
+      "tone": "sand",
+      "lead": "You've got a subject. **Do these three things while you still feel like it.**",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "first-night-bed",
+          "title": "Finish the night",
+          "items": [
+            {
+              "title": "Watch the ones that are already there",
+              "text": "Write down one thing they didn't tell you."
+            },
+            {
+              "title": "Find two places to read about it",
+              "text": "One of them shouldn't be Wikipedia. If you can't find two, take the next subject on your list."
+            },
+            {
+              "title": "Write the title",
+              "text": "Just one. You can change it tomorrow."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Your first five videos, one at a time",
+              "href": "/guide/first-five?source=guide-first-night",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "Every check before you pick a niche",
+              "href": "/guide/before-you-enter?source=guide-first-night",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "without",
+      "title": "No Custom feed? *Do it this way*",
+      "nav": "No Custom feed?",
+      "tone": "sand",
+      "lead": "Not everybody has it yet. It has to be in English, with your watch and search history on, and it isn't on tablets. **This works on the YouTube you've already got.**",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Get 20 subjects",
+              "text": "Paste this into ChatGPT or Claude. Change the person to yours.",
+              "copy": {
+                "label": "Prompt",
+                "text": "Give me 20 subjects that a retired sailor would happily watch in the evening. No news, no politics."
+              }
+            },
+            {
+              "title": "Search them one at a time",
+              "text": "Straight into YouTube search."
+            },
+            {
+              "title": "Click the ones with nobody on camera",
+              "text": "Skip everything else. You're showing YouTube what you want."
+            },
+            {
+              "title": "Go back to Home",
+              "text": "You should start seeing more channels like them. It takes longer than a custom feed."
+            },
+            {
+              "title": "Then carry on here",
+              "text": "[Count the videos](#count), the same way."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Check if you can get Custom feed",
+              "href": "/guide/niche-radar?source=guide-first-night#have",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "title": "What changes on *February 1st*",
+      "nav": "What changes on February 1st",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**Only if you're not monetized yet.** To earn from ads you need 1,000 subscribers and 4,000 hours watched in a year (or 10 million Shorts views in 90 days). **From February 1, 2027 it's 8,000 hours**, or 20 million Shorts views. [YouTube's rules](https://support.google.com/youtube/answer/12843009).",
+          "after": "**Only if you're not monetized yet.** To earn from ads you need 1,000 subscribers and 8,000 hours watched in a year (or 20 million Shorts views in 90 days). It was 4,000 hours until February 1, 2027. [YouTube's rules](https://support.google.com/youtube/answer/12843009)."
+        },
+        {
+          "type": "p",
+          "text": "**One video won't get you there,** and we can't promise you'll make it by any date. But you can't start counting hours until there's a video up."
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this can't tell you",
+          "tone": "sand",
+          "paras": [
+            "**We haven't tested the two custom feed prompts.** They're a place to start. Change the words if your feed comes back weak.",
+            "**Two channels isn't proof.** It only means that more than one new channel got there with that kind of viewer.",
+            "**Fewest videos isn't always good.** Sometimes nobody's made it because nobody's looking for it. That's why you find the two channels first.",
+            "**The numbers move.** We read them on 30 December 2026, so they'll be different when you look."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people we worked with",
+    "lead": "These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "leandro_views",
+      "anton"
+    ]
+  },
+  "vsl": {
+    "title": "Got your subject? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Leadline and Keel Official: their own YouTube pages, read 30 December 2026.",
+    "The five ships: YouTube searches on 30 December 2026, signed out. We counted how many of the first ten results were about that ship, without the row of Shorts.",
+    "Custom feed: support.google.com/youtube/answer/17081258. The watch hours: support.google.com/youtube/answer/12843009."
+  ]
+}
