@@ -1,0 +1,478 @@
+{
+  "slug": "before-you-buy-a-course",
+  "keyword": "LEGIT",
+  "noPitch": true,
+  "video": {
+    "job": "scam-1231",
+    "title": "Ranking Online Course Red Flags",
+    "ref": "my red flags reel"
+  },
+  "promise": "Ten questions to ask before you pay anybody online, how to check a screenshot live, and where to look them up.",
+  "asOf": "31 December 2026",
+  "meta": {
+    "title": "Ten questions before you pay for a course | HeadStart Channels",
+    "description": "What to ask, what a good answer sounds like, and how to check a screenshot live. Free.",
+    "ogImage": "/guide/before-you-buy-a-course/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free, all on this page",
+    "title": "Before you *pay anybody.*",
+    "sub": "Ten questions, one message to send, and how to check their numbers live. **It takes about 15 minutes.**",
+    "fan": [
+      {
+        "src": "/guide/before-you-buy-a-course/img/fan-urgency.jpg",
+        "alt": "The UK government's fraud page on false urgency",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/before-you-buy-a-course/img/fan-fake.jpg",
+        "alt": "A real view count, and one we typed in ourselves",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Ten questions",
+      "One message to send",
+      "A live check"
+    ]
+  },
+  "sections": [
+    {
+      "id": "ask",
+      "title": "Send them *this message*",
+      "nav": "Send this message",
+      "lead": "Copy it, send it, and **don't pay until they've answered all ten.**",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "The ten questions",
+          "text": "Hey, I'm thinking about joining. Can you answer these before I pay?\n\n1. Can you show me it live?\n2. What happens if it doesn't work?\n3. Can I have till tomorrow?\n4. What does a normal person get?\n5. Can I talk to somebody who didn't do well?\n6. What exactly do I get, and for how long?\n7. Who's going to help me?\n8. What else will I have to pay for?\n9. What can I try for free first?\n10. What's the full name of the company, and where is it?\n\nI don't need it tonight. Just write it here so I've got it, thanks."
+        },
+        {
+          "type": "p",
+          "text": "If they get angry, you've got your answer. **Get it in writing.** What they say on a call is hard to prove later."
+        }
+      ]
+    },
+    {
+      "id": "answers",
+      "title": "What a *good answer* sounds like",
+      "nav": "Good and bad answers",
+      "tone": "sand",
+      "lead": "Look for what they left out, too.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "Can you show me it live?",
+              "rows": [
+                {
+                  "label": "Good",
+                  "text": "The real page, on a call, and they refresh it when you ask.",
+                  "accent": true
+                },
+                {
+                  "label": "Bad",
+                  "text": "\"I'll send you a screenshot.\""
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "title": "What happens if it doesn't work?",
+              "rows": [
+                {
+                  "label": "Good",
+                  "text": "The refund rules, in writing, before you pay.",
+                  "accent": true
+                },
+                {
+                  "label": "Bad",
+                  "text": "\"It always works.\""
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "title": "Can I have till tomorrow?",
+              "rows": [
+                {
+                  "label": "Good",
+                  "text": "\"Yes, take your time.\"",
+                  "accent": true
+                },
+                {
+                  "label": "Bad",
+                  "text": "\"The price goes up tonight.\""
+                }
+              ]
+            },
+            {
+              "n": 4,
+              "title": "What does a normal person get?",
+              "rows": [
+                {
+                  "label": "Good",
+                  "text": "They tell you about the people who got nothing, too.",
+                  "accent": true
+                },
+                {
+                  "label": "Bad",
+                  "text": "They only talk about their best one."
+                }
+              ]
+            },
+            {
+              "n": 5,
+              "title": "Can I talk to somebody who didn't do well?",
+              "rows": [
+                {
+                  "label": "Good",
+                  "text": "A name, or an honest reason why not.",
+                  "accent": true
+                },
+                {
+                  "label": "Bad",
+                  "text": "They get annoyed that you asked."
+                }
+              ]
+            },
+            {
+              "n": 6,
+              "title": "What exactly do I get, and for how long?",
+              "rows": [
+                {
+                  "label": "Good",
+                  "text": "A list, with dates on it.",
+                  "accent": true
+                },
+                {
+                  "label": "Bad",
+                  "text": "\"Everything you need.\""
+                }
+              ]
+            },
+            {
+              "n": 7,
+              "title": "Who's going to help me?",
+              "rows": [
+                {
+                  "label": "Good",
+                  "text": "A name, how you reach them, and how fast they answer.",
+                  "accent": true
+                },
+                {
+                  "label": "Bad",
+                  "text": "\"The team.\""
+                }
+              ]
+            },
+            {
+              "n": 8,
+              "title": "What else will I have to pay for?",
+              "rows": [
+                {
+                  "label": "Good",
+                  "text": "Every tool and what it costs a month.",
+                  "accent": true
+                },
+                {
+                  "label": "Bad",
+                  "text": "You find out after you've paid."
+                }
+              ]
+            },
+            {
+              "n": 9,
+              "title": "What can I try for free first?",
+              "rows": [
+                {
+                  "label": "Good",
+                  "text": "Something you can really use tonight.",
+                  "accent": true
+                },
+                {
+                  "label": "Bad",
+                  "text": "\"I can't show you until you're in.\""
+                }
+              ]
+            },
+            {
+              "n": 10,
+              "title": "What's the full name of the company, and where is it?",
+              "rows": [
+                {
+                  "label": "Good",
+                  "text": "A company name and address that you can look up.",
+                  "accent": true
+                },
+                {
+                  "label": "Bad",
+                  "text": "Only an Instagram name."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live",
+      "title": "Check a screenshot *live*",
+      "nav": "Check a screenshot live",
+      "lead": "A screenshot can't prove anything on its own. **We made this one by typing a new number into our own browser.**",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/before-you-buy-a-course/img/fake.jpg",
+            "alt": "The same YouTube view count twice: 2.6M is real, 48M was typed in by us",
+            "frame": "plain",
+            "caption": "Same video. We blurred it, because it isn't their fault."
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Get on a video call",
+              "text": "And ask them to share their screen."
+            },
+            {
+              "title": "Ask them to refresh the page",
+              "text": "A typed-in number goes away when the page loads again. That alone catches most of these."
+            },
+            {
+              "title": "Ask them to change the dates",
+              "text": "From the last 28 days to the last 7, then back. The numbers and the graph should move."
+            },
+            {
+              "title": "Look at the address bar",
+              "text": "It should be the real site, like **studio.youtube.com**."
+            },
+            {
+              "title": "Now search the channel yourself",
+              "text": "On your own phone. Subscribers are public, and so are the views on each video. If the big number is on the last 28 days, you should see videos that got watched."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**It still isn't perfect.** Somebody can build a whole fake page, or show you a channel that isn't theirs. So do the next part as well."
+        },
+        {
+          "type": "p",
+          "text": "One more thing. If they want **your** screen, or a code from your phone, leave the call. They don't need it."
+        }
+      ]
+    },
+    {
+      "id": "search",
+      "title": "Look them up",
+      "nav": "Look them up",
+      "tone": "sand",
+      "lead": "Five minutes, before you go to bed.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Search their name with the word scam",
+              "text": "Then with **review**, then with **complaint**. Do the company name too."
+            },
+            {
+              "title": "Read the bad ones properly",
+              "text": "One angry person can happen to anybody. Ten people saying the same thing is different."
+            },
+            {
+              "title": "Don't trust perfect reviews",
+              "text": "They can be made up."
+            },
+            {
+              "title": "Found nothing?",
+              "text": "That doesn't mean they're honest. It could be a new name."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "That's what the consumer watchdog in the US tells people to do. [Read its page on coaching scams](https://consumer.ftc.gov/articles/when-business-offer-or-coaching-program-scam)."
+        },
+        {
+          "type": "copy",
+          "label": "Let Claude read their sales page",
+          "text": "I'm thinking about paying for an online course. Here's their sales page, and what they told me:\n\n[paste all of it]\n\n1. List every promise they make about money, views or time. Copy their exact words.\n2. For each one, tell me if they gave any proof, and if I could check it myself.\n3. Tell me what they haven't said: the refund rules, the company name, extra costs, what normal people get.\n4. Search the company's name and the person's name with the words scam, review and complaint. Give me the links. If you can't find anything, say so. Don't guess.\n5. Give me the five questions I should still ask them.\n\nDon't tell me if I should buy it. I'll decide."
+        },
+        {
+          "type": "p",
+          "text": "Open the links it gives you. **Claude can miss things, so don't let it decide for you.**"
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/before-you-buy-a-course/img/citizens.jpg",
+            "alt": "Citizens Advice: how to recognise a scam",
+            "frame": "plain",
+            "caption": "In the UK, start here. Tap to read it.",
+            "href": "https://www.citizensadvice.org.uk/consumer/scams/check-if-something-might-be-a-scam/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "leave",
+      "title": "When to *walk away*",
+      "nav": "When to walk away",
+      "lead": "You don't need all ten for these. **One's enough.**",
+      "blocks": [
+        {
+          "type": "cards",
+          "items": [
+            {
+              "icon": "x",
+              "title": "You have to pay today",
+              "text": "If it's a good deal today, it's a good deal tomorrow."
+            },
+            {
+              "icon": "x",
+              "title": "They guarantee you money",
+              "text": "Nobody can. The US watchdog says a promise like that is [a sign of a scam](https://consumer.ftc.gov/articles/when-business-offer-or-coaching-program-scam)."
+            },
+            {
+              "icon": "x",
+              "title": "They want gift cards, crypto or a bank transfer to a person",
+              "text": "Those are really hard to get back."
+            },
+            {
+              "icon": "x",
+              "title": "They tell you to borrow for it",
+              "text": "If you'd have to borrow, use the free stuff first."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/before-you-buy-a-course/img/urgency.jpg",
+            "alt": "The UK government's Stop! Think Fraud page on false urgency",
+            "frame": "plain",
+            "caption": "The UK government says it too. Tap to read it.",
+            "href": "https://stopthinkfraud.campaign.gov.uk/how-to-spot-fraud/recognise-the-tactics/"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Selling a course **isn't** a red flag by itself. Neither is a silly car. Look at what they do when you ask a question."
+        }
+      ]
+    },
+    {
+      "id": "paid",
+      "title": "Already *paid?*",
+      "nav": "Already paid?",
+      "tone": "sand",
+      "lead": "It happens to smart people. Do these now.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Ask for your money back, in writing",
+              "text": "Say what they promised and what you got. Keep it short."
+            },
+            {
+              "title": "Call your bank or card company",
+              "text": "Tell them what happened and ask what they can do. The sooner you call, the better."
+            },
+            {
+              "title": "Save everything",
+              "text": "Messages, emails, the sales page and your receipt, before any of it gets deleted."
+            },
+            {
+              "title": "Report it",
+              "text": "In the US: [reportfraud.ftc.gov](https://reportfraud.ftc.gov). In the UK: [Citizens Advice tells you who to call](https://www.citizensadvice.org.uk/consumer/scams/reporting-a-scam/)."
+            },
+            {
+              "title": "Watch out for the next one",
+              "text": "If somebody contacts you and says they'll get your money back for a fee, that's usually another scam."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "title": "What *you've got now*",
+      "nav": "What you've got now",
+      "lead": "Fifteen minutes, and you know a lot more than most people do when they pay.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "legit-end",
+          "title": "You now have",
+          "items": [
+            {
+              "title": "All ten answers, in writing"
+            },
+            {
+              "title": "Their numbers, checked live"
+            },
+            {
+              "title": "A search of their name"
+            },
+            {
+              "title": "A night to think about it"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Then you decide.** Follow me for more like this."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Follow @kevis.marr",
+              "href": "https://www.instagram.com/kevis.marr/",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this page can't do",
+          "tone": "sand",
+          "paras": [
+            "**It can't tell you if a course is good.** Somebody can pass all ten and still not be right for you.",
+            "**It isn't legal advice.** Refund rules are different in every country, so check yours.",
+            "**We sell coaching ourselves.** So ask us the same ten questions."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "",
+    "ids": []
+  },
+  "vsl": {
+    "title": "",
+    "body": []
+  },
+  "sources": [
+    "US Federal Trade Commission, When a Business Offer or Coaching Program Is a Scam: consumer.ftc.gov/articles/when-business-offer-or-coaching-program-scam.",
+    "UK government, Stop! Think Fraud: stopthinkfraud.campaign.gov.uk/how-to-spot-fraud/recognise-the-tactics.",
+    "Citizens Advice: check if something might be a scam.",
+    "The view count: a public video on YouTube's own channel, 2.6M views. We changed it to 48M in our own browser on 31 December 2026."
+  ]
+}

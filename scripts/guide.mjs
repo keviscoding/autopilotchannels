@@ -173,8 +173,8 @@ function floor(spec, bad) {
   const stepCopy = [...nodes(spec.sections)].some((o) => o.copy && typeof o.copy.text === 'string');
   if (!stepCopy && ![...HANDS_ON].some((t) => types.has(t))) bad(`floor: no sandbox block (${[...HANDS_ON].join(', ')}): the reader must be able to do what the video showed, on the page`);
   if ((spec.sources || []).length < FLOOR.sources) bad(`floor: ${(spec.sources || []).length} sources, name at least ${FLOOR.sources} (where every number and screen comes from)`);
-  if ((spec.proof?.ids || []).length < FLOOR.proofs) bad(`floor: ${(spec.proof?.ids || []).length} proof, the floor is ${FLOOR.proofs} real results that fit this page`);
-  if (!spec.proof?.title || !spec.vsl?.title) bad('floor: the proof and VSL sections need their own titles written for this page');
+  if (!spec.noPitch && (spec.proof?.ids || []).length < FLOOR.proofs) bad(`floor: ${(spec.proof?.ids || []).length} proof, the floor is ${FLOOR.proofs} real results that fit this page`);
+  if (!spec.noPitch && (!spec.proof?.title || !spec.vsl?.title)) bad('floor: the proof and VSL sections need their own titles written for this page');
   const og = spec.meta?.ogImage;
   if (!og) bad('floor: no meta.ogImage (render the page top with og.py, 1200x630)');
   else if (fs.existsSync(path.join(PUBLIC, og))) {
@@ -249,8 +249,8 @@ function check() {
       walk(s.blocks);
     }
     for (const id of spec.proof?.ids || []) if (!proofs.has(id)) bad(`unknown proof id "${id}" (add it to src/guides/proof.ts from the real proof pool)`);
-    if (!spec.proof?.ids?.length) bad('proof needs at least one real client result');
-    if (!(spec.vsl?.body || []).length) bad('vsl needs a body');
+    if (!spec.noPitch && !spec.proof?.ids?.length) bad('proof needs at least one real client result');
+    if (!spec.noPitch && !(spec.vsl?.body || []).length) bad('vsl needs a body');
     // the clean-URL page
     const page = path.join(PUBLIC, 'guide', spec.slug, 'index.html');
     if (!fs.existsSync(page)) bad(`missing public/guide/${spec.slug}/index.html (run npm run guide:pages)`);

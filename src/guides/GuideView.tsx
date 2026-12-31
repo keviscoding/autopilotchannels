@@ -133,12 +133,16 @@ export default function GuideView({ spec }: { spec: GuideSpec }) {
                     <a href={`#${s.id}`} onClick={goto(s.id)}>{s.nav || s.title}</a>
                   </li>
                 ))}
-                <li>
-                  <a href="#results" onClick={goto('results')}>Real results</a>
-                </li>
-                <li>
-                  <a href="#training" onClick={goto('training')}>The free training</a>
-                </li>
+                {!spec.noPitch && (
+                  <>
+                    <li>
+                      <a href="#results" onClick={goto('results')}>Real results</a>
+                    </li>
+                    <li>
+                      <a href="#training" onClick={goto('training')}>The free training</a>
+                    </li>
+                  </>
+                )}
               </ol>
             </nav>
           </div>
@@ -156,6 +160,7 @@ export default function GuideView({ spec }: { spec: GuideSpec }) {
         </section>
       ))}
 
+      {!spec.noPitch && (<>
       <section className="gd-sec gd-sec--sand" id="results">
         <div className="container gd-sec__in">
           <span className="gd-sec__kicker">Skin in the game</span>
@@ -191,6 +196,8 @@ export default function GuideView({ spec }: { spec: GuideSpec }) {
           <p className="gd-vsl-sec__small">On demand, free. Scroll past the video and you will see what clients did with it.</p>
         </div>
       </section>
+
+      </>)}
 
       <footer className="footer gd-foot">
         <div className="container">
