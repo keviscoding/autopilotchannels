@@ -1,0 +1,586 @@
+{
+  "slug": "who-to-trust",
+  "keyword": "GURU",
+  "alsoWords": [
+    "MIRROR"
+  ],
+  "video": {
+    "job": "advice-1231",
+    "title": "YouTube Advice: Myth or Fact",
+    "ref": "my reel"
+  },
+  "promise": "A ten-minute check-up on your best and worst video, ten pieces of YouTube advice checked, and the message that checks the next one.",
+  "asOf": "31 December 2026",
+  "meta": {
+    "title": "YouTube advice: myth or fact? | HeadStart Channels",
+    "description": "Check your best video against your worst, then see ten common tips with YouTube's own page for each. Free.",
+    "ogImage": "/guide/who-to-trust/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free, all on this page",
+    "title": "Stop guessing. *Check it.*",
+    "sub": "First, find out what's wrong with your own videos. Then see **ten bits of advice, myth or fact,** with YouTube's page for each.",
+    "fan": [
+      {
+        "src": "/guide/who-to-trust/img/fan-faq.jpg",
+        "alt": "YouTube Help: tags are not important, and you don't need to upload daily",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/who-to-trust/img/fan-intro.jpg",
+        "alt": "YouTube Help: the intro number, how many people still watched after 30 seconds",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "A ten-minute check-up",
+      "Ten tips checked",
+      "Two messages for Claude"
+    ]
+  },
+  "sections": [
+    {
+      "id": "check",
+      "title": "Your best video *next to your worst*",
+      "nav": "Best video vs worst",
+      "lead": "Ten minutes, on a computer. **Do this before you make another one.**",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Open YouTube Studio and click Content",
+              "text": "Click the word **Views** to put them in order."
+            },
+            {
+              "title": "Pick your best and your worst",
+              "text": "From the last few months. Both need at least 100 views and have to be a minute long, or YouTube might not show the number."
+            },
+            {
+              "title": "Click Insights on each one",
+              "text": "Then the **Engagement** tab. You're looking for the graph of who kept watching."
+            },
+            {
+              "title": "Write down the number at 30 seconds",
+              "text": "YouTube calls it **Intro.** Posted it yesterday? Wait. The graph takes a day or two."
+            },
+            {
+              "title": "Screenshot both graphs",
+              "text": "You need them in a minute."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/who-to-trust/img/intro.jpg",
+            "alt": "YouTube Help: what the intro number means and how to make it better",
+            "frame": "plain",
+            "caption": "What the number means, from YouTube. Tap to read it.",
+            "href": "https://support.google.com/youtube/answer/9314415?hl=en"
+          }
+        },
+        {
+          "type": "p",
+          "text": "**No videos yet?** Skip to [the ten bits of advice](#advice), and come back when you've got two."
+        }
+      ]
+    },
+    {
+      "id": "read",
+      "title": "What the two numbers *tell you*",
+      "nav": "What the numbers tell you",
+      "tone": "sand",
+      "lead": "**These numbers are examples.** Yours will be different.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "70% and 68%",
+              "rows": [
+                {
+                  "label": "What it means",
+                  "text": "Nearly the same. The people who clicked liked both. Not enough people wanted the second idea."
+                },
+                {
+                  "label": "Do this",
+                  "text": "Change the idea. Keep how you start.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "title": "70% and 35%",
+              "rows": [
+                {
+                  "label": "What it means",
+                  "text": "They clicked and left. The title told them one thing and the start gave them something else, or it was slow."
+                },
+                {
+                  "label": "Do this",
+                  "text": "Keep the idea. Fix the first 30 seconds.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "title": "35% and 33%",
+              "rows": [
+                {
+                  "label": "What it means",
+                  "text": "Both lose people early. So it's how you start all your videos."
+                },
+                {
+                  "label": "Do this",
+                  "text": "Fix the start first. You can't judge the ideas yet.",
+                  "accent": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "How big's a real gap? **We'd call it a gap at ten points.** That's our own rule, not YouTube's."
+        },
+        {
+          "type": "p",
+          "text": "We're comparing who kept watching, and not clicks. [YouTube says](https://support.google.com/youtube/answer/7628154?hl=en) not to decide anything from clicks when only a few people have been shown the video."
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "title": "Now ask Claude *why*",
+      "nav": "Ask Claude why",
+      "lead": "New chat. Add your two screenshots. The free one's fine.",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "The check-up",
+          "note": "Fill in four things and the message changes with you.",
+          "fields": [
+            {
+              "key": "best",
+              "label": "Your best title",
+              "placeholder": "The Man Who Got Locked in a Zoo"
+            },
+            {
+              "key": "bestn",
+              "label": "Its 30 second number",
+              "placeholder": "70%"
+            },
+            {
+              "key": "worst",
+              "label": "Your worst title",
+              "placeholder": "How Zoos Work"
+            },
+            {
+              "key": "worstn",
+              "label": "Its 30 second number",
+              "placeholder": "35%"
+            }
+          ],
+          "items": [
+            {
+              "title": "What did the best one do?",
+              "where": "Message 1",
+              "text": "I've got two videos on the same channel.\n\nMy best one: {best}\nStill watching after 30 seconds: {bestn}\n\nMy worst one: {worst}\nStill watching after 30 seconds: {worstn}\n\nI've attached a screenshot of the watching graph for both, and here are the first 30 seconds of both scripts:\n[paste them]\n\nWhat did my best video do that this one didn't?\n\nRules:\n- Only use what you can see here. If you can't tell, say so.\n- First tell me if it was the idea or the first 30 seconds.\n- Then give me one thing to fix. Not five.\n- Show me the fix: write the first 30 seconds of my next video with it in.\n- Don't tell me to post more, use tags or change my niche."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Here's the kind of answer you want.** We made this one up to show you."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Best",
+            "Worst"
+          ],
+          "rows": [
+            [
+              "The Man Who Got Locked in a Zoo",
+              "How Zoos Work"
+            ],
+            [
+              "**First line:** It's six o'clock, the gates just locked, and something behind you is breathing.",
+              "**First line:** Zoos have been around for a very long time. Let's look at how they work."
+            ],
+            [
+              "You're in the story straight away.",
+              "It's a lesson, and nobody's in it."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**One fix:** start with a person who has a problem. So the second one becomes: **You look after 400 animals. One of them just got out. What do you do first?**"
+        },
+        {
+          "type": "p",
+          "text": "Put that one fix in your next video and look at the number again. **One fix per video,** or you won't know which one worked."
+        }
+      ]
+    },
+    {
+      "id": "advice",
+      "title": "Ten bits of advice, *checked*",
+      "nav": "Ten bits of advice, checked",
+      "tone": "sand",
+      "lead": "What people say, what YouTube says, and what I'd do.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "You have to post every day",
+              "rows": [
+                {
+                  "label": "Myth.",
+                  "text": "It looked at this for years. How much time you leave between videos doesn't match up with how your views grow."
+                },
+                {
+                  "label": "So",
+                  "text": "Post when it's good. But don't vanish either: uploading less than usual is on its list of reasons views can drop.",
+                  "accent": true
+                },
+                {
+                  "label": "Page",
+                  "text": "[Read it on YouTube's site](https://support.google.com/youtube/answer/141805?hl=en)"
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "title": "One bad video ruins your channel",
+              "rows": [
+                {
+                  "label": "Myth.",
+                  "text": "It looks at how people react to each video. Your channel drops when people stop watching most of your videos."
+                },
+                {
+                  "label": "So",
+                  "text": "Leave it up and make the next one.",
+                  "accent": true
+                },
+                {
+                  "label": "Page",
+                  "text": "[Read it on YouTube's site](https://support.google.com/youtube/answer/141805?hl=en)"
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "title": "You need the right tags",
+              "rows": [
+                {
+                  "label": "Myth.",
+                  "text": "Its answer is two words: \"Not important.\" They mostly help when people spell something wrong."
+                },
+                {
+                  "label": "So",
+                  "text": "Skip them. Spend that time on the title.",
+                  "accent": true
+                },
+                {
+                  "label": "Page",
+                  "text": "[Read it on YouTube's site](https://support.google.com/youtube/answer/141805?hl=en)"
+                }
+              ]
+            },
+            {
+              "n": 4,
+              "title": "You have to post at the perfect time",
+              "rows": [
+                {
+                  "label": "Myth.",
+                  "text": "It isn't known to change how a video does in the long run. It can help the first few hours."
+                },
+                {
+                  "label": "So",
+                  "text": "Post when you're free. Live streams are different.",
+                  "accent": true
+                },
+                {
+                  "label": "Page",
+                  "text": "[Read it on YouTube's site](https://support.google.com/youtube/answer/141805?hl=en)"
+                }
+              ]
+            },
+            {
+              "n": 5,
+              "title": "A break kills your channel",
+              "rows": [
+                {
+                  "label": "Myth.",
+                  "text": "It studied thousands of channels that took one, and the length of the break didn't match any change in views."
+                },
+                {
+                  "label": "So",
+                  "text": "Take the break. Your people might need a few videos to warm up again.",
+                  "accent": true
+                },
+                {
+                  "label": "Page",
+                  "text": "[Read it on YouTube's site](https://support.google.com/youtube/answer/141805?hl=en)"
+                }
+              ]
+            },
+            {
+              "n": 6,
+              "title": "Eight minutes is the perfect length",
+              "rows": [
+                {
+                  "label": "Myth.",
+                  "text": "There's no perfect length."
+                },
+                {
+                  "label": "So",
+                  "text": "Stop when you've said it. Don't stretch it.",
+                  "accent": true
+                },
+                {
+                  "label": "Page",
+                  "text": "[Read it on YouTube's site](https://support.google.com/youtube/answer/16559651?hl=en)"
+                }
+              ]
+            },
+            {
+              "n": 7,
+              "title": "Shorts confuse the algorithm",
+              "rows": [
+                {
+                  "label": "Myth.",
+                  "text": "Trying a new format doesn't confuse it."
+                },
+                {
+                  "label": "So",
+                  "text": "Try them if you want to. Just know that people who like your Shorts won't always watch your long ones.",
+                  "accent": true
+                },
+                {
+                  "label": "Page",
+                  "text": "[Read it on YouTube's site](https://support.google.com/youtube/answer/16559651?hl=en)"
+                }
+              ]
+            },
+            {
+              "n": 8,
+              "title": "You can't get paid for AI videos",
+              "rows": [
+                {
+                  "label": "Myth.",
+                  "text": "It won't pay for videos made from the same template again and again. You can use tools, but the video needs your own idea in it and has to teach people something or entertain them."
+                },
+                {
+                  "label": "So",
+                  "text": "Let Claude make the video. Make each one different, and check the facts.",
+                  "accent": true
+                },
+                {
+                  "label": "Page",
+                  "text": "[Read it on YouTube's site](https://support.google.com/youtube/answer/1311392?hl=en)"
+                }
+              ]
+            },
+            {
+              "n": 9,
+              "title": "Changing the title can save a video",
+              "rows": [
+                {
+                  "label": "Fact.",
+                  "text": "It can be a good way to get more views. But don't change what's working."
+                },
+                {
+                  "label": "So",
+                  "text": "Only do it if people are seeing the video and not clicking.",
+                  "accent": true
+                },
+                {
+                  "label": "Page",
+                  "text": "[Read it on YouTube's site](https://support.google.com/youtube/answer/141805?hl=en)"
+                }
+              ]
+            },
+            {
+              "n": 10,
+              "title": "The first 30 seconds matter most",
+              "rows": [
+                {
+                  "label": "Fact.",
+                  "text": "It gives you a number for this, called Intro: how many people were still watching after 30 seconds. It doesn't say it's the one thing that decides everything."
+                },
+                {
+                  "label": "So",
+                  "text": "Look at yours. The check-up's at the top of this page.",
+                  "accent": true
+                },
+                {
+                  "label": "Page",
+                  "text": "[Read it on YouTube's site](https://support.google.com/youtube/answer/9314415?hl=en)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/who-to-trust/img/tags.jpg",
+            "alt": "YouTube Help: How important are tags? Not important",
+            "frame": "plain",
+            "caption": "They really do say it like that. Tap to read it.",
+            "href": "https://support.google.com/youtube/answer/141805?hl=en"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/who-to-trust/img/daily.jpg",
+            "alt": "YouTube Help: you do not need to upload daily or once a week",
+            "frame": "plain",
+            "caption": "And this is the daily one. Tap to read it.",
+            "href": "https://support.google.com/youtube/answer/141805?hl=en"
+          }
+        }
+      ]
+    },
+    {
+      "id": "find",
+      "title": "Check *the next one yourself*",
+      "nav": "Check the next one yourself",
+      "lead": "Somebody will tell you something new tomorrow. **Don't argue. Paste it in.**",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "Find the official page",
+          "note": "Put in what they told you.",
+          "fields": [
+            {
+              "key": "tip",
+              "label": "What they said",
+              "placeholder": "If you delete a video, YouTube punishes your channel."
+            }
+          ],
+          "items": [
+            {
+              "title": "Is it true?",
+              "where": "Message 2",
+              "text": "Somebody told me this about YouTube:\n\n{tip}\n\nSearch the web and find YouTube's own page about it. Only support.google.com/youtube, blog.youtube or a video from YouTube itself.\n\nGive me:\n1. The link.\n2. The exact sentence on that page.\n3. One of these: YouTube says this, YouTube says the opposite, or YouTube doesn't say.\n4. What I should do about it, in one line.\n\nIf there's no page, tell me it's just their opinion. Don't use blogs, courses or other creators, and don't guess."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Open the link",
+              "text": "It should start with support.google.com/youtube or blog.youtube."
+            },
+            {
+              "title": "Look for the sentence",
+              "text": "Press Ctrl and F, or Cmd and F on a Mac, and paste a few words of it. **If it's not on the page, Claude got it wrong.**"
+            },
+            {
+              "title": "Check the date",
+              "text": "YouTube changes things. An old page can be wrong now."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**No page?** Then it's an opinion. That goes for me too. An opinion can still be right, so try it on two videos and look at your own numbers."
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "title": "What *you've got now*",
+      "nav": "What you've got now",
+      "tone": "sand",
+      "lead": "Ten minutes, and it's your own numbers now.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "guru-end",
+          "title": "You now have",
+          "items": [
+            {
+              "title": "Your best and worst, side by side"
+            },
+            {
+              "title": "The idea or the start: which one it was"
+            },
+            {
+              "title": "One fix for your next video"
+            },
+            {
+              "title": "Ten tips you can stop worrying about"
+            },
+            {
+              "title": "A way to check the next one"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Do the check-up again after your next video.** Want help reading yours? Send me the word CHANNEL and tell me your two numbers."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Message me CHANNEL",
+              "href": "https://ig.me/m/kevis.marr",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this can't tell you",
+          "tone": "sand",
+          "paras": [
+            "**Two videos is a small check.** If you've got ten, do your best three and your worst three.",
+            "**A video can do badly for reasons you can't see.** Maybe fewer people cared about that topic that week.",
+            "**Claude only knows what you give it.** It can't see inside your channel.",
+            "**YouTube can change these pages.** We read them all on 31 December 2026."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people we worked with",
+    "lead": "They didn't use this page. These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "leandro_views",
+      "fahad"
+    ]
+  },
+  "vsl": {
+    "title": "Got your one fix? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "YouTube Help, read on 31 December 2026: performance questions (support.google.com/youtube/answer/141805), how recommendations work (16559651), who kept watching (9314415), click rates (7628154), what it won't pay for (1311392).",
+    "70, 68, 35 and 33 are examples. So are the two first lines."
+  ]
+}
