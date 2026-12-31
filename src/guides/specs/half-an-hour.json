@@ -1,0 +1,550 @@
+{
+  "slug": "half-an-hour",
+  "keyword": "SOFA",
+  "video": {
+    "job": "time-1231",
+    "title": "She had no time after her 9 to 5",
+    "ref": "my reel"
+  },
+  "promise": "The half hour step by step, four messages for Claude, a seven-evening plan, and versions for a job, uni and kids.",
+  "asOf": "31 December 2026",
+  "meta": {
+    "title": "A YouTube video in half an hour a night | HeadStart Channels",
+    "description": "Ten minutes to find it, ten to check it, then Claude makes it while you sleep. Free.",
+    "ogImage": "/guide/half-an-hour/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free, all on this page",
+    "title": "You've got *half an hour.*",
+    "sub": "Ten minutes to find it. Ten to check the facts. **Then Claude makes it, and you go to bed.**",
+    "fan": [
+      {
+        "src": "/guide/half-an-hour/img/fan-daily.jpg",
+        "alt": "YouTube Help: you don't need to upload daily",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/half-an-hour/img/fan-lights.jpg",
+        "alt": "A YouTube search showing small channels doing well this month",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Four messages for Claude",
+      "A seven-evening plan",
+      "Job, uni or kids"
+    ]
+  },
+  "sections": [
+    {
+      "id": "need",
+      "title": "Do this *once*",
+      "nav": "Do this once",
+      "lead": "Not tonight's half hour. **This is the setup, and you only do it one time.**",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Get Claude on your computer",
+              "text": "The free one's fine for ideas and scripts. To make the whole video, you need the desktop app and a paid plan."
+            },
+            {
+              "title": "Make a folder called videos",
+              "text": "In the app, open the **Code** tab and pick that folder."
+            },
+            {
+              "title": "Do one test before you trust it with a night",
+              "text": "Ask it for a ten second video first. It'll ask to install a few free things. Say yes to the ones you understand, and ask it what the others are."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Never let it run all night the first time.** Do the ten second one while you're awake. That's where things go wrong."
+        },
+        {
+          "type": "p",
+          "text": "**No paid plan?** Do messages 1 and 2 free. Then read the script into your phone and put pictures on it in [YouTube Create](https://www.youtube.com/creators/create/youtube-create-app/). It's free, but not everybody can get it."
+        }
+      ]
+    },
+    {
+      "id": "half",
+      "title": "The *half hour*",
+      "nav": "The half hour",
+      "tone": "sand",
+      "lead": "Set a timer. We use a lighthouse video all the way through, so you can see it.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "Minutes 0 to 10: find one",
+              "rows": [
+                {
+                  "label": "You",
+                  "text": "Search a topic on YouTube. Press **Filters**, then **This month**. Look for a small channel with a lot more views than subscribers."
+                },
+                {
+                  "label": "Ours",
+                  "text": "How Lighthouses Spun 3-Ton Lenses Without Electricity. 523K views, 926 subscribers.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "title": "Minutes 10 to 20: Claude writes, you check",
+              "rows": [
+                {
+                  "label": "You",
+                  "text": "Send messages 1 and 2. Then open the five links with a star."
+                },
+                {
+                  "label": "Ours",
+                  "text": "What Lighthouse Keepers Ate When No Boat Could Land. The same person would click it, and it's a new question.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "title": "Minutes 20 to 30: send it off",
+              "rows": [
+                {
+                  "label": "You",
+                  "text": "Save the script in your folder as script.txt. Send message 3. **Wait until it's asked its questions.** Then go to bed."
+                },
+                {
+                  "label": "Ours",
+                  "text": "Laptop open, plugged in, and set so it doesn't go to sleep.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 4,
+              "title": "In the morning: watch it",
+              "rows": [
+                {
+                  "label": "You",
+                  "text": "Put it on your phone and watch it on the train. Write down what bothers you and the time."
+                },
+                {
+                  "label": "Then",
+                  "text": "Nothing big? Post it. Something wrong? Send message 4 tonight.",
+                  "accent": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/half-an-hour/img/filter.jpg",
+            "alt": "YouTube search filters, with This month under Upload date",
+            "frame": "phone",
+            "caption": "Filters, then This month."
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/half-an-hour/img/lights.jpg",
+            "alt": "YouTube search this month for how lighthouses, names blurred: 523K views at the top",
+            "frame": "phone",
+            "caption": "This is what you're looking for. We blurred the names. Tap to search it yourself.",
+            "href": "https://www.youtube.com/results?search_query=how+lighthouses&sp=EgIIBA%253D%253D"
+          }
+        },
+        {
+          "type": "p",
+          "text": "**Ten minutes for facts is tight.** If you're not sure about one, cut it. Never post something you didn't check."
+        }
+      ]
+    },
+    {
+      "id": "messages",
+      "title": "The *four messages*",
+      "nav": "The four messages",
+      "lead": "Copy them in this order.",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "Message 1: the idea",
+          "note": "Fill it in with the video you found.",
+          "fields": [
+            {
+              "key": "title",
+              "label": "Its title",
+              "placeholder": "How Lighthouses Spun 3-Ton Lenses Without Electricity"
+            },
+            {
+              "key": "views",
+              "label": "Its views",
+              "placeholder": "523K"
+            },
+            {
+              "key": "subs",
+              "label": "Its subscribers",
+              "placeholder": "926"
+            }
+          ],
+          "items": [
+            {
+              "title": "Get five titles",
+              "where": "Any Claude chat",
+              "text": "I've got half an hour a night to make YouTube videos. Nobody's on camera, just a voice and drawings.\n\nThis video did much better than normal for a small channel this month:\nTitle: {title}\nViews: {views}\nSubscribers: {subs}\n\nTell me in one line why people clicked it. Then give me five titles of my own that the same person would click. Keep the kind of idea and change what it's about. Don't reword theirs.\n\nPut the easiest one to make first. Under 60 characters each, and only things with facts I can check."
+            }
+          ]
+        },
+        {
+          "type": "copy",
+          "label": "Message 2: the script",
+          "text": "I like this one: [paste the title]\n\nWrite me the script. About four minutes, in six parts, numbered 01 to 06. A voice reads it, over drawings.\n\nPart 01 starts in the middle of the story. No hello. Short sentences, words I'd say out loud. End each part with something they'll want to know.\n\nOnly use facts you've read on a page you opened. Under the script, give me a list of every fact with its link, and put a star next to the five I should check myself. If you can't find it, leave it out."
+        },
+        {
+          "type": "copy",
+          "label": "Message 3: make it tonight",
+          "text": "My script's in this folder. It's called script.txt, and it's in six numbered parts. Make the whole video while I sleep.\n\n1. The voice: use a free one that runs on this computer and that I'm allowed to use on a YouTube channel that makes money. One recording for each part.\n2. Turn your recordings back into text and compare them with my script. Fix any part that's wrong.\n3. The pictures: draw one for every sentence or two. Simple shapes, all the same style, big enough for a phone. No words in them.\n4. The edit: put each picture up when the voice gets to that line. Cut any gap longer than half a second. No music.\n5. Save it as video.mp4, wide, 1080p.\n6. Make three thumbnails, 1280 by 720, three words at most.\n\nBefore you start, tell me everything you need to install, and ask me all your questions now, in one message. After I answer, don't wait for me again. If something goes wrong, do the simplest thing that works and write it in notes.txt.\n\nWhen you're done, look at the video at ten different places and write in notes.txt what I should check in the morning. Don't upload it anywhere."
+        },
+        {
+          "type": "p",
+          "text": "Read what it wants to install before you say yes. **When it stops asking, leave it alone.** If it needs you again at 2 in the morning, it'll just wait. That's fine. You carry on tomorrow."
+        },
+        {
+          "type": "copy",
+          "label": "Message 4: fix it",
+          "text": "I watched it. Here's what bothered me, with the times:\n[paste your notes]\n\nFix only these. Don't change anything else, and don't remake the parts that were fine. Then tell me what you changed."
+        },
+        {
+          "type": "p",
+          "text": "Want to see one that's finished? We made a whole video with messages like these, and it's on this page."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Watch the finished one",
+              "href": "/guide/zero-to-monetized?source=guide-half-an-hour#make",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "week",
+      "title": "*Seven evenings,* one video",
+      "nav": "Seven evenings, one video",
+      "tone": "sand",
+      "lead": "This one's for your first video. **Half an hour each, and nothing's rushed.**",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "Pick what it's about",
+              "rows": [
+                {
+                  "label": "Tonight",
+                  "text": "Search one topic on YouTube, press **Filters, This month**, and write down three small channels that did well.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "title": "Pick the title",
+              "rows": [
+                {
+                  "label": "Tonight",
+                  "text": "Send message 1. Take the title you'd click yourself.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "title": "Get the script",
+              "rows": [
+                {
+                  "label": "Tonight",
+                  "text": "Send message 2. Read it out loud once.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 4,
+              "title": "Check the facts",
+              "rows": [
+                {
+                  "label": "Tonight",
+                  "text": "Open the five links with a star. Change what's wrong.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 5,
+              "title": "Let Claude make it",
+              "rows": [
+                {
+                  "label": "Tonight",
+                  "text": "Send message 3, answer its questions, and go to bed.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 6,
+              "title": "Watch it and fix it",
+              "rows": [
+                {
+                  "label": "Tonight",
+                  "text": "On your phone. Send message 4 with your list.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 7,
+              "title": "Post it",
+              "rows": [
+                {
+                  "label": "Tonight",
+                  "text": "Pick a thumbnail, upload it, and write down tomorrow's topic.",
+                  "accent": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "id": "sofa-week",
+          "title": "My first video",
+          "items": [
+            {
+              "title": "Evening 1: pick what it's about"
+            },
+            {
+              "title": "Evening 2: pick the title"
+            },
+            {
+              "title": "Evening 3: get the script"
+            },
+            {
+              "title": "Evening 4: check the facts"
+            },
+            {
+              "title": "Evening 5: let Claude make it"
+            },
+            {
+              "title": "Evening 6: watch it and fix it"
+            },
+            {
+              "title": "Evening 7: post it"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Missed a night? Do it tomorrow.** YouTube says you don't have to post every day, or even every week."
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/half-an-hour/img/daily.jpg",
+            "alt": "YouTube Help: you don't need to upload daily or once a week",
+            "frame": "plain",
+            "caption": "Tap to read it on YouTube's site.",
+            "href": "https://support.google.com/youtube/answer/141805?hl=en"
+          }
+        }
+      ]
+    },
+    {
+      "id": "you",
+      "title": "Pick *your version*",
+      "nav": "Pick your version",
+      "lead": "It's the same half hour. It just goes in a different place.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "You've got a job",
+              "rows": [
+                {
+                  "label": "On the way there",
+                  "text": "Watch last night's video on your phone."
+                },
+                {
+                  "label": "On the way back",
+                  "text": "Search YouTube and pick one to work from."
+                },
+                {
+                  "label": "At home",
+                  "text": "Send the messages. That's all that's left.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "title": "You're at uni",
+              "rows": [
+                {
+                  "label": "Between two classes",
+                  "text": "Pick the title and read the script."
+                },
+                {
+                  "label": "In the library",
+                  "text": "Check the facts. You're good at that already."
+                },
+                {
+                  "label": "Exams",
+                  "text": "Stop. Come back after. Nothing breaks.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "title": "You've got kids",
+              "rows": [
+                {
+                  "label": "While they eat",
+                  "text": "Search on your phone."
+                },
+                {
+                  "label": "When they're asleep",
+                  "text": "Send the messages. If somebody wakes up, close it and do it tomorrow."
+                },
+                {
+                  "label": "Take",
+                  "text": "Three nights for one video instead of one. That's still a video.",
+                  "accent": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pamela",
+      "title": "What happened to *Pamela*",
+      "nav": "What happened to Pamela",
+      "tone": "sand",
+      "lead": "She'd never posted a video in her life.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "\"I do it when my kids go to bed.\" **So that's when she did it.** She edits her own videos."
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/half-an-hour/img/pamela.jpg",
+            "alt": "Pamela's YouTube Studio: 40.3 million views in 28 days",
+            "frame": "plain",
+            "caption": "Her own screen: 40.3M views in the 28 days to 19 June 2026. Not typical. Most people get far less."
+          }
+        },
+        {
+          "type": "p",
+          "text": "I'm not showing you this so you expect it. **I'm showing you because of when she did it.**"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "title": "What *you've got now*",
+      "nav": "What you've got now",
+      "tone": "sand",
+      "lead": "Tonight, you only need ten minutes: find one.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "sofa-end",
+          "title": "You now have",
+          "items": [
+            {
+              "title": "Your half hour, minute by minute"
+            },
+            {
+              "title": "Four messages to paste"
+            },
+            {
+              "title": "A plan for seven evenings"
+            },
+            {
+              "title": "A version that fits your day"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Go and find one video before you sleep.** Want help picking? Send me the word CHANNEL and tell me what you found."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Message me CHANNEL",
+              "href": "https://ig.me/m/kevis.marr",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What half an hour can't do",
+          "tone": "sand",
+          "paras": [
+            "**Message 3 is a big one.** We made our finished video one step at a time, not in one night. If yours gets stuck, use the smaller messages on the page with the finished video.",
+            "**Your first one will take longer.** That's why the plan's got seven evenings in it.",
+            "**We can't tell you how long Claude needs.** A slow laptop and a long video take a lot longer. Start with four minutes.",
+            "**It might stop in the middle of the night.** Send it: carry on from where you stopped.",
+            "**Most channels grow slowly, and some don't grow.** Half an hour a night makes videos. It doesn't promise views."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people we worked with",
+    "lead": "They didn't use this page. These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "leandro_views",
+      "fahad"
+    ]
+  },
+  "vsl": {
+    "title": "Got your half hour? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "YouTube search and channel page, read signed out on 31 December 2026, names blurred.",
+    "YouTube Help: performance questions, support.google.com/youtube/answer/141805.",
+    "Pamela's YouTube Studio, shown on a recorded call, 23 May to 19 June 2026."
+  ]
+}
