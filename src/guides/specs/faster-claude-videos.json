@@ -1,0 +1,517 @@
+{
+  "slug": "faster-claude-videos",
+  "keyword": "LAPTOP",
+  "video": {
+    "job": "cloud-1231",
+    "title": "Claude Takes Forever To Make My YouTube Videos",
+    "ref": "my reel"
+  },
+  "promise": "Four ways to stop waiting for Claude: a rough version, one file per scene, the cloud, and a rented computer you delete after.",
+  "asOf": "31 December 2026",
+  "meta": {
+    "title": "Claude takes forever to make your videos? Four fixes | HeadStart Channels",
+    "description": "A rough version, one file per scene, the cloud, and a computer you rent by the hour. Exact steps and messages. Free.",
+    "ogImage": "/guide/faster-claude-videos/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free, all on this page",
+    "title": "Stop waiting *for your laptop.*",
+    "sub": "Four fixes. **The first two are free and you can do them tonight.** Then the cloud, then a big computer you rent.",
+    "fan": [
+      {
+        "src": "/guide/faster-claude-videos/img/fan-kill.jpg",
+        "alt": "DigitalOcean docs: how to destroy a Droplet",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/faster-claude-videos/img/fan-ssh.jpg",
+        "alt": "Claude docs: how to connect to another computer",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Four fixes",
+      "Five messages for Claude",
+      "How to delete it after"
+    ]
+  },
+  "sections": [
+    {
+      "id": "which",
+      "title": "Which one *do you need?*",
+      "nav": "Which one do you need?",
+      "lead": "Go down the list and stop at the first one that fits.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Your problem",
+            "Your fix"
+          ],
+          "rows": [
+            [
+              "**You're waiting just to see if it's any good**",
+              "[A rough version first](#rough)"
+            ],
+            [
+              "**You change one thing and it all starts again**",
+              "[One file for each scene](#scenes)"
+            ],
+            [
+              "**You need your laptop, or it can't stay on**",
+              "[The cloud](#cloud)"
+            ],
+            [
+              "**The video's long and nothing helps**",
+              "[Rent a big computer](#rent)"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**We haven't timed these.** So I won't tell you it's ten times faster. It depends on your laptop and your video. Time yours before and after."
+        }
+      ]
+    },
+    {
+      "id": "rough",
+      "title": "1. *A rough version* first",
+      "nav": "A rough version first",
+      "tone": "sand",
+      "lead": "Free. **You only wait for full quality once.**",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "Message 1: rough version",
+          "text": "Don't make the full quality video yet. Make me a rough one first.\n\n- 540p, and the fastest settings you've got.\n- The real voice and the real timing, so I can check them.\n- No effects, no color work, nothing fancy.\n- Put the scene number and the time small in the top corner.\n\nWhen it's done, stop and wait. I'll give you all my changes in one go. Only make the 1080p one when I say: make the final."
+        },
+        {
+          "type": "p",
+          "text": "Watch the rough one all the way through and write down everything. **Send all your changes in one message.** Ten small messages means ten waits."
+        }
+      ]
+    },
+    {
+      "id": "scenes",
+      "title": "2. *One file* for each scene",
+      "nav": "One file for each scene",
+      "lead": "Free. **Change scene four, and it only makes scene four again.**",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "Message 2: scenes",
+          "text": "From now on, build this video in scenes.\n\n1. Split it into scenes and save each one as its own file: scene_01.mp4, scene_02.mp4 and so on. Same size, same frame rate and same sound settings, so they join without being made again.\n2. Keep a list called scenes.txt: the scene, its lines, its pictures and how long it is.\n3. When I ask for a change, tell me which scenes it touches. Make only those again. Leave the others alone.\n4. Then join them all into final.mp4 without making them all again.\n\nBefore you start, tell me which things in this video go across more than one scene, like the voice or the music, and how you'll keep them smooth."
+        },
+        {
+          "type": "table",
+          "head": [
+            "You say",
+            "It makes again"
+          ],
+          "rows": [
+            [
+              "The boat in scene 4 is the wrong color",
+              "Scene 4"
+            ],
+            [
+              "Scene 7 is too slow",
+              "Scene 7, and then it joins them"
+            ],
+            [
+              "I don't like the voice",
+              "All of them. So pick the voice first."
+            ],
+            [
+              "Make the letters bigger everywhere",
+              "All of them. Ask for this in the rough one."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Already got a video that's one big file? Send message 2 anyway. It'll split it up once, and after that the changes are small."
+        }
+      ]
+    },
+    {
+      "id": "cloud",
+      "title": "3. *The cloud*",
+      "nav": "The cloud",
+      "tone": "sand",
+      "lead": "It runs on Claude's computers and not yours. **You can close your laptop and go to work.**",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**You need a paid Claude plan.** It uses up your normal limits, and there's no extra charge for the computer. [Claude's page](https://code.claude.com/docs/en/claude-code-on-the-web)."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Open the Claude app and click Code",
+              "text": "Or go to **claude.ai/code** in your browser."
+            },
+            {
+              "title": "Under the message box, change where it runs",
+              "text": "Open the menu, look under **Cloud**, and pick **Default**."
+            },
+            {
+              "title": "It asks for a repository?",
+              "text": "That's a folder on GitHub, and you don't need one. In your browser, at claude.ai/code, pick **No repository** or **Start from scratch**."
+            },
+            {
+              "title": "Add your script with the + button",
+              "text": "And your voice recording and pictures, if you've got them."
+            },
+            {
+              "title": "Send this",
+              "copy": {
+                "label": "Message 3: the cloud",
+                "text": "Make this video here in the cloud. I'm going to close my laptop.\n\nFirst, a test. Make a five second video with one line of voice and one picture, and give it to me as a file I can download. Tell me exactly where to click. Don't start the real one until I say I've got it.\n\nIf a website's blocked, tell me its name and what I should add in my environment's settings.\n\nThen make the real one from the script I attached. Save every scene as its own file. Don't use up the memory: this computer's got about 16 GB, so do a few scenes at a time. When you're done, check ten places in it and give me the file."
+              }
+            },
+            {
+              "title": "Get your test file, then say go",
+              "text": "Now you can close the laptop. Look at it from your phone whenever you want."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/faster-claude-videos/img/limits.jpg",
+            "alt": "Claude docs: cloud sessions have about 4 processors, 16 GB of memory and 30 GB of disk",
+            "frame": "plain",
+            "caption": "How big the cloud computer is. Tap to read it.",
+            "href": "https://code.claude.com/docs/en/cloud-environments"
+          }
+        },
+        {
+          "type": "p",
+          "text": "**It isn't a monster.** Four processors is about what a normal laptop's got. So it won't always be quicker. What you get is your laptop back."
+        },
+        {
+          "type": "p",
+          "text": "**It can only reach some websites at the start.** If it says one's blocked, open the settings next to the environment, go to **Network access**, and add that site. And download your video when it's done, because an old session can get cleared."
+        }
+      ]
+    },
+    {
+      "id": "rent",
+      "title": "4. *Rent* a big computer",
+      "nav": "Rent a big computer",
+      "lead": "For long videos. **This one costs money, so read the part about deleting it first.**",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "We use DigitalOcean here because its prices are easy to read. You don't have to use it, and nobody paid me to say it. A computer with 16 processors and 32 GB was **$0.50 an hour** on 31 December 2026. [Check the price today](https://www.digitalocean.com/pricing/droplets)."
+        },
+        {
+          "type": "table",
+          "head": [
+            "You use it for",
+            "You pay about"
+          ],
+          "rows": [
+            [
+              "One hour",
+              "$0.50"
+            ],
+            [
+              "A whole night, 8 hours",
+              "$4"
+            ],
+            [
+              "**You forget it for a month**",
+              "**Up to $336**"
+            ]
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "Step 1: get your key (5 minutes, once)",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "A key is how the big computer knows it's you. Send this to Claude in the **Code** tab, running on **your own** computer."
+            },
+            {
+              "type": "copy",
+              "label": "Message 4: my key",
+              "text": "Do I have an SSH key on this computer? Look for a file ending in .pub in my .ssh folder.\n\nIf I've got one, show me only the .pub one. If I haven't, make me one, and then show me only the .pub one.\n\nNever show me or send anybody the other file, the one without .pub. That one's private."
+            },
+            {
+              "type": "p",
+              "text": "Copy the line it shows you. It starts with **ssh-**."
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "Step 2: rent the computer (10 minutes)",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "title": "Make an account at DigitalOcean",
+                  "text": "You do this part yourself. Never give Claude your card or your password."
+                },
+                {
+                  "title": "Click Create, then Droplets",
+                  "text": "That's what they call a computer."
+                },
+                {
+                  "title": "Pick the place closest to you, and Ubuntu",
+                  "text": "Ubuntu is under **OS**."
+                },
+                {
+                  "title": "Pick the size",
+                  "text": "Look for **CPU-Optimized**, with 16 vCPUs and 32 GB. If you see a choice between v5 and Bundled, take **Bundled**. If you're not allowed that size yet, take the biggest one you can."
+                },
+                {
+                  "title": "Under Authentication, add your SSH key",
+                  "text": "Paste the line from step 1. Leave backups off."
+                },
+                {
+                  "title": "Look at the price per hour, then click Create Droplet",
+                  "text": "You're paying from now. Copy the IP address, the four numbers with dots."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "text": "The same steps, with pictures, are on [their page](https://docs.digitalocean.com/products/droplets/how-to/create/)."
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "Step 3: connect Claude to it (5 minutes)",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "title": "In the Code tab, open the menu for where it runs",
+                  "text": "Click **Add SSH connection**. Can't see it? Look in **Other machines**."
+                },
+                {
+                  "title": "In SSH host, type root@ and your IP address",
+                  "text": "Like this: root@203.0.113.10"
+                },
+                {
+                  "title": "Click Test connection",
+                  "text": "It asks if you trust it. It's the one you just rented, so check the address is right. Claude's page shows [how to check the key too](https://code.claude.com/docs/en/desktop-ssh)."
+                },
+                {
+                  "title": "Click Add SSH connection",
+                  "text": "Then choose a folder. You make one called **video** in step 4."
+                }
+              ]
+            },
+            {
+              "type": "figure",
+              "img": {
+                "src": "/guide/faster-claude-videos/img/ssh.jpg",
+                "alt": "Claude docs: open the environment selector and select Add SSH connection",
+                "frame": "plain",
+                "caption": "The first step, from Claude's own page. Tap to read it.",
+                "href": "https://code.claude.com/docs/en/desktop-ssh"
+              }
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "Step 4: send your files and make the video",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Open **Terminal** on a Mac, or **PowerShell** on Windows. Change the folder and the numbers to yours."
+            },
+            {
+              "type": "copy",
+              "label": "Send your folder up",
+              "text": "scp -r \"PATH-TO-YOUR-FOLDER\" root@203.0.113.10:video"
+            },
+            {
+              "type": "p",
+              "text": "Now start a session on that computer in the Claude app, pick the **video** folder, and send this."
+            },
+            {
+              "type": "copy",
+              "label": "Message 5: the big computer",
+              "text": "This is a computer I rented by the hour, so don't waste time.\n\nMy project's in the folder called video. First tell me how many processors and how much memory this machine's got.\n\nThen:\n1. Install what you need. Tell me what, in one list, and wait for my yes.\n2. Cut the video into pieces, one for each processor, at the end of a scene and never in the middle of a word.\n3. Make one piece on its own first. Time it, look at it, and tell me how much memory it used.\n4. Then make as many at the same time as the memory allows. Leave some free.\n5. Join them, check every join by looking and listening, and save it as final.mp4.\n\nWhen it's finished, tell me how long it took, the size of the file, and remind me to download it and delete this computer."
+            },
+            {
+              "type": "p",
+              "text": "**You can close your laptop if it'll take less than six hours.** Send your last message, wait two minutes after Claude starts answering, then close it. Longer than that? Leave it open. [Claude says why here](https://code.claude.com/docs/en/desktop-ssh)."
+            },
+            {
+              "type": "p",
+              "text": "When it's finished, bring the video home."
+            },
+            {
+              "type": "copy",
+              "label": "Bring it back",
+              "text": "scp root@203.0.113.10:video/final.mp4 ~/Downloads/"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/faster-claude-videos/img/trust.jpg",
+            "alt": "Claude docs: only connect to machines that you trust",
+            "frame": "plain",
+            "caption": "Only connect to a computer you rented yourself. Tap to read it.",
+            "href": "https://code.claude.com/docs/en/desktop-ssh"
+          }
+        }
+      ]
+    },
+    {
+      "id": "delete",
+      "title": "Now *delete it*",
+      "nav": "Now delete it",
+      "tone": "sand",
+      "lead": "**Turning it off isn't enough.** You still pay for it.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/faster-claude-videos/img/bill.jpg",
+            "alt": "DigitalOcean docs: you are still billed for Droplets that are powered off. To end billing, destroy the Droplet",
+            "frame": "plain",
+            "caption": "From their own page. Tap to read it.",
+            "href": "https://docs.digitalocean.com/products/droplets/details/pricing/"
+          }
+        },
+        {
+          "type": "checklist",
+          "id": "laptop-delete",
+          "title": "Before you go to bed",
+          "items": [
+            {
+              "title": "Watch the video on your own computer",
+              "text": "Not on the rented one. Make sure it opens and it's all there."
+            },
+            {
+              "title": "Click the computer's name, then Settings, then Destroy",
+              "text": "They ask you to type its name. This can't be undone, and that's why you watch it first."
+            },
+            {
+              "title": "Tick any snapshots or volumes too",
+              "text": "If you made any. They cost money on their own."
+            },
+            {
+              "title": "Look at your list of computers",
+              "text": "It should be empty."
+            },
+            {
+              "title": "Look at your bill tomorrow",
+              "text": "Just once. Then you know."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/faster-claude-videos/img/kill.jpg",
+            "alt": "DigitalOcean docs: click Settings and Destroy",
+            "frame": "plain",
+            "caption": "Where the button is. Tap to read it.",
+            "href": "https://docs.digitalocean.com/products/droplets/how-to/destroy/"
+          }
+        },
+        {
+          "type": "p",
+          "text": "**Put an alarm on your phone the second you rent it.** Call it: delete the computer."
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "title": "What *you've got now*",
+      "nav": "What you've got now",
+      "tone": "sand",
+      "lead": "Do number one tonight. You might not need the rest.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "laptop-end",
+          "title": "You now have",
+          "items": [
+            {
+              "title": "A rough version before every final one"
+            },
+            {
+              "title": "One file for each scene"
+            },
+            {
+              "title": "The cloud, for when you need your laptop"
+            },
+            {
+              "title": "A big computer, for long videos"
+            },
+            {
+              "title": "A way to stop paying for it"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Start with message 1 on the video you're making now.** Want help with yours? Send me the word CHANNEL and tell me how long it takes."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Message me CHANNEL",
+              "href": "https://ig.me/m/kevis.marr",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What we haven't checked",
+          "tone": "sand",
+          "paras": [
+            "**We didn't test all of this from start to finish today.** The steps come from Claude's and DigitalOcean's own pages, and we read them on 31 December 2026.",
+            "**We haven't measured how much time you save.** Anybody who gives you a number doesn't know your laptop.",
+            "**More processors don't help with everything.** Writing the script and thinking take the same time. Making the picture files and the video is what gets quicker.",
+            "**The rented computer is a bit technical.** Get stuck? Paste what you see into Claude and ask it what to click. If you don't like the idea, stop at number three."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people we worked with",
+    "lead": "They didn't use this page. These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "leandro_views",
+      "fahad"
+    ]
+  },
+  "vsl": {
+    "title": "Not waiting anymore? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Claude's docs, read on 31 December 2026: code.claude.com/docs/en/cloud-environments, claude-code-on-the-web, web-quickstart and desktop-ssh.",
+    "DigitalOcean, read on 31 December 2026: its Droplet price page, how billing works, how to create one and how to destroy one."
+  ]
+}
