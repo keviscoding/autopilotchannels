@@ -242,7 +242,7 @@
             },
             {
               "title": "Ask them to refresh the page",
-              "text": "A typed-in number goes away when the page loads again. That alone catches most of these."
+              "text": "A typed-in number goes away when the page loads again. If the number changes, leave."
             },
             {
               "title": "Ask them to change the dates",
@@ -396,7 +396,7 @@
             },
             {
               "title": "Watch out for the next one",
-              "text": "If somebody contacts you and says they'll get your money back for a fee, that's usually another scam."
+              "text": "If somebody contacts you and says they'll get your money back for a fee, that's often another scam."
             }
           ]
         }
