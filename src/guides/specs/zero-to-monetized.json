@@ -1,0 +1,982 @@
+{
+  "slug": "zero-to-monetized",
+  "keyword": "TOAST",
+  "video": {
+    "job": "laptop2-1231",
+    "title": "0 to monetized on YouTube in 2027",
+    "ref": "my zero to monetized reel"
+  },
+  "promise": "The whole plan with every prompt: ten pairs from Claude, how to check them, twelve ready ones, every message that makes the video, and the views you need.",
+  "asOf": "31 December 2026",
+  "meta": {
+    "title": "Zero to monetized on YouTube in 2027 | HeadStart Channels",
+    "description": "Mix two niches, check it on YouTube, let Claude make and edit the video, and work out the views you need. Every prompt, and one video made all the way through.",
+    "ogImage": "/guide/zero-to-monetized/og.jpg"
+  },
+  "hero": {
+    "kicker": "The whole plan, free",
+    "title": "Zero to monetized *on YouTube in 2027.*",
+    "sub": "Mix two niches, check it, make it. **Every prompt's here,** and we made one video all the way through so you can see it.",
+    "fan": [
+      {
+        "src": "/guide/zero-to-monetized/img/fan-duello.jpg",
+        "alt": "Duello Garage on YouTube: 1.31K subscribers",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/zero-to-monetized/img/fan-getaway.jpg",
+        "alt": "A picture from the getaway driver video Claude made",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/zero-to-monetized/img/fan-lore.jpg",
+        "alt": "Lore Wheel Drive on YouTube: 3.93K subscribers",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "12 pairs, checked",
+      "Every prompt",
+      "One video, finished"
+    ]
+  },
+  "sections": [
+    {
+      "id": "pairs",
+      "title": "Ask Claude for *ten pairs*",
+      "nav": "Ask for ten pairs",
+      "lead": "Two subjects people already watch, and the one thing where they meet.",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "Message 1",
+          "text": "I'm starting a faceless YouTube channel. I want to mix two niches, so I'm not making the same videos as everybody else.\n\nGive me ten pairs. For each one, tell me:\n1. The two subjects. People have to watch each one already, on its own.\n2. The one thing where they meet, in four words or fewer. Like this: cars + crime = getaway cars.\n3. A first title. Somebody should want to click it even if they only care about one of the two.\n4. What to type into YouTube to check it.\n5. The hardest part of making it.\n\nThere have to be at least 20 true stories in each pair. No health, no money advice, no politics. Make all ten different from each other. And don't guess how many views they get. I'll look that up myself."
+        },
+        {
+          "type": "p",
+          "text": "Paste that into [Claude](https://claude.ai). The free one's fine for this. **Ours came back with ten,** like planes + survival, and toys + danger."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Two subjects",
+            "Where they meet"
+          ],
+          "rows": [
+            [
+              "Cars + crime",
+              "**Getaway cars**"
+            ],
+            [
+              "Planes + survival",
+              "Plane crash survivors"
+            ],
+            [
+              "Animals + courtrooms",
+              "Animals put on trial"
+            ],
+            [
+              "Toys + danger",
+              "Banned toys"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "We'll do **cars + crime** all the way through. You do yours next to it. Don't pick one yet, because Claude doesn't know what's getting views. You check that next."
+        }
+      ]
+    },
+    {
+      "id": "check",
+      "title": "Check it *on YouTube*",
+      "nav": "Check it on YouTube",
+      "tone": "sand",
+      "lead": "About two minutes for each pair.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Search where they meet",
+              "text": "Type **getaway car true story**, not cars and crime. We had to add \"true story\", because getaway car on its own was nearly all video games."
+            },
+            {
+              "title": "Press Filters, then This month",
+              "text": "It's under Upload date. Now you're only seeing what's getting views right now."
+            },
+            {
+              "title": "Open the small channels",
+              "text": "Look for channels with **under 10,000 subscribers.**"
+            },
+            {
+              "title": "Check the rest of their videos",
+              "text": "Was it one lucky one? Look at what the others got."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/zero-to-monetized/img/filter.jpg",
+            "alt": "YouTube search filters, with This month under Upload date",
+            "frame": "phone",
+            "caption": "Filters, then This month."
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            "That's a yes",
+            "That's a no"
+          ],
+          "rows": [
+            [
+              "A channel under 10,000 subscribers got 20,000 views this month",
+              "Only big channels are getting views"
+            ],
+            [
+              "Nobody on camera, or it would work without them",
+              "People watch it for the person"
+            ],
+            [
+              "You can think of 20 more videos",
+              "You run out after five"
+            ],
+            [
+              "Your title isn't there yet",
+              "Three people just made it"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The numbers are ours, not YouTube's. **One yes is good. Two channels is better.**"
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/zero-to-monetized/img/duello.jpg",
+            "alt": "Duello Garage on YouTube: 1.31K subscribers. Audi RS6: The Getaway Car That Outran Police on the Autobahn, 525K views",
+            "frame": "phone",
+            "caption": "This is our yes for getaway cars. 1.31K subscribers, 525K views, two weeks old.",
+            "href": "https://www.youtube.com/watch?v=WRC4foQXP2g"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/zero-to-monetized/img/lore.jpg",
+            "alt": "Lore Wheel Drive on YouTube: 3.93K subscribers. The Perfect Car for a Heist, 432K views",
+            "frame": "phone",
+            "caption": "And the one from the reel. It's older than a month, so it wouldn't count on its own.",
+            "href": "https://www.youtube.com/watch?v=ZdDTK4WTDiw"
+          }
+        },
+        {
+          "type": "p",
+          "text": "**We can't say mixing two subjects is why.** Lore Wheel Drive has two normal car videos that did well too, with 467K and 78K. It just gives you something to make that isn't the same as everybody else's."
+        }
+      ]
+    },
+    {
+      "id": "twelve",
+      "title": "Twelve pairs, *already checked*",
+      "nav": "Twelve pairs, checked",
+      "lead": "Every one has a small channel with **over 25,000 views on a video from the last month.** We looked on 31 December.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**These are their good ones.** Most of these channels have lots of videos that hardly got watched, so look at all of them first."
+        },
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "Prison + clothes",
+              "img": {
+                "src": "/guide/zero-to-monetized/img/prison.jpg",
+                "alt": "Difference Dept on YouTube: 931 subscribers. Every Prison Uniform Color Explained, 159K views",
+                "frame": "phone",
+                "href": "https://www.youtube.com/watch?v=rcLdjFni1gU"
+              },
+              "rows": [
+                {
+                  "label": "Where they meet",
+                  "text": "Prison uniforms"
+                },
+                {
+                  "label": "The small channel",
+                  "text": "Difference Dept, 931 subscribers. **159K views** on \"Every Prison Uniform Color Explained\", 3 weeks ago"
+                },
+                {
+                  "label": "A first title",
+                  "text": "Everything on a Prison Guard's Belt Explained",
+                  "accent": true
+                },
+                {
+                  "label": "When we searched it",
+                  "text": "We didn't see anybody do it."
+                },
+                {
+                  "label": "What's hard",
+                  "text": "Colors change from prison to prison, so name the place every time."
+                }
+              ],
+              "links": [
+                {
+                  "label": "Look at Difference Dept",
+                  "href": "https://www.youtube.com/@DifferenceDeptYt/videos",
+                  "icon": "arrow-right"
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "title": "Fishing + money",
+              "img": {
+                "src": "/guide/zero-to-monetized/img/fish.jpg",
+                "alt": "British Angler on YouTube: 371 subscribers. The 7 Most Expensive Fish in British Waters, 61K views",
+                "frame": "phone",
+                "href": "https://www.youtube.com/watch?v=_CmjQVMZWGM"
+              },
+              "rows": [
+                {
+                  "label": "Where they meet",
+                  "text": "Expensive fish"
+                },
+                {
+                  "label": "The small channel",
+                  "text": "British Angler, 371 subscribers. **61K views** on \"The 7 Most Expensive Fish in British Waters\", 9 days ago"
+                },
+                {
+                  "label": "A first title",
+                  "text": "The Most Expensive Fishing Lures Ever Sold",
+                  "accent": true
+                },
+                {
+                  "label": "When we searched it",
+                  "text": "One on how they're made, with 183 views."
+                },
+                {
+                  "label": "What's hard",
+                  "text": "You need the real sale price, from the auction page."
+                }
+              ],
+              "links": [
+                {
+                  "label": "Look at British Angler",
+                  "href": "https://www.youtube.com/@BritishAngler/videos",
+                  "icon": "arrow-right"
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "title": "Food + war",
+              "img": {
+                "src": "/guide/zero-to-monetized/img/food.jpg",
+                "alt": "The Food History Lab on YouTube: 744 subscribers. What US, British and German Soldiers Really Ate in 1944, 36K views",
+                "frame": "phone",
+                "href": "https://www.youtube.com/watch?v=fqJu0zMcemo"
+              },
+              "rows": [
+                {
+                  "label": "Where they meet",
+                  "text": "Soldiers' food"
+                },
+                {
+                  "label": "The small channel",
+                  "text": "The Food History Lab, 744 subscribers. **36K views** on \"What US, British and German Soldiers Really Ate in 1944\", 11 days ago"
+                },
+                {
+                  "label": "A first title",
+                  "text": "What Did Bomber Crews Eat at 25,000 Feet?",
+                  "accent": true
+                },
+                {
+                  "label": "When we searched it",
+                  "text": "Lots about bomber crews. We didn't see one just about the food."
+                },
+                {
+                  "label": "What's hard",
+                  "text": "Lots of these stories get repeated and aren't true."
+                }
+              ],
+              "links": [
+                {
+                  "label": "Look at The Food History Lab",
+                  "href": "https://www.youtube.com/@TheFoodHistoryLab/videos",
+                  "icon": "arrow-right"
+                }
+              ]
+            },
+            {
+              "n": 4,
+              "title": "Truckers + extreme cold",
+              "img": {
+                "src": "/guide/zero-to-monetized/img/cold.jpg",
+                "alt": "Edge Of Endurance on YouTube: 519 subscribers. How Truckers Sleep at -60°C on Siberia's Road of Bones, 173K views",
+                "frame": "phone",
+                "href": "https://www.youtube.com/watch?v=VhIjCVk2Zyw"
+              },
+              "rows": [
+                {
+                  "label": "Where they meet",
+                  "text": "Sleeping at -60"
+                },
+                {
+                  "label": "The small channel",
+                  "text": "Edge Of Endurance, 519 subscribers. **173K views** on \"How Truckers Sleep at -60°C on Siberia's Road of Bones\", 4 weeks ago"
+                },
+                {
+                  "label": "A first title",
+                  "text": "How Do Antarctic Pilots Stop Their Planes Freezing?",
+                  "accent": true
+                },
+                {
+                  "label": "When we searched it",
+                  "text": "A few about planes in Antarctica, all under 250 views."
+                },
+                {
+                  "label": "What's hard",
+                  "text": "The trucker one gets copied a lot. Stay away from that."
+                }
+              ],
+              "links": [
+                {
+                  "label": "Look at Edge Of Endurance",
+                  "href": "https://www.youtube.com/@EdgeOfEndurance.45/videos",
+                  "icon": "arrow-right"
+                }
+              ]
+            },
+            {
+              "n": 5,
+              "title": "Toys + business",
+              "img": {
+                "src": "/guide/zero-to-monetized/img/toys.jpg",
+                "alt": "Jordan Talks Brands on YouTube: 992 subscribers. What Happened To Micro Machines?, 383K views",
+                "frame": "phone",
+                "href": "https://www.youtube.com/watch?v=-Y6prWk3AKQ"
+              },
+              "rows": [
+                {
+                  "label": "Where they meet",
+                  "text": "Toys that vanished"
+                },
+                {
+                  "label": "The small channel",
+                  "text": "Jordan Talks Brands, 992 subscribers. **383K views** on \"What Happened To Micro Machines?\", 12 days ago"
+                },
+                {
+                  "label": "A first title",
+                  "text": "What Happened to Stretch Armstrong?",
+                  "accent": true
+                },
+                {
+                  "label": "When we searched it",
+                  "text": "We didn't see the full story."
+                },
+                {
+                  "label": "What's hard",
+                  "text": "The old adverts belong to somebody. Don't just play them."
+                }
+              ],
+              "links": [
+                {
+                  "label": "Look at Jordan Talks Brands",
+                  "href": "https://www.youtube.com/@JordanTalksBrands/videos",
+                  "icon": "arrow-right"
+                }
+              ]
+            },
+            {
+              "n": 6,
+              "title": "Casinos + how things work",
+              "img": {
+                "src": "/guide/zero-to-monetized/img/casino.jpg",
+                "alt": "The House Edge on YouTube: 973 subscribers. How Casinos Make Sure Roulette Always Wins, 61K views",
+                "frame": "phone",
+                "href": "https://www.youtube.com/watch?v=DledF5MMgBU"
+              },
+              "rows": [
+                {
+                  "label": "Where they meet",
+                  "text": "How casinos win"
+                },
+                {
+                  "label": "The small channel",
+                  "text": "The House Edge, 973 subscribers. **61K views** on \"How Casinos Make Sure Roulette Always Wins\", 3 weeks ago"
+                },
+                {
+                  "label": "A first title",
+                  "text": "How Do Casinos Spot Fake Chips?",
+                  "accent": true
+                },
+                {
+                  "label": "When we searched it",
+                  "text": "One about a fake chip scam, with 7 views."
+                },
+                {
+                  "label": "What's hard",
+                  "text": "Explain how they catch people. Don't teach anybody to cheat."
+                }
+              ],
+              "links": [
+                {
+                  "label": "Look at The House Edge",
+                  "href": "https://www.youtube.com/@thehouseedge_sh/videos",
+                  "icon": "arrow-right"
+                }
+              ]
+            },
+            {
+              "n": 7,
+              "title": "Sailors + sleep",
+              "img": {
+                "src": "/guide/zero-to-monetized/img/sailor.jpg",
+                "alt": "Mastodonte on YouTube: 5.1K subscribers. How Does A Sailor Sleep While Spending 70 Days Alone At Sea?, 34K views",
+                "frame": "phone",
+                "href": "https://www.youtube.com/watch?v=N9Kef_5vkq4"
+              },
+              "rows": [
+                {
+                  "label": "Where they meet",
+                  "text": "Sleeping at sea"
+                },
+                {
+                  "label": "The small channel",
+                  "text": "Mastodonte, 5.1K subscribers. **34K views** on \"How Does A Sailor Sleep While Spending 70 Days Alone At Sea?\", 5 days ago"
+                },
+                {
+                  "label": "A first title",
+                  "text": "How Do Tugboat Crews Sleep?",
+                  "accent": true
+                },
+                {
+                  "label": "When we searched it",
+                  "text": "Two close to it, both under 800 views."
+                },
+                {
+                  "label": "What's hard",
+                  "text": "You need somebody who really did the job. Look for interviews."
+                }
+              ],
+              "links": [
+                {
+                  "label": "Look at Mastodonte",
+                  "href": "https://www.youtube.com/@MastodonteDocs/videos",
+                  "icon": "arrow-right"
+                }
+              ]
+            },
+            {
+              "n": 8,
+              "title": "Army + clothes",
+              "img": {
+                "src": "/guide/zero-to-monetized/img/army.jpg",
+                "alt": "Rank Registry on YouTube: 432 subscribers. Every US Army Tab Explained: Earned or Assigned?, 240K views",
+                "frame": "phone",
+                "href": "https://www.youtube.com/watch?v=AApLo-vYEfI"
+              },
+              "rows": [
+                {
+                  "label": "Where they meet",
+                  "text": "What badges mean"
+                },
+                {
+                  "label": "The small channel",
+                  "text": "Rank Registry, 432 subscribers. **240K views** on \"Every US Army Tab Explained: Earned or Assigned?\", 3 weeks ago"
+                },
+                {
+                  "label": "A first title",
+                  "text": "Every Airport Ground Crew Vest Color Explained",
+                  "accent": true
+                },
+                {
+                  "label": "When we searched it",
+                  "text": "We didn't see anybody do it."
+                },
+                {
+                  "label": "What's hard",
+                  "text": "Vest colors change from airport to airport, so say which one."
+                }
+              ],
+              "links": [
+                {
+                  "label": "Look at Rank Registry",
+                  "href": "https://www.youtube.com/@RankRegistryYt/videos",
+                  "icon": "arrow-right"
+                }
+              ]
+            },
+            {
+              "n": 9,
+              "title": "Art + heists",
+              "img": {
+                "src": "/guide/zero-to-monetized/img/heist.jpg",
+                "alt": "Hidden Breach on YouTube: 322 subscribers. The Heist So Perfect the FBI Still Can't Solve It After 36 Years, 88K views",
+                "frame": "phone",
+                "href": "https://www.youtube.com/watch?v=wAZwRpE8RdU"
+              },
+              "rows": [
+                {
+                  "label": "Where they meet",
+                  "text": "Stolen art"
+                },
+                {
+                  "label": "The small channel",
+                  "text": "Hidden Breach, 322 subscribers. **88K views** on \"The Heist So Perfect the FBI Still Can't Solve It After 36 Years\", 3 weeks ago"
+                },
+                {
+                  "label": "A first title",
+                  "text": "How Do You Steal a Dinosaur Skeleton?",
+                  "accent": true
+                },
+                {
+                  "label": "When we searched it",
+                  "text": "Only video games came up."
+                },
+                {
+                  "label": "What's hard",
+                  "text": "Use a case that's been to court, and say what's still not known."
+                }
+              ],
+              "links": [
+                {
+                  "label": "Look at Hidden Breach",
+                  "href": "https://www.youtube.com/@HiddenBreachofficial/videos",
+                  "icon": "arrow-right"
+                }
+              ]
+            },
+            {
+              "n": 10,
+              "title": "Castles + home life",
+              "img": {
+                "src": "/guide/zero-to-monetized/img/castle.jpg",
+                "alt": "Fortressica on YouTube: 399 subscribers. Why medieval castles had almost no bedrooms?, 79K views",
+                "frame": "phone",
+                "href": "https://www.youtube.com/watch?v=1ZRTknrA9DY"
+              },
+              "rows": [
+                {
+                  "label": "Where they meet",
+                  "text": "Living in a castle"
+                },
+                {
+                  "label": "The small channel",
+                  "text": "Fortressica, 399 subscribers. **79K views** on \"Why medieval castles had almost no bedrooms?\", 18 hours ago"
+                },
+                {
+                  "label": "A first title",
+                  "text": "How Did People Wash in a Medieval Castle?",
+                  "accent": true
+                },
+                {
+                  "label": "When we searched it",
+                  "text": "Lots of small ones, all under 120 views."
+                },
+                {
+                  "label": "What's hard",
+                  "text": "Everybody does \"how they kept warm\". Do something else."
+                }
+              ],
+              "links": [
+                {
+                  "label": "Look at Fortressica",
+                  "href": "https://www.youtube.com/@Fortressica/videos",
+                  "icon": "arrow-right"
+                }
+              ]
+            },
+            {
+              "n": 11,
+              "title": "Old jobs + danger",
+              "img": {
+                "src": "/guide/zero-to-monetized/img/logging.jpg",
+                "alt": "Punch Clock on YouTube: 534 subscribers. The Most Dangerous Job in a 1970s BC Logging Camp, 41K views",
+                "frame": "phone",
+                "href": "https://www.youtube.com/watch?v=I2k1Tun-MxM"
+              },
+              "rows": [
+                {
+                  "label": "Where they meet",
+                  "text": "Dangerous old jobs"
+                },
+                {
+                  "label": "The small channel",
+                  "text": "Punch Clock, 534 subscribers. **41K views** on \"The Most Dangerous Job in a 1970s BC Logging Camp\", 4 weeks ago"
+                },
+                {
+                  "label": "A first title",
+                  "text": "The Most Dangerous Job on a 1950s Fishing Boat",
+                  "accent": true
+                },
+                {
+                  "label": "When we searched it",
+                  "text": "We didn't see the same one."
+                },
+                {
+                  "label": "What's hard",
+                  "text": "People died doing these. Get the story right, and be fair to them."
+                }
+              ],
+              "links": [
+                {
+                  "label": "Look at Punch Clock",
+                  "href": "https://www.youtube.com/@PunchClock-y6m/videos",
+                  "icon": "arrow-right"
+                }
+              ]
+            },
+            {
+              "n": 12,
+              "title": "Swimming + numbers",
+              "img": {
+                "src": "/guide/zero-to-monetized/img/swim.jpg",
+                "alt": "ExpectedSwim on YouTube: 458 subscribers. Why Nobody Can Break 1:42.00, 29K views",
+                "frame": "phone",
+                "href": "https://www.youtube.com/watch?v=JZrrXksSGC0"
+              },
+              "rows": [
+                {
+                  "label": "Where they meet",
+                  "text": "Records that won't break"
+                },
+                {
+                  "label": "The small channel",
+                  "text": "ExpectedSwim, 458 subscribers. **29K views** on \"Why Nobody Can Break 1:42.00\", 11 days ago"
+                },
+                {
+                  "label": "A first title",
+                  "text": "Why Nobody Can Break 43.03 Seconds",
+                  "accent": true
+                },
+                {
+                  "label": "When we searched it",
+                  "text": "One close to it, with 2.1K views."
+                },
+                {
+                  "label": "What's hard",
+                  "text": "It's a 400 meter run, so you have to make a number exciting."
+                }
+              ],
+              "links": [
+                {
+                  "label": "Look at ExpectedSwim",
+                  "href": "https://www.youtube.com/@ExpectedSwim/videos",
+                  "icon": "arrow-right"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Pick one, then **search the title again before you make it.** Everybody who asked for this page got the same twelve, so change it into your own."
+        }
+      ]
+    },
+    {
+      "id": "make",
+      "title": "Now *Claude makes it*",
+      "nav": "Claude makes it",
+      "lead": "Two jobs are yours: **pick the idea, and check the facts.** Claude does the rest, even the edit.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Get ten ideas",
+              "text": "New chat, web search on. Swap cars, crime and getaway cars for yours.",
+              "copy": {
+                "label": "Message 2: ideas",
+                "text": "My channel mixes cars and crime. Every video is about getaway cars.\n\nSearch the web and find me ten true stories I could make into videos. For each one, give me:\n1. A title, under 60 characters.\n2. The strangest true thing in it, in one sentence.\n3. Two links where you read it.\n4. What people still argue about, if there's anything.\n\nReal cases only, and old enough that the court part is finished. Nothing that teaches anybody how to do it. If you can't open a page, leave that story out."
+              }
+            },
+            {
+              "title": "You pick one",
+              "text": "Search it on YouTube first. **Claude's first idea for ours was a gang in Paris.** Two people had made it that month, so we picked Roy James. He drove for the Great Train Robbery gang, and he won a car race ten days later."
+            },
+            {
+              "title": "Get the script",
+              "text": "Same chat. **This makes a short one, under four minutes, so you can finish it.** For the next ones, change 60 words to 150, and it's more like eight to ten minutes.",
+              "copy": {
+                "label": "Message 3: script",
+                "text": "I like this one: [paste the story]\n\nWrite me the script. Nobody's on camera, just a voice and drawings.\n\nWrite it in ten parts, numbered 01 to 10, about 60 words each. Short sentences, words I'd say out loud. Part 01 starts with the strangest thing that happened. No hello, and no \"in this video\". Keep both sides in every part: somebody who only likes cars should stay, and somebody who only likes crime should stay. Keep one question open until part 09, and answer it there.\n\nOnly use facts you've read on a page you opened, and give me the links at the end. Don't make up what anybody said or thought. If two pages disagree, say so in the script."
+              }
+            },
+            {
+              "title": "Make it check itself",
+              "text": "Same chat again.",
+              "copy": {
+                "label": "Message 4: fact check",
+                "text": "Now check your own script. Open the pages again and go through it line by line.\n\nGive me a table: the line, the page it came from, and one of these three words.\nYES: the page says it.\nARGUED: the pages don't agree, or it says \"maybe\".\nNO: you can't find it.\n\nFix every ARGUED so the script says people aren't sure. Cut every NO. Then give me the new script, and tell me the three facts I should check myself before anybody else sees this."
+              }
+            },
+            {
+              "title": "You check the facts",
+              "text": "Open the links yourself. Start with the three it gives you. Ours had **two lines it couldn't find anywhere,** so it cut them, and ten where the pages don't agree. The race win comes from two articles written much later. We didn't find a race report from 1963, so we'd look for one before posting it."
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "Read our finished script",
+          "blocks": [
+            {
+              "type": "copy",
+              "label": "The Getaway Driver Who Won a Race 10 Days Later",
+              "text": "01\nTen days after the Great Train Robbery, one of the robbers entered a car race. And he won it. His name was Roy James. He was a racing driver, and he was a getaway driver too. By then, police had already found the farm where the gang hid. His fingerprint was in there. So what did he touch? It wasn't a car, and it wasn't the money.\n\n02\nRoy James came from London, and his trade was making things out of silver. He raced go-karts. Then he wanted real racing cars, and those cost real money. He had a second job that paid better. He drove for a gang. In 1962 they robbed a payroll at London Airport, and got away in two Jaguars. Motor Sport magazine says he was driving one of them.\n\n03\nSoon after that, he bought a racing car. It was a Brabham, a small single-seater, for drivers on their way up. That same car had just won a race at Brands Hatch. And he paid with a case full of cash. Where did the cash come from? Nobody can say for sure. But Motor Sport's writer thinks it was the airport robbery.\n\n04\nIn 1963 he went racing. He crashed in his first race. A week later, he crashed again. Then he started to win. How many times? The pages don't agree. One article says eight wins that year. Another counts more kinds of race, and says about sixteen. And in between the races, he and the gang were planning something else. It had a train in it.\n\n05\nIt's the eighth of August, 1963, just after three in the morning. A mail train is on its way to London. The signal turns red, so the driver stops. But the red light is a fake. The gang put a glove over the green one. Down the track, they've got a truck and two Land Rovers waiting. Both Land Rovers have the same number plate, to confuse anybody who saw them.\n\n06\nThe train driver was Jack Mills. He was fifty-eight. They hit him over the head, and he was badly hurt. Then they made him move the train, because their own driver couldn't work it. He had headaches for the rest of his life. Who hit him? People still argue about it. One robber confessed before he died, but not everybody believed him. Motor Sport says it wasn't Roy James, the racing driver.\n\n07\nThey took more than two and a half million pounds, and it was all old notes. The truck and the Land Rovers went by back roads to a farm, twenty-seven miles away. What did Roy James drive that night? It's not clear. Some pages call him the getaway driver. Another says he was one of several. At the farm they counted the money. Then they heard on the radio that police were searching the area, so they left early.\n\n08\nSomebody was meant to burn the farm down. He never did, and the police found it. But on day ten, Roy James was at Cadwell Park, winning a race. One page says he won two races that day. Next he drove at Goodwood, in practice. Then his picture was in the papers. When police got to the track, he'd gone. The story goes that he drove right past them, with his racing car on a trailer. People aren't sure how he was warned.\n\n09\nPolice caught him in December, after a chase over the rooftops. He had about twelve thousand pounds on him. So what did he touch at the farm? There was a cat. Roy James gave it some milk, and he left his fingerprint on the dish. One page says it was a saucer. Another says it was a glass dish. But they agree about the cat. All that fast driving, and it was the milk.\n\n10\nMost pages say he got thirty years, and he was out in 1975. He tried racing again, crashed, and broke his leg. Later he went back to prison, for shooting his father-in-law. Jack Mills only ever went back to light work. He died in 1970. One page says his illness had nothing to do with the robbery. Another says he never recovered from his injuries. There's a train engine with his name on it now. No race win makes up for what happened to him."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Now the video.** Save your script in a new folder on your computer, as **script.txt**. Get [the Claude app](https://claude.com/download), click **Code**, pick **Local**, then **Open folder**. That bit needs a paid Claude plan. You don't write any code."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "The voice",
+              "text": "It'll ask before it installs anything. Read what it says first.",
+              "copy": {
+                "label": "Message 5: voice",
+                "text": "I want to make a YouTube video. This folder's got my script (script.txt), in ten numbered parts. Nobody's on camera.\n\nMake the voice first. Use a free voice that runs on this computer, and that I'm allowed to use on a YouTube channel that makes money. Tell me its name, and where it says I can use it. Ask me before you install anything.\n\nMake three short samples reading part 01, in three different voices. If there's only one voice, do it three different ways. Stop there and wait for me to pick one."
+              }
+            },
+            {
+              "title": "The whole script",
+              "text": "Change the number to the one you like.",
+              "copy": {
+                "label": "Message 6: the rest",
+                "text": "I like number 2. Now read the whole script with it, one recording for each part, named 01 to 10. Do one part at a time, so it doesn't use up my computer's memory.\n\nThen listen back to your own work: turn every recording into text and compare it with my script. If a word's missing or a name sounds wrong, fix that part and do it again. If a line sounds like something else, change the words. Tell me what you had to fix."
+              }
+            },
+            {
+              "title": "The pictures",
+              "text": "Look at every one. If a car or a face looks wrong, say which number.",
+              "copy": {
+                "label": "Message 7: pictures",
+                "text": "Now the pictures. Draw one for every sentence or two. Simple shapes, seen from the side, all in the same style, and big enough to understand on a phone. Cars and clothes have to fit the year. Nothing bloody. No words in the pictures, except a date or a place name.\n\nPut them in a folder called pictures, numbered in order. Look at every picture yourself and redraw the bad ones. Then make one sheet with all of them on it, so I can check them. Stop there and wait for me."
+              }
+            },
+            {
+              "title": "The edit",
+              "text": "Then watch it all, with the sound on.",
+              "copy": {
+                "label": "Message 8: edit",
+                "text": "Now make the video:\n1. The voice first, 01 to 10 in order. Cut the silence at the start and end of each one, and any gap longer than half a second. Don't cut into a word.\n2. Put each picture up when the voice starts saying its line, and keep it there until the next one.\n3. Make the voice the same loudness all the way through. No music.\n4. Save it as one video I can upload to YouTube, wide, 1080p.\n\nThen check your own work. Look at the video at ten different places, and tell me if any picture's on the wrong line, if any words got cut, and how long it is. Don't upload it anywhere."
+              }
+            },
+            {
+              "title": "The thumbnail",
+              "text": "Pick the one you understand fastest.",
+              "copy": {
+                "label": "Message 9: thumbnail",
+                "text": "Last thing, the thumbnail. Make me three, in the same style as the drawings, 1280 by 720.\n\nOne big thing in each one, and a face or a car somebody can recognize. Three words at most, and they can't repeat the title or give away the ending. Leave the bottom right corner empty, because YouTube puts the time there.\n\nThen make all three very small, side by side, the size they'd be on a phone, and tell me which one you can still understand."
+              }
+            }
+          ]
+        },
+        {
+          "type": "clip",
+          "src": "/guide/zero-to-monetized/getaway.mp4",
+          "poster": "/guide/zero-to-monetized/img/getaway-poster.jpg",
+          "alt": "The getaway driver video, made by Claude with these messages",
+          "caption": "3 minutes 39 seconds, 53 drawings, and a free voice called Chatterbox. Claude made and edited all of it."
+        },
+        {
+          "type": "p",
+          "text": "**It took Claude about 35 minutes,** and the voice was already on our computer. Yours has to download one first. It also drew 26 of the 53 pictures again, because one car looked like a Beetle and some signs were floating. So look at yours properly."
+        },
+        {
+          "type": "p",
+          "text": "**Listen to the whole voice yourself.** Claude checks the words, but it can't tell you if it sounds strange."
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/zero-to-monetized/img/thumbs.jpg",
+            "alt": "The three thumbnails Claude made",
+            "frame": "plain",
+            "caption": "Its three thumbnails. It said SAME MAN is the easiest to understand when it's small."
+          }
+        },
+        {
+          "type": "p",
+          "text": "**No paid plan?** You can still do messages 1 to 4 free. Then read the script into your phone, and put pictures on it in [YouTube Create](https://www.youtube.com/creators/create/youtube-create-app/). It's free, but not everybody can get it."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "How to put it on YouTube",
+              "href": "/guide/from-scratch?source=guide-zero-to-monetized#private",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "views",
+      "title": "How many views *you need*",
+      "nav": "The views you need",
+      "tone": "sand",
+      "lead": "8,000 hours sounds mental. **Split it up and it's a lot less scary.**",
+      "blocks": [
+        {
+          "type": "pervideo",
+          "title": "Views per video",
+          "note": "Five minutes is only an example. Lots of new videos get less. You find yours in YouTube Studio, under Analytics. It's called average view duration."
+        },
+        {
+          "type": "table",
+          "head": [
+            "The sum",
+            "From the reel"
+          ],
+          "rows": [
+            [
+              "8,000 hours, in minutes",
+              "480,000"
+            ],
+            [
+              "Shared by 5 minutes a view",
+              "96,000 views"
+            ],
+            [
+              "Shared by 104 videos",
+              "**923 views each**"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Only the last 365 days count.** Hours older than that drop off, and Shorts feed views don't count toward them. You need 1,000 subscribers too. [YouTube's page](https://support.google.com/youtube/answer/12843009)."
+        },
+        {
+          "type": "p",
+          "text": "**There's a Shorts way in too:** 20 million Shorts views in 90 days. That's a lot, so we'd make long videos."
+        },
+        {
+          "type": "p",
+          "text": "**Nobody can watch five minutes of a four minute video.** So once you've made your first one, make them about ten minutes long."
+        },
+        {
+          "type": "p",
+          "text": "And your views won't be even. **Most will get less than 923, and you're hoping one or two get a lot more.**"
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "title": "What changes on *February 1st*",
+      "nav": "What changes on February 1st",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**Only if you're not monetized yet.** To earn from ads you need 1,000 subscribers and 4,000 hours watched in a year (or 10 million Shorts views in 90 days). **From February 1, 2027 it's 8,000 hours**, or 20 million Shorts views. [YouTube's rules](https://support.google.com/youtube/answer/12843009).",
+          "after": "**Only if you're not monetized yet.** To earn from ads you need 1,000 subscribers and 8,000 hours watched in a year (or 20 million Shorts views in 90 days). It was 4,000 hours until February 1, 2027. [YouTube's rules](https://support.google.com/youtube/answer/12843009)."
+        },
+        {
+          "type": "p",
+          "text": "**One video won't get you there,** and we can't promise you'll make it by any date. But you can't start counting hours until there's a video up."
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "title": "What *you've got now*",
+      "nav": "What you've got now",
+      "lead": "Do every step and you've got all of this.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "toast-end",
+          "title": "You now have",
+          "items": [
+            {
+              "title": "A pair with a real yes on YouTube",
+              "text": "A small channel, this month."
+            },
+            {
+              "title": "A title nobody's just made"
+            },
+            {
+              "title": "A script you've checked yourself"
+            },
+            {
+              "title": "One finished video, and a thumbnail"
+            },
+            {
+              "title": "Your number",
+              "text": "How many views each video needs."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Then do it again, twice a week.** Want help with yours? Send me the word CHANNEL and tell me your pair."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Message me CHANNEL",
+              "href": "https://ig.me/m/kevis.marr",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this plan can't promise",
+          "tone": "sand",
+          "paras": [
+            "**It can't promise you'll get monetized.** Most channels don't, and YouTube looks at every channel before it says yes.",
+            "**One big video can be luck.** That's why you check for two channels.",
+            "**We made this video to test the prompts. We haven't posted it,** so we can't tell you how many views it would get.",
+            "**We ran every message on 31 December 2026,** then changed a few words where Claude got confused. You could get different answers, and the numbers on this page will have moved.",
+            "**YouTube doesn't want the same video over and over.** So a new story and new pictures every time. [What it says](https://support.google.com/youtube/answer/1311392)."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people we worked with",
+    "lead": "They didn't use this page. These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "leandro_views",
+      "fahad"
+    ]
+  },
+  "vsl": {
+    "title": "Got your pair? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "All fourteen channels: their own YouTube pages, read 31 December 2026.",
+    "Each first title searched on YouTube, This month, 31 December 2026.",
+    "The Roy James script: Motor Sport magazine (September 2013 and December 1998), Autosport, PlanetF1, Hagerty and the Wikipedia page on the 1963 Great Train Robbery. Read 31 December 2026.",
+    "The 43.03 record: Wade van Niekerk, 400 meters, 2016, on Wikipedia.",
+    "The voice: Chatterbox by Resemble AI, MIT license, github.com/resemble-ai/chatterbox.",
+    "The watch hours: support.google.com/youtube/answer/12843009. What YouTube checks: 1311392."
+  ]
+}
