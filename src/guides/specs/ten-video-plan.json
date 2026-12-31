@@ -1,0 +1,541 @@
+{
+  "slug": "ten-video-plan",
+  "keyword": "ALARM",
+  "video": {
+    "job": "perfect-1231",
+    "title": "10 People Who'll Never Make It On YouTube",
+    "ref": "my reel"
+  },
+  "promise": "Ten videos, two a week, five weeks: the calendar, the one-hour checklist, and what to look at after video ten.",
+  "asOf": "31 December 2026",
+  "meta": {
+    "title": "The ten-video plan: Wednesday and Sunday for five weeks | HeadStart Channels",
+    "description": "The calendar, a one-hour finish checklist and what to look at after video ten. Free.",
+    "ogImage": "/guide/ten-video-plan/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free, all on this page",
+    "title": "Ten videos. *Then you judge.*",
+    "sub": "Wednesday and Sunday, for five weeks. **When the alarm goes off, you post it.**",
+    "fan": [
+      {
+        "src": "/guide/ten-video-plan/img/fan-intro.jpg",
+        "alt": "YouTube Help: the intro number",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/ten-video-plan/img/fan-one.jpg",
+        "alt": "YouTube Help: one bad video doesn't decide your channel",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Five weeks",
+      "One hour a video",
+      "Three messages for Claude"
+    ]
+  },
+  "sections": [
+    {
+      "id": "alarm",
+      "title": "Set it *right now*",
+      "nav": "Set the alarm",
+      "lead": "Two minutes, on your phone.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Open your calendar and add an event",
+              "text": "Call it **Post the video.** Put it on Wednesday, at a time you're always free. We'd pick the evening."
+            },
+            {
+              "title": "Make it repeat every week",
+              "text": "Look for **Repeat** and choose every week. End it after five."
+            },
+            {
+              "title": "Turn on the alert",
+              "text": "At the time of the event, not the day before."
+            },
+            {
+              "title": "Do it again for Sunday",
+              "text": "That's ten alarms, and ten videos."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Those days aren't magic. **YouTube says the time you post isn't known to matter in the long run.** [Here's the page](https://support.google.com/youtube/answer/141805?hl=en). So pick two days you can keep."
+        }
+      ]
+    },
+    {
+      "id": "titles",
+      "title": "Pick *all ten titles* tonight",
+      "nav": "Pick ten titles tonight",
+      "tone": "sand",
+      "lead": "Then you never sit down on a Monday and wonder what to make.",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "Your ten titles",
+          "note": "New chat in Claude. The free one's fine for this.",
+          "fields": [
+            {
+              "key": "topic",
+              "label": "Your topic",
+              "placeholder": "how old machines worked"
+            }
+          ],
+          "items": [
+            {
+              "title": "Ask for ten",
+              "where": "Message 1",
+              "text": "I'm making ten YouTube videos in five weeks. Nobody's on camera, just a voice and pictures. My topic is: {topic}\n\nGive me ten titles, in the order I should make them.\n\nRules:\n- They all belong on the same channel. Somebody who likes number one should like number ten.\n- Each one has its own story. Don't give me the same video ten times.\n- Under 60 characters.\n- Only real facts that I can check on a page.\n- Put the easiest three first, because I'm still learning.\n\nFor each one, give me the title, one line on what happens, and one page I can start reading."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**No topic yet?** [Test one in an evening](/guide/one-evening-niche-test?source=guide-ten-video-plan) first. Start your five weeks tomorrow."
+        }
+      ]
+    },
+    {
+      "id": "week",
+      "title": "What *one week* looks like",
+      "nav": "What one week looks like",
+      "lead": "Two videos. **About three hours, all together.** That's our guess. Your first ones will be slower.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Day",
+            "What you do"
+          ],
+          "rows": [
+            [
+              "Monday",
+              "15 minutes. Send Claude the next title and let it make the video."
+            ],
+            [
+              "Tuesday",
+              "One hour. Watch it and fix it."
+            ],
+            [
+              "**Wednesday**",
+              "**The alarm goes off. Post it.**"
+            ],
+            [
+              "Thursday",
+              "15 minutes. Send Claude the next one."
+            ],
+            [
+              "Friday",
+              "Nothing."
+            ],
+            [
+              "Saturday",
+              "One hour. Watch it and fix it."
+            ],
+            [
+              "**Sunday**",
+              "**The alarm goes off. Post it.**"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**You haven't let Claude make one before?** The messages for the script, voice, pictures and edit are on another free page. Do video one from there."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Get the messages to make it",
+              "href": "/guide/zero-to-monetized?source=guide-ten-video-plan#make",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hour",
+      "title": "Your *one hour*",
+      "nav": "Your one hour",
+      "tone": "sand",
+      "lead": "Set a timer. **When it rings, you're done.**",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "alarm-hour",
+          "title": "The one-hour finish",
+          "note": "That's 60 minutes. A wrong fact is the only thing that's allowed to make you late.",
+          "items": [
+            {
+              "title": "10 minutes: watch it on your phone",
+              "text": "All the way through. Don't stop. Write down what bothers you and the time."
+            },
+            {
+              "title": "15 minutes: check the facts",
+              "text": "Names, dates and numbers. Open the links Claude gave you."
+            },
+            {
+              "title": "10 minutes: fix the first 30 seconds",
+              "text": "Does the first line do what the title says? If not, change it."
+            },
+            {
+              "title": "10 minutes: fix the sound",
+              "text": "Any word you can't hear, any gap, any music that's too loud."
+            },
+            {
+              "title": "5 minutes: check the thumbnail",
+              "text": "Make it as small as your thumb. Can you still read it?"
+            },
+            {
+              "title": "10 minutes: upload it",
+              "text": "Title, thumbnail, one line about the video. Leave the tags."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Got a long list of things to fix? Paste this."
+        },
+        {
+          "type": "copy",
+          "label": "Message 2",
+          "text": "Here's the script and my notes from watching the video once, all the way through:\n[paste your notes]\n\nI've got one hour, so help me pick. Put my notes in three lists:\n1. Fix it now: it's wrong, or people will leave.\n2. Fix it in the next video.\n3. Nobody will notice.\n\nThe first list can't have more than five things. For each one, tell me exactly what to change."
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "title": "The *five weeks*",
+      "nav": "The five weeks",
+      "lead": "Tick them off when they're posted. **It remembers on this phone.**",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "Week 1",
+              "rows": [
+                {
+                  "label": "Wednesday",
+                  "text": "Video 1"
+                },
+                {
+                  "label": "Sunday",
+                  "text": "Video 2"
+                },
+                {
+                  "label": "This week",
+                  "text": "Just get two up. They'll be your worst ones, and that's fine.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "title": "Week 2",
+              "rows": [
+                {
+                  "label": "Wednesday",
+                  "text": "Video 3"
+                },
+                {
+                  "label": "Sunday",
+                  "text": "Video 4"
+                },
+                {
+                  "label": "This week",
+                  "text": "Make the first line quicker.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "title": "Week 3",
+              "rows": [
+                {
+                  "label": "Wednesday",
+                  "text": "Video 5"
+                },
+                {
+                  "label": "Sunday",
+                  "text": "Video 6"
+                },
+                {
+                  "label": "This week",
+                  "text": "Try a different kind of thumbnail on one of them.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 4,
+              "title": "Week 4",
+              "rows": [
+                {
+                  "label": "Wednesday",
+                  "text": "Video 7"
+                },
+                {
+                  "label": "Sunday",
+                  "text": "Video 8"
+                },
+                {
+                  "label": "This week",
+                  "text": "This is the one you won't feel like doing. Post anyway.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 5,
+              "title": "Week 5",
+              "rows": [
+                {
+                  "label": "Wednesday",
+                  "text": "Video 9"
+                },
+                {
+                  "label": "Sunday",
+                  "text": "Video 10"
+                },
+                {
+                  "label": "This week",
+                  "text": "Then you look at the numbers.",
+                  "accent": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "id": "alarm-ten",
+          "title": "My ten videos",
+          "items": [
+            {
+              "title": "Video 1"
+            },
+            {
+              "title": "Video 2"
+            },
+            {
+              "title": "Video 3"
+            },
+            {
+              "title": "Video 4"
+            },
+            {
+              "title": "Video 5"
+            },
+            {
+              "title": "Video 6"
+            },
+            {
+              "title": "Video 7"
+            },
+            {
+              "title": "Video 8"
+            },
+            {
+              "title": "Video 9"
+            },
+            {
+              "title": "Video 10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dont",
+      "title": "It got *40 views*",
+      "nav": "It got 40 views",
+      "tone": "sand",
+      "lead": "Good. Leave it alone.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**Don't delete it, don't change the title in the first hour, and don't start a new channel.** You've got an alarm on Wednesday."
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/ten-video-plan/img/onebad.jpg",
+            "alt": "YouTube Help: what matters is how viewers react to each video",
+            "frame": "plain",
+            "caption": "One bad one doesn't sink you. Tap to read it.",
+            "href": "https://support.google.com/youtube/answer/141805?hl=en"
+          }
+        },
+        {
+          "type": "p",
+          "text": "**You missed a day?** Post the next one when the next alarm goes off. Don't try to catch up with two."
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/ten-video-plan/img/break.jpg",
+            "alt": "YouTube Help: no link between how long a break is and changes in views",
+            "frame": "plain",
+            "caption": "It even checked what happens when people take a break. Tap to read it.",
+            "href": "https://support.google.com/youtube/answer/141805?hl=en"
+          }
+        }
+      ]
+    },
+    {
+      "id": "after",
+      "title": "After *video ten*",
+      "nav": "After video ten",
+      "lead": "Now you're allowed to look. **Give number ten a week first.**",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Open YouTube Studio and click Content",
+              "text": "Write down the views for all ten."
+            },
+            {
+              "title": "Get the 30 second number for each",
+              "text": "Click **Insights** on the video, then **Engagement**. It's called **Intro**. YouTube might not show it under 100 views, so leave those blank."
+            },
+            {
+              "title": "Paste them into Claude",
+              "copy": {
+                "label": "Message 3",
+                "text": "I've finished my ten videos. For each one, here's the title, the views, and how many people were still watching after 30 seconds:\n[paste all ten]\n\nTell me:\n1. Which two did best next to my own normal?\n2. What do those two have in common that the others don't?\n3. Did the others lose people at the start, or did nobody want the idea?\n4. My next ten titles. Seven like my best two, and three that try something new.\n\nOnly use what I gave you. If ten videos isn't enough to be sure about something, say so."
+              }
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/ten-video-plan/img/intro.jpg",
+            "alt": "YouTube Help: what the intro number means",
+            "frame": "plain",
+            "caption": "What that number means. Tap to read it.",
+            "href": "https://support.google.com/youtube/answer/9314415?hl=en"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            "What you see",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "One or two did much better",
+              "Make your next ten like those."
+            ],
+            [
+              "All ten are about the same, and people stay",
+              "Keep how you make them. Try bigger ideas."
+            ],
+            [
+              "All ten lose people in 30 seconds",
+              "Fix how you start. Then do ten more."
+            ],
+            [
+              "Nobody's watching any of them",
+              "Now you can change the topic. You've earned it."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "title": "What *you've got now*",
+      "nav": "What you've got now",
+      "tone": "sand",
+      "lead": "Tonight takes about ten minutes.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "alarm-end",
+          "title": "You now have",
+          "items": [
+            {
+              "title": "Ten alarms"
+            },
+            {
+              "title": "Ten titles"
+            },
+            {
+              "title": "A one-hour checklist"
+            },
+            {
+              "title": "Five weeks on one page"
+            },
+            {
+              "title": "What to ask after video ten"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Set the alarm before you close this page.** Want help with the first one? Send me the word CHANNEL and tell me your topic."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Message me CHANNEL",
+              "href": "https://ig.me/m/kevis.marr",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What ten videos can't promise",
+          "tone": "sand",
+          "paras": [
+            "**Ten videos might not be enough.** Some channels take a lot longer, and some never get going.",
+            "**The number ten is ours, not YouTube's.** We use it because one or two videos can't tell you much.",
+            "**Two a week isn't a magic number either.** If you can only do one, do one, and take ten weeks.",
+            "**Finished doesn't mean wrong.** Never post a fact you didn't check just because the alarm went off."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people we worked with",
+    "lead": "They didn't use this page. These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "leandro_views",
+      "fahad"
+    ]
+  },
+  "vsl": {
+    "title": "Alarm set? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "YouTube Help, read on 31 December 2026: performance questions (support.google.com/youtube/answer/141805) and who kept watching (9314415).",
+    "The five weeks, the one hour and the ten videos are our own plan."
+  ]
+}
