@@ -1,0 +1,568 @@
+{
+  "slug": "one-evening-niche-test",
+  "keyword": "LEMON",
+  "video": {
+    "job": "doubt-1231",
+    "title": "Ranking Ways To Pick A YouTube Niche",
+    "ref": "my niche ranking reel"
+  },
+  "promise": "The one evening niche test: five boxes that pass or fail, the messages for Claude, and lighthouses worked all the way through.",
+  "asOf": "31 December 2026",
+  "meta": {
+    "title": "Test a YouTube niche in one evening | HeadStart Channels",
+    "description": "Five boxes, two messages for Claude, and lighthouses worked through from start to finish. Free.",
+    "ogImage": "/guide/one-evening-niche-test/og.jpg"
+  },
+  "hero": {
+    "kicker": "The whole test, free",
+    "title": "Test a niche *in one evening.*",
+    "sub": "Five boxes. It passes, or you drop it. **We did it on lighthouses, and on one that failed,** so you can see both.",
+    "fan": [
+      {
+        "src": "/guide/one-evening-niche-test/img/fan-sun.jpg",
+        "alt": "YouTube this month for how sundials work: the top video has 16 views",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/one-evening-niche-test/img/fan-lights.jpg",
+        "alt": "YouTube this month for how lighthouses: 523K views on top",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Five boxes",
+      "Two messages for Claude",
+      "One pass, one fail"
+    ]
+  },
+  "sections": [
+    {
+      "id": "test",
+      "title": "The *five boxes*",
+      "nav": "The five boxes",
+      "lead": "All five have to pass. **One fail and you drop it.** The numbers are our own, not YouTube's.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "Three small channels are winning",
+              "rows": [
+                {
+                  "label": "Pass",
+                  "text": "At least three channels under 20,000 subscribers, each with a video over 20,000 views this month.",
+                  "accent": true
+                },
+                {
+                  "label": "Drop it",
+                  "text": "You only find one, or they're all huge channels."
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "title": "You don't need to be on camera",
+              "rows": [
+                {
+                  "label": "Pass",
+                  "text": "It works with a voice and pictures.",
+                  "accent": true
+                },
+                {
+                  "label": "Drop it",
+                  "text": "People only watch it for the person."
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "title": "Claude gets to thirty titles",
+              "rows": [
+                {
+                  "label": "Pass",
+                  "text": "Thirty that all answer a different question.",
+                  "accent": true
+                },
+                {
+                  "label": "Drop it",
+                  "text": "It stops at twelve, or they're the same video with new words."
+                }
+              ]
+            },
+            {
+              "n": 4,
+              "title": "Your first three aren't full",
+              "rows": [
+                {
+                  "label": "Pass",
+                  "text": "You search all three, and small channels haven't just made them.",
+                  "accent": true
+                },
+                {
+                  "label": "Drop it",
+                  "text": "The same title's there five times."
+                }
+              ]
+            },
+            {
+              "n": 5,
+              "title": "It won't hurt anybody if you're wrong",
+              "rows": [
+                {
+                  "label": "Pass",
+                  "text": "It's how something works, or what happened.",
+                  "accent": true
+                },
+                {
+                  "label": "Drop it",
+                  "text": "It tells people what to do with their health, money or a legal problem."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "search",
+      "title": "Box 1: *search it*",
+      "nav": "Box 1: search it",
+      "tone": "sand",
+      "lead": "About 20 minutes. **Do this one first,** because it's the quickest one to fail.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Search the topic on YouTube",
+              "text": "Use how people would type it. We typed **how lighthouses**, then **lighthouse keepers**."
+            },
+            {
+              "title": "Press Filters, then This month",
+              "text": "You want what's working now, not in 2019."
+            },
+            {
+              "title": "Skip the big channels",
+              "text": "Tap the name to see the subscribers. Over 20,000? Keep going."
+            },
+            {
+              "title": "Write down three",
+              "text": "The title, the views and the subscribers."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/one-evening-niche-test/img/filter.jpg",
+            "alt": "YouTube search filters, with This month under Upload date",
+            "frame": "phone",
+            "caption": "Filters, then This month."
+          }
+        },
+        {
+          "type": "p",
+          "text": "This is what a pass looks like. We blurred the names."
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/one-evening-niche-test/img/lights.jpg",
+            "alt": "YouTube search this month for how lighthouses: 523K, 6.5K, 292 and 3 views",
+            "frame": "phone",
+            "caption": "523K at the top. That channel had 926 subscribers. Tap to search it yourself.",
+            "href": "https://www.youtube.com/results?search_query=how+lighthouses&sp=EgIIBA%253D%253D"
+          }
+        },
+        {
+          "type": "p",
+          "text": "**Now look at the last one.** Nearly the same title and the same picture as the top one. It got 3 views. That's why you don't copy. Keep the kind of idea, and find a question nobody answered."
+        },
+        {
+          "type": "p",
+          "text": "And this is what a fail looks like."
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/one-evening-niche-test/img/sun.jpg",
+            "alt": "YouTube search this month for how sundials work: 16 views, 1 view, 1 view and 6 views",
+            "frame": "phone",
+            "caption": "Sundials. The best one this month had 16 views. So we dropped it, and it took two minutes."
+          }
+        }
+      ]
+    },
+    {
+      "id": "titles",
+      "title": "Boxes 2 and 3: *thirty titles*",
+      "nav": "Boxes 2 and 3: thirty titles",
+      "lead": "New chat in Claude. The free one's fine.",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "The thirty titles",
+          "note": "Put in your topic and the three videos you wrote down.",
+          "fields": [
+            {
+              "key": "topic",
+              "label": "Your topic",
+              "placeholder": "how lighthouses worked"
+            },
+            {
+              "key": "videos",
+              "label": "The three videos",
+              "placeholder": "How Lighthouses Spun 3-Ton Lenses Without Electricity, 523K views"
+            }
+          ],
+          "items": [
+            {
+              "title": "Ask for thirty",
+              "where": "Message 1",
+              "text": "I'm testing a niche for a faceless YouTube channel. The topic is: {topic}\n\nThese videos did well this month:\n{videos}\n\nGive me thirty titles about it. For each one:\n1. The title, under 60 characters.\n2. The question it answers, in one line.\n\nRules:\n- No two can answer the same question.\n- Don't copy the ones I pasted. Keep the kind of idea, and find something new.\n- Only things I could show with drawings and a voice, with nobody on camera.\n- Only real facts that I could check on a page.\n- If you run out before thirty, stop and tell me. Don't fill it up.\n\nThen tell me the three you'd make first, and why. And tell me if any of them give health, money or legal advice."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Here's thirty for lighthouses, from Claude. Read them quickly. **Would you click ten of them?** If not, that's a fail too, whatever the views say."
+        },
+        {
+          "type": "details",
+          "summary": "See all thirty",
+          "blocks": [
+            {
+              "type": "copy",
+              "label": "Thirty lighthouse titles",
+              "text": "1. What Lighthouse Keepers Ate When No Boat Could Land\n2. Why Sailors Couldn't Hear the Foghorn They Were Next To\n3. Why Lighthouse Lamps Floated on Mercury\n4. How Do You Move a 4,000 Ton Lighthouse?\n5. The Job Interview for a Lighthouse Keeper\n6. What Happened If a Keeper Fell Asleep\n7. How Keepers Got a Doctor Before Radio\n8. Why Every Lighthouse Blinks Differently\n9. The Lighthouse That Was Built Three Times\n10. How They Built a Tower on a Rock That Sinks Every Day\n11. Why Some Lighthouses Are Painted in Stripes\n12. The Children Who Grew Up in Lighthouses\n13. How a Lamp the Size of a Fist Reached 20 Miles\n14. The Women Who Ran Lighthouses\n15. What Replaced the Last Lighthouse Keepers\n16. Why Birds Kept Hitting Lighthouses\n17. The Ships That Did a Lighthouse's Job\n18. How Keepers Drank Water in the Middle of the Sea\n19. What a Keeper Did All Day\n20. The Lighthouse Nobody Can Reach\n21. How Lighthouses Worked in a War\n22. Who Paid for Lighthouses?\n23. The Lamp Oil That Almost Killed Off a Whale\n24. How Keepers Cleaned Glass the Size of a Room\n25. The First Lighthouse Ever Built, and What's Left\n26. Why Lighthouses Are Round\n27. How You Land a Boat at a Lighthouse in Bad Weather\n28. What Two Keepers Did When They Hated Each Other\n29. The Lighthouse That Fell Into the Sea\n30. Can You Still Get a Job in a Lighthouse?"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "They're ideas, not facts. **You still have to check each one's true** before you make it. If the ships didn't do that, there's no video."
+        }
+      ]
+    },
+    {
+      "id": "full",
+      "title": "Box 4: *is it full?*",
+      "nav": "Box 4: is it full?",
+      "tone": "sand",
+      "lead": "Take your best three and search each one, **This month** again. Here's what we saw.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "What Lighthouse Keepers Ate When No Boat Could Land",
+              "rows": [
+                {
+                  "label": "This month",
+                  "text": "One, with 3 views."
+                },
+                {
+                  "label": "So",
+                  "text": "Open. We'd make this one.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "title": "Why Sailors Couldn't Hear the Foghorn They Were Next To",
+              "rows": [
+                {
+                  "label": "This month",
+                  "text": "The same channel with the 523K video made it. It got 740."
+                },
+                {
+                  "label": "So",
+                  "text": "Skip it.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "title": "Why Lighthouse Lamps Floated on Mercury",
+              "rows": [
+                {
+                  "label": "This month",
+                  "text": "Five Shorts, all under 1,000 views."
+                },
+                {
+                  "label": "So",
+                  "text": "No long video near the top. Maybe later.",
+                  "accent": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "See number 2? **A small channel can get 523K on one video and 740 on another.** So one good idea isn't a niche. That's why you need thirty."
+        }
+      ]
+    },
+    {
+      "id": "safe",
+      "title": "Box 5: *health and money*",
+      "nav": "Box 5: health and money",
+      "lead": "This is the one where you do need to know your stuff.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "YouTube says channels that use **a made-up AI expert** to talk about health, legal problems, money or politics can't earn from it. An AI doctor is its own example. [Read it here](https://support.google.com/youtube/answer/1311392?hl=en)."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Fine",
+            "Leave it alone"
+          ],
+          "rows": [
+            [
+              "How hospitals worked in 1900",
+              "What to take for a bad back"
+            ],
+            [
+              "The man who sold the Eiffel Tower",
+              "Where to put your savings"
+            ],
+            [
+              "How a court case was won",
+              "What to say if you get arrested"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "If you really are a nurse or an accountant, that's different. Say who you are, and stick to what you know."
+        }
+      ]
+    },
+    {
+      "id": "learn",
+      "title": "You don't know anything about it? *Good*",
+      "nav": "You don't know the topic?",
+      "tone": "sand",
+      "lead": "Me neither. **Let Claude read it, and you check it.**",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "Message 2",
+          "text": "I'm going to make this one: [paste the title]\n\nI don't know anything about it, so read up on it for me. Search the web, and open at least six pages. Start with museums, universities and archives.\n\nGive me:\n1. The answer to the title, in three sentences a twelve-year-old would understand.\n2. Ten facts that surprised you. For each one: the link, and the sentence on the page that says it.\n3. What people get wrong about it.\n4. Anything the pages don't agree on.\n5. The words I'd need to know, and how you say them.\n\nIf you can't open a page, leave it out. Don't guess."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Open every link",
+              "text": "If the page doesn't say it, it doesn't go in."
+            },
+            {
+              "title": "Check the numbers twice",
+              "text": "Dates, weights and names are what people correct you on."
+            },
+            {
+              "title": "Say it out loud to somebody",
+              "text": "If they get it, you're ready. If they look confused, ask Claude to say it more simply."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sheet",
+      "title": "Your *test sheet*",
+      "nav": "Your test sheet",
+      "lead": "Do it with your topic. **It remembers your ticks on this phone.**",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "lemon-test",
+          "title": "Does it pass?",
+          "note": "Five ticks and you make ten videos. Four ticks and you drop it.",
+          "items": [
+            {
+              "title": "Three small channels are winning",
+              "text": "At least three channels under 20,000 subscribers, each with a video over 20,000 views this month."
+            },
+            {
+              "title": "You don't need to be on camera",
+              "text": "It works with a voice and pictures."
+            },
+            {
+              "title": "Claude gets to thirty titles",
+              "text": "Thirty that all answer a different question."
+            },
+            {
+              "title": "Your first three aren't full",
+              "text": "You search all three, and small channels haven't just made them."
+            },
+            {
+              "title": "It won't hurt anybody if you're wrong",
+              "text": "It's how something works, or what happened."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "Box",
+            "Lighthouses"
+          ],
+          "rows": [
+            [
+              "**1.** Three small channels are winning",
+              "**Pass.** We found four. 523K views with 926 subscribers. 371K with 18.8K. 339K with 2.06K. 34K with 113."
+            ],
+            [
+              "**2.** You don't need to be on camera",
+              "**Pass.** A drawing of a lamp does the job."
+            ],
+            [
+              "**3.** Claude gets to thirty titles",
+              "**Pass.** The list's further up."
+            ],
+            [
+              "**4.** Your first three aren't full",
+              "**Pass, just.** One has been made already, with 740 views. We'd start with another one."
+            ],
+            [
+              "**5.** It won't hurt anybody if you're wrong",
+              "**Pass.** Nobody gets hurt by a wrong lamp. You still check it."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ten",
+      "title": "It passed. *Make ten*",
+      "nav": "It passed. Make ten",
+      "tone": "sand",
+      "lead": "Don't test another one. **Ten videos, then you decide.**",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Pick your first title",
+              "text": "The one you'd click."
+            },
+            {
+              "title": "Let Claude make it",
+              "text": "The script, voice, pictures, edit and thumbnail messages are all on another free page, with one finished video."
+            },
+            {
+              "title": "Post it, and start the next one",
+              "text": "Two a week is fine."
+            },
+            {
+              "title": "Look at all ten together",
+              "text": "Which one did best? Do more like that one."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Get the messages to make it",
+              "href": "/guide/zero-to-monetized?source=guide-one-evening-niche-test#make",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "title": "What *you've got now*",
+      "nav": "What you've got now",
+      "tone": "sand",
+      "lead": "One evening, and you know.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "lemon-end",
+          "title": "You now have",
+          "items": [
+            {
+              "title": "A topic that passed, or one you dropped"
+            },
+            {
+              "title": "Three small channels that prove it"
+            },
+            {
+              "title": "Thirty titles"
+            },
+            {
+              "title": "A first one that isn't full"
+            },
+            {
+              "title": "The facts for it, with links"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**It failed?** That's still a good evening. You could've lost months on it. Want help with yours? Send me the word CHANNEL and tell me your topic."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Message me CHANNEL",
+              "href": "https://ig.me/m/kevis.marr",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What one evening can't tell you",
+          "tone": "sand",
+          "paras": [
+            "**A pass isn't a promise.** It means people want it. Your videos still have to be good.",
+            "**Small channels have lucky videos too.** That's why it's three channels and not one.",
+            "**These numbers are from 31 December 2026.** Search again before you start. Everybody who asked for this page saw lighthouses.",
+            "**We haven't made these thirty videos.** They show you what a pass looks like."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people we worked with",
+    "lead": "They didn't use this page. These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "leandro_views",
+      "fahad"
+    ]
+  },
+  "vsl": {
+    "title": "Found one that passes? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "YouTube search and channel pages, read signed out on 31 December 2026: how lighthouses, lighthouse keepers, how sundials work, and the first three titles. Names blurred.",
+    "What YouTube won't pay for: support.google.com/youtube/answer/1311392.",
+    "The thirty titles were written with Claude on 31 December 2026."
+  ]
+}
