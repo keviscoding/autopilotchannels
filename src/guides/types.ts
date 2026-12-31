@@ -272,6 +272,8 @@ export type GuideSpec = {
   /** A paid follower ad's page (Meta ads): guide:check refuses money words, dollar signs and any proof but AD_PROOF. */
   ad?: boolean;
   source?: string;
+  /** Advice about paying anybody (LEGIT): no client results and no training at the end. proof.ids and vsl.body stay empty. */
+  noPitch?: boolean;
   /** The video this page belongs to: our job id and its title/hook, so a reader knows they are in the right place. */
   video: { job: string; title: string;
     /** Shown instead of the quoted title, e.g. "my view jail reel": fits however he films the opening line. */
