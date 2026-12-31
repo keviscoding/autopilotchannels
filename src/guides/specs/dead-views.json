@@ -1,0 +1,571 @@
+{
+  "slug": "dead-views",
+  "keyword": "SPARK",
+  "video": {
+    "job": "stall-1231",
+    "title": "Ranking Fixes For YouTube Views That Died",
+    "ref": "my dead views reel"
+  },
+  "promise": "Every fix ranked, then how to make part two of your best video: the messages for Claude, ten examples, and how to link the two together.",
+  "asOf": "31 December 2026",
+  "meta": {
+    "title": "Your views died? Make part two of your best video | HeadStart Channels",
+    "description": "Six fixes ranked, and the best one step by step, with the messages for Claude. Free.",
+    "ogImage": "/guide/dead-views/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free, all on this page",
+    "title": "Your views died. *Make part two.*",
+    "sub": "What to stop doing, and the one fix I'd do first. **Every message for Claude's here,** with ten examples.",
+    "fan": [
+      {
+        "src": "/guide/dead-views/img/fan-end.jpg",
+        "alt": "YouTube Help: how to add an end screen",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/dead-views/img/fan-car.jpg",
+        "alt": "A car channel's own page, name blurred: 432K on one video, 10K on the next",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Six fixes, ranked",
+      "Ten examples",
+      "Two messages for Claude"
+    ]
+  },
+  "sections": [
+    {
+      "id": "tiers",
+      "title": "The six fixes, *ranked*",
+      "nav": "The six fixes, ranked",
+      "lead": "S is the best one. F means please don't.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": "F",
+              "title": "Deleting the videos that flopped",
+              "rows": [
+                {
+                  "label": "Why",
+                  "text": "YouTube says what matters is how people react to each video, so one bad one doesn't sink your channel. And old videos can take off later."
+                },
+                {
+                  "label": "Do this",
+                  "text": "Leave them up.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": "D",
+              "title": "Starting a new channel",
+              "rows": [
+                {
+                  "label": "Why",
+                  "text": "If you bring the same ideas with you, it's the same videos with no subscribers."
+                },
+                {
+                  "label": "Do this",
+                  "text": "Fix the idea first. Then decide.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": "D",
+              "title": "Posting three times a day",
+              "rows": [
+                {
+                  "label": "Why",
+                  "text": "YouTube checked this for years. How often you post isn't what makes views grow."
+                },
+                {
+                  "label": "Do this",
+                  "text": "Post when the video's good.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": "B",
+              "title": "Changing the title and thumbnail",
+              "rows": [
+                {
+                  "label": "Why",
+                  "text": "YouTube says it can bring you more views, and it can also lose you some. It's worth it if people see your video and don't click."
+                },
+                {
+                  "label": "Do this",
+                  "text": "Never touch one that's working.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": "F",
+              "title": "Switching to a new topic",
+              "rows": [
+                {
+                  "label": "Why",
+                  "text": "The people who liked your best video came for that. Now you're giving them something else."
+                },
+                {
+                  "label": "Do this",
+                  "text": "Go one step away, not ten.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": "S",
+              "title": "Making part two of your best video",
+              "rows": [
+                {
+                  "label": "Why",
+                  "text": "You already know somebody wants it. You're not guessing."
+                },
+                {
+                  "label": "Do this",
+                  "text": "Do it now. It's all below.",
+                  "accent": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Where YouTube says it: [its questions page](https://support.google.com/youtube/answer/141805?hl=en) and [how recommendations work](https://support.google.com/youtube/answer/16559651?hl=en). The letters are mine."
+        }
+      ]
+    },
+    {
+      "id": "car",
+      "title": "What it *looks like*",
+      "nav": "What it looks like",
+      "tone": "sand",
+      "lead": "This is a real car channel. We blurred the name.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/dead-views/img/car.jpg",
+            "alt": "A car channel: The Perfect Car for a Heist 432K, Why Every New Car Looks the SAME 10K, station wagon 1.3K",
+            "frame": "phone",
+            "caption": "Read it from the bottom up. That's the order they posted."
+          }
+        },
+        {
+          "type": "p",
+          "text": "The Perfect Car for a Heist got **432K views.** The next one was about why new cars look the same. **10K.** The one after that, station wagons. **1.3K.**"
+        },
+        {
+          "type": "p",
+          "text": "**We can't prove the new topic's why.** Lots of things change views. And that channel had an even bigger one before it, about muscle cars, with 467K. But there's no part two of either one yet, and that's what I'd try first."
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/dead-views/img/old.jpg",
+            "alt": "YouTube Help: an old video can take off again when you release a new video in a series",
+            "frame": "plain",
+            "caption": "YouTube says a new video in a series can send people back to the old ones. Tap to read it.",
+            "href": "https://support.google.com/youtube/answer/141805?hl=en"
+          }
+        }
+      ]
+    },
+    {
+      "id": "best",
+      "title": "Find *your best video*",
+      "nav": "Find your best video",
+      "lead": "Two minutes, in YouTube Studio.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Open YouTube Studio on a computer",
+              "text": "Click **Content** on the left."
+            },
+            {
+              "title": "Click the word Views at the top of the list",
+              "text": "Now they're in order. If you've got lots of old ones, look at the last year first."
+            },
+            {
+              "title": "Compare it with your normal",
+              "text": "Look at your last ten. If your best one got at least three times that, use it. That's our own rule, not YouTube's."
+            },
+            {
+              "title": "Copy the title",
+              "text": "And copy ten comments. You need both in a minute."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**No video did better than the rest?** Then you don't need a part two yet. You need a better idea. [Here's how to check one](/guide/zero-to-monetized?source=guide-dead-views#check), free."
+        }
+      ]
+    },
+    {
+      "id": "ideas",
+      "title": "Ask for *ten part twos*",
+      "nav": "Ask for ten part twos",
+      "tone": "sand",
+      "lead": "New chat in Claude. **The free one's fine for this.**",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "Message 1",
+          "text": "This is my best video: [paste the title]\n\nIt got [views]. My normal video gets [views].\n\nFirst tell me why somebody clicked it. Not the subject, the feeling. One sentence.\n\nThen give me ten more titles that the same person would click. Keep what they liked and change one thing each time. For each one, tell me what stays the same and what's new.\n\nRules:\n- Don't reuse the same video with new words. Each one needs its own story.\n- Under 60 characters.\n- Only things you could make a whole video about, with facts I can check.\n- Put the two you'd make first at the top, and say why."
+        },
+        {
+          "type": "p",
+          "text": "Here's ten for The Perfect Car for a Heist, so you can see how far to go."
+        },
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "The Perfect Car to Outrun the Police",
+              "rows": [
+                {
+                  "label": "Why them",
+                  "text": "The one from the reel. Same game, new problem."
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "title": "The Worst Car for a Heist",
+              "rows": [
+                {
+                  "label": "Why them",
+                  "text": "The same idea, turned round."
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "title": "The Cars Real Getaway Drivers Picked",
+              "rows": [
+                {
+                  "label": "Why them",
+                  "text": "For anybody who wanted it to be true."
+                }
+              ]
+            },
+            {
+              "n": 4,
+              "title": "The Perfect Car for a Spy",
+              "rows": [
+                {
+                  "label": "Why them",
+                  "text": "A new person with a secret."
+                }
+              ]
+            },
+            {
+              "n": 5,
+              "title": "The Perfect Car for a Bodyguard",
+              "rows": [
+                {
+                  "label": "Why them",
+                  "text": "The other side of the same job."
+                }
+              ]
+            },
+            {
+              "n": 6,
+              "title": "The Perfect Police Car to Catch a Getaway Driver",
+              "rows": [
+                {
+                  "label": "Why them",
+                  "text": "They saw the robbers. Now show the cops."
+                }
+              ]
+            },
+            {
+              "n": 7,
+              "title": "The Perfect Car to Disappear In",
+              "rows": [
+                {
+                  "label": "Why them",
+                  "text": "It has to be boring, and that's funny."
+                }
+              ]
+            },
+            {
+              "n": 8,
+              "title": "The Perfect Getaway Car for Snow",
+              "rows": [
+                {
+                  "label": "Why them",
+                  "text": "One new rule changes every answer."
+                }
+              ]
+            },
+            {
+              "n": 9,
+              "title": "The Perfect Car for a Heist in 1930",
+              "rows": [
+                {
+                  "label": "Why them",
+                  "text": "Same title, a hundred years ago."
+                }
+              ]
+            },
+            {
+              "n": 10,
+              "title": "The Perfect Car for the End of the World",
+              "rows": [
+                {
+                  "label": "Why them",
+                  "text": "Bigger, but still picking one car for one job."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Look at what never changes.** It's always one car, for one job, where something can go wrong. That's what they clicked on. It wasn't cars."
+        },
+        {
+          "type": "table",
+          "head": [
+            "A part two",
+            "Not a part two"
+          ],
+          "rows": [
+            [
+              "The Perfect Car to Outrun the Police",
+              "The Perfect Car for a Heist (Updated)"
+            ],
+            [
+              "The Worst Car for a Heist",
+              "Why New Cars Look the Same"
+            ],
+            [
+              "The Perfect Car for a Spy",
+              "Ten Heist Movies You Have to See"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Now search yours on YouTube and press **Filters, This month**. If two small channels just made it, take the next one on your list."
+        }
+      ]
+    },
+    {
+      "id": "make",
+      "title": "Let Claude *make it*",
+      "nav": "Let Claude make it",
+      "lead": "Same chat.",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "Message 2",
+          "text": "I'm making this one: [paste the title you picked]\n\nIt's part two of this video: [paste the link or the title]. Here's what people said in the comments:\n[paste ten comments]\n\nWrite the script. Nobody's on camera, just a voice and pictures.\n\nThe first line does the job of the title straight away. No hello, and don't explain the first video. It has to make sense to somebody who never saw it.\n\nWrite it in eight parts, about 150 words each. End each part with something they'll want to know next.\n\nOnly use facts you've read on a page you opened, and give me the links. If two pages disagree, say so. Don't make anything up.\n\nAt the end, give me one line I can say in the last 15 seconds that sends people to the first video."
+        },
+        {
+          "type": "p",
+          "text": "**Open the links it gives you.** Check the names, the numbers and the dates yourself. That part's your job."
+        },
+        {
+          "type": "p",
+          "text": "Then the voice, the pictures, the edit and the thumbnail. We wrote all five of those messages out on another free page, with a finished video you can watch. Start at message 5."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Get the voice, picture and edit messages",
+              "href": "/guide/zero-to-monetized?source=guide-dead-views#make",
+              "icon": "arrow-right"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Keep the thumbnail in the same family.** Same letters, same colors, a new picture. People should know it's from you."
+        }
+      ]
+    },
+    {
+      "id": "link",
+      "title": "Now *join them up*",
+      "nav": "Join them up",
+      "tone": "sand",
+      "lead": "Send people from the big one to the new one. It takes five minutes, on a computer.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Open your best video in Studio",
+              "text": "Click **Content**, then click the video."
+            },
+            {
+              "title": "Click Editor, then End screen",
+              "text": "On the left. Your video has to be at least 25 seconds long, and the end screen sits in the last 5 to 20 seconds."
+            },
+            {
+              "title": "Pick Video, then choose a specific video",
+              "text": "Pick part two. YouTube can choose for you, but you want this one."
+            },
+            {
+              "title": "Press Save",
+              "text": "Then do the same on part two, and point it back at the first one."
+            },
+            {
+              "title": "Pin a comment on the big one",
+              "text": "Something like: **Part two's up. This time, the police.** With the link."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/dead-views/img/end.jpg",
+            "alt": "YouTube Help: the steps to add an end screen",
+            "frame": "plain",
+            "caption": "The steps, from YouTube. Tap to read it.",
+            "href": "https://support.google.com/youtube/answer/6388789?hl=en"
+          }
+        },
+        {
+          "type": "p",
+          "text": "**Put them in a playlist too.** Then you've got a series, and there's room for part three."
+        }
+      ]
+    },
+    {
+      "id": "after",
+      "title": "What to do *after you post*",
+      "nav": "After you post",
+      "lead": "Give it a week. Then look at three things.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "What you see",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "Part two beats your normal",
+              "Make part three. Don't change the subject yet."
+            ],
+            [
+              "People saw it and didn't click",
+              "Try a new title and thumbnail, once."
+            ],
+            [
+              "They clicked and left in 30 seconds",
+              "Your first lines don't do what the title says. Fix that in the next one."
+            ],
+            [
+              "Nobody was shown it",
+              "Go back to the ten titles and pick a different one."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Don't judge the clicks in the first hour. [YouTube says](https://support.google.com/youtube/answer/7628154?hl=en) to wait until lots of people have been shown it."
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "title": "What *you've got now*",
+      "nav": "What you've got now",
+      "tone": "sand",
+      "lead": "Tonight, you can get to number four.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "spark-end",
+          "title": "You now have",
+          "items": [
+            {
+              "title": "Your best video, and why people clicked it"
+            },
+            {
+              "title": "Ten part twos"
+            },
+            {
+              "title": "One you searched first"
+            },
+            {
+              "title": "A script with links you opened"
+            },
+            {
+              "title": "The two videos joined together"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Do part three before you touch anything else.** Want help with yours? Send me the word CHANNEL and tell me what your best video is."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Message me CHANNEL",
+              "href": "https://ig.me/m/kevis.marr",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this can't promise",
+          "tone": "sand",
+          "paras": [
+            "**A part two can still flop.** It's a better bet than a random idea. That's all.",
+            "**One big video can be luck.** If two part twos do badly, your best one probably was.",
+            "**We don't know what happened inside that car channel.** We can only see what everybody can see: the titles and the views.",
+            "**Don't make the same video ten times.** YouTube doesn't pay for repeats, so each one needs its own story."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people we worked with",
+    "lead": "They didn't use this page. These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "leandro_views",
+      "fahad"
+    ]
+  },
+  "vsl": {
+    "title": "Got your part two? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "YouTube Help: performance questions, support.google.com/youtube/answer/141805. Recommendations: 16559651. End screens: 6388789. Click rates: 7628154. What YouTube won't pay for: 1311392.",
+    "The car channel: its own YouTube page, read signed out on 31 December 2026. 3.93K subscribers, 9 videos.",
+    "The ten titles were written with Claude on 31 December 2026. We haven't made those videos."
+  ]
+}
