@@ -1,0 +1,451 @@
+{
+  "slug": "start-tonight",
+  "keyword": "MONDAY",
+  "video": {
+    "job": "later-1231",
+    "title": "AI Just Changed Your Job",
+    "ref": "my reel"
+  },
+  "promise": "The four helpers, one message each, and the ten minutes to do tonight with one real channel worked through.",
+  "asOf": "31 December 2026",
+  "meta": {
+    "title": "Start tonight: four Claude helpers, one message each | HeadStart Channels",
+    "description": "Ideas, script, voice and edit, fact check. Copy the first one and get your first video idea in ten minutes. Free.",
+    "ogImage": "/guide/start-tonight/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free, all on this page",
+    "title": "Don't start Monday. *Start tonight.*",
+    "sub": "Four helpers, one message each. **Tonight you only do the first one.** It takes ten minutes.",
+    "fan": [
+      {
+        "src": "/guide/start-tonight/img/fan-lights.jpg",
+        "alt": "A YouTube search showing small channels doing well this month",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/start-tonight/img/fan-car.jpg",
+        "alt": "A car channel's own page, name blurred: 432K and 467K on two videos",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Four helpers",
+      "One message each",
+      "Ten minutes tonight"
+    ]
+  },
+  "sections": [
+    {
+      "id": "tonight",
+      "title": "*Tonight:* ten minutes",
+      "nav": "Tonight: ten minutes",
+      "lead": "Do this from bed if you want. **The free Claude's fine.**",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Pick five YouTube channels you like",
+              "text": "Small ones are best. Nobody famous, and nobody on camera."
+            },
+            {
+              "title": "Open the first one and tap Videos",
+              "text": "Copy the last ten titles and the views. On your phone, screenshot it. Claude can read a screenshot."
+            },
+            {
+              "title": "Do the other four",
+              "text": "That's most of your ten minutes."
+            },
+            {
+              "title": "Open a new chat in Claude and paste this",
+              "copy": {
+                "label": "Helper 1: ideas",
+                "text": "You find my video ideas. That's your only job.\n\nHere are five YouTube channels I like. For each one, you've got its last ten titles and the views:\n\n[paste them here]\n\nFor each channel:\n1. Work out its normal: the middle number of its views.\n2. Show me every video that got at least three times that.\n3. Tell me in one line why people clicked it. The feeling, not the subject.\n\nThen give me ten ideas of my own. Keep the kind of idea that worked and change what it's about. Don't reword their titles.\n\nPut your favorite three at the top and say why. If a channel hasn't got a video that did three times better, say so. Don't make up numbers."
+              }
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Then pick one, and go to sleep.** You've got your first idea, and tomorrow you've got somewhere to start."
+        }
+      ]
+    },
+    {
+      "id": "example",
+      "title": "What you'll *get back*",
+      "nav": "What you'll get back",
+      "tone": "sand",
+      "lead": "One real channel, so you know what good looks like. We blurred the name.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/start-tonight/img/car.jpg",
+            "alt": "A car channel: Why Every New Car Looks the SAME 10K, The Perfect Car for a Heist 432K, Muscle cars 467K",
+            "frame": "phone",
+            "caption": "Three of its nine videos, on 31 December 2026."
+          }
+        },
+        {
+          "type": "details",
+          "summary": "See what we pasted in",
+          "blocks": [
+            {
+              "type": "copy",
+              "label": "Its nine videos",
+              "text": "The Real Difference Between FWD, RWD and AWD, 137\nUnderstand How a Car Works in One Video, 1.1K\nWhy Japan Builds Tiny Kei Cars, 2K\nHow Japan Sold a TOYOTA for a Billion, 3K\nWhy Nobody Drives a STATION WAGON Anymore, 1.3K\nWhy Every New Car Looks the SAME, 10K\nThe Perfect Car for a Heist, 432K\nWhat Makes MUSCLE CARS So Hard to Handle?, 467K\nWhat Sets DIESEL Apart From GASOLINE?, 78K"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Its normal is 3K.** Three times that is 9K, so four videos did better. Two of them did a lot better."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Video",
+            "Next to normal"
+          ],
+          "rows": [
+            [
+              "What Makes MUSCLE CARS So Hard to Handle?",
+              "467K. About 155 times."
+            ],
+            [
+              "The Perfect Car for a Heist",
+              "432K. About 144 times."
+            ],
+            [
+              "What Sets DIESEL Apart From GASOLINE?",
+              "78K. About 26 times."
+            ],
+            [
+              "Why Every New Car Looks the SAME",
+              "10K. About 3 times."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Why'd they click the heist one?** You're in trouble, and you have to pick. So keep that, and change what it's about."
+        },
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "The Best Boat to Escape an Island",
+              "rows": [
+                {
+                  "label": "What stays",
+                  "text": "One choice, and you can't get it wrong."
+                },
+                {
+                  "label": "What's new",
+                  "text": "Boats and the sea.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "title": "The Worst House to Hide In",
+              "rows": [
+                {
+                  "label": "What stays",
+                  "text": "You're in trouble, and you're picking."
+                },
+                {
+                  "label": "What's new",
+                  "text": "Houses, and it's turned round.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "title": "The Only Coat That Works at the South Pole",
+              "rows": [
+                {
+                  "label": "What stays",
+                  "text": "One thing, for one job."
+                },
+                {
+                  "label": "What's new",
+                  "text": "Clothes and the cold.",
+                  "accent": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Search yours before you make it. Press **Filters, This month**. If two small channels just made it, take the next one."
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/start-tonight/img/filter.jpg",
+            "alt": "YouTube search filters, with This month under Upload date",
+            "frame": "phone",
+            "caption": "Filters, then This month."
+          }
+        }
+      ]
+    },
+    {
+      "id": "four",
+      "title": "The *four helpers*",
+      "nav": "The four helpers",
+      "lead": "It's four chats. **Give each one a name and one job,** and always go back to the same chat.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Helper",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "**1. Ideas**",
+              "Finds what already works. Any Claude chat."
+            ],
+            [
+              "**2. Script**",
+              "Writes it. Any Claude chat."
+            ],
+            [
+              "**3. Voice and edit**",
+              "Makes the whole video. Needs the desktop app and a paid plan."
+            ],
+            [
+              "**4. Fact check**",
+              "Finds what's wrong. Any Claude chat."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Why four?** If the same chat writes it and checks it, it'll think it did a great job. A new chat hasn't seen it before."
+        }
+      ]
+    },
+    {
+      "id": "script",
+      "title": "Helper 2: *the script*",
+      "nav": "Helper 2: the script",
+      "tone": "sand",
+      "lead": "New chat. Call it **Script.**",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "Helper 2: script",
+          "text": "You write my scripts. That's your only job.\n\nThe video's called: [paste the title]\nThe feeling people clicked for: [paste the line from the ideas chat]\n\nWrite about four minutes, in six parts, numbered 01 to 06. A voice reads it, over drawings. Nobody's on camera.\n\n- Part 01 does what the title says straight away. No hello.\n- Short sentences, words I'd say out loud.\n- Every part ends with something they'll want to know.\n- Only facts you've read on a page you opened. Put the link after every fact, so somebody else can check it.\n- Don't make up what anybody said or thought.\n\nWhen I tell you I don't like something, remember it and don't do it again."
+        },
+        {
+          "type": "p",
+          "text": "Read it out loud. If you trip over a line, tell it. **It learns what you like in that chat,** so don't start a new one next time."
+        }
+      ]
+    },
+    {
+      "id": "check",
+      "title": "Helper 4: *the fact check*",
+      "nav": "Helper 4: the fact check",
+      "lead": "Yes, four comes before three. **Check it before you make it.** Then you only make it once.",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "Helper 4: fact check",
+          "text": "You check facts. That's your only job. You didn't write this script, and you don't trust whoever did.\n\n[paste the script]\n\nGo through it line by line. Search the web and open the pages yourself, not only the links in the script.\n\nGive me a table: the line, a page that says it, and one word.\nYES: the page says it.\nARGUED: pages don't agree.\nNO: you can't find it.\n\nThen write what to change, line by line. Every NO comes out. At the end, tell me the three facts that would embarrass me the most if they were wrong, so I can check those myself."
+        },
+        {
+          "type": "p",
+          "text": "Send what it found back to the Script chat. Then **check the last three yourself.** That part's still your job."
+        }
+      ]
+    },
+    {
+      "id": "make",
+      "title": "Helper 3: *voice and edit*",
+      "nav": "Helper 3: voice and edit",
+      "tone": "sand",
+      "lead": "Save the script in a new folder as **script.txt.** Open the Claude app, click **Code**, and pick that folder.",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "Helper 3: voice and edit",
+          "text": "You make my videos. That's your only job. My script's in this folder, called script.txt.\n\n1. The voice: use a free one that runs on this computer, and that I'm allowed to use on a channel that makes money. Make three short samples of part 01 and wait for me to pick.\n2. Read the whole script, one recording per part. Turn it back into text, compare it with the script, and fix what's wrong.\n3. Draw one picture for every sentence or two. Simple shapes, one style, no words. Show me all of them on one sheet and wait for me.\n4. Put it together: each picture comes up when the voice gets to that line. Cut gaps longer than half a second. No music.\n5. Save it as video.mp4, wide, 1080p. Then look at ten different places in it and tell me what's wrong.\n\nAsk me before you install anything. Don't upload it anywhere."
+        },
+        {
+          "type": "p",
+          "text": "It stops twice: once for you to pick a voice, once for you to look at the pictures. **Leave it alone in between.**"
+        },
+        {
+          "type": "p",
+          "text": "Want to see how one turns out? We made one from start to finish, with a thumbnail, and you can watch it."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Watch the finished one",
+              "href": "/guide/zero-to-monetized?source=guide-start-tonight#make",
+              "icon": "arrow-right"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**No paid plan?** Do 1, 2 and 4 free. Then read the script into your phone and put pictures on it in [YouTube Create](https://www.youtube.com/creators/create/youtube-create-app/). It's free, but not everybody can get it."
+        }
+      ]
+    },
+    {
+      "id": "week",
+      "title": "If you're *burnt out*",
+      "nav": "If you're burnt out",
+      "lead": "One helper a night. **You stop when it's done.**",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "monday-week",
+          "title": "One helper a night",
+          "items": [
+            {
+              "title": "Tonight: ideas",
+              "text": "Ten minutes. Pick one."
+            },
+            {
+              "title": "Tomorrow: script",
+              "text": "Paste the title. Read it once."
+            },
+            {
+              "title": "The night after: fact check",
+              "text": "Fix what it found. Check three yourself."
+            },
+            {
+              "title": "Next: voice and edit",
+              "text": "Pick the voice, look at the pictures."
+            },
+            {
+              "title": "Then: watch it and post it",
+              "text": "On your phone, all the way through."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/start-tonight/img/daily.jpg",
+            "alt": "YouTube Help: you don't need to upload daily or once a week",
+            "frame": "plain",
+            "caption": "YouTube says you don't have to post every day. Tap to read it.",
+            "href": "https://support.google.com/youtube/answer/141805?hl=en"
+          }
+        }
+      ]
+    },
+    {
+      "id": "jobs",
+      "title": "That number *about jobs*",
+      "nav": "That number about jobs",
+      "tone": "sand",
+      "lead": "I said it in the reel, so here's where it's from.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "American companies blamed AI for **142,393 job cuts from January to November 2026,** and 20,992 of those were in November. [Read the report](https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf)."
+        },
+        {
+          "type": "p",
+          "text": "**The same report says all job cuts together went down, by 41% on the year before.** So it isn't that everybody's losing their job. It's that AI's the reason more often. What happens in 2027 is my guess, and nobody knows."
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "title": "What *you've got now*",
+      "nav": "What you've got now",
+      "tone": "sand",
+      "lead": "Ten minutes tonight, and you've started.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "monday-end",
+          "title": "You now have",
+          "items": [
+            {
+              "title": "Five channels and what did well on them"
+            },
+            {
+              "title": "Your first idea"
+            },
+            {
+              "title": "Four helpers, one message each"
+            },
+            {
+              "title": "A plan with one job a night"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Send the first message before you close this.** Want help with the idea? Send me the word CHANNEL and tell me what it gave you."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Message me CHANNEL",
+              "href": "https://ig.me/m/kevis.marr",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What four chats can't do",
+          "tone": "sand",
+          "paras": [
+            "**It isn't a job.** Don't quit yours for this. Most channels take a long time to earn anything, and lots never do.",
+            "**You still pick, and you still check.** The helpers get things wrong.",
+            "**Nine videos is a small list.** Five channels with ten each tells you more.",
+            "**We haven't made those three example videos.** They show you how far to change it."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people we worked with",
+    "lead": "They didn't use this page. These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "leandro_views",
+      "fahad"
+    ]
+  },
+  "vsl": {
+    "title": "Got your first idea? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Job cuts: Challenger, Gray & Christmas, November 2026 report.",
+    "The car channel: its own YouTube page, read signed out on 31 December 2026. Name blurred.",
+    "YouTube Help: performance questions, support.google.com/youtube/answer/141805."
+  ]
+}
