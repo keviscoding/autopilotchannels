@@ -14,6 +14,7 @@ import { GuessPairs, LastThree } from './guesstool';
 import { OldJob } from './oldjobtool';
 import { FiveTimes, SundaySheet, TwentyList } from './pinstools';
 import { TenPick } from './tentool';
+import { PerVideo, ThreeShorts } from './toasttool';
 import { FiveLevels } from './mangotool';
 import { PostCheck } from './parrottool';
 import { NightSheet } from './nighttool';
@@ -956,6 +957,17 @@ function BlockView({ b }: { b: Block }) {
       return <SundaySheet b={b} />;
     case 'fivex':
       return <FiveTimes b={b} />;
+    case 'clip':
+      return (
+        <figure className={'gd-clip' + (b.tall ? ' is-tall' : '')}>
+          <video src={b.src} poster={b.poster} controls playsInline preload="none" aria-label={b.alt} />
+          <figcaption><Rich text={b.caption} /></figcaption>
+        </figure>
+      );
+    case 'pervideo':
+      return <PerVideo b={b} />;
+    case 'threeshorts':
+      return <ThreeShorts b={b} />;
     case 'tenpick':
       return <TenPick b={b} />;
     case 'fivelevels':

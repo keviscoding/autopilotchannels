@@ -165,6 +165,10 @@ export type Block =
   | { type: 'twenty'; title: string; note?: string; example: string }
   | { type: 'sunday'; title: string; note?: string }
   | { type: 'fivex'; title: string; note?: string; example: { views: string; old: string; mine: string } }
+  /** A short video we made, played on tap. `tall` = a Short. */
+  | { type: 'clip'; src: string; poster: string; alt: string; caption: string; tall?: boolean }
+  | { type: 'pervideo'; title: string; note?: string }
+  | { type: 'threeshorts'; title: string; note?: string; like: [string, string, string] }
   | { type: 'tenpick'; title: string; note?: string; niches: { name: string; titles: string[]; hard: string; read: string }[] }
   | { type: 'fivelevels'; title: string; note?: string; example: { name: string; date: string; thing: string; num: string; where: string } }
   | { type: 'postcheck'; title: string; note?: string; example: { thing: string; script: string; only: string } }

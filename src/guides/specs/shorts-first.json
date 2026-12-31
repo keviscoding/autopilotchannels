@@ -1,0 +1,565 @@
+{
+  "slug": "shorts-first",
+  "keyword": "WOMBAT",
+  "video": {
+    "job": "over-Dhmfr-1231",
+    "title": "Faceless YouTube is over, they said",
+    "ref": "my \"faceless is over\" reel"
+  },
+  "promise": "The words to give Claude for three Shorts, how to read which one won, and how to turn it into a ten-minute video, with the wombat one written out.",
+  "asOf": "31 December 2026",
+  "meta": {
+    "title": "Test it as a Short, then make the long video | HeadStart Channels",
+    "description": "Three ideas, three Shorts, one winner, one ten-minute video. Every message for Claude, and the wombat one written out all the way through.",
+    "ogImage": "/guide/shorts-first/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free, all on this page",
+    "title": "Test it as a Short. *Then make the long video.*",
+    "sub": "Three ideas, three Shorts, one winner. **Every message for Claude's here,** and one video's written out for you to copy the steps from.",
+    "fan": [
+      {
+        "src": "/guide/shorts-first/img/fan-gantz.jpg",
+        "alt": "GantzRBLX on YouTube: one long video, 1.9M views",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/shorts-first/img/fan-wombat.jpg",
+        "alt": "The first picture of our wombat Short",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Three Shorts, written",
+      "Which one won",
+      "The long one, written"
+    ]
+  },
+  "sections": [
+    {
+      "id": "ideas",
+      "title": "Get *three different ideas*",
+      "nav": "Three different ideas",
+      "lead": "Paste this into a new Claude chat, with web search on. **Put your own niche in the box.**",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "The ideas",
+          "note": "We ran it with animals. If your niche isn't about facts, change that word to stories.",
+          "fields": [
+            {
+              "key": "niche",
+              "label": "Your niche",
+              "placeholder": "animals"
+            }
+          ],
+          "items": [
+            {
+              "title": "Ask for ten",
+              "where": "Message 1",
+              "text": "My YouTube channel is about {niche}. Nobody's on camera, just a voice and pictures.\n\nSearch the web and give me ten true facts that sound made up. Each one about a different thing, and each one strange in a different way. For each, give me the fact in one short sentence, a link where you read it, and one question people would still have after hearing it.\n\nIf that question can't fill ten minutes, leave the fact out."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Now pick three. **They have to be really different.** If all three are about poo, you've tested poo, and that's it. You haven't tested your niche."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Three ideas",
+            "Three copies"
+          ],
+          "rows": [
+            [
+              "A wombat with square poo",
+              "A wombat with square poo"
+            ],
+            [
+              "A jellyfish that starts its life again",
+              "Another animal with strange poo"
+            ],
+            [
+              "A shrimp that can crack glass",
+              "The same wombat, with a new title"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The left side tells you something. **The right side can hurt you,** because YouTube doesn't want the same video over and over. [Its own words](#faceless)."
+        }
+      ]
+    },
+    {
+      "id": "shorts",
+      "title": "Turn them into *three Shorts*",
+      "nav": "Three Shorts",
+      "tone": "sand",
+      "lead": "Same chat. **Swap our three ideas for yours.**",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "Message 2",
+          "text": "Write me three YouTube Shorts, one for each of these ideas:\n1. This animal is round, but its poo is square. (wombat)\n2. This jellyfish can turn back into a baby. (immortal jellyfish)\n3. This shrimp punches so hard it can crack glass. (mantis shrimp)\n\nCheck each one on the web first and give me the link. If one's not quite true, fix the line.\n\nEach Short is about 20 seconds, so 45 to 55 words. The first line is the idea, said out loud, with no hello before it. Then the reason it's true. Then one more thing they didn't expect. Finish on the question they'd still have, but don't answer it. The three have to feel like three different videos, so don't use the same sentences in them.\n\nUnder each line, tell me (outside the word count) what's on screen."
+        },
+        {
+          "type": "p",
+          "text": "Here's what it gave us, word for word. **Each one's about 54 words,** so around 20 seconds."
+        },
+        {
+          "type": "copy",
+          "label": "1. The wombat",
+          "text": "This animal is round, but its poo is square.\n\nIt's a wombat, and the trick's in its gut.\n\nSome of the wall is stiff and some is stretchy, so every squeeze pushes in corners.\n\nAnd the hole it comes out of? Round, just like yours.\n\nSo what does a wombat need square poo for?"
+        },
+        {
+          "type": "copy",
+          "label": "2. The jellyfish",
+          "text": "This jellyfish can turn back into its younger self.\n\nWhen it's hurt or starving, it loses its tentacles, sinks, and becomes a blob.\n\nA day or so later, the blob's a polyp, the thing it grew from.\n\nOne lab saw it happen up to ten times in two years.\n\nThen what finally kills one?"
+        },
+        {
+          "type": "copy",
+          "label": "3. The mantis shrimp",
+          "text": "This shrimp punches so hard it can crack glass.\n\nIn 1998, a four-inch one named Tyson smashed right through his tank.\n\nHis arm's a spring. It locks, stores up power, and lets go.\n\nThen the water hits too. Bubbles collapse and land a second blow.\n\nSo why doesn't he break his own fist?"
+        },
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "It fixed one of our lines",
+          "tone": "green",
+          "paras": [
+            "We said the jellyfish can turn back into a baby. That's close, but it's not quite right. It goes back to a younger stage, called a polyp.",
+            "So Claude changed it, because we'd asked it to check. **Leave that line in the message.**"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Where the facts are: [wombat](https://news.uga.edu/why-do-wombats-have-square-poop/), [jellyfish](https://www.nhm.ac.uk/discover/immortal-jellyfish-secret-to-cheating-death.html), [mantis shrimp](https://www.nationalgeographic.com/science/article/the-mantis-shrimp-has-the-worlds-fastest-punch)."
+        }
+      ]
+    },
+    {
+      "id": "make",
+      "title": "Let Claude *make them*",
+      "nav": "Make them",
+      "lead": "Voice, pictures, words on screen and the edit. **You check it.**",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Make a folder for each Short",
+              "text": "On your computer. Save the lines from one Short in it, as **script.txt**."
+            },
+            {
+              "title": "Open it in Claude",
+              "text": "Get [the Claude app](https://claude.com/download), click the **Code** tab, pick **Local**, then **Open folder**. This bit needs a paid plan. You don't write any code."
+            },
+            {
+              "title": "Paste this",
+              "text": "It'll ask before it downloads a voice, so read that and say yes if you're happy. Ours took Claude about five minutes, but we already had the voice. Your first one will take longer.",
+              "copy": {
+                "label": "Message 3",
+                "text": "I want to make a YouTube Short. This folder's got the script (script.txt). Nobody's on camera. Ask me before you install anything.\n\n1. Make the voice. Use a free voice that runs on this computer, and that I'm allowed to use on a YouTube channel that makes money. Tell me its name.\n2. Draw the pictures, at least one for every line, and make something move in each one. Simple shapes, all in the same style, big enough to understand on a phone.\n3. Put the words on screen as the voice says them. Big, in the middle, two or three at a time. Keep them away from the bottom and the right side, because YouTube puts its buttons there.\n4. Save it as one video, tall, 1080 by 1920, under 25 seconds. No music.\n\nThe first picture has to make sense with the sound off. Then watch it back at ten different places, check every word against my script, and tell me what you fixed. Don't upload it anywhere."
+              }
+            },
+            {
+              "title": "Watch it with the sound on",
+              "text": "Then with the sound off. Claude can check the words, but it can't tell you if the voice sounds strange. If something's wrong, say what second it's at and what you want."
+            }
+          ]
+        },
+        {
+          "type": "clip",
+          "src": "/guide/shorts-first/wombat.mp4",
+          "poster": "/guide/shorts-first/img/wombat-poster.jpg",
+          "tall": true,
+          "alt": "Our wombat Short, made by Claude",
+          "caption": "Claude made all of this with that message. 16 seconds. The voice is a free one called Chatterbox."
+        },
+        {
+          "type": "p",
+          "text": "**It wasn't perfect first time.** The wombat looked like a bear, and two captions were too small, so they got fixed. Yours will need that too."
+        },
+        {
+          "type": "p",
+          "text": "**No paid plan?** Read the lines into your phone, draw five pictures, and put them together in [YouTube Create](https://www.youtube.com/creators/create/youtube-create-app/). It's free. Not everybody can get it, so check your phone first."
+        },
+        {
+          "type": "p",
+          "text": "If something looks real and AI made it, [you have to say so when you upload](https://support.google.com/youtube/answer/14328491). Simple drawings don't need it."
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "title": "Post them, and *leave them alone*",
+      "nav": "Post them",
+      "lead": "One a day. **Then don't look for 24 hours.**",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Post one a day",
+              "text": "Three days, three Shorts. Same time each day if you can, so it's fair."
+            },
+            {
+              "title": "Wait 24 hours for each one",
+              "text": "Don't change the title, and don't delete it."
+            },
+            {
+              "title": "Open that Short in YouTube Studio",
+              "text": "Go to its analytics and find **Key moments for audience retention**. Look for **Stayed to watch**. Everybody else swiped away."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/shorts-first/img/stayed.jpg",
+            "alt": "Pamela's YouTube Studio, one Short: Stayed to watch 87.2%",
+            "frame": "plain",
+            "caption": "What it looks like. This is one of Pamela's Shorts, and hers did really well."
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/shorts-first/img/stay.jpg",
+            "alt": "YouTube Help: Stayed to watch is the percentage of times viewers stayed to watch past the initial seconds of a Short",
+            "frame": "plain",
+            "caption": "YouTube's own words. Tap to read the page.",
+            "href": "https://support.google.com/youtube/answer/12220281"
+          }
+        },
+        {
+          "type": "threeshorts",
+          "title": "Which one won?",
+          "like": [
+            "the wombat",
+            "the jellyfish",
+            "the shrimp"
+          ],
+          "note": "**More than half swiped? That's not the one.** That's our own rule. YouTube doesn't give you a pass mark. The 200 views is ours too."
+        }
+      ]
+    },
+    {
+      "id": "long",
+      "title": "Now make the winner *ten minutes long*",
+      "nav": "Make it long",
+      "tone": "sand",
+      "lead": "This is where most people stop. **Don't move on to a new idea yet.**",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "Message 4",
+          "text": "This Short kept the most people. Turn it into a ten-minute YouTube video.\n\n[paste your Short here]\n\nStart with the exact same first line. Some people will have just watched the Short, so don't say it all again. But somebody who hasn't seen it has to understand everything, so explain the main thing properly, with more in it than the Short had.\n\nSearch the web first. Use real studies, zoos, museums and universities, and anybody who's talked to the scientists. Give me the links.\n\nAbout 1,400 words, in eight parts. Each part answers one question and opens the next one. Save the biggest answer for part six or later. Short sentences, words I'd say out loud. If you can't fill ten minutes with true things, tell me, and give me the length it really is.\n\nAfter the script, give me:\n1. Every line that only one page says, so I can check it myself.\n2. What's on screen for each part.\n3. Three titles."
+        },
+        {
+          "type": "p",
+          "text": "We ran it on the wombat. It gave us **1,449 words in eight parts,** so about ten minutes if you take your time. The first line's exactly the same as the Short."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Part",
+            "What it answers"
+          ],
+          "rows": [
+            [
+              "**1**",
+              "Is it really square?"
+            ],
+            [
+              "**2**",
+              "How long does a brick take?"
+            ],
+            [
+              "**3**",
+              "How do you get corners out of a soft tube?"
+            ],
+            [
+              "**4**",
+              "How does it live on so little?"
+            ],
+            [
+              "**5**",
+              "What if something follows it in?"
+            ],
+            [
+              "**6**",
+              "So what's the poo for?"
+            ],
+            [
+              "**7**",
+              "Then why not round?"
+            ],
+            [
+              "**8**",
+              "Why does anyone care?"
+            ]
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "Read the whole wombat script",
+          "blocks": [
+            {
+              "type": "copy",
+              "label": "All eight parts",
+              "text": "Part 1: Is it really square?\n\nThis animal is round, but its poo is square.\n\nWell, almost. If you got a ruler out, you'd find it's about an inch wide, an inch tall, and an inch and a half long. So it's more like a tiny brick.\n\nAnd there are a lot of bricks. One wombat drops eighty to a hundred of them a night.\n\nThere are three kinds of wombat, and all three do it. The scientists who studied it say no other animal does. The one you're looking at, the bare-nosed wombat, makes the squarest ones of all.\n\nSo today we'll find out how a soft animal makes a corner. And then what on earth it needs one for.\n\nBut first, dinner. A wombat eats grass. Soft, floppy grass. So how long does it take to turn grass into a brick?\n\nPart 2: How long does a brick take?\n\nThe experts don't agree on this one.\n\nThe San Diego Zoo says it can take a wombat up to fourteen days to finish one meal.\n\nThe Australian Academy of Science says four to six days.\n\nAnd one study puts the average at forty to eighty hours. That's two or three days.\n\nEither way, it's a long trip. A grown wombat is about three feet long. The gut inside it can be twenty to thirty feet.\n\nAt the start, the food looks like yellow yogurt. Sorry if you're eating.\n\nThen the body takes the water back. Bit by bit, it gets darker and drier. Your poo is about three quarters water. A wombat's is about half.\n\nSo now it's dry enough to hold a shape. But dry isn't the same as square. Where do the corners come from?\n\nPart 3: How do you get corners out of a soft tube?\n\nPeople had guesses. Maybe the hole's square, like a cookie press. Or maybe the poo gets squashed between the hip bones on its way out.\n\nSo scientists put a live wombat in a scanner. The hole's round, like every other animal's. And the hip bones aren't anywhere near that part of the gut.\n\nSo it had to happen further up. One of the scientists, Patricia Yang, didn't even believe in square poo at first. She had to google it.\n\nHer team got the guts of wombats that had been hit by cars. They opened them up, and there were the bricks. Already square, still inside.\n\nNext, they blew up a piece of the gut with a long balloon. They did the same with a pig's gut. The pig's stretched evenly, all the way around. The wombat's didn't. Some parts were stretchy, and some were stiff. In one test, the stiffest part was four times stiffer than the softest.\n\nHere's why that matters. Your gut moves food along by squeezing, like a hand around a tube of toothpaste. If the tube's the same all the way around, you get a round poo.\n\nBut in a wombat, the stiff parts pull in fast, and the soft parts lag behind. So every squeeze is a little uneven, in the same places each time. And the scientists think a poo gets squeezed about a hundred thousand times on the way.\n\nSqueeze by squeeze, the corners show up. And because it's drying out, they stay.\n\nThey tested the idea on a computer, with a ring that had stiff parts and soft parts. It started out round, and it squeezed itself square.\n\nIt's their best explanation, not the final word.\n\nBut the dryness matters too. A wombat expert in Australia says that in zoos, where there's more to drink, the poo comes out less square.\n\nSo a sharp brick comes from a thirsty life. But if there's so little water, and all you eat is grass, how are you even alive?\n\nPart 4: How does it live on so little?\n\nBy doing almost nothing. And doing it underground.\n\nA wombat's body burns energy very slowly. One kind, the northern hairy-nosed wombat, gets by on about forty percent of the energy you'd expect for an animal that size.\n\nIt's a phone on low power mode.\n\nAnd it spends about two thirds of its life in a burrow, where it's never as hot or as cold as it is outside.\n\nBut somebody has to dig that burrow. Scientists worked out that a thirty-three-foot tunnel would take about eighty hours of digging. And it'd burn more energy than walking seventy-five miles.\n\nEven the mother's pouch is built for digging. It opens at the back, so she doesn't fill it with dirt.\n\nSo that burrow's worth a fortune. Now picture a wild dog sticking its head in the front door. What does the wombat do?\n\nPart 5: What if something follows it in?\n\nIt shows the dog its butt.\n\nA wombat's back end is a shield. There's bone, then tough cartilage, then thick skin and fur. A keeper with the San Diego Zoo says that when you pat it, it sounds like patting a three-ring binder.\n\nSo the wombat dives in headfirst and plugs the hole. All the dog can reach is the binder.\n\nNow, you might've heard that it also crushes the dog's skull against the roof. The Australian Museum's page says it can. But a scientist who studies wombats says there's no evidence that it's really happening.\n\nSo the shield is real. The skull crushing, nobody's proved.\n\nAnd plenty of visitors aren't there to fight. After the huge fires in Australia, in 2019 and 2020, scientists put cameras on twenty-eight burrows. Thirty-one different kinds of animals came by and checked them out.\n\nSo there's a crowd at the door. But the wombat itself lives alone. It can't see very well. It comes out in the dark. And it moves to a different burrow every few days.\n\nSo how does it know which other wombats are around?\n\nPart 6: So what's the poo for?\n\nIt might be reading the poo.\n\nWombats leave their poo in piles, and they pick spots that stand out. A big rock. A log. The front of a burrow.\n\nOne team of scientists thought those piles could be messages. So they checked.\n\nFirst, can a wombat smell well enough to read one? They looked inside the skull. And they found what looks like a special organ for picking up scents.\n\nNext, is there anything in the poo to read? They took it apart in a lab. And each wombat's poo had its own mix of chemicals.\n\nSo each brick is kind of like a name tag.\n\nThen came the best part. They took poo from wombats the locals didn't know, and they put it on the local piles.\n\nAnd the locals came over and checked it out more.\n\nThe stranger was never there. Just its poo.\n\nNow, this is one team and one study. And they say it may depend on things like how many piles are around.\n\nBut if they're right, a wombat's poo is a note on the door. It says, \"I was here.\"\n\nA round poo could carry a smell too, though. So why the corners?\n\nPart 7: Then why not round?\n\nYou've probably already guessed. A square one won't roll off the rock.\n\nThat's what most people say. So the scientists tried it. They made fake wombat poo out of dough, some square and some round. Then they dropped it from about eight inches up, which is the height of a wombat's butt.\n\nOn flat ground, the square ones went farther than the round ones.\n\nYeah. Farther.\n\nBut then they tilted the ground, just a little. On the slope, the square ones ended up about eight inches closer to where they landed.\n\nSo on a slope, square helps. On flat ground, it doesn't. And they say themselves it was only an early test.\n\nSo here's the honest answer. The poo may well carry a message. The corners may help it stay put. But nobody has proved that's why it's square.\n\nSo why would grown scientists spend years on this?\n\nPart 8: Why does anyone care?\n\nBecause of what it could do for us.\n\nThink about how we make a cube. We cut it, or we press it into a mold. A wombat does it a third way, with something soft and squishy. And the scientists think factories could learn from that.\n\nIt could help wombats too. If a drier wombat makes a sharper brick, a keeper could look at the poo and get a clue about how the animal's doing.\n\nAnd there's one more thing, and it's my favorite.\n\nRemember the ring on the computer? They gave it an extra stiff part and an extra soft part, to see what would happen. And for a moment, very faintly, it made a shape with six sides.\n\nLike a honeycomb.\n\nI've never heard of an animal that does that. But before I looked this up, I'd never heard of one that makes bricks.\n\nSo next time you see a round little wombat, look at the rock beside it. Somebody might've left it a message."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Look at what it does at the end of each part.** It answers one thing, and then you want to know the next thing. That's what you're checking for in yours."
+        },
+        {
+          "type": "checklist",
+          "id": "wombat-check",
+          "title": "Before you make it",
+          "note": "Ours came from the pages in the sources, at the bottom. Check them yourself too.",
+          "items": [
+            {
+              "title": "The first line's the same as the Short"
+            },
+            {
+              "title": "It makes sense if you never saw the Short"
+            },
+            {
+              "title": "You opened every link",
+              "text": "Start with the lines only one page says."
+            },
+            {
+              "title": "You read it out loud",
+              "text": "If you wouldn't say it like that, change it."
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Make the long video with Claude, step by step",
+              "href": "/guide/type-a-person?source=guide-shorts-first#make",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "link",
+      "title": "Then *join them up*",
+      "nav": "Join them up",
+      "lead": "Go back to the Short that won, and add the long one as its **related video**.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Check you can do it",
+              "text": "In YouTube Studio on a computer: **Settings, Channel, Feature eligibility.** You need **advanced features**. If it isn't on, it tells you how to get it. [YouTube's page](https://support.google.com/youtube/answer/9890437)."
+            },
+            {
+              "title": "Open the Short",
+              "text": "In Studio, click **Content**, then click the Short."
+            },
+            {
+              "title": "Pick the long video",
+              "text": "Find **Related video**, choose it, and press **Save**. The long one has to be public or unlisted."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/shorts-first/img/access.jpg",
+            "alt": "YouTube Help: sign in to YouTube Studio, click Settings, click Channel, click Feature eligibility",
+            "frame": "plain",
+            "caption": "Where to check. Tap to read it.",
+            "href": "https://support.google.com/youtube/answer/9890437"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/shorts-first/img/related.jpg",
+            "alt": "YouTube Help: add a related video in five steps. Only available with advanced feature access",
+            "frame": "plain",
+            "caption": "The five steps, from YouTube. Tap to read it.",
+            "href": "https://support.google.com/youtube/answer/14075157"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Now there's a link to the long video under your channel name, on the Short. **Can't get advanced features yet?** Say what the long one's called in a comment on the Short. People can find it on your channel."
+        }
+      ]
+    },
+    {
+      "id": "faceless",
+      "title": "What YouTube *really says*",
+      "nav": "What YouTube really says",
+      "tone": "sand",
+      "lead": "**We couldn't find a rule against not showing your face.** This is what it does say.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/shorts-first/img/original.jpg",
+            "alt": "YouTube Help: content should be original, and not mass-produced, generic, repetitive, or manipulative",
+            "frame": "plain",
+            "caption": "From the rules for channels that earn. Tap to read it.",
+            "href": "https://support.google.com/youtube/answer/1311392"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            "What's fine",
+            "What gets you in trouble"
+          ],
+          "rows": [
+            [
+              "Your own idea, checked, made with help from AI",
+              "The same template again and again"
+            ],
+            [
+              "Somebody else's clip, if you've really changed it",
+              "Somebody else's clip with a voice on top"
+            ],
+            [
+              "Three different Shorts",
+              "The same Short three times"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "That's how we read it, in plain words. **YouTube looks at your whole channel,** and a person might be the one looking."
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/shorts-first/img/gantz.jpg",
+            "alt": "GantzRBLX on YouTube: 14.7K subscribers, one long video with 1.9M views",
+            "frame": "phone",
+            "caption": "Started on 16 November. 24 Shorts, one long video, 1.9M views on it.",
+            "href": "https://www.youtube.com/@GantzRBLX"
+          }
+        },
+        {
+          "type": "p",
+          "text": "That's the channel from the reel. It started on 16 November, and it's got 24 Shorts and one long video. **We don't know how they planned it,** and most new channels never get a video like that. But nobody's on camera."
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "title": "What changes on *February 1st*",
+      "nav": "What changes on February 1st",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**Only if you're not monetized yet.** To earn from ads you need 1,000 subscribers and 4,000 hours watched in a year (or 10 million Shorts views in 90 days). **From February 1, 2027 it's 8,000 hours**, or 20 million Shorts views. [YouTube's rules](https://support.google.com/youtube/answer/12843009).",
+          "after": "**Only if you're not monetized yet.** To earn from ads you need 1,000 subscribers and 8,000 hours watched in a year (or 20 million Shorts views in 90 days). It was 4,000 hours until February 1, 2027. [YouTube's rules](https://support.google.com/youtube/answer/12843009)."
+        },
+        {
+          "type": "p",
+          "text": "**One video won't get you there,** and we can't promise you'll make it by any date. But you can't start counting hours until there's a video up."
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "title": "What *you've got now*",
+      "nav": "What you've got now",
+      "tone": "sand",
+      "lead": "Do every step and you've got all of this.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "wombat-end",
+          "title": "You now have",
+          "items": [
+            {
+              "title": "Three ideas that are really different"
+            },
+            {
+              "title": "Three Shorts on your channel"
+            },
+            {
+              "title": "A number that says which one people stayed for"
+            },
+            {
+              "title": "One ten-minute video about it"
+            },
+            {
+              "title": "A link from the Short to the long one"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Then do it again with three new ideas.** Want help with yours? Send me the word CHANNEL and tell me where you're at."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Message me CHANNEL",
+              "href": "https://ig.me/m/kevis.marr",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What a Short can't tell you",
+          "tone": "sand",
+          "paras": [
+            "**It tells you if your opening grabs people. It doesn't promise the long video will work.** Some people only like Shorts.",
+            "**Shorts views from the Shorts feed don't count** toward your watch hours. The long video's what builds those.",
+            "**Three Shorts is a small test.** One can do badly because of the day, or by bad luck.",
+            "**We ran every message on this page on 31 December 2026, but we haven't posted the wombat videos.** You could get different answers.",
+            "**You've got the same wombat as everybody else on this page.** So use it to see how it's done, and make your own."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people we worked with",
+    "lead": "They didn't use this page. These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "leandro_views",
+      "fahad"
+    ]
+  },
+  "vsl": {
+    "title": "Got your three ideas? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The wombat script: the study by Patricia Yang, David Hu and others (hu.gatech.edu/wp-content/uploads/2021/01/Hu21-wombat.pdf), the Australian Academy of Science, San Diego Zoo, the Australian Museum, LA Zoo, the University of Georgia, National Geographic, Popular Science, PBS NOVA and Physics World. Read 31 December 2026.",
+    "The jellyfish: Natural History Museum, London. The mantis shrimp: National Geographic.",
+    "Related videos: support.google.com/youtube/answer/14075157. Advanced features: 9890437. Stayed to watch: 12220281. What YouTube checks: 1311392. AI: 14328491. The watch hours: 12843009.",
+    "The voice: Chatterbox by Resemble AI, MIT license, huggingface.co/ResembleAI/chatterbox.",
+    "GantzRBLX: its own YouTube page, read 31 December 2026."
+  ]
+}
