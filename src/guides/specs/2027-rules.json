@@ -1,0 +1,515 @@
+{
+  "slug": "2027-rules",
+  "keyword": "TIGER",
+  "video": {
+    "job": "rules-0101",
+    "title": "2027 YouTube Automation Rules",
+    "ref": "my 2027 rules reel"
+  },
+  "promise": "The six 2027 rules with one job each, the messages that find a proven title and plan part two, and what 8,000 hours looks like in views.",
+  "asOf": "1 January 2027",
+  "meta": {
+    "title": "2027 YouTube automation rules | HeadStart Channels",
+    "description": "Six rules, one job each, with the exact messages for Claude and one example worked all the way through. Free.",
+    "ogImage": "/guide/2027-rules/og.jpg"
+  },
+  "hero": {
+    "kicker": "The six rules, free",
+    "title": "2027 YouTube *automation rules.*",
+    "sub": "One job for each rule. **We did them all with one idea,** so you can watch it go from a search to a script.",
+    "fan": [
+      {
+        "src": "/guide/2027-rules/img/fan-wind.jpg",
+        "alt": "YouTube this year for how windmills worked",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/2027-rules/img/fan-food.jpg",
+        "alt": "YouTube this year for food failures: a 1.1M view video from a small channel",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Six rules",
+      "Four messages for Claude",
+      "One example, start to finish"
+    ]
+  },
+  "sections": [
+    {
+      "id": "rules",
+      "title": "The *six rules*",
+      "nav": "The six rules",
+      "lead": "Here they are in short. **Tap one to go straight to it.**",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "If you want",
+            "Do this"
+          ],
+          "rows": [
+            [
+              "[Views](#views)",
+              "Start from a title that already worked for a small channel."
+            ],
+            [
+              "[People to stay](#stay)",
+              "Say the title in your first sentence."
+            ],
+            [
+              "[Subscribers](#part-two)",
+              "Make part two of whatever worked."
+            ],
+            [
+              "[To get paid](#paid)",
+              "Go long. New channels need 8,000 watch hours from February 1, 2027."
+            ],
+            [
+              "[Your evenings back](#evenings)",
+              "Let Claude make the video."
+            ],
+            [
+              "[All of it](#order)",
+              "Do them in this order, one video at a time."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "views",
+      "title": "Views: *a title that worked*",
+      "nav": "Views: a proven title",
+      "tone": "sand",
+      "lead": "Don't make up a title. **Find one that already worked for somebody small.**",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "What to search for",
+          "note": "Put in your topic, and copy it into a new Claude chat.",
+          "fields": [
+            {
+              "key": "topic",
+              "label": "Your topic",
+              "placeholder": "products that failed"
+            }
+          ],
+          "items": [
+            {
+              "title": "Ask for eight searches",
+              "where": "Message 1",
+              "text": "I want to make YouTube videos about: {topic}\n\nNobody's on camera, just a voice and pictures.\n\nGive me eight things to type into YouTube search, so I can find small channels that are doing well with this. Write them how normal people search, three to six words each. Make them different from each other, so I don't see the same videos eight times.\n\nPut the best three first. Don't tell me any views or channel names. You can't see YouTube from here, so I'll check that part myself."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Search the first one on YouTube"
+            },
+            {
+              "title": "Press Filters, then This year",
+              "text": "That's the last twelve months."
+            },
+            {
+              "title": "Look for a big number from a small channel",
+              "text": "Tap the channel's name to see its subscribers. You want more views than subscribers, and under 50,000 subscribers."
+            },
+            {
+              "title": "Write down the title, the views and the subscribers"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/2027-rules/img/filter.jpg",
+            "alt": "YouTube search filters with This year under Upload date",
+            "frame": "phone",
+            "caption": "Filters, then This year."
+          }
+        },
+        {
+          "type": "p",
+          "text": "Claude gave us **worst food launches ever made.** We searched food failures, and this came up. We blurred the names."
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/2027-rules/img/food.jpg",
+            "alt": "YouTube search this year for food failures, with a 1.1M view video",
+            "frame": "phone",
+            "caption": "1.1M views, and that channel has 11.5K subscribers. Tap to search it yourself.",
+            "href": "https://www.youtube.com/results?search_query=embarrassing+food+failures&sp=EgIIBQ%253D%253D"
+          }
+        },
+        {
+          "type": "kit",
+          "title": "Now make it yours",
+          "note": "Keep the reason people clicked. Change what it's about.",
+          "fields": [
+            {
+              "key": "title",
+              "label": "Their title",
+              "placeholder": "The Most Embarrassing Food Failures in History"
+            },
+            {
+              "key": "views",
+              "label": "Their views",
+              "placeholder": "1.1M"
+            },
+            {
+              "key": "subs",
+              "label": "Their subscribers",
+              "placeholder": "11.5K"
+            }
+          ],
+          "items": [
+            {
+              "title": "Ask for ten of your own",
+              "where": "Message 2",
+              "text": "This title already worked for a small channel on YouTube:\n\nTitle: {title}\nViews: {views}\nSubscribers: {subs}\n\nTell me in one line why people clicked it. Then give me ten titles of my own.\n\nRules:\n- Keep the reason people clicked, and change what the video's about, who it's about, or where it happens.\n- Use your own words. Don't just swap one word in their title.\n- Under 60 characters.\n- Under each one, give me one real example I can look up.\n- Next to each one, tell me what you changed.\n\nThen tell me which one you'd make first, and why."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "This one came from Claude when we tried it: **The Drinks Companies Wish You'd Forget They Sold.** Same reason to click, but it's about drinks."
+        },
+        {
+          "type": "p",
+          "text": "**Don't copy their title.** When we looked, small channels had made nearly the same food video, with nearly the same title. They got 1, 88, 231 and 663 views. Another channel kept the idea and made it about toys. It had 12K in 22 hours, with 9K subscribers."
+        }
+      ]
+    },
+    {
+      "id": "stay",
+      "title": "They stay: *say the title first*",
+      "nav": "They stay: say the title",
+      "lead": "They clicked because of the title. **So the first thing they hear should be the title,** in normal words.",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "Three openings",
+          "note": "Tell it what's in your video, so it doesn't promise something you haven't got.",
+          "fields": [
+            {
+              "key": "mine",
+              "label": "Your title",
+              "placeholder": "The Drinks Companies Wish You'd Forget They Sold"
+            },
+            {
+              "key": "things",
+              "label": "What's in the video",
+              "placeholder": "New Coke, Crystal Pepsi, and the bottled water Coke launched in Britain in 2004"
+            }
+          ],
+          "items": [
+            {
+              "title": "Ask for your first 15 seconds",
+              "where": "Message 3",
+              "text": "My video's called: {mine}\n\nThese are in it: {things}\n\nWrite me the first 15 seconds. Three different ones.\n\nRules:\n- The first sentence says what the title says, in normal words.\n- The second sentence gives them one thing they didn't expect. Only use a fact you're sure about, and mark it CHECK so I look it up.\n- The third sentence tells them what they'll find out if they stay. Only promise things that are in my video.\n- No hello, no \"in this video\", no asking them to subscribe.\n- About 40 words each, and easy to say out loud."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "Before",
+            "After"
+          ],
+          "rows": [
+            [
+              "\"Hi everyone, welcome back. Today we're looking at something really interesting.\"",
+              "\"Some drinks companies would love you to forget they ever sold these.\""
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Anything marked CHECK, look it up before you record. **Then read all three out loud** and keep the one that's easiest to say."
+        }
+      ]
+    },
+    {
+      "id": "part-two",
+      "title": "Subscribers: *make part two*",
+      "nav": "Subscribers: part two",
+      "tone": "sand",
+      "lead": "People subscribe when they want the next one. **So make them the next one.**",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Open YouTube Studio, then Content",
+              "text": "Sort by views. Take your top video."
+            },
+            {
+              "title": "Copy the comments under it",
+              "text": "Twenty is plenty. Leave the names out."
+            },
+            {
+              "title": "Send them to Claude with this"
+            }
+          ]
+        },
+        {
+          "type": "kit",
+          "title": "Plan part two",
+          "note": "Use your best video so far. Ten comments is enough to start.",
+          "fields": [
+            {
+              "key": "best",
+              "label": "Your best video",
+              "placeholder": "The Drinks Companies Wish You'd Forget They Sold"
+            }
+          ],
+          "items": [
+            {
+              "title": "Ask for five part twos",
+              "where": "Message 4",
+              "text": "This is my best video so far: {best}\n\nHere are the comments people left on it:\n[paste the comments]\n\nI want to make part two. Give me five ideas for it.\n\nRules:\n- The same people have to want it. Use what they asked for in the comments, and show me which comment.\n- It has to make sense to somebody who never saw part one.\n- It can't be the same video again. Tell me what's new in it.\n- Don't put \"part 2\" in the title. Under 60 characters.\n\nThen pick one, and write the comment I should pin under my best video, so people know it's coming."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "We tried it with fifteen comments we made up. Four of them asked for food or cereal, so Claude said make fast food next. **It counted, so we didn't have to guess.**"
+        },
+        {
+          "type": "p",
+          "text": "**No videos yet?** Skip this one until you've got three up."
+        }
+      ]
+    },
+    {
+      "id": "paid",
+      "title": "Get paid: *go long*",
+      "nav": "Get paid: go long",
+      "lead": "**From February 1, 2027, new channels need 8,000 watch hours in a year,** and 1,000 subscribers. Before that it was 4,000.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/2027-rules/img/rule.jpg",
+            "alt": "YouTube Help: from Feb. 1, 2027 new creators need 8,000 qualified watch hours in 365 days or 20M Shorts views in 90 days, plus 1,000 subscribers",
+            "frame": "plain",
+            "caption": "From YouTube's own help page. Tap to read it.",
+            "href": "https://support.google.com/youtube/answer/12843009?hl=en"
+          }
+        },
+        {
+          "type": "p",
+          "text": "There's also a Shorts way in: 20 million Shorts views in 90 days. But views in the Shorts feed don't count for the hours. **So make long videos.** Already in the program? This doesn't change your place in it."
+        },
+        {
+          "type": "p",
+          "text": "So how many views is 8,000 hours? It depends on how long each person watches. **Try your own number.**"
+        },
+        {
+          "type": "hours",
+          "title": "Your 8,000 hours",
+          "note": "Put in how many minutes one person watches, on average. It's a sum, not a promise.",
+          "minutes": 4,
+          "bars": [
+            {
+              "label": "Before February 1",
+              "hours": 4000
+            },
+            {
+              "label": "From February 1",
+              "hours": 8000
+            }
+          ],
+          "presets": [
+            1,
+            2,
+            4,
+            6,
+            8
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "If they watch for",
+            "You need in a year"
+          ],
+          "rows": [
+            [
+              "1 minute",
+              "480,000 views"
+            ],
+            [
+              "4 minutes",
+              "120,000 views. That's 30 videos with 4,000 each."
+            ],
+            [
+              "8 minutes",
+              "60,000 views. That's 30 videos with 2,000 each."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "See why longer helps? **But don't stretch it.** A ten minute video that people leave after one minute counts for one minute. Make it as long as the story is."
+        }
+      ]
+    },
+    {
+      "id": "evenings",
+      "title": "Your evenings: *Claude makes it*",
+      "nav": "Your evenings: Claude makes it",
+      "tone": "sand",
+      "lead": "**You don't edit, and you don't hire an editor.** Claude does the script, the voice, the pictures, the edit and the thumbnail.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "You pick the title, and you check it at the end. All the messages are on another free page, with one finished video you can watch."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Get the messages that make the whole video",
+              "href": "/guide/zero-to-monetized?source=guide-2027-rules#make",
+              "icon": "arrow-right"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Want it done while you sleep? [This page](/guide/half-an-hour?source=guide-2027-rules) has the one message you leave running overnight."
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "title": "All of it: *your first video*",
+      "nav": "All of it, in order",
+      "lead": "Do it in this order. **It remembers your ticks on this phone.**",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "tiger-first",
+          "title": "Your first video with the six rules",
+          "items": [
+            {
+              "title": "Find one proven title",
+              "text": "This year, small channel, more views than subscribers."
+            },
+            {
+              "title": "Make it yours",
+              "text": "Same reason to click, and a different subject."
+            },
+            {
+              "title": "Say it in the first sentence",
+              "text": "Out loud, before you record anything."
+            },
+            {
+              "title": "Let Claude make the whole video",
+              "text": "Go as long as the story is."
+            },
+            {
+              "title": "Check every fact, then post it"
+            },
+            {
+              "title": "Write down two ideas for part two",
+              "text": "Then you're not starting from nothing next week."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Then do it again. **After three videos, look at which one did best, and make part two of that.**"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "title": "What *you've got now*",
+      "nav": "What you've got now",
+      "tone": "sand",
+      "lead": "You came for six rules. You're leaving with a video to make.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "tiger-end",
+          "title": "You now have",
+          "items": [
+            {
+              "title": "A title that already worked, and your own version of it"
+            },
+            {
+              "title": "Your first 15 seconds"
+            },
+            {
+              "title": "A way to pick part two from real comments"
+            },
+            {
+              "title": "Your own number of views for 8,000 hours"
+            },
+            {
+              "title": "The messages that make the whole video"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Stuck on the title? Send me the word CHANNEL and tell me your topic."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Message me CHANNEL",
+              "href": "https://ig.me/m/kevis.marr",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What these rules can't do",
+          "tone": "sand",
+          "paras": [
+            "**They're our rules, not YouTube's.** Only the 8,000 hours comes from YouTube. The rest is what we've seen work.",
+            "**A proven title isn't a sure thing.** Somebody small got views with it, so you know people want it. Yours still has to be good.",
+            "**Getting to 8,000 hours doesn't mean you're in.** YouTube still checks your channel before it says yes.",
+            "**We tried every message on this page** on 1 January 2027, with the examples you see here. Claude won't give you the same words twice. The comments were made up."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people we worked with",
+    "lead": "They didn't use this page. These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "leandro_views",
+      "fahad"
+    ]
+  },
+  "vsl": {
+    "title": "Got your title? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "YouTube's new entry rules from February 1, 2027: support.google.com/youtube/answer/12843009.",
+    "YouTube search and channel pages, read signed out on 1 January 2027: food failures, toy failures. Names blurred.",
+    "The 1, 4 and 8 minute sums are ours: 8,000 hours is 480,000 minutes."
+  ]
+}
