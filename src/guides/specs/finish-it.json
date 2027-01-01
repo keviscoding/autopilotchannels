@@ -1,0 +1,486 @@
+{
+  "slug": "finish-it",
+  "keyword": "GUITAR",
+  "video": {
+    "job": "perfect-0101",
+    "title": "THE REDOER / THE RESEARCHER / THE HIDER",
+    "ref": "my redoer, researcher, hider reel"
+  },
+  "promise": "Three questions that tell you why it is not posted yet, and the exact fix: two goes for a thumbnail, three videos for research, and a date for the one in your drafts.",
+  "asOf": "1 January 2027",
+  "meta": {
+    "title": "Why your video isn't posted yet | HeadStart Channels",
+    "description": "Three questions, and the exact fix for redoing, researching and hiding. Free.",
+    "ogImage": "/guide/finish-it/og.jpg"
+  },
+  "hero": {
+    "kicker": "All three fixes, free",
+    "title": "Why it's *not posted yet.*",
+    "sub": "Redoing needs a limit. Researching needs a deadline. Hiding needs a timer. **Find yours, and finish it today.**",
+    "fan": [
+      {
+        "src": "/guide/finish-it/img/fan-worked.jpg",
+        "alt": "A YouTube video with 643K views on a small channel",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/finish-it/img/fan-sched.jpg",
+        "alt": "YouTube Help: how to schedule a video",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Three questions",
+      "One fix each",
+      "Two messages for Claude"
+    ]
+  },
+  "sections": [
+    {
+      "id": "three",
+      "title": "*Three* questions",
+      "nav": "Three questions",
+      "lead": "Answer them honestly. **Nobody's looking.**",
+      "blocks": [
+        {
+          "type": "pickone",
+          "title": "Which one is true right now?",
+          "note": "More than one? Start with the lowest one on the list.",
+          "options": [
+            {
+              "label": "I've made the thumbnail more than twice",
+              "head": "You're redoing.",
+              "paras": [
+                "Version nine looks like version two. You can't see it any more, because you've looked at it too much.",
+                "**You get two goes.** Go to [the two goes fix](#redo)."
+              ]
+            },
+            {
+              "label": "I've saved more videos than I've posted",
+              "head": "You're researching.",
+              "paras": [
+                "It feels like work. But you've got forty saved, and none posted.",
+                "**You get three videos.** Go to [the three video fix](#research)."
+              ]
+            },
+            {
+              "label": "There's a finished one in my drafts",
+              "head": "You're hiding.",
+              "paras": [
+                "It's done. It's been done for a while. You don't want people to see it.",
+                "**You get a timer.** Go to [the Sunday fix](#hide)."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "None of them? Then you might just need [something to make](/guide/job-uni-kids?source=guide-finish-it)."
+        }
+      ]
+    },
+    {
+      "id": "redo",
+      "title": "If you *redo it*",
+      "nav": "If you redo it",
+      "tone": "sand",
+      "lead": "Two goes. Then somebody else picks. **Here, that's Claude.**",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Take your first thumbnail and your newest one",
+              "text": "Delete the ones in the middle. Or hide them, if that hurts."
+            },
+            {
+              "title": "Find three thumbnails that already worked",
+              "text": "Search your topic, this year. Small channel, big views. Screenshot them."
+            },
+            {
+              "title": "Put all five into a new Claude chat",
+              "text": "Yours first, then theirs. The free one's fine."
+            },
+            {
+              "title": "Paste this"
+            }
+          ]
+        },
+        {
+          "type": "kit",
+          "title": "The two goes message",
+          "note": "It has to pick one.",
+          "fields": [
+            {
+              "key": "title",
+              "label": "Your title",
+              "placeholder": "What a Miller Did When the Wind Stopped"
+            }
+          ],
+          "items": [
+            {
+              "title": "Pick one of mine",
+              "where": "Add the five pictures first",
+              "text": "I've made two thumbnails for the same video, and I'm not allowed to make a third one.\n\nThe title is: {title}\n\nPictures 1 and 2 are mine. Pictures 3, 4 and 5 are thumbnails that already worked for other channels.\n\n1. Look at all five as if they're as small as a stamp on a phone. What do you see first in each one?\n2. What do 3, 4 and 5 all do?\n3. Which of mine does that better, 1 or 2? Pick one. You can't say both.\n4. Is anything on the one you picked impossible to read, or not true? If it is, tell me the one thing to fix. If it isn't, just say \"post it\".\n\nDon't give me ideas for a new one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "redoex",
+      "title": "We *tried it*",
+      "nav": "We tried it",
+      "lead": "These two are ours. One's got a lot of words on it, and one's got two.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/finish-it/img/ours.jpg",
+            "alt": "Two thumbnails: one with a long question in small white words, and one that says NO WIND in big yellow letters",
+            "frame": "plain",
+            "caption": "Ours. Number 1 on the left, number 2 on the right."
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/finish-it/img/worked.jpg",
+            "alt": "A YouTube video about a 127-year-old windmill with 643K views",
+            "frame": "plain",
+            "caption": "One of the three that worked. 643K views, on a channel with 7.83K subscribers.",
+            "href": "https://www.youtube.com/results?search_query=how+windmills+work&sp=EgIIBQ%253D%253D"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            "What you see first"
+          ],
+          "rows": [
+            [
+              "Number 1",
+              "A block of words. Then a windmill."
+            ],
+            [
+              "Number 2",
+              "**NO WIND.**"
+            ],
+            [
+              "The three that worked",
+              "One big thing, close up. Almost no words."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "It picked number 2, and it said **\"Post it.\"** No list of things to change."
+        },
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "Now the hard part",
+          "tone": "green",
+          "paras": [
+            "Post the one it picks. Don't fix the colors. Don't ask it again tomorrow. **You can change a thumbnail after the video's up,** so you're not stuck with it."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "title": "If you *research*",
+      "nav": "If you research",
+      "tone": "sand",
+      "lead": "You stop at three videos, and you make yours tonight.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Open your saved videos"
+            },
+            {
+              "title": "Pick three from small channels",
+              "text": "They should be from the same kind of channel."
+            },
+            {
+              "title": "Write down the titles",
+              "text": "Then close YouTube."
+            },
+            {
+              "title": "Paste them into this"
+            }
+          ]
+        },
+        {
+          "type": "kit",
+          "title": "The three video limit",
+          "note": "It won't let you ask for more.",
+          "fields": [
+            {
+              "key": "one",
+              "label": "Video one",
+              "placeholder": "This 127-Year-Old Windmill Still Works"
+            },
+            {
+              "key": "two",
+              "label": "Video two",
+              "placeholder": "The second title"
+            },
+            {
+              "key": "three",
+              "label": "Video three",
+              "placeholder": "The third title"
+            }
+          ],
+          "items": [
+            {
+              "title": "Make mine tonight",
+              "where": "A new Claude chat",
+              "text": "I've been researching for weeks, and I'm stopping now. I'm only allowed three videos.\n\nThese three already worked for small channels:\n1. {one}\n2. {two}\n3. {three}\n\nMake mine tonight:\n1. Tell me in one line what all three have in common.\n2. Give me one title. Not a list. Under 60 characters. Keep the kind of idea, stay in the same world, and change what it's about.\n3. Write the script, about 420 words, in six short parts. Part 01 says what the title says. No hello.\n4. List every fact in it with a link to a page you opened. If you can't find one, leave it out.\n\nNobody's on camera. Don't tell me to do more research. If I ask you for more ideas, say no and send me back to the script."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "researchex",
+      "title": "What it *gave us*",
+      "nav": "What it gave us",
+      "lead": "We gave it the windmill one, and two about old lighthouses. **One title came back, with the whole script.** Nothing to choose from.",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "This Suffolk Mill Still Grinds Flour With the Tide",
+          "tone": "green",
+          "paras": [
+            "This Suffolk mill still grinds flour with the tide. It stands beside the River Deben, in the town of Woodbridge. Its wheel still turns. It can still make wholemeal flour. And the thing that drives it arrives by itself, from the sea. Nobody has to order it. Nobody has to pay for it."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "That's part one of six. It came with a link for every fact. **Open the links before you use it.** Then Claude can make the whole video from the script: voice, pictures, edit and thumbnail."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Get the messages that make the whole video",
+              "href": "/guide/zero-to-monetized?source=guide-finish-it#make",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hide",
+      "title": "If you *hide it*",
+      "nav": "If you hide it",
+      "tone": "sand",
+      "lead": "Upload it now, and set it for Sunday. **Then you don't have to start it. You'd have to stop it.**",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Open YouTube Studio"
+            },
+            {
+              "title": "Is it already in your drafts?",
+              "text": "Go to Content, then press Edit draft."
+            },
+            {
+              "title": "Not uploaded yet?",
+              "text": "Press Create, then Upload videos, and pick the file."
+            },
+            {
+              "title": "Put in the title and the thumbnail",
+              "text": "The ones you've got. Not new ones."
+            },
+            {
+              "title": "Press Next until you get to Visibility"
+            },
+            {
+              "title": "Open Schedule",
+              "text": "Pick Sunday, a time, and your time zone."
+            },
+            {
+              "title": "Press Schedule"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/finish-it/img/sched.jpg",
+            "alt": "YouTube Help: schedule a video to publish later, steps one to six",
+            "frame": "plain",
+            "caption": "YouTube's own steps. Tap to read them.",
+            "href": "https://support.google.com/youtube/answer/1270709?hl=en"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Now close your laptop. **On Sunday it goes out by itself.**"
+        }
+      ]
+    },
+    {
+      "id": "sunday",
+      "title": "If you want to *stop it*",
+      "nav": "If you want to stop it",
+      "lead": "You can. It's allowed. But read these first.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "You're thinking",
+            "Is it true?"
+          ],
+          "rows": [
+            [
+              "\"It's not good enough\"",
+              "Your first one won't be. That's how you get to the good one."
+            ],
+            [
+              "\"People I know will see it\"",
+              "Nobody's on camera, and your name doesn't have to be on it."
+            ],
+            [
+              "\"It'll get no views\"",
+              "It might. Right now it's got none for sure."
+            ],
+            [
+              "\"There's a fact I'm not sure about\"",
+              "**That's a real reason.** Check it, then put the date back."
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/finish-it/img/schedit.jpg",
+            "alt": "YouTube Help: change the time of a scheduled video",
+            "frame": "plain",
+            "caption": "Need to fix something? This is how you move the day.",
+            "href": "https://support.google.com/youtube/answer/1270709?hl=en"
+          }
+        },
+        {
+          "type": "p",
+          "text": "You can move it once. Not to next month. **To Monday.**"
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "title": "Keep it *from coming back*",
+      "nav": "Keep it from coming back",
+      "tone": "sand",
+      "lead": "Stick these somewhere you'll see them.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "guitar-rules",
+          "title": "My rules",
+          "note": "It remembers your ticks on this phone.",
+          "items": [
+            {
+              "title": "Two thumbnails, and then I post one"
+            },
+            {
+              "title": "Three videos, and then I make mine"
+            },
+            {
+              "title": "When it's finished, it gets a date the same day"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "title": "What *you've got now*",
+      "nav": "What you've got now",
+      "tone": "sand",
+      "lead": "You know which one you are, and it's nearly out.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "guitar-end",
+          "title": "You now have",
+          "items": [
+            {
+              "title": "The reason it wasn't posted"
+            },
+            {
+              "title": "One thumbnail, picked"
+            },
+            {
+              "title": "Or one title and a script"
+            },
+            {
+              "title": "A date on the one that was hiding"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Still can't press it? Send me the word CHANNEL, and tell me which one you are."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Message me CHANNEL",
+              "href": "https://ig.me/m/kevis.marr",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What these fixes can't do",
+          "tone": "sand",
+          "paras": [
+            "**They don't make a bad video good.** They get it out, so you can make the next one.",
+            "**Claude's pick is an opinion.** Nobody knows which thumbnail wins until people see it.",
+            "**Sometimes you should wait.** If a fact's wrong, or you don't have the right to use a picture, fix that first.",
+            "**We tried every message on this page** on 1 January 2027, with the examples you see here. Claude won't give you the same words twice. The two thumbnails are ones we drew for the test."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people we worked with",
+    "lead": "They didn't use this page. These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "leandro_views",
+      "fahad"
+    ]
+  },
+  "vsl": {
+    "title": "Got a date on it? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Scheduling a video, and changing the time: support.google.com/youtube/answer/1270709.",
+    "The windmill video: YouTube search, This year, read signed out on 1 January 2027, names blurred.",
+    "The tide mill's facts: Wikipedia's page on Woodbridge Tide Mill."
+  ]
+}
