@@ -51,7 +51,7 @@
             },
             {
               "title": "Press Filters, then This year",
-              "text": "Without it you get videos from ten years ago, and they don't tell you anything."
+              "text": "It means the last 12 months. Without it you get videos from ten years ago."
             },
             {
               "title": "Look for a big number",
@@ -185,7 +185,7 @@
             "src": "/guide/dead-or-alive/img/v1.jpg",
             "alt": "YouTube: what really happened inside a train caboose at night, 1M views, 6 days ago",
             "frame": "plain",
-            "caption": "Old trains. 1,026,874 views, 2.53K subscribers.",
+            "caption": "A train video. 1,026,874 views, 2.53K subscribers.",
             "href": "https://www.youtube.com/watch?v=vFDqjMMD9NE"
           }
         },
@@ -218,6 +218,10 @@
             "caption": "Old kitchens. 496,253 views, 10.7K subscribers.",
             "href": "https://www.youtube.com/watch?v=kZJBDQw5O-E"
           }
+        },
+        {
+          "type": "p",
+          "text": "**Try it on the train one.** Search **inside an old train**, this year. It was number 12 when we did it on 1 January 2027, so scroll down a bit. Yours could be in a different place."
         },
         {
           "type": "p",
