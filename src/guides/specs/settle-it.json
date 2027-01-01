@@ -1,0 +1,512 @@
+{
+  "slug": "settle-it",
+  "keyword": "OCEAN",
+  "video": {
+    "job": "gurus-0101",
+    "title": "Every YouTube guru tells you something different",
+    "ref": "my guru reel"
+  },
+  "promise": "How to download your own numbers, the exact message that settles an argument with them, three common arguments already written out, and a version for people with no channel.",
+  "asOf": "1 January 2027",
+  "meta": {
+    "title": "Two gurus, two answers. Ask your own numbers | HeadStart Channels",
+    "description": "Download your numbers, paste one message, and see who is right for your channel. Free.",
+    "ogImage": "/guide/settle-it/og.jpg"
+  },
+  "hero": {
+    "kicker": "The exact message, free",
+    "title": "Who's right? *Ask your channel.*",
+    "sub": "One says Shorts kill your channel. One says they're the key. **Your own numbers can tell you which one fits.**",
+    "fan": [
+      {
+        "src": "/guide/settle-it/img/fan-open.jpg",
+        "alt": "YouTube Help: how to open Advanced Mode",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/settle-it/img/fan-export.jpg",
+        "alt": "YouTube Help: how to export your YouTube numbers",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "One message",
+      "Three arguments, settled",
+      "No channel? There's a version"
+    ]
+  },
+  "sections": [
+    {
+      "id": "get",
+      "title": "Get *your numbers*",
+      "nav": "Get your numbers",
+      "lead": "**No channel yet?** Go to [this part](#none). Everybody else, you'll need a computer for this.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Open YouTube Studio, then Insights",
+              "text": "Some accounts still say Analytics."
+            },
+            {
+              "title": "Press Advanced mode, or See more"
+            },
+            {
+              "title": "Change the dates to the last 90 days"
+            },
+            {
+              "title": "Check you can see Subscribers",
+              "text": "If you can't, add it to the table."
+            },
+            {
+              "title": "Press the little download arrow",
+              "text": "Top right. Pick the CSV one."
+            },
+            {
+              "title": "Open the folder it gives you",
+              "text": "You want the file called **Table data**."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/settle-it/img/advanced.jpg",
+            "alt": "Advanced mode in YouTube Studio: dates, a download arrow at the top right, and Views, Watch time and Subscribers for each video",
+            "frame": "plain",
+            "caption": "This is YouTube's own example. The arrow's on the top right.",
+            "href": "https://support.google.com/youtube/answer/9717005?hl=en"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/settle-it/img/arrow.jpg",
+            "alt": "Close up of the download arrow in Advanced mode",
+            "frame": "plain",
+            "caption": "This arrow."
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/settle-it/img/export.jpg",
+            "alt": "YouTube Help: export data for a channel or video",
+            "frame": "plain",
+            "caption": "YouTube's own steps. Tap to read them.",
+            "href": "https://support.google.com/youtube/answer/9717005?hl=en"
+          }
+        },
+        {
+          "type": "p",
+          "text": "**Is there an Estimated revenue column?** You don't need it for this. Delete it from the file if you'd rather not share it."
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "title": "Ask it *who's right*",
+      "nav": "Ask it who's right",
+      "tone": "sand",
+      "lead": "Open a new Claude chat, add the file, and paste this. **The free Claude's fine.**",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "The message",
+          "note": "Type what the two of them say.",
+          "fields": [
+            {
+              "key": "a",
+              "label": "One coach says",
+              "placeholder": "Shorts kill your channel."
+            },
+            {
+              "key": "b",
+              "label": "Another one says",
+              "placeholder": "Shorts are the key to growing."
+            }
+          ],
+          "items": [
+            {
+              "title": "Settle it",
+              "where": "Works for any argument",
+              "text": "I've added a file with the last 90 days of my YouTube channel. It's one row for each video.\n\nOne coach says: {a}\nAnother one says: {b}\n\nUsing only my numbers, who's right for my channel?\n\n1. First tell me how many videos are in the file, and which columns you're using. Ignore the Total row.\n2. Show me the sum, in a small table.\n3. Then tell me which one my numbers lean to, and how strongly: a lot, a little, or not at all.\n4. Do the sum again without my biggest video. Tell me if the answer changes, and what else could explain it.\n5. Give me one thing to try for the next four weeks that would settle it.\n\nDon't use general YouTube advice. I've got plenty of that."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Why does it do the sum twice?** Because one big video can make anything look true. If the answer changes when you take it out, you don't have an answer yet."
+        }
+      ]
+    },
+    {
+      "id": "shorts",
+      "title": "Argument 1: *Shorts*",
+      "nav": "Argument one: Shorts",
+      "lead": "Do Shorts kill a channel, or are they the key? **We made up a channel about old hotels to try it on.** It's got 5 Shorts and 13 long videos.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "",
+            "Shorts, then long videos"
+          ],
+          "rows": [
+            [
+              "Views",
+              "68,700, then 118,420"
+            ],
+            [
+              "Subscribers",
+              "28, then 1,043"
+            ],
+            [
+              "Subscribers for every 1,000 views",
+              "0.4, then 8.8"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**What Claude said: neither of them.** Shorts weren't the key. They got more than a third of the views and almost no subscribers. But it couldn't show they'd hurt anything either."
+        },
+        {
+          "type": "p",
+          "text": "So what would you do? **Stop making Shorts to get subscribers on that channel,** and put the time into long ones. On your channel it could be the other way round."
+        },
+        {
+          "type": "copy",
+          "label": "Copy the Shorts one",
+          "text": "I've added a file with the last 90 days of my YouTube channel. It's one row for each video.\n\nOne coach says: Shorts kill your channel.\nAnother one says: Shorts are the key to growing.\n\nUsing only my numbers, who's right for my channel?\n\n1. First tell me how many videos are in the file, and which columns you're using. Ignore the Total row.\n2. Show me the sum, in a small table.\n3. Then tell me which one my numbers lean to, and how strongly: a lot, a little, or not at all.\n4. Do the sum again without my biggest video. Tell me if the answer changes, and what else could explain it.\n5. Give me one thing to try for the next four weeks that would settle it.\n\nDon't use general YouTube advice. I've got plenty of that."
+        }
+      ]
+    },
+    {
+      "id": "often",
+      "title": "Argument 2: *how often*",
+      "nav": "Argument two: how often",
+      "tone": "sand",
+      "lead": "Every day, or once a week? Same channel, without the Shorts.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "In one week",
+            "Five videos, or one"
+          ],
+          "rows": [
+            [
+              "Views",
+              "11,200, or 13,403"
+            ],
+            [
+              "Subscribers",
+              "42, or 125"
+            ],
+            [
+              "Views, without the biggest video",
+              "11,200, or 11,774"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**What Claude said: once a week, but only a little.** But it noticed something else. The five daily ones were all short \"explained\" videos, and the weekly ones were mostly stories. **So maybe it was never about how often.**"
+        },
+        {
+          "type": "p",
+          "text": "That's the part no coach can see from the outside."
+        },
+        {
+          "type": "copy",
+          "label": "Copy the how often one",
+          "text": "I've added a file with the last 90 days of my YouTube channel. It's one row for each video.\n\nOne coach says: Post every day.\nAnother one says: Post once a week.\n\nUsing only my numbers, who's right for my channel?\n\n1. First tell me how many videos are in the file, and which columns you're using. Ignore the Total row.\n2. Show me the sum, in a small table.\n3. Then tell me which one my numbers lean to, and how strongly: a lot, a little, or not at all.\n4. Do the sum again without my biggest video. Tell me if the answer changes, and what else could explain it.\n5. Give me one thing to try for the next four weeks that would settle it.\n\nDon't use general YouTube advice. I've got plenty of that."
+        }
+      ]
+    },
+    {
+      "id": "long",
+      "title": "Argument 3: *how long*",
+      "nav": "Argument three: how long",
+      "lead": "Under 10 minutes, or over 20?",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "How long",
+            "Average views"
+          ],
+          "rows": [
+            [
+              "Under 10 minutes",
+              "2,240"
+            ],
+            [
+              "10 to 20 minutes",
+              "11,837"
+            ],
+            [
+              "Over 20 minutes",
+              "18,100. But that's only two videos."
+            ],
+            [
+              "Over 20, without the biggest one",
+              "11,400. Now it's one video."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**What Claude said: longer, but only a little.** When you take out the big one, 10 to 20 minutes does just as well. And neither coach said that."
+        },
+        {
+          "type": "copy",
+          "label": "Copy the how long one",
+          "text": "I've added a file with the last 90 days of my YouTube channel. It's one row for each video.\n\nOne coach says: Keep videos under 10 minutes.\nAnother one says: Make them 20 minutes or longer.\n\nUsing only my numbers, who's right for my channel?\n\n1. First tell me how many videos are in the file, and which columns you're using. Ignore the Total row.\n2. Show me the sum, in a small table.\n3. Then tell me which one my numbers lean to, and how strongly: a lot, a little, or not at all.\n4. Do the sum again without my biggest video. Tell me if the answer changes, and what else could explain it.\n5. Give me one thing to try for the next four weeks that would settle it.\n\nDon't use general YouTube advice. I've got plenty of that."
+        }
+      ]
+    },
+    {
+      "id": "read",
+      "title": "Read *the answer*",
+      "nav": "Read the answer",
+      "tone": "sand",
+      "lead": "It'll tell you how strongly your numbers lean. Here's what to do with it.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "It says",
+            "You do"
+          ],
+          "rows": [
+            [
+              "A lot, and it stays the same without your biggest video",
+              "Do that one. Stop listening to the other coach about it."
+            ],
+            [
+              "A little",
+              "Do the four week test it gives you. Change only that one thing."
+            ],
+            [
+              "Not at all",
+              "Your numbers can't pick one yet. Do the one that's easier for you."
+            ],
+            [
+              "You've only done one of the two",
+              "Then there's nothing to compare. Try the other one twice."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Got fewer than ten videos?** Be careful. Use it to pick your next test, not to make up your mind."
+        },
+        {
+          "type": "p",
+          "text": "Check two numbers in its table against the file. It can get a sum wrong."
+        }
+      ]
+    },
+    {
+      "id": "test",
+      "title": "Your *four weeks*",
+      "nav": "Your four weeks",
+      "lead": "This is how you find out for real. **One change, everything else the same.**",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "ocean-test",
+          "title": "My test",
+          "note": "It remembers your ticks on this phone.",
+          "items": [
+            {
+              "title": "Week 1: my normal way",
+              "text": "Write down the views and the new subscribers seven days after each video."
+            },
+            {
+              "title": "Week 2: the other way",
+              "text": "Same topic, same kind of video."
+            },
+            {
+              "title": "Week 3: the other way again",
+              "text": "Same as week two."
+            },
+            {
+              "title": "Week 4: my normal way again",
+              "text": "Same as week one."
+            },
+            {
+              "title": "Send the new file, and ask again",
+              "text": "Same message."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "You still have to make the videos, and **Claude can make the whole thing:** script, voice, pictures, edit and thumbnail."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Get the messages that make the whole video",
+              "href": "/guide/zero-to-monetized?source=guide-settle-it#make",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "none",
+      "title": "*No channel* yet?",
+      "nav": "No channel yet?",
+      "tone": "sand",
+      "lead": "Use somebody else's. **Find one your size that's growing, and look at what it did this month.**",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Search your topic on YouTube",
+              "text": "Filters, then **This month**."
+            },
+            {
+              "title": "Find a channel that's small and doing well",
+              "text": "Under 20,000 subscribers, with views bigger than that."
+            },
+            {
+              "title": "Open its Videos page on a computer",
+              "text": "Newest first."
+            },
+            {
+              "title": "Copy the last two months",
+              "text": "Select the titles, and copy. It looks messy. That's fine."
+            },
+            {
+              "title": "Paste it into this"
+            }
+          ]
+        },
+        {
+          "type": "kit",
+          "title": "The message with no channel",
+          "note": "Same idea, with their list.",
+          "fields": [
+            {
+              "key": "a",
+              "label": "One coach says",
+              "placeholder": "Post every day."
+            },
+            {
+              "key": "b",
+              "label": "Another one says",
+              "placeholder": "Post once a week."
+            }
+          ],
+          "items": [
+            {
+              "title": "See what they did",
+              "where": "A new Claude chat",
+              "text": "I haven't got a YouTube channel yet. I copied this from the Videos page of a small channel that's growing. The newest is at the top:\n\n[paste it]\n\nOne coach says: {a}\nAnother one says: {b}\n\nLook at what this channel did in the last month, and tell me who's right about them.\n\n1. Make a table: title, views, how old it is, how long it is.\n2. Show me the answer using only that table.\n3. Tell me what you can't see from here.\n4. Then tell me what I should do in my first four weeks. Keep their way of working, but not their videos or their titles.\n\nIf there aren't enough videos to tell, say so."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "We tried it on a made-up list of videos. It said **once a week,** because the last four were exactly seven days apart."
+        },
+        {
+          "type": "p",
+          "text": "And it saw that **the longer stories got 18K to 31K, and the short explainers got 900 to 1.9K.** So the plan for the first four weeks was one story a week."
+        },
+        {
+          "type": "p",
+          "text": "**Learn how they work. Don't take their videos.** Your topic and your titles have to be your own."
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "title": "What *you've got now*",
+      "nav": "What you've got now",
+      "tone": "sand",
+      "lead": "Next time two of them disagree, you don't have to pick one.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "ocean-end",
+          "title": "You now have",
+          "items": [
+            {
+              "title": "My last 90 days, in one file"
+            },
+            {
+              "title": "A message that works for any argument"
+            },
+            {
+              "title": "Three arguments, ready to copy"
+            },
+            {
+              "title": "A test for the next four weeks"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Got an answer you don't understand? Send me the word CHANNEL, and tell me what it said."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Message me CHANNEL",
+              "href": "https://ig.me/m/kevis.marr",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What your numbers can't tell you",
+          "tone": "sand",
+          "paras": [
+            "**They only show what you've tried.** If you've never made a Short, the file can't tell you about Shorts.",
+            "**Two things can change at the same time.** That's why you test one.",
+            "**This goes for me too.** If I say something and your numbers say something else, go with your numbers.",
+            "**We tried every message on this page** on 1 January 2027, with the examples you see here. Claude won't give you the same words twice. The hotel channel, its file and the other list were made up, so don't use those results for yours."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people we worked with",
+    "lead": "They didn't use this page. These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "leandro_views",
+      "fahad"
+    ]
+  },
+  "vsl": {
+    "title": "Settled it? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Advanced mode, dates and the download: support.google.com/youtube/answer/9717005. The picture is YouTube's own example.",
+    "The This month filter, for the version with no channel: support.google.com/youtube/answer/111997."
+  ]
+}
