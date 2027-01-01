@@ -1,0 +1,587 @@
+{
+  "slug": "job-uni-kids",
+  "keyword": "CASTLE",
+  "video": {
+    "job": "time-0101",
+    "title": "WORK / UNI / KIDS",
+    "ref": "my work, uni, kids reel"
+  },
+  "promise": "One week for people with a job, one for people at uni, one for people with kids. Each has the exact 20 minute jobs, and the messages for Claude.",
+  "asOf": "1 January 2027",
+  "meta": {
+    "title": "One video a week around work, uni or kids | HeadStart Channels",
+    "description": "Three weeks, each with 20 minute jobs and the exact messages for Claude. Free.",
+    "ogImage": "/guide/job-uni-kids/og.jpg"
+  },
+  "hero": {
+    "kicker": "The week for yours, free",
+    "title": "One video a week, *20 minutes at a time.*",
+    "sub": "Work needs a lunch break. Uni needs a gap. Kids need a bedtime. **Pick yours, and there's one small job for each day.**",
+    "fan": [
+      {
+        "src": "/guide/job-uni-kids/img/fan-sched.jpg",
+        "alt": "YouTube Help: how to schedule a video",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/job-uni-kids/img/fan-wind.jpg",
+        "alt": "A YouTube search for how windmills work, this year",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Three weeks, pick one",
+      "20 minute jobs",
+      "Four messages for Claude"
+    ]
+  },
+  "sections": [
+    {
+      "id": "which",
+      "title": "Which one *are you?*",
+      "nav": "Which one are you?",
+      "lead": "The jobs are the same. **What changes is when you do them.**",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "You",
+            "Your week"
+          ],
+          "rows": [
+            [
+              "I work",
+              "[One lunch break a day](#job). Nothing at night."
+            ],
+            [
+              "I'm at uni",
+              "[One gap, one job](#uni). Any day you like."
+            ],
+            [
+              "I've got kids",
+              "[One job when they're asleep](#kids). If a night goes wrong, you lose one job and not the week."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Your phone's enough for the first four jobs. You need a computer for the one that makes the video."
+        }
+      ]
+    },
+    {
+      "id": "job",
+      "title": "If you *work*",
+      "nav": "If you work",
+      "lead": "You've got the time. It's the energy that's gone. **So nothing here happens after work.**",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "castle-job",
+          "title": "The job week",
+          "note": "It remembers your ticks on this phone.",
+          "items": [
+            {
+              "title": "Monday lunch: find one video",
+              "text": "Search one topic, this month only. Save the best video from a small channel. [How](#find)"
+            },
+            {
+              "title": "Tuesday lunch: pick your title",
+              "text": "Send [message 1](#idea). Take the easiest one."
+            },
+            {
+              "title": "Wednesday lunch: get the script",
+              "text": "Send [message 2](#script). Read it once, out loud if nobody's around."
+            },
+            {
+              "title": "Thursday lunch: check the facts",
+              "text": "Send [message 3](#facts). Look up the five with a star."
+            },
+            {
+              "title": "Friday lunch: nothing",
+              "text": "Eat your lunch. You're allowed."
+            },
+            {
+              "title": "Saturday morning: let Claude make it",
+              "text": "Send [message 4](#make), answer its questions, and go out."
+            },
+            {
+              "title": "Sunday morning: watch it and post it",
+              "text": "Fix one thing, then [upload it](#post)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uni",
+      "title": "If you're *at uni*",
+      "nav": "If you are at uni",
+      "tone": "sand",
+      "lead": "You've got the time, it's just in little bits. **One gap, one job. Then close it.**",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "castle-uni",
+          "title": "The uni week",
+          "note": "It remembers your ticks on this phone.",
+          "items": [
+            {
+              "title": "Gap 1: find one video",
+              "text": "Search one topic, this month only. Save the best one from a small channel. [How](#find)"
+            },
+            {
+              "title": "Gap 2: pick your title",
+              "text": "Send [message 1](#idea). Take the easiest one."
+            },
+            {
+              "title": "Gap 3: get the script",
+              "text": "Send [message 2](#script), and read it on the way to class."
+            },
+            {
+              "title": "Gap 4: check the facts",
+              "text": "Send [message 3](#facts). You do this for essays anyway."
+            },
+            {
+              "title": "Gap 5: start the video before a long class",
+              "text": "Send [message 4](#make), and answer its questions. Leave your laptop plugged in at home."
+            },
+            {
+              "title": "Gap 6: watch it and post it",
+              "text": "Fix one thing, then [upload it](#post)."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Exam week?** Skip it. One missed week isn't going to hurt you."
+        }
+      ]
+    },
+    {
+      "id": "kids",
+      "title": "If you've *got kids*",
+      "nav": "If you have got kids",
+      "lead": "You never know when you'll get 20 minutes. **So every job can be stopped halfway.**",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "castle-kids",
+          "title": "The kids week",
+          "note": "It remembers your ticks on this phone.",
+          "items": [
+            {
+              "title": "Night 1: find one video",
+              "text": "On your phone, while they fall asleep. [How](#find)"
+            },
+            {
+              "title": "Night 2: pick your title",
+              "text": "Send [message 1](#idea). Take the easiest one."
+            },
+            {
+              "title": "Night 3: get the script",
+              "text": "Send [message 2](#script). If they wake up, it's still there tomorrow."
+            },
+            {
+              "title": "Night 4: check the facts",
+              "text": "Send [message 3](#facts)."
+            },
+            {
+              "title": "Night 5: tell Claude to make it",
+              "text": "Send [message 4](#make), answer its questions, and go to sleep."
+            },
+            {
+              "title": "In the morning: watch it",
+              "text": "With breakfast. Write down the one thing that bothers you most."
+            },
+            {
+              "title": "Any nap time: fix it and post it",
+              "text": "[Upload it](#post), and set the day."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Nothing has to be on the right night.** Just do the next one on the list."
+        }
+      ]
+    },
+    {
+      "id": "find",
+      "title": "Find *one video*",
+      "nav": "Find one video",
+      "tone": "sand",
+      "lead": "This is the first job for everybody. **One search, one video, and stop.**",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Search one topic on YouTube",
+              "text": "Something you already like."
+            },
+            {
+              "title": "Press Filters, then This month",
+              "text": "Nothing there? Try This year."
+            },
+            {
+              "title": "Find a small channel with a big video",
+              "text": "More views than subscribers. You'll have to tap the channel to see its subscribers."
+            },
+            {
+              "title": "Write down the title, the views and the subscribers"
+            },
+            {
+              "title": "Close YouTube",
+              "text": "Really. That's how the 20 minutes goes."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/job-uni-kids/img/filter.jpg",
+            "alt": "YouTube search filters with Upload date",
+            "frame": "plain",
+            "caption": "Filters, then This month."
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/job-uni-kids/img/wind.jpg",
+            "alt": "YouTube search for how windmills work, with videos on 617K and 643K views",
+            "frame": "plain",
+            "caption": "We searched how windmills work, this year. The bottom one has 643K views, on a channel with 7.83K subscribers.",
+            "href": "https://www.youtube.com/results?search_query=how+windmills+work&sp=EgIIBQ%253D%253D"
+          }
+        }
+      ]
+    },
+    {
+      "id": "idea",
+      "title": "Message 1: *your title*",
+      "nav": "Message 1: your title",
+      "lead": "Put in the video you saved. **The free Claude's fine, and so's your phone.**",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "Get your title",
+          "note": "Type in the three things you wrote down.",
+          "fields": [
+            {
+              "key": "title",
+              "label": "The title",
+              "placeholder": "This 127-Year-Old Windmill Still Works"
+            },
+            {
+              "key": "views",
+              "label": "Its views",
+              "placeholder": "643,000"
+            },
+            {
+              "key": "subs",
+              "label": "The channel's subscribers",
+              "placeholder": "7,830"
+            }
+          ],
+          "items": [
+            {
+              "title": "Five titles, easiest first",
+              "where": "Job 2",
+              "text": "This video did much better than normal for a small channel:\n\nTitle: {title}\nViews: {views}\nSubscribers: {subs}\n\nGive me five titles of my own that the same person would click. Keep the idea, and change one thing. Under 60 characters, and only things with facts I can check.\n\nPut the easiest one to make first. I've got 20 minutes at a time, so tell me in one line why it's easy."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "It gave us five. First on the list was **This 600-Year-Old Clock Has No Face. It Still Works.** It said that one's easy because it's one clock in one room."
+        },
+        {
+          "type": "p",
+          "text": "We could check every fact on one page in 20 minutes. That's what you want."
+        }
+      ]
+    },
+    {
+      "id": "script",
+      "title": "Message 2: *your script*",
+      "nav": "Message 2: your script",
+      "tone": "sand",
+      "lead": "Same chat. **Paste your title in, and it writes the whole thing.**",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "Copy message 2",
+          "text": "I'm making this video: [paste the title]\n\nWrite me the script. About three minutes, so around 420 words, in six parts numbered 01 to 06. A voice reads it, over drawings.\n\nPart 01 says what the title says, straight away. No hello. Short sentences, words I'd say out loud.\n\nOnly use facts you've read on a page you opened. Under the script, list every fact with its link, and put a star next to the five I should check myself. If you can't find something, leave it out."
+        },
+        {
+          "type": "p",
+          "text": "This is how ours started, for a video called **What a Miller Did When the Wind Stopped:**"
+        },
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "The first lines",
+          "tone": "green",
+          "paras": [
+            "Here is what a miller did when the wind stopped. First, he stopped earning. No wind meant the mill stood idle. And an idle mill paid him nothing."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "It says what the title says, straight away. If yours starts with hello, tell it to cut that."
+        }
+      ]
+    },
+    {
+      "id": "facts",
+      "title": "Message 3: *check it*",
+      "nav": "Message 3: check it",
+      "lead": "Don't skip this one. **It found mistakes in its own script.**",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "Copy message 3",
+          "text": "Check my script with me. I've only got 20 minutes.\n\n[paste the script and the links]\n\nOpen the links again. Make a table with three columns: the fact, what the page really says, and OK, CHANGE or CUT.\n\nBe strict. If the page says \"about\" and my script doesn't, that's a CHANGE. If you can't open the page, that's a CUT.\n\nThen give me the whole script again with the changes in it, about the same length."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Our script said",
+            "What happened"
+          ],
+          "rows": [
+            [
+              "The sails went round about 20 times a minute",
+              "**Change.** That was one mill, in Virginia."
+            ],
+            [
+              "They cleaned up the stones about every ten days",
+              "**Change.** The page says perhaps, and only if it never stops."
+            ],
+            [
+              "People could read the sails from across the fields",
+              "**Cut.** It wasn't on the page."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Then open the links with a star yourself. **Claude can read a page wrong, and it's your name on the video.**"
+        }
+      ]
+    },
+    {
+      "id": "make",
+      "title": "Message 4: *make it*",
+      "nav": "Message 4: make it",
+      "tone": "sand",
+      "lead": "Now Claude makes the whole video while you do something else. **You need the desktop app and a paid plan for this one.**",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Make a folder on your computer"
+            },
+            {
+              "title": "Save your script in it",
+              "text": "Call it script.txt."
+            },
+            {
+              "title": "Open Claude on your computer",
+              "text": "Go to Code, and pick that folder."
+            },
+            {
+              "title": "Paste this in",
+              "copy": {
+                "label": "Copy message 4",
+                "text": "My script's in this folder. It's called script.txt, and it's in numbered parts. Make the whole video tonight, while I'm asleep.\n\n1. The voice: use a free one that runs on this computer, and that I'm allowed to use on a YouTube channel that makes money. One recording for each part. Turn them back into text, compare them with my script, and fix what's wrong.\n2. The pictures: draw one for every sentence or two. Simple shapes, all the same style, big enough for a phone. No words in them.\n3. The edit: each picture comes up when the voice gets to that line. Cut any gap longer than half a second. No music.\n4. Save it as video.mp4, wide, 1080p.\n5. Make two thumbnails, 1280 by 720, three words at most.\n\nBefore you start, tell me everything you need to install, and ask me all your questions in one message. Put everything inside this folder. After I answer, don't wait for me again. If something goes wrong, do the simplest thing that works.\n\nWhen it's done, look at the video in ten different places. Write what I should check in the morning in notes.txt. Don't upload it anywhere."
+              }
+            },
+            {
+              "title": "Answer its questions, then stay for five minutes",
+              "text": "It might ask if it can install things. If you walk off too early, it just sits there waiting."
+            },
+            {
+              "title": "Plug it in, and stop it going to sleep",
+              "text": "If the computer sleeps, Claude stops."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Doing it in the daytime?** Change \"tonight, while I'm asleep\" to \"now, while I'm out.\""
+        },
+        {
+          "type": "p",
+          "text": "When we sent it, it asked us seven questions first. It wanted to know which voice, which look, and if the computer was plugged in. It also told us **it can't listen to the video the way you can.** So play it all the way through yourself."
+        },
+        {
+          "type": "p",
+          "text": "**No paid plan?** Read the script into your phone in one gap, and put pictures over it in a free editor in the next one. It takes longer, but it works."
+        },
+        {
+          "type": "p",
+          "text": "Want to see one that's finished, with every step? It's on [this page](/guide/zero-to-monetized?source=guide-job-uni-kids#make)."
+        }
+      ]
+    },
+    {
+      "id": "post",
+      "title": "Watch it, *then post it*",
+      "nav": "Watch it, then post it",
+      "lead": "Once on your phone, with the sound on. **Fix one thing, and only one.**",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Tell Claude the one thing",
+              "text": "Say where it is. \"At 0:42 the picture doesn't match.\""
+            },
+            {
+              "title": "Open YouTube Studio, then Create, then Upload videos"
+            },
+            {
+              "title": "Press Schedule",
+              "text": "Pick the day, the time and your time zone."
+            },
+            {
+              "title": "Press Schedule again",
+              "text": "Done. Go and live your life."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/job-uni-kids/img/sched.jpg",
+            "alt": "YouTube Help: schedule a video to publish later",
+            "frame": "plain",
+            "caption": "YouTube's own steps. Tap to read them.",
+            "href": "https://support.google.com/youtube/answer/1270709?hl=en"
+          }
+        }
+      ]
+    },
+    {
+      "id": "late",
+      "title": "If you *fall behind*",
+      "nav": "If you fall behind",
+      "tone": "sand",
+      "lead": "You will. Somebody gets sick, or work goes mad.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "What happened",
+            "Do this"
+          ],
+          "rows": [
+            [
+              "Missed one day",
+              "Do that job next. Don't double up."
+            ],
+            [
+              "Missed the whole week",
+              "Start where you stopped. Not from the beginning."
+            ],
+            [
+              "Only got ten minutes",
+              "Do half of it. Claude keeps the chat."
+            ],
+            [
+              "You're really tired",
+              "Don't touch it. Go to bed."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "title": "What *you've got now*",
+      "nav": "What you've got now",
+      "tone": "sand",
+      "lead": "One video a week, and you didn't quit anything.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "castle-end",
+          "title": "You now have",
+          "items": [
+            {
+              "title": "A week that fits my life"
+            },
+            {
+              "title": "One topic and one title"
+            },
+            {
+              "title": "A script with checked facts"
+            },
+            {
+              "title": "A video Claude made while I did something else"
+            },
+            {
+              "title": "A day it goes out"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Got a strange week that doesn't fit any of these? Send me the word CHANNEL, and tell me what yours looks like."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Message me CHANNEL",
+              "href": "https://ig.me/m/kevis.marr",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this week can't do",
+          "tone": "sand",
+          "paras": [
+            "**The first one takes longer.** Claude has to install a few things, and you've never done it before.",
+            "**20 minutes is for your part.** The video itself can take hours to make. That's why you leave it.",
+            "**One video doesn't make a channel.** It's the next ones that count.",
+            "**What we tried:** the first three messages all the way through, on 1 January 2027. With message 4 we only read its first answer, and we didn't make the windmill video."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people we worked with",
+    "lead": "They didn't use this page. These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "leandro_views",
+      "fahad"
+    ]
+  },
+  "vsl": {
+    "title": "Got your week? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The windmill search: YouTube, This year, read signed out on 1 January 2027, names blurred.",
+    "Scheduling a video: support.google.com/youtube/answer/1270709.",
+    "The miller's facts: a Colonial Williamsburg booklet on gutenberg.org, and Wikipedia's page on windmill sails."
+  ]
+}
