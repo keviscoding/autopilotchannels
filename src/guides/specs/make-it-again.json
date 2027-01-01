@@ -1,0 +1,490 @@
+{
+  "slug": "make-it-again",
+  "keyword": "HAMSTER",
+  "video": {
+    "job": "hamster-0102",
+    "title": "NEVER Chase a Viral YouTube Idea Until You Do This",
+    "ref": "my never chase another viral idea reel"
+  },
+  "promise": "Your two best videos in, ten new titles for the same people out, and the one to make first. With a version for people who have no channel.",
+  "asOf": "1 January 2027",
+  "meta": {
+    "title": "Your video worked. Here's what to make next | HeadStart Channels",
+    "description": "Find your two best videos, send Claude one message, and get ten new titles for the same people. Free, with a version if you have no channel yet.",
+    "ogImage": "/guide/make-it-again/og.jpg"
+  },
+  "hero": {
+    "kicker": "The exact message, free",
+    "title": "Your video worked. *Here's what to make next.*",
+    "sub": "Don't go looking for another viral idea. **Make something new for the people who already came.**",
+    "fan": [
+      {
+        "src": "/guide/make-it-again/img/fan-rides.jpg",
+        "alt": "WonderRendered's Videos page on YouTube, sorted by Popular: 339K and 297K views, 2.97K subscribers",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "One message to copy",
+      "What Claude gave us back",
+      "No channel? There's a version"
+    ]
+  },
+  "sections": [
+    {
+      "id": "best",
+      "title": "Find your *two best videos*",
+      "nav": "Find your two best videos",
+      "lead": "**Have you got videos up?** If not, go to [no channel yet](#none).",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Open YouTube Studio on a computer",
+              "text": "Go to studio.youtube.com and sign in."
+            },
+            {
+              "title": "Press Content in the left menu",
+              "text": "That's the list of all your videos."
+            },
+            {
+              "title": "Press the word Views at the top of its column",
+              "text": "A little arrow shows up next to it. If your smallest video is first, press it again."
+            },
+            {
+              "title": "Copy the titles of the top two",
+              "text": "The whole title, word for word."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/make-it-again/img/content.jpg",
+            "alt": "YouTube Help: sign in to YouTube Studio, then from the left menu select Content",
+            "frame": "plain",
+            "caption": "YouTube's own steps. You only need the first two. Tap to read them.",
+            "href": "https://support.google.com/youtube/answer/57404?hl=en"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/make-it-again/img/table.jpg",
+            "alt": "A YouTube Studio table with a down arrow next to Views, and the biggest video first",
+            "frame": "plain",
+            "caption": "The arrow next to Views means the biggest one's first. This is YouTube's own example, from another page in Studio.",
+            "href": "https://support.google.com/youtube/answer/9717005?hl=en"
+          }
+        },
+        {
+          "type": "p",
+          "text": "**Only got your phone?** Open your own channel in the YouTube app, press Videos, then Popular. It's the same list."
+        },
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "Two things to check",
+          "tone": "sand",
+          "paras": [
+            "**Are they about the same kind of thing?** If one's a cooking video and one's about cars, they brought different people. Use the best one, and the next one that's like it.",
+            "**Long videos and Shorts are in separate lists.** Use two from the same list."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "title": "Send Claude *this message*",
+      "nav": "Send Claude this message",
+      "tone": "sand",
+      "lead": "Open [Claude](https://claude.ai) and start a new chat. **The free plan's fine for this.**",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "The message",
+          "text": "My best YouTube video is called ___. My second best is ___. Who is watching these, and what are they really coming for? Keep that, and give me 10 new titles for the same people. New story each time, same feeling. Then pick the one I should make first."
+        },
+        {
+          "type": "p",
+          "text": "Put your two titles where the lines are. Don't change anything else."
+        },
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "Why this and not a new idea",
+          "tone": "green",
+          "paras": [
+            "Somebody already clicked on you. **You know those people exist.** With a new idea, you're starting from nothing again.",
+            "One student: 711 views, then 27K, then 19K, in a week. Not typical."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "title": "What *came back*",
+      "nav": "What came back",
+      "lead": "We ran it once, on 1 January 2027. **These two titles are our example:**",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "We put in",
+            "The title"
+          ],
+          "rows": [
+            [
+              "Best video",
+              "Why Do Planes Dim the Lights Before Landing?"
+            ],
+            [
+              "Second best",
+              "Why Are Ship Windows Round?"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Claude said people aren't coming for planes or ships.** They're coming for a small thing everybody has seen. It looks like habit, and there's a serious reason behind it."
+        },
+        {
+          "type": "p",
+          "text": "So the new ones don't have to be about planes. Here are three of the ten:"
+        },
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "Why Do Plane Windows Have a Tiny Hole?",
+              "rows": [
+                {
+                  "label": "Same feeling",
+                  "text": "You've looked at it, and never asked."
+                },
+                {
+                  "label": "Claude",
+                  "text": "Make this one first.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "title": "Why Do Pen Caps Have a Hole in the Top?",
+              "rows": [
+                {
+                  "label": "Same feeling",
+                  "text": "It's in your drawer right now."
+                },
+                {
+                  "label": "What's new",
+                  "text": "Nothing to do with travel.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "title": "Why Are Ships Red Underneath?",
+              "rows": [
+                {
+                  "label": "Same feeling",
+                  "text": "Looks like somebody just picked a color."
+                },
+                {
+                  "label": "What's new",
+                  "text": "Same ships, different question.",
+                  "accent": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**See how the topic moves, and the feeling stays?** That's what you're looking for in yours."
+        }
+      ]
+    },
+    {
+      "id": "check",
+      "title": "Check it *before you make it*",
+      "nav": "Check it before you make it",
+      "tone": "sand",
+      "lead": "**Claude can't see what's already on YouTube,** and it can get facts wrong. Give it ten minutes.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Search the title on YouTube",
+              "text": "Press Filters, then This year."
+            },
+            {
+              "title": "Has somebody made it?",
+              "text": "That's not a no. Watch theirs, and write down what they didn't answer."
+            },
+            {
+              "title": "Find two good sources for the answer",
+              "text": "Two that don't get it from each other."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/make-it-again/img/hole.jpg",
+            "alt": "YouTube this year for why do plane windows have a tiny hole: What Is That Tiny Hole in Airplane Windows For, 10K views in four weeks",
+            "frame": "phone",
+            "caption": "We searched ours. This one got 10K in four weeks. We blurred the name.",
+            "href": "https://www.youtube.com/results?search_query=why+do+plane+windows+have+a+tiny+hole&sp=EgIIBQ%253D%253D"
+          }
+        },
+        {
+          "type": "p",
+          "text": "**Then we checked the answer.** The hole's in the middle pane. It lets the pressure even out, so the outer pane takes the load. It also helps stop the window fogging up."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Where we read it",
+            "Who says so"
+          ],
+          "rows": [
+            [
+              "[AFAR](https://www.afar.com/magazine/why-airplane-windows-have-tiny-holes)",
+              "An airline pilot who makes videos"
+            ],
+            [
+              "[ScienceAlert](https://www.sciencealert.com/here-s-why-there-s-a-tiny-hole-in-airplane-windows)",
+              "A different pilot, and a director at a company called GKN Aerospace"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Watch out for this:** we found a third page that says the same, but it got part of it from AFAR. So that's not another source, it's the same one twice."
+        }
+      ]
+    },
+    {
+      "id": "make",
+      "title": "Let Claude *make the video*",
+      "nav": "Let Claude make the video",
+      "lead": "You've got your title. **Claude writes the script, and makes the voice, the pictures, the edit and the thumbnail.**",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "All the messages for that are on another free page. Put your title in the first one, and go down the list. The script's free. Making the whole video needs a paid Claude plan, and it says how to do it without one."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Get the script and make the video",
+              "href": "/guide/start-this-month?source=guide-make-it-again#make",
+              "icon": "arrow-right"
+            },
+            {
+              "label": "How to put it on YouTube",
+              "href": "/guide/from-scratch?source=guide-make-it-again#private",
+              "icon": "arrow-right"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Keep the rest the same as your best video.** Same voice, about the same length, same kind of thumbnail. They liked that one."
+        },
+        {
+          "type": "table",
+          "head": [
+            "A week later",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "It did about as well, or better",
+              "Make the next one on your list."
+            ],
+            [
+              "It did worse",
+              "Try one more from the list. One video doesn't tell you much."
+            ],
+            [
+              "Two in a row did worse",
+              "Send the message again, with the two that are your best now."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "none",
+      "title": "*No channel* yet?",
+      "nav": "No channel yet?",
+      "tone": "sand",
+      "lead": "Use the two best videos from a small channel you like. **Take the feeling, never copy the video.**",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Pick a small channel you like to watch",
+              "text": "Under about 20,000 subscribers."
+            },
+            {
+              "title": "Open its Videos page and press Popular"
+            },
+            {
+              "title": "Copy the top two titles",
+              "text": "Check they're from the last year or so."
+            },
+            {
+              "title": "Send the same message",
+              "text": "Put their two titles in, and leave the rest as it is. That's how we sent it."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/make-it-again/img/rides.jpg",
+            "alt": "WonderRendered's Videos page sorted by Popular: 2.97K subscribers, How Disney's Space Mountain Actually Works 339K views, How Epcot's Spaceship Earth Actually Works 297K views",
+            "frame": "phone",
+            "caption": "WonderRendered has 2.97K subscribers. These two have 339K and 297K views. Tap to open it.",
+            "href": "https://www.youtube.com/@Wonder_Rendered/videos"
+          }
+        },
+        {
+          "type": "p",
+          "text": "We tried the message with those two. Claude said the feeling is: **you've ridden it, but you've never really seen it.**"
+        },
+        {
+          "type": "p",
+          "text": "**But it stayed on Disney rides.** And three of its ten were rides that channel has already done. So don't make those. Take the feeling somewhere else, with one more message:"
+        },
+        {
+          "type": "copy",
+          "label": "Then send this",
+          "text": "Keep that feeling, but leave their subject alone. Give me 10 places or things that aren't on their channel, where people have been through it or used it and never seen how it works. Only things I can look up and draw."
+        },
+        {
+          "type": "p",
+          "text": "**That one worked.** No theme parks in any of the ten. Here are three:"
+        },
+        {
+          "type": "table",
+          "head": [
+            "You know it",
+            "You've never seen"
+          ],
+          "rows": [
+            [
+              "The airport",
+              "Where your suitcase goes after the check-in belt."
+            ],
+            [
+              "An escalator",
+              "Where the steps go, and how they come back around."
+            ],
+            [
+              "A bowling alley",
+              "The machine that picks up the pins and sends your ball back."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Then [check it](#check) and [make it](#make), the same way. **Once you've got two videos of your own, use those.**"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "title": "What *you've got now*",
+      "nav": "What you've got now",
+      "tone": "sand",
+      "lead": "You don't need another viral idea. You need the next one for the same people.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "hamster-end",
+          "title": "You now have",
+          "items": [
+            {
+              "title": "Your two best titles"
+            },
+            {
+              "title": "Why people really came"
+            },
+            {
+              "title": "Ten new titles for the same people"
+            },
+            {
+              "title": "The one to make first, checked on YouTube"
+            },
+            {
+              "title": "Two sources for the facts"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Not sure what your two best have in common? Send me the word CHANNEL and tell me the titles."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Message me CHANNEL",
+              "href": "https://ig.me/m/kevis.marr",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this can't do",
+          "tone": "sand",
+          "paras": [
+            "**It's a good guess, not a promise.** The next one can still flop.",
+            "**Claude only sees two titles.** It can't see who watched. If your comments say something else, believe your comments.",
+            "**If nothing's done well yet,** your two best don't tell you much. Use the small channel version.",
+            "We ran each message once with each example shown, on 1 January 2027. You won't get the same words we did."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people we worked with",
+    "lead": "They didn't use this page. These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "leandro_views",
+      "fahad"
+    ]
+  },
+  "vsl": {
+    "title": "Got your next title? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "YouTube Studio's Content page: support.google.com/youtube/answer/57404. The table is YouTube's own example, from support.google.com/youtube/answer/9717005.",
+    "The plane window: AFAR, 20 November 2023, and ScienceAlert, 5 August 2016, both read on 1 January 2027.",
+    "YouTube search and WonderRendered's own page, read signed out on 1 January 2027."
+  ]
+}
