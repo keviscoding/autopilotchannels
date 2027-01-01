@@ -1,0 +1,1080 @@
+{
+  "slug": "ten-more-niches",
+  "keyword": "PIRATE",
+  "video": {
+    "job": "ten-0102",
+    "title": "10/10 YouTube niches to start now",
+    "ref": "my ten niches reel"
+  },
+  "promise": "Ten niches with a small channel to study for each, what is hard about it, a first title, and the messages that make the video.",
+  "asOf": "1 January 2027",
+  "meta": {
+    "title": "Ten more YouTube niches to start now | HeadStart Channels",
+    "description": "Ten niches, the small channel to study for each, a first title, and the Claude messages. Free.",
+    "ogImage": "/guide/ten-more-niches/og.jpg"
+  },
+  "hero": {
+    "kicker": "All ten, free",
+    "title": "Ten niches. *Ten small channels.*",
+    "sub": "Every one's under 15,000 subscribers, with a video past 170,000 views. **Pick one, test it, and Claude makes the video.**",
+    "fan": [
+      {
+        "src": "/guide/ten-more-niches/img/fan-battles.jpg",
+        "alt": "Battle Logic on YouTube: 10.5K subscribers",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/ten-more-niches/img/fan-time.jpg",
+        "alt": "Tyler Too Early on YouTube: 11.3K subscribers",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/ten-more-niches/img/fan-house.jpg",
+        "alt": "Design Intent on YouTube: 14.6K subscribers",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Ten channels to study",
+      "A first title for each",
+      "The messages for Claude"
+    ]
+  },
+  "sections": [
+    {
+      "id": "ten",
+      "title": "All ten, *and who to study*",
+      "nav": "All ten",
+      "lead": "Tap one and go straight there. **These are their best videos, so most of what they post gets less.**",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "The niche",
+            "Study this channel"
+          ],
+          "rows": [
+            [
+              "[Time travel](#time)",
+              "Tyler Too Early: 11.3K subscribers, 940,438 views"
+            ],
+            [
+              "[Theme park rides](#rides)",
+              "WonderRendered: 2.97K subscribers, 339,083 views"
+            ],
+            [
+              "[Biker gangs](#bikers)",
+              "Capo Confidential: 7.05K subscribers, 1,421,316 views"
+            ],
+            [
+              "[Haunted back roads](#roads)",
+              "Ridgeline Files: 4.21K subscribers, 191,144 views"
+            ],
+            [
+              "[Old Nintendo secrets](#nintendo)",
+              "gavff: 8.81K subscribers, 367,866 views"
+            ],
+            [
+              "[How battles really worked](#battles)",
+              "Battle Logic: 10.5K subscribers, 175,296 views"
+            ],
+            [
+              "[Game of Thrones](#thrones)",
+              "Pages Beneath: 2.44K subscribers, 260,332 views"
+            ],
+            [
+              "[House layouts](#house)",
+              "Design Intent: 14.6K subscribers, 1,113,933 views"
+            ],
+            [
+              "[Old Marine stories](#marines)",
+              "Old Corps Days: 2.76K subscribers, 433,312 views"
+            ],
+            [
+              "[How the Amish live](#amish)",
+              "Amish Country Docs: 1.59K subscribers, 1,155,490 views"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "test",
+      "title": "First, *test it*",
+      "nav": "First, test it",
+      "tone": "sand",
+      "lead": "Two minutes, before you make anything. **You want a small channel with big views, this month.**",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Search the niche on YouTube",
+              "text": "Type it like a normal person would: **how the Amish live**."
+            },
+            {
+              "title": "Tap Filters, then This month",
+              "text": "So you only see what's working now."
+            },
+            {
+              "title": "Look for a small channel with big views",
+              "text": "Tap the channel. Under 15,000 subscribers, and more than 100,000 views on one video."
+            },
+            {
+              "title": "Find two of them",
+              "text": "One could be luck. If you can't find any, pick a different niche."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/ten-more-niches/img/filter.jpg",
+            "alt": "YouTube search filters, with This month under Upload date",
+            "frame": "plain",
+            "caption": "The filter you want: This month.",
+            "href": "https://www.youtube.com/results?search_query=how+the+amish+live"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/ten-more-niches/img/search.jpg",
+            "alt": "YouTube search for how the Amish live, this month: two videos from Amish Country Docs, 1.1M and 363K views",
+            "frame": "plain",
+            "caption": "**How the Amish live**, this month. We left the other results out of the picture.",
+            "href": "https://www.youtube.com/results?search_query=how+the+amish+live&sp=EgIIBA%253D%253D"
+          }
+        },
+        {
+          "type": "p",
+          "text": "**That's a yes.** Amish Country Docs has 1,590 subscribers. One video got 1.1 million views, and another got 363K, both in the last month."
+        },
+        {
+          "type": "checklist",
+          "id": "pirate-test",
+          "title": "Before you choose",
+          "note": "It remembers your ticks on this phone.",
+          "items": [
+            {
+              "title": "I searched it, this month only",
+              "text": ""
+            },
+            {
+              "title": "A small channel got over 100,000 views",
+              "text": ""
+            },
+            {
+              "title": "I found a second one",
+              "text": ""
+            },
+            {
+              "title": "I'd watch it myself",
+              "text": "You'll be reading about it a lot."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "title": "1. *Time travel*",
+      "nav": "Time travel",
+      "lead": "Somebody takes something modern back to the past. **You get it from the title.**",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/ten-more-niches/img/time.jpg",
+            "alt": "Tyler Too Early on YouTube: 11.3K subscribers. I Raced Henry Ford in a Lamborghini | Time Travel, 940,438 views",
+            "frame": "plain",
+            "caption": "Tyler Too Early: 11.3K subscribers. This video: 940,438 views.",
+            "href": "https://www.youtube.com/watch?v=8KO7O1ZVy3w"
+          }
+        },
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "I Took Leonardo da Vinci Up in a Helicopter",
+              "rows": [
+                {
+                  "label": "Study this one",
+                  "text": "[Tyler Too Early](https://www.youtube.com/@tylertooearly/videos), 11.3K subscribers. **940,438 views** on \"I Raced Henry Ford in a Lamborghini | Time Travel\""
+                },
+                {
+                  "label": "Why it works",
+                  "text": "You can swap the person and the thing forever. Leonardo and a helicopter. So you won't run out."
+                },
+                {
+                  "label": "What's hard",
+                  "text": "It's a made-up story, so the year, the clothes and the place all have to be right. People will tell you when they're not."
+                },
+                {
+                  "label": "Be careful",
+                  "text": "Say it's made up in the description. And use people who died a long time ago."
+                },
+                {
+                  "label": "Your first title",
+                  "text": "\"I Took Leonardo da Vinci Up in a Helicopter\" **We searched it:** nothing like it in the first results.",
+                  "accent": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "Message 1, for this niche",
+          "blocks": [
+            {
+              "type": "copy",
+              "label": "Message 1: ten more titles",
+              "text": "These are the five most watched titles on one small YouTube channel:\n\n1. I Raced Henry Ford in a Lamborghini (940K views)\n2. I Showed an 1885 Family Modern Tech (529K views)\n3. I Brought an 1885 Family Modern Tech for Christmas (168K views)\n4. I Saved an 1885 Farm Family from a Crooked Banker Using Modern Tech (148K views)\n5. I Raced the Wright Brothers in a Fighter Jet (123K views)\n\n1. In one line, tell me why people click these.\n2. Give me ten titles of my own. Keep the reason people click, and change what each video's about. Don't reword theirs.\n3. Next to each one, give me three to five words to type into YouTube, so I can see if somebody's already made it.\n4. Put a star next to the three you'd search first.\n\nRules:\n- Under 60 characters.\n- Nobody's on camera, just a voice and pictures.\n- Only things I can look up. If you're not sure something's true, leave it out.\n- They're made-up stories, but the year, the place and the clothes have to be right. Nobody who's alive today or died in the last 70 years.\n\nYou can't see YouTube from here, so don't tell me nobody's made it."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Claude told us to search these three first:** I Showed Galileo a Modern Telescope, I Brought Antibiotics to a 1348 Plague Town, and I Took Radar Aboard the Titanic. We haven't searched them, so you do it."
+        }
+      ]
+    },
+    {
+      "id": "rides",
+      "title": "2. *Theme park rides*",
+      "nav": "Theme park rides",
+      "tone": "sand",
+      "lead": "Everybody's been on one. **Nobody's seen how it works.**",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/ten-more-niches/img/rides.jpg",
+            "alt": "WonderRendered on YouTube: 2.97K subscribers. How Disney's Space Mountain Actually Works (With the Lights On), 339,083 views",
+            "frame": "plain",
+            "caption": "WonderRendered: 2.97K subscribers. This video: 339,083 views.",
+            "href": "https://www.youtube.com/watch?v=7KUIQMxdbrE"
+          }
+        },
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "How Drop Tower Rides Stop Without Power",
+              "rows": [
+                {
+                  "label": "Study this one",
+                  "text": "[WonderRendered](https://www.youtube.com/@Wonder_Rendered/videos), 2.97K subscribers. **339,083 views** on \"How Disney's Space Mountain Actually Works (With the Lights On)\""
+                },
+                {
+                  "label": "Why it works",
+                  "text": "People felt it, and couldn't see it. So the question's already in their head."
+                },
+                {
+                  "label": "What's hard",
+                  "text": "Their big videos are all about Disney rides. Yours won't have that name in it, so it might get less."
+                },
+                {
+                  "label": "Be careful",
+                  "text": "**Disney's rides and characters belong to Disney.** So draw your own, and don't use anybody else's ride footage."
+                },
+                {
+                  "label": "Your first title",
+                  "text": "\"How Drop Tower Rides Stop Without Power\" **We searched it:** nothing like it in the first results.",
+                  "accent": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "Message 1, for this niche",
+          "blocks": [
+            {
+              "type": "copy",
+              "label": "Message 1: ten more titles",
+              "text": "These are the five most watched titles on one small YouTube channel:\n\n1. How Disney's Space Mountain Actually Works (With the Lights On) (339K views)\n2. How Epcot's Spaceship Earth Actually Works (Before Disney Changes It) (297K views)\n3. How Disney's Carousel of Progress Actually Works (Before It Changes Forever) (84K views)\n4. How Disney's Pirates of the Caribbean Ride Actually Works (Before It Closes in 2027) (61K views)\n5. How Epcot's Figment Ride Actually Works (Before Disney Changes It) (15K views)\n\n1. In one line, tell me why people click these.\n2. Give me ten titles of my own. Keep the reason people click, and change what each video's about. Don't reword theirs.\n3. Next to each one, give me three to five words to type into YouTube, so I can see if somebody's already made it.\n4. Put a star next to the three you'd search first.\n\nRules:\n- Under 60 characters.\n- Nobody's on camera, just a voice and pictures.\n- Only things I can look up. If you're not sure something's true, leave it out.\n- I'll draw my own pictures. So give me how a kind of ride works, not one company's ride or its characters.\n\nYou can't see YouTube from here, so don't tell me nobody's made it."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Claude told us to search these three first:** How a Drop Tower Stops You Without Any Power, How Coasters Keep Two Trains From Colliding, and How a Sheet of Glass Makes Ghosts Appear on Rides. We haven't searched them, so you do it."
+        }
+      ]
+    },
+    {
+      "id": "bikers",
+      "title": "3. *Biker gangs*",
+      "nav": "Biker gangs",
+      "lead": "Only two of this channel's videos are about bikers. **They're its two biggest.**",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/ten-more-niches/img/bikers.jpg",
+            "alt": "Capo Confidential on YouTube: 7.05K subscribers. 177 Arrested, 9 Dead: The Most Controversial Biker Shootout In America, 1,421,316 views",
+            "frame": "plain",
+            "caption": "Capo Confidential: 7.05K subscribers. This video: 1,421,316 views.",
+            "href": "https://www.youtube.com/watch?v=Cxl9pGFf4nk"
+          }
+        },
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "He Joined a Biker Gang. He Was a Federal Agent.",
+              "rows": [
+                {
+                  "label": "Study this one",
+                  "text": "[Capo Confidential](https://www.youtube.com/@CapoConfidential/videos), 7.05K subscribers. **1,421,316 views** on \"177 Arrested, 9 Dead: The Most Controversial Biker Shootout In America\""
+                },
+                {
+                  "label": "Why it works",
+                  "text": "It's a real story with a question in it. Yours is about William Queen, a federal agent who spent over two years undercover in a biker club."
+                },
+                {
+                  "label": "What's hard",
+                  "text": "You've got to read how each case ended. That takes longer than writing it."
+                },
+                {
+                  "label": "Be careful",
+                  "text": "**These are real people.** Use court records and the news, nothing else. If somebody wasn't convicted, don't say they did it."
+                },
+                {
+                  "label": "Your first title",
+                  "text": "\"He Joined a Biker Gang. He Was a Federal Agent.\" **We searched it:** nobody had the same title. Two close ones had 816 and 5.2K views.",
+                  "accent": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "Message 1, for this niche",
+          "blocks": [
+            {
+              "type": "copy",
+              "label": "Message 1: ten more titles",
+              "text": "These are the five most watched titles on one small YouTube channel:\n\n1. 177 Arrested, 9 Dead: The Most Controversial Biker Shootout In America (1.4M views)\n2. Police Followed the Bikers to the Farm. By Sunrise, 8 Were Dead (333K views)\n3. He Helped Kill Tony Spilotro. The Mob Paid Him to Keep Quiet (251K views)\n4. The Son Was Busy Paying Off the Hit Men Before His Father Was Laid to Rest (197K views)\n5. Everyone Thought It Was a Mob Hit. The Real Killer Shocked Them All (112K views)\n\n1. In one line, tell me why people click these.\n2. Give me ten titles of my own. Keep the reason people click, and change what each video's about. Don't reword theirs.\n3. Next to each one, give me three to five words to type into YouTube, so I can see if somebody's already made it.\n4. Put a star next to the three you'd search first.\n\nRules:\n- Under 60 characters.\n- Nobody's on camera, just a voice and pictures.\n- Only things I can look up. If you're not sure something's true, leave it out.\n- Keep them about bikers. These are real people, so only cases where the court part's finished, and only what's in court records or the news. Nothing that teaches anybody how to do it.\n\nYou can't see YouTube from here, so don't tell me nobody's made it."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Claude told us to search these three first:** The Meeting Five Hells Angels Never Left, A Father's Day Swap Meet That Left Seven Dead, and The Federal Agent Who Became a Mongol. We haven't searched them, so you do it."
+        }
+      ]
+    },
+    {
+      "id": "roads",
+      "title": "4. *Haunted back roads*",
+      "nav": "Haunted back roads",
+      "tone": "sand",
+      "lead": "One place, and a list of its roads. **Then you do the next place.**",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/ten-more-niches/img/roads.jpg",
+            "alt": "Ridgeline Files on YouTube: 4.21K subscribers. 13 Appalachian Backroads Even Local Police Avoid After Midnight, 191,144 views",
+            "frame": "plain",
+            "caption": "Ridgeline Files: 4.21K subscribers. This video: 191,144 views.",
+            "href": "https://www.youtube.com/watch?v=9Sbx0noke28"
+          }
+        },
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "9 Ozark Back Roads People Say Are Haunted",
+              "rows": [
+                {
+                  "label": "Study this one",
+                  "text": "[Ridgeline Files](https://www.youtube.com/@RidgelineFilesTV/videos), 4.21K subscribers. **191,144 views** on \"13 Appalachian Backroads Even Local Police Avoid After Midnight\""
+                },
+                {
+                  "label": "Why it works",
+                  "text": "Everybody knows a road like that near them. So they click to see if theirs is on the list."
+                },
+                {
+                  "label": "What's hard",
+                  "text": "Lots of channels do it state by state now. And theirs are over two hours long. Do yours in fifteen minutes."
+                },
+                {
+                  "label": "Be careful",
+                  "text": "**They're stories people tell, not proof.** Don't say the police avoid a road unless the police said it. And don't send anybody onto private land."
+                },
+                {
+                  "label": "Your first title",
+                  "text": "\"9 Ozark Back Roads People Say Are Haunted\" **We searched it:** nobody had the same title. But \"15 Haunted Texas Roads\" and lots like it were up, so stay off those.",
+                  "accent": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "Message 1, for this niche",
+          "blocks": [
+            {
+              "type": "copy",
+              "label": "Message 1: ten more titles",
+              "text": "These are the five most watched titles on one small YouTube channel:\n\n1. 13 Appalachian Backroads Even Local Police Avoid After Midnight (191K views)\n2. Disturbing Encounters Appalachian Hunters Wish They Could Forget (96K views)\n3. 10 Disturbing Appalachian Mountain Incidents Locals Still Won't Talk About (92K views)\n4. 15 Unexplainable Incidents Reported by Appalachian Game Wardens After Dark (70K views)\n5. Horrifying Appalachian Trail Incidents Rangers Still Can't Explain (62K views)\n\n1. In one line, tell me why people click these.\n2. Give me ten titles of my own. Keep the reason people click, and change what each video's about. Don't reword theirs.\n3. Next to each one, give me three to five words to type into YouTube, so I can see if somebody's already made it.\n4. Put a star next to the three you'd search first.\n\nRules:\n- Under 60 characters.\n- Nobody's on camera, just a voice and pictures.\n- Only things I can look up. If you're not sure something's true, leave it out.\n- Keep them about roads. They're stories people tell, so the title has to say that. Don't say the police avoid a road unless the police said it.\n\nYou can't see YouTube from here, so don't tell me nobody's made it."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Claude told us to search these three first:** The Stories Drivers Tell About Clinton Road, The Hitchhiker Legend of Chicago's Archer Avenue, and Why Route 666 Lost Its Number: Legends and Facts. We haven't searched them, so you do it."
+        }
+      ]
+    },
+    {
+      "id": "nintendo",
+      "title": "5. *Old Nintendo secrets*",
+      "nav": "Old Nintendo secrets",
+      "lead": "Not the famous games. **The weird little things everybody forgot.**",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/ten-more-niches/img/nintendo.jpg",
+            "alt": "gavff on YouTube: 8.81K subscribers. A Deep Dive into SKYPE for DSi, 367,866 views",
+            "frame": "plain",
+            "caption": "gavff: 8.81K subscribers. This video: 367,866 views.",
+            "href": "https://www.youtube.com/watch?v=CXsNvErKtbw"
+          }
+        },
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "What Happened to the Wii's News Channel?",
+              "rows": [
+                {
+                  "label": "Study this one",
+                  "text": "[gavff](https://www.youtube.com/@gavff64/videos), 8.81K subscribers. **367,866 views** on \"A Deep Dive into SKYPE for DSi\""
+                },
+                {
+                  "label": "Why it works",
+                  "text": "People had one, and forgot about it. The Wii's News Channel started in 2007 and stopped in 2013. Most people never think about it again."
+                },
+                {
+                  "label": "What's hard",
+                  "text": "This channel films real consoles, and knows a lot. You need the old pages from that time, or your own console."
+                },
+                {
+                  "label": "Be careful",
+                  "text": "**Nintendo's games and characters belong to Nintendo.** Draw your own pictures, or film your own console."
+                },
+                {
+                  "label": "Your first title",
+                  "text": "\"What Happened to the Wii's News Channel?\" **We searched it:** nobody had the same title.",
+                  "accent": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "Message 1, for this niche",
+          "blocks": [
+            {
+              "type": "copy",
+              "label": "Message 1: ten more titles",
+              "text": "These are the five most watched titles on one small YouTube channel:\n\n1. A Deep Dive into SKYPE for DSi (367K views)\n2. STOP PORTING MINECRAFT ON EVERYTHING. (230K views)\n3. The Forgotten World of \"DSi ONLY\" WEBSITES... (160K views)\n4. What if the DSi Camera was good? (125K views)\n5. Hyperfixating on a Computer Science DSi Game (99K views)\n\n1. In one line, tell me why people click these.\n2. Give me ten titles of my own. Keep the reason people click, and change what each video's about. Don't reword theirs.\n3. Next to each one, give me three to five words to type into YouTube, so I can see if somebody's already made it.\n4. Put a star next to the three you'd search first.\n\nRules:\n- Under 60 characters.\n- Nobody's on camera, just a voice and pictures.\n- Only things I can look up. If you're not sure something's true, leave it out.\n- Small, forgotten parts of old Nintendo consoles. I'll use my own drawings, or my own console on camera. Nothing about getting games for free.\n\nYou can't see YouTube from here, so don't tell me nobody's made it."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Claude told us to search these three first:** The NES Port Under Your Console That Went Unused, The GameCube Port Nintendo Never Used, and The Virtual Boy Port That Never Got Its Cable. We haven't searched them, so you do it."
+        }
+      ]
+    },
+    {
+      "id": "battles",
+      "title": "6. *How battles really worked*",
+      "nav": "How battles really worked",
+      "tone": "sand",
+      "lead": "Not who won. **How they actually did it.**",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/ten-more-niches/img/battles.jpg",
+            "alt": "Battle Logic on YouTube: 10.5K subscribers. The Slow, Brutal Way Armies Took Star Forts, 175,296 views",
+            "frame": "plain",
+            "caption": "Battle Logic: 10.5K subscribers. This video: 175,296 views.",
+            "href": "https://www.youtube.com/watch?v=HTzWPNmoOos"
+          }
+        },
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "How Armies Dug Under Castle Walls",
+              "rows": [
+                {
+                  "label": "Study this one",
+                  "text": "[Battle Logic](https://www.youtube.com/@BattleLogicTV/videos), 10.5K subscribers. **175,296 views** on \"The Slow, Brutal Way Armies Took Star Forts\""
+                },
+                {
+                  "label": "Why it works",
+                  "text": "Everybody's seen it in a film, and never understood it. You can explain it with a map and some arrows."
+                },
+                {
+                  "label": "What's hard",
+                  "text": "People who watch these know a lot. Get one thing wrong, and it'll be the top comment."
+                },
+                {
+                  "label": "Your first title",
+                  "text": "\"How Armies Dug Under Castle Walls\" **We searched it:** nothing with the same title. The closest had 43 views.",
+                  "accent": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "Message 1, for this niche",
+          "blocks": [
+            {
+              "type": "copy",
+              "label": "Message 1: ten more titles",
+              "text": "These are the five most watched titles on one small YouTube channel:\n\n1. How Flanking Fire Works — Why One Machine Gun Isn't Enough (724K views)\n2. Why Soldiers Stood Still to Be Shot (494K views)\n3. The Longbow Was Faster. So Why Did Muskets Win? (352K views)\n4. Why Civil War Artillery Broke Europe's Rules (342K views)\n5. Why Did Napoleonic Armies Need So Many Different Soldiers? (279K views)\n\n1. In one line, tell me why people click these.\n2. Give me ten titles of my own. Keep the reason people click, and change what each video's about. Don't reword theirs.\n3. Next to each one, give me three to five words to type into YouTube, so I can see if somebody's already made it.\n4. Put a star next to the three you'd search first.\n\nRules:\n- Under 60 characters.\n- Nobody's on camera, just a voice and pictures.\n- Only things I can look up. If you're not sure something's true, leave it out.\n- Wars that ended more than 100 years ago. I want to show how it worked with maps and simple drawings.\n\nYou can't see YouTube from here, so don't tell me nobody's made it."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Claude told us to search these three first:** How Soldiers Walked Behind Their Own Shellfire, Why Did Forts Turn Into Giant Stars?, and Why Wellington Hid His Army Behind a Hill. We haven't searched them, so you do it."
+        }
+      ]
+    },
+    {
+      "id": "thrones",
+      "title": "7. *Game of Thrones*",
+      "nav": "Game of Thrones",
+      "lead": "One character, and one thing they did that nobody explained. **It's from the books, not the show.**",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/ten-more-niches/img/thrones.jpg",
+            "alt": "Pages Beneath on YouTube: 2.44K subscribers. Why Varys Killed the Man Fixing Westeros, 260,332 views",
+            "frame": "plain",
+            "caption": "Pages Beneath: 2.44K subscribers. This video: 260,332 views.",
+            "href": "https://www.youtube.com/watch?v=_k4smzKuezs"
+          }
+        },
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "Why Prince Doran Waited So Long for Revenge",
+              "rows": [
+                {
+                  "label": "Study this one",
+                  "text": "[Pages Beneath](https://www.youtube.com/@PagesBeneath/videos), 2.44K subscribers. **260,332 views** on \"Why Varys Killed the Man Fixing Westeros\""
+                },
+                {
+                  "label": "Why it works",
+                  "text": "People still argue about it. So a good reason gets a lot of comments."
+                },
+                {
+                  "label": "What's hard",
+                  "text": "You've got to know the books. If you haven't read them, pick a different one."
+                },
+                {
+                  "label": "Be careful",
+                  "text": "**It belongs to other people.** So no footage from the show, and don't read pages of the book out. Your own opinion, and your own drawings. If it's only a theory, say that."
+                },
+                {
+                  "label": "Your first title",
+                  "text": "\"Why Prince Doran Waited So Long for Revenge\" **We searched it:** nothing like it in the first results.",
+                  "accent": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "Message 1, for this niche",
+          "blocks": [
+            {
+              "type": "copy",
+              "label": "Message 1: ten more titles",
+              "text": "These are the five most watched titles on one small YouTube channel:\n\n1. Why Varys Killed the Man Fixing Westeros (260K views)\n2. What Happens to Paul After Dune: Part Three (88K views)\n3. The King the Lannisters Lost Sleep Over (84K views)\n4. The Boltons Are Worse in the Books (80K views)\n5. Entire Story of Lord Varys (so far) (65K views)\n\n1. In one line, tell me why people click these.\n2. Give me ten titles of my own. Keep the reason people click, and change what each video's about. Don't reword theirs.\n3. Next to each one, give me three to five words to type into YouTube, so I can see if somebody's already made it.\n4. Put a star next to the three you'd search first.\n\nRules:\n- Under 60 characters.\n- Nobody's on camera, just a voice and pictures.\n- Only things I can look up. If you're not sure something's true, leave it out.\n- Keep them about the Game of Thrones books. My own opinion and my own drawings, no footage from the show. Tell me which chapter to read for each one.\n\nYou can't see YouTube from here, so don't tell me nobody's made it."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Claude told us to search these three first:** Lysa's Confession Changes the Whole War, What Was Really in Lord Manderly's Pies?, and Did the Hound Really Die? We haven't searched them, so you do it."
+        }
+      ]
+    },
+    {
+      "id": "house",
+      "title": "8. *House layouts*",
+      "nav": "House layouts",
+      "tone": "sand",
+      "lead": "One question about a home, answered with a floor plan. **You don't need to be an architect to draw a box.**",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/ten-more-niches/img/house.jpg",
+            "alt": "Design Intent on YouTube: 14.6K subscribers. Can We Live Together Without Giving Up Privacy?, 1,113,933 views",
+            "frame": "plain",
+            "caption": "Design Intent: 14.6K subscribers. This video: 1,113,933 views.",
+            "href": "https://www.youtube.com/watch?v=k_F0OAuZJtM"
+          }
+        },
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "Can Two Families Share One Small House?",
+              "rows": [
+                {
+                  "label": "Study this one",
+                  "text": "[Design Intent](https://www.youtube.com/@DesignIntentChannel/videos), 14.6K subscribers. **1,113,933 views** on \"Can We Live Together Without Giving Up Privacy?\""
+                },
+                {
+                  "label": "Why it works",
+                  "text": "Everybody lives somewhere. And you can draw the whole video."
+                },
+                {
+                  "label": "What's hard",
+                  "text": "This channel really knows houses, and it's got 114 videos. Look up the real sizes before you draw."
+                },
+                {
+                  "label": "Be careful",
+                  "text": "Don't tell anybody to knock a wall down. And don't use somebody else's plans."
+                },
+                {
+                  "label": "Your first title",
+                  "text": "\"Can Two Families Share One Small House?\" **We searched it:** nothing like it in the first results.",
+                  "accent": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "Message 1, for this niche",
+          "blocks": [
+            {
+              "type": "copy",
+              "label": "Message 1: ten more titles",
+              "text": "These are the five most watched titles on one small YouTube channel:\n\n1. Can We Live Together Without Giving Up Privacy? (1.1M views)\n2. How Much House Do We Really Need? (460K views)\n3. AI Designed This House... And It's Weird (419K views)\n4. Can a House Be Too Open? (203K views)\n5. Why Did We Stop Building Homes Like This? (153K views)\n\n1. In one line, tell me why people click these.\n2. Give me ten titles of my own. Keep the reason people click, and change what each video's about. Don't reword theirs.\n3. Next to each one, give me three to five words to type into YouTube, so I can see if somebody's already made it.\n4. Put a star next to the three you'd search first.\n\nRules:\n- Under 60 characters.\n- Nobody's on camera, just a voice and pictures.\n- Only things I can look up. If you're not sure something's true, leave it out.\n- Each one has to be a question I can answer by drawing a floor plan.\n\nYou can't see YouTube from here, so don't tell me nobody's made it."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Claude told us to search these three first:** Are Hallways Just Wasted Space?, Can Two Kids Share a Room and Still Have Privacy?, and Can Your Parents Move In Without Losing Privacy? We haven't searched them, so you do it."
+        }
+      ]
+    },
+    {
+      "id": "marines",
+      "title": "9. *Old Marine stories*",
+      "nav": "Old Marine stories",
+      "lead": "What it was really like, told simply. **Most of them have a year or a decade in the title.**",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/ten-more-niches/img/marines.jpg",
+            "alt": "Old Corps Days on YouTube: 2.76K subscribers. What Parris Island Did to a Recruit Who Hit His Drill Instructor in 1966, 433,312 views",
+            "frame": "plain",
+            "caption": "Old Corps Days: 2.76K subscribers. This video: 433,312 views.",
+            "href": "https://www.youtube.com/watch?v=ozUls1e3HbU"
+          }
+        },
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "What Marines Really Ate in Vietnam",
+              "rows": [
+                {
+                  "label": "Study this one",
+                  "text": "[Old Corps Days](https://www.youtube.com/@OldCorpsDays/videos), 2.76K subscribers. **433,312 views** on \"What Parris Island Did to a Recruit Who Hit His Drill Instructor in 1966\""
+                },
+                {
+                  "label": "Why it works",
+                  "text": "The people who were there watch it, and so do their kids."
+                },
+                {
+                  "label": "What's hard",
+                  "text": "You need a real veteran's interview for each one. There are thousands free at [the Library of Congress](https://www.loc.gov/programs/veterans-history-project/)."
+                },
+                {
+                  "label": "Be careful",
+                  "text": "**Don't make up what a Marine said.** Some of these people are still alive, and so are their families."
+                },
+                {
+                  "label": "Your first title",
+                  "text": "\"What Marines Really Ate in Vietnam\" **We searched it:** nobody had the same title. One about what GIs ate had 311 views.",
+                  "accent": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "Message 1, for this niche",
+          "blocks": [
+            {
+              "type": "copy",
+              "label": "Message 1: ten more titles",
+              "text": "These are the five most watched titles on one small YouTube channel:\n\n1. What Parris Island Did to a Recruit Who Hit His Drill Instructor in 1966 (433K views)\n2. The Black Drill Instructor Nobody Talks About (Parris Island, 1962) (97K views)\n3. Recruits Today Would Be Shocked by What a 1960s Drill Instructor Called Discipline (83K views)\n4. What Full Metal Jacket Got Wrong About Private Pyle (68K views)\n5. 20 Things Marine Drill Instructors Said in the 1960s That Would Get Them Fired Today (52K views)\n\n1. In one line, tell me why people click these.\n2. Give me ten titles of my own. Keep the reason people click, and change what each video's about. Don't reword theirs.\n3. Next to each one, give me three to five words to type into YouTube, so I can see if somebody's already made it.\n4. Put a star next to the three you'd search first.\n\nRules:\n- Under 60 characters.\n- Nobody's on camera, just a voice and pictures.\n- Only things I can look up. If you're not sure something's true, leave it out.\n- Each one needs a veteran's own interview or a record I can read. Don't make up what a Marine said.\n\nYou can't see YouTube from here, so don't tell me nobody's made it."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Claude told us to search these three first:** The Night Six Recruits Never Came Back, The Recruits the Military Used to Turn Away, and Inside the Motivation Platoon at Parris Island. We haven't searched them, so you do it."
+        }
+      ]
+    },
+    {
+      "id": "amish",
+      "title": "10. *How the Amish live*",
+      "nav": "How the Amish live",
+      "tone": "sand",
+      "lead": "One thing everybody does, without electricity. **This channel's only got seven videos.**",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/ten-more-niches/img/amish.jpg",
+            "alt": "Amish Country Docs on YouTube: 1.59K subscribers. How the Amish Survive Brutal Winters Without Electricity or Heating, 1,155,490 views",
+            "frame": "plain",
+            "caption": "Amish Country Docs: 1.59K subscribers. This video: 1,155,490 views.",
+            "href": "https://www.youtube.com/watch?v=hvOBUsjUnzQ"
+          }
+        },
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "How an Amish Family Gets to the Hospital",
+              "rows": [
+                {
+                  "label": "Study this one",
+                  "text": "[Amish Country Docs](https://www.youtube.com/@AmishCountryDocs/videos), 1.59K subscribers. **1,155,490 views** on \"How the Amish Survive Brutal Winters Without Electricity or Heating\""
+                },
+                {
+                  "label": "Why it works",
+                  "text": "You've got a question straight away. How do they stay warm? How do they get to a hospital?"
+                },
+                {
+                  "label": "What's hard",
+                  "text": "It's getting busy. We saw a few channels doing it this month, and their videos are over twenty minutes."
+                },
+                {
+                  "label": "Be careful",
+                  "text": "**Be fair to them.** Every community's got its own rules, so say which one you mean. And don't use photos of real people without asking."
+                },
+                {
+                  "label": "Your first title",
+                  "text": "\"How an Amish Family Gets to the Hospital\" **We searched it:** nothing with the same title. The closest were news reports about Amish health.",
+                  "accent": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "Message 1, for this niche",
+          "blocks": [
+            {
+              "type": "copy",
+              "label": "Message 1: ten more titles",
+              "text": "These are the five most watched titles on one small YouTube channel:\n\n1. How the Amish Survive Brutal Winters Without Electricity or Heating (1.1M views)\n2. How 400,000 Amish Families Eat, Sleep & Survive Without Modern Technology (363K views)\n3. Inside a REAL Amish Bulk Food Store — How They Feed 400,000 People Without Supermarkets (65K views)\n4. How the AMISH Celebrate Christmas the Old-Fashioned Way (60K views)\n5. Surviving a -20°F Blizzard Inside an AMISH Farmhouse (Zero Electricity, Zero Gas) (58K views)\n\n1. In one line, tell me why people click these.\n2. Give me ten titles of my own. Keep the reason people click, and change what each video's about. Don't reword theirs.\n3. Next to each one, give me three to five words to type into YouTube, so I can see if somebody's already made it.\n4. Put a star next to the three you'd search first.\n\nRules:\n- Under 60 characters.\n- Nobody's on camera, just a voice and pictures.\n- Only things I can look up. If you're not sure something's true, leave it out.\n- Be fair to them. The rules are different in each community, so don't say all of them do something.\n\nYou can't see YouTube from here, so don't tell me nobody's made it."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Claude told us to search these three first:** What Happens When an Amish Home Burns Down, How Do Many Amish Pay Hospital Bills?, and Why Some Amish Refuse the Orange Buggy Triangle. We haven't searched them, so you do it."
+        }
+      ]
+    },
+    {
+      "id": "make",
+      "title": "Now *Claude makes the video*",
+      "nav": "Now Claude makes the video",
+      "tone": "sand",
+      "lead": "You pick the title, and you check the facts. **Claude does the rest, even the edit.**",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Get the script",
+              "text": "New chat, with web search on. Put your title in.",
+              "copy": {
+                "label": "Message 2: script",
+                "text": "Write me the script for this video: [How Armies Dug Under Castle Walls]\n\nSearch the web first, and open the pages you use. Nobody's on camera, just a voice and drawings.\n\nWrite it in ten parts, numbered 01 to 10, about 60 words each. Short sentences, words I'd say out loud. Part 01 starts with the strangest true thing. No hello, and no \"in this video\". Keep one question open until part 09, and answer it there.\n\nOnly use facts from a page you opened, and give me the links at the end. Don't make up what anybody said or thought. If two pages disagree, or people are only guessing, say so in the script."
+              }
+            },
+            {
+              "title": "Make it check itself",
+              "text": "Same chat.",
+              "copy": {
+                "label": "Message 3: fact check",
+                "text": "Now check your own script. Open the pages again and go through it line by line.\n\nGive me a table: the line, the page it came from, and one of these three words.\nYES: the page says it.\nARGUED: the pages don't agree, or it says \"maybe\".\nNO: you can't find it.\n\nFix every ARGUED so the script says people aren't sure. Cut every NO. Then give me the new script, and tell me the three facts I should check myself before anybody else sees this."
+              }
+            },
+            {
+              "title": "Open the links",
+              "text": "Read the three facts it tells you to check. **If you can't find one, take it out.**"
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "Read a script it gave us: Why Your Phone's 1 Key Has No Letters",
+          "blocks": [
+            {
+              "type": "copy",
+              "label": "Why Your Phone's 1 Key Has No Letters",
+              "text": "01\nOn old Australian dials, the letter A sat on the number 1. Denmark's early system put a C there. Some older American phones even printed Q and Z on it. But the phone in your pocket? No letters. The 2 gets ABC. The 9 gets WXYZ. The 1 gets none. Somebody decided that. Why?\n\n02\nStart with the rotary dial. You put a finger in a hole. You pull it round and let go. As it spins back, it breaks the electrical circuit in little pulses. The phone exchange counts them. Dial 2, and it gets two. Dial 5, five. In most systems, 0 gets ten. Remember that. It matters later.\n\n03\nThose letters were used for names. Telephone exchanges often took names from streets or neighborhoods. You dialed the first letters of the name, then the numbers. There's a famous New York one: Pennsylvania 6-5000. On the dial, that's P, E, and then 65000. The names were picked to be memorable. And each letter needed a number.\n\n04\nIn 1917, a man at AT&T named William Blauvelt worked out a pattern. Three letters per hole. He started at 2 and stopped at 9. That left two holes without a set. The 1 and the 0. Big American cities, like New York and Chicago, used his system. It became the standard in North America.\n\n05\nZero is the easier one. Zero got you the operator. It had a job already, and some dials printed the word \"Operator\" there. Some also squeezed a Z in beside it. So zero wasn't really empty. The 1 is stranger. It didn't call the operator. And it usually had no letters and no word.\n\n06\nThree letters, eight numbers. That makes twenty-four. The alphabet has twenty-six. So two letters had to struggle for a place: Q and Z. Why those two? Nobody here agrees. They're rare. Or they look like zero and two. Or Q is awkward without U. Some older phones did put them on the 1.\n\n07\nThen names started running out. There weren't enough combinations that made good words. So in 1958, American phone service began switching to numbers only. It took years, and some places pushed back. New York didn't fully switch until 1978. The names faded away. The letters stayed on the buttons.\n\n08\nThen came push buttons. Bell Labs had volunteers try different keypad designs. The winner put 1, 2, 3 across the top. Touch-Tone service started in 1963, in two Pennsylvania towns. The letters stayed on 2 to 9. In 1983, the first commercial cell phones took the same layout. So the gap came too.\n\n09\nSo why the gap? People don't all agree. Here's one answer. A 1 is a single pulse. But lifting the handset, or bumping the dial, could send one by accident. So equipment ignored it. Codes couldn't start with 1, and letters spelled codes. Another writer says 1 was saved for special jobs, like long distance.\n\n10\nSo the blank on your 1 key may be a leftover. Maybe it guards against an accidental click. Maybe it was holding a place for special jobs. People aren't sure which mattered most. The named exchanges are gone. The letters stayed. And so did the gap, right there under your thumb."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "That one's from a different niche, tiny tech mysteries. It's what you get back after the check. The check threw out ten lines from Claude's own first try, so don't skip it."
+        },
+        {
+          "type": "p",
+          "text": "**We haven't made that video.** So you can see how a script should sound, but write your own."
+        },
+        {
+          "type": "p",
+          "text": "**Now the video.** Save your script in a new folder on your computer, as **script.txt**. Get [the Claude app](https://claude.com/download), click **Code**, pick **Local**, then **Open folder**. This part needs a paid Claude plan. You don't write any code."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "The voice",
+              "text": "It'll ask before it installs anything. Read what it says first.",
+              "copy": {
+                "label": "Message 4: voice",
+                "text": "I want to make a YouTube video. This folder's got my script (script.txt), in ten numbered parts. Nobody's on camera.\n\nMake the voice first. Use a free voice that runs on this computer, and that I'm allowed to use on a YouTube channel that makes money. Tell me its name, and where it says I can use it. Ask me before you install anything.\n\nMake three short samples reading part 01, in three different voices. If there's only one voice, do it three different ways. Stop there and wait for me to pick one."
+              }
+            },
+            {
+              "title": "The whole script",
+              "text": "Change the number to the one you like.",
+              "copy": {
+                "label": "Message 5: the rest",
+                "text": "I like number 2. Now read the whole script with it, one recording for each part, named 01 to 10. Do one part at a time, so it doesn't use up my computer's memory.\n\nThen listen back to your own work: turn every recording into text and compare it with my script. If a word's missing or a name sounds wrong, fix that part and do it again. If a line sounds like something else, change the words. Tell me what you had to fix."
+              }
+            },
+            {
+              "title": "The pictures",
+              "text": "Look at every one. If anything looks wrong, say which number.",
+              "copy": {
+                "label": "Message 6: pictures",
+                "text": "Now the pictures. Draw one for every sentence or two. Simple shapes, seen from the side, all in the same style, and big enough to understand on a phone. Things and clothes have to fit the year. Nothing bloody. No words in the pictures, except a date or a place name.\n\nPut them in a folder called pictures, numbered in order. Look at every picture yourself and redraw the bad ones. Then make one sheet with all of them on it, so I can check them. Stop there and wait for me."
+              }
+            },
+            {
+              "title": "The edit",
+              "text": "Then watch it all, with the sound on.",
+              "copy": {
+                "label": "Message 7: edit",
+                "text": "Now make the video:\n1. The voice first, 01 to 10 in order. Cut the silence at the start and end of each one, and any gap longer than half a second. Don't cut into a word.\n2. Put each picture up when the voice starts saying its line, and keep it there until the next one.\n3. Make the voice the same loudness all the way through. No music.\n4. Save it as one video I can upload to YouTube, wide, 1080p.\n\nThen check your own work. Look at the video at ten different places, and tell me if any picture's on the wrong line, if any words got cut, and how long it is. Don't upload it anywhere."
+              }
+            },
+            {
+              "title": "The thumbnail",
+              "text": "Pick the one you understand fastest.",
+              "copy": {
+                "label": "Message 8: thumbnail",
+                "text": "Last thing, the thumbnail. Make me three, in the same style as the drawings, 1280 by 720.\n\nOne big thing in each one, something somebody can recognize. Three words at most, and they can't repeat the title or give away the ending. Leave the bottom right corner empty, because YouTube puts the time there.\n\nThen make all three very small, side by side, the size they'd be on a phone, and tell me which one you can still understand."
+              }
+            }
+          ]
+        },
+        {
+          "type": "clip",
+          "src": "/guide/zero-to-monetized/getaway.mp4",
+          "poster": "/guide/zero-to-monetized/img/getaway-poster.jpg",
+          "alt": "The getaway driver video, made by Claude with these messages",
+          "caption": "3 minutes 39 seconds, 53 drawings, and a free voice called Chatterbox. Claude made and edited all of it."
+        },
+        {
+          "type": "p",
+          "text": "**We made that one with these messages.** It's about a getaway driver, so ours said cars where yours says things. It took Claude about 35 minutes, and it drew 26 of the 53 pictures again. So look at yours properly, and listen to the whole voice."
+        },
+        {
+          "type": "p",
+          "text": "**No paid plan?** You can still get the titles and the script free. Read it into your phone, and put pictures on it in [YouTube Create](https://www.youtube.com/creators/create/youtube-create-app/). It's free, but not everybody can get it."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "How to put it on YouTube",
+              "href": "/guide/from-scratch?source=guide-ten-more-niches#private",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "title": "Before you *make it*",
+      "nav": "Before you make it",
+      "lead": "**Search your title again before you make it.** Everybody on this page got the same one, and somebody could've made it since. **Close is okay. The same isn't.**",
+      "blocks": []
+    },
+    {
+      "id": "rule",
+      "title": "What changes on *February 1st*",
+      "nav": "What changes on February 1st",
+      "lead": "**Only if you're not monetized yet.** You need 1,000 subscribers both ways.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "To earn from ads",
+            "Watch hours, or Shorts views"
+          ],
+          "rows": [
+            [
+              "Until 31 January 2027",
+              "4,000 hours in a year, or 10 million Shorts views in 90 days"
+            ],
+            [
+              "From 1 February 2027",
+              "8,000 hours in the last 365 days, or 20 million Shorts views in 90 days"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "[YouTube's own page](https://support.google.com/youtube/answer/12843009?hl=en). Hours from Shorts, private videos, deleted videos and ads don't count."
+        },
+        {
+          "type": "p",
+          "text": "**That's why it gets harder.** It doesn't mean you'll make it by then. Most people won't. But hours you get now still count for a whole year, so don't wait."
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "title": "What *you've got now*",
+      "nav": "What you've got now",
+      "tone": "sand",
+      "lead": "You've got ten, and you only need one.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "pirate-end",
+          "title": "You now have",
+          "items": [
+            {
+              "title": "One niche that passed the test"
+            },
+            {
+              "title": "One channel to study"
+            },
+            {
+              "title": "A first title, searched"
+            },
+            {
+              "title": "The messages that make the video"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Can't choose? Send me the word CHANNEL, and tell me which two you like."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Message me CHANNEL",
+              "href": "https://ig.me/m/kevis.marr",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What these ten can't do",
+          "tone": "sand",
+          "paras": [
+            "**They're not a promise.** Some people will try them and nobody will watch.",
+            "**One big video can be luck.** Look at everything a channel's posted.",
+            "**We don't know what they earn.** You can't see that from outside.",
+            "**The numbers move.** We read them on 1 January 2027.",
+            "**We tried message 1 for all ten.** The script and fact check messages we tried on a tech title. Claude won't give you the same words twice."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people we worked with",
+    "lead": "They didn't use this page. These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "leandro_views",
+      "fahad"
+    ]
+  },
+  "vsl": {
+    "title": "Picked one? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The ten channels: their own YouTube pages, read signed out on 1 January 2027.",
+    "Each first title searched on YouTube, This month, 1 January 2027.",
+    "The new rule: support.google.com/youtube/answer/12843009.",
+    "William Queen and the Mongols, and the Wii News Channel: their Wikipedia pages."
+  ]
+}
