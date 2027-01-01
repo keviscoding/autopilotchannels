@@ -1,0 +1,432 @@
+{
+  "slug": "dead-crowded-open",
+  "keyword": "GARDEN",
+  "video": {
+    "job": "niche3-0101",
+    "title": "DEAD / CROWDED / OPEN niche",
+    "ref": "my dead, crowded, open reel"
+  },
+  "promise": "A five minute test with a picture of all three results, twenty new angles for a crowded niche, and ten more titles for an open one.",
+  "asOf": "1 January 2027",
+  "meta": {
+    "title": "Dead, crowded or open? Test your niche | HeadStart Channels",
+    "description": "A five minute test with pictures, and two messages for Claude: twenty new angles, and ten more titles. Free.",
+    "ogImage": "/guide/dead-crowded-open/og.jpg"
+  },
+  "hero": {
+    "kicker": "The whole test, free",
+    "title": "Dead, crowded *or open?*",
+    "sub": "Dead needs dropping. Crowded needs a twist. Open needs you, tonight. **Five minutes, and you'll know which one yours is.**",
+    "fan": [
+      {
+        "src": "/guide/dead-crowded-open/img/fan-crowded.jpg",
+        "alt": "A crowded niche: one video with 12M views, then one with 1 view",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/dead-crowded-open/img/fan-open.jpg",
+        "alt": "An open niche: 1.1M views",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "All three, with pictures",
+      "Twenty new angles",
+      "Ten more titles"
+    ]
+  },
+  "sections": [
+    {
+      "id": "test",
+      "title": "The *five minute test*",
+      "nav": "The five minute test",
+      "lead": "One minute for each. **Set a timer, or you'll still be there at midnight.**",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Minute 1: search your niche",
+              "text": "On YouTube. Use the words a normal person would type."
+            },
+            {
+              "title": "Minute 2: press Filters, then This year"
+            },
+            {
+              "title": "Minute 3: write down the three biggest numbers",
+              "text": "Just the views."
+            },
+            {
+              "title": "Minute 4: tap those three channels",
+              "text": "Write down their subscribers."
+            },
+            {
+              "title": "Minute 5: pick dead, crowded or open",
+              "text": "The pictures are next."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/dead-crowded-open/img/filter.jpg",
+            "alt": "YouTube search filters with Upload date",
+            "frame": "plain",
+            "caption": "Filters, then This year."
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            "Your three biggest videos",
+            "Your niche is"
+          ],
+          "rows": [
+            [
+              "Nobody's got big views",
+              "[Dead](#dead)"
+            ],
+            [
+              "Big views, all on huge channels",
+              "[Crowded](#crowded)"
+            ],
+            [
+              "Big views on a tiny channel",
+              "[Open](#open)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dead",
+      "title": "*Dead:* drop it",
+      "nav": "Dead: drop it",
+      "tone": "sand",
+      "lead": "Nobody's getting views. Not even the big ones. **This is the history of stamps, this year only.**",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/dead-crowded-open/img/dead.jpg",
+            "alt": "YouTube search for the history of stamps with 40, 89 and 141 views",
+            "frame": "plain",
+            "caption": "40 views, 89 views, 141 views.",
+            "href": "https://www.youtube.com/results?search_query=history+of+stamps&sp=EgIIBQ%253D%253D"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Further down, two got nearly 5,000, and one person showing you their own stamps got 28K. Nobody had a big one with the history."
+        },
+        {
+          "type": "p",
+          "text": "So drop it. **You've lost five minutes, not five months.** Write down the closest thing to it that you'd also enjoy, and do the test again. We'd try old jobs, or old maps."
+        }
+      ]
+    },
+    {
+      "id": "crowded",
+      "title": "*Crowded:* give it a twist",
+      "nav": "Crowded: give it a twist",
+      "lead": "People love it, but only the big channels get the views. **This is how people kept food cold before fridges.**",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/dead-crowded-open/img/crowded.jpg",
+            "alt": "YouTube search: a video with 12M views, then one with 1 view",
+            "frame": "plain",
+            "caption": "12 million views, on a channel with 21.5M subscribers. The next one has 1 view.",
+            "href": "https://www.youtube.com/results?search_query=how+did+people+keep+food+cold+before+fridges&sp=EgIIBQ%253D%253D"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/dead-crowded-open/img/small.jpg",
+            "alt": "YouTube search: 110, 29 and 458 views",
+            "frame": "plain",
+            "caption": "And the small ones: 110 views, 29 views, 458 views.",
+            "href": "https://www.youtube.com/results?search_query=how+people+kept+food+cold+before+refrigerators&sp=EgIIBQ%253D%253D"
+          }
+        },
+        {
+          "type": "p",
+          "text": "The next best one we found had 127K, and that channel's got 98.3K subscribers. The small ones nearly all have the same title, so there's no reason to pick theirs. **So keep the topic, and change the angle.**"
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "title": "Twenty versions *nobody's made yet*",
+      "nav": "Twenty versions nobody has made yet",
+      "tone": "sand",
+      "lead": "Paste in the titles you keep seeing. **The free Claude's fine.**",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "The twist message",
+          "note": "Put your topic in, then paste the titles where it says.",
+          "fields": [
+            {
+              "key": "topic",
+              "label": "Your topic",
+              "placeholder": "how people kept food cold before fridges"
+            }
+          ],
+          "items": [
+            {
+              "title": "Twenty new angles",
+              "where": "A new Claude chat",
+              "text": "This topic's crowded on YouTube: {topic}\n\nOnly the big channels get views with it. These are the titles I keep seeing:\n[paste five or more titles]\n\nGive me twenty versions of it that none of those titles cover. Keep the topic, and change the angle.\n\nUse these five ways, four titles for each:\n1. One person who was there.\n2. One place.\n3. The thing everybody gets wrong.\n4. What went wrong.\n5. Mix it with something else people love.\n\nRules:\n- Under 60 characters.\n- Only things with real facts that I can check.\n- Next to each one, give me three to five words to type into YouTube, so I can see if somebody's made it.\n\nYou can't see YouTube from here, so don't tell me nobody's done it. Put a star next to the three you'd search first."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Ours gave us twenty. These are the three it said to search first:"
+        },
+        {
+          "type": "table",
+          "head": [
+            "The new angle",
+            "The title"
+          ],
+          "rows": [
+            [
+              "One place",
+              "**Why Irish Farmers Buried Butter in Bogs**"
+            ],
+            [
+              "The thing everybody gets wrong",
+              "**People Once Feared Food From Cold Storage**"
+            ],
+            [
+              "What went wrong",
+              "**The Winter New York's Ice Never Came**"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "It's the same topic. But nobody would mix those up with the other ones."
+        },
+        {
+          "type": "p",
+          "text": "**Claude can't see YouTube from there.** So search the three with a star yourself, this year only. If nobody's done it, or a small one did well, that's yours."
+        }
+      ]
+    },
+    {
+      "id": "open",
+      "title": "*Open:* go tonight",
+      "nav": "Open: go tonight",
+      "lead": "A tiny channel's got a huge video. **This is food that failed.**",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/dead-crowded-open/img/open.jpg",
+            "alt": "YouTube: the most embarrassing food failures, 1.1M views, 3 months ago",
+            "frame": "plain",
+            "caption": "1.1 million views. The channel had 11.5K subscribers.",
+            "href": "https://www.youtube.com/results?search_query=most+embarrassing+food+failures&sp=EgIIBQ%253D%253D"
+          }
+        },
+        {
+          "type": "p",
+          "text": "They don't have a big audience, so people clicked because of the idea. **Stop researching now.** Every day you wait, somebody else finds it too."
+        }
+      ]
+    },
+    {
+      "id": "ten",
+      "title": "Get *ten more like it*",
+      "nav": "Get ten more like it",
+      "tone": "sand",
+      "lead": "Put in the one you found.",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "The ten more message",
+          "note": "The title, the views and the subscribers.",
+          "fields": [
+            {
+              "key": "title",
+              "label": "The title",
+              "placeholder": "The Most Embarrassing Food Failures in History"
+            },
+            {
+              "key": "views",
+              "label": "Its views",
+              "placeholder": "1.1M"
+            },
+            {
+              "key": "subs",
+              "label": "The channel's subscribers",
+              "placeholder": "11.5K"
+            }
+          ],
+          "items": [
+            {
+              "title": "Ten more, easiest first",
+              "where": "A new Claude chat",
+              "text": "I found an open one. This title got a huge number of views on a tiny channel:\n\nTitle: {title}\nViews: {views}\nSubscribers: {subs}\n\n1. In one line, why did people click it?\n2. Give me ten more like it. Keep the idea, and change what it's about. Under 60 characters.\n3. Put them in order, easiest to make first.\n4. Cross out any that I couldn't check with real facts.\n5. Take number one, and give me the first 30 seconds and six parts, so I can start tonight.\n\nDon't reword their title. Somebody who watched theirs should learn something new from mine."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Ours put this one first: **When Big Drink Launches Went Horribly Wrong.** It gave us the first 30 seconds and six parts. This is how it starts:"
+        },
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "The first 30 seconds",
+          "tone": "green",
+          "paras": [
+            "In 2004, Coca-Cola launched a new bottled water in Britain. It was called Dasani, and it was sold as pure. Then people found out where it came from. The tap."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "It also crossed out one of its own, because the stories were too hard to check. And it told us that **parts two to six were from memory, so look them up first.** Do that with yours."
+        }
+      ]
+    },
+    {
+      "id": "make",
+      "title": "Make *the first one*",
+      "nav": "Make the first one",
+      "lead": "Number one on the list, not your favorite. **Claude makes the whole video:** script, voice, pictures, edit and thumbnail.",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Get the messages that make the whole video",
+              "href": "/guide/zero-to-monetized?source=guide-dead-crowded-open#make",
+              "icon": "arrow-right"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Don't make the same video again.** Somebody who watched theirs should learn something new from yours."
+        }
+      ]
+    },
+    {
+      "id": "sheet",
+      "title": "Your *test sheet*",
+      "nav": "Your test sheet",
+      "tone": "sand",
+      "lead": "Do three niches, and keep the best one.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "niche3-sheet",
+          "title": "Three niches, 15 minutes",
+          "note": "It remembers your ticks on this phone.",
+          "items": [
+            {
+              "title": "Niche 1",
+              "text": "Dead, crowded or open?"
+            },
+            {
+              "title": "Niche 2",
+              "text": "Dead, crowded or open?"
+            },
+            {
+              "title": "Niche 3",
+              "text": "Dead, crowded or open?"
+            },
+            {
+              "title": "I picked one",
+              "text": "An open one beats a crowded one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "title": "What *you've got now*",
+      "nav": "What you've got now",
+      "tone": "sand",
+      "lead": "You know which one yours is, and what to do about it.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "niche3-end",
+          "title": "You now have",
+          "items": [
+            {
+              "title": "My niche, tested"
+            },
+            {
+              "title": "Twenty new angles, or ten more titles"
+            },
+            {
+              "title": "The first title to make"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Not sure if yours is crowded or open? Send me the word CHANNEL, and tell me the three numbers."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Message me CHANNEL",
+              "href": "https://ig.me/m/kevis.marr",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What five minutes can't tell you",
+          "tone": "sand",
+          "paras": [
+            "**Open doesn't mean easy.** It means a small channel did it this year.",
+            "**Your search isn't the same as everybody's.** YouTube can show you different videos from the ones we saw.",
+            "**These numbers are from 1 January 2027.** They move every day.",
+            "**It says nothing about money.** We don't know what any of these channels earn.",
+            "**We tried every message on this page** on 1 January 2027, with the examples you see here. Claude won't give you the same words twice."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people we worked with",
+    "lead": "They didn't use this page. These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "leandro_views",
+      "fahad"
+    ]
+  },
+  "vsl": {
+    "title": "Found an open one? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Stamps, food before fridges and food failures: YouTube search, This year, and the channels' own pages, read signed out on 1 January 2027, names blurred.",
+    "The This year filter: support.google.com/youtube/answer/111997.",
+    "The Dasani story: Wikipedia's page on Dasani."
+  ]
+}
