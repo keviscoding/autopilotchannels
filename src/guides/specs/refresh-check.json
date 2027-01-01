@@ -1,0 +1,392 @@
+{
+  "slug": "refresh-check",
+  "keyword": "BUTTER",
+  "noPitch": true,
+  "video": {
+    "job": "never-course-0101",
+    "title": "NEVER Buy a YouTube Course Until You Ask For This One Thing",
+    "ref": "my never buy a course reel"
+  },
+  "promise": "The refresh request word for word, three things to check in the video they send, a message for the student, and the Claude message that takes a sales page apart.",
+  "asOf": "1 January 2027",
+  "meta": {
+    "title": "Check a coach's proof before you pay | HeadStart Channels",
+    "description": "The message to send them, three things to check, and the Claude message for their sales page. Free.",
+    "ogImage": "/guide/refresh-check/og.jpg"
+  },
+  "hero": {
+    "kicker": "The whole check, free",
+    "title": "Make them *hit refresh.*",
+    "sub": "One message to send, and three things to check. **Then Claude goes through their sales page for you.**",
+    "fan": [
+      {
+        "src": "/guide/refresh-check/img/fan-money.jpg",
+        "alt": "YouTube Help: how to open the Revenue page in YouTube Studio",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/refresh-check/img/fan-fake.jpg",
+        "alt": "A real view count, and one we typed in ourselves",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "The exact message",
+      "Three checks",
+      "One message for Claude"
+    ]
+  },
+  "sections": [
+    {
+      "id": "send",
+      "title": "Send them *this*",
+      "nav": "Send them this",
+      "lead": "Copy it and send it. **Then wait.** Don't pay while you're waiting.",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "The refresh request",
+          "text": "Hey, I'm thinking about joining. Before I pay, can you send me one video?\n\nPlease film your screen with your phone, in one go, with no cuts:\n\n1. Open YouTube Studio on a computer, so I can see the address bar.\n2. Go to the Revenue page for the student you talk about the most, with their permission.\n3. Hit refresh, and let the page load again.\n4. Show me the dates. Then change them to the last 90 days.\n5. Change them again, to the 90 days before they joined you.\n6. Open the channel's public page, so I can look it up too.\n\nYou can cover their name if they want. If it's easier, we can do it on a call. I don't need it today."
+        },
+        {
+          "type": "p",
+          "text": "Why refresh? Because anybody can type a new number onto a page. We did it here. It took about ten seconds."
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/refresh-check/img/fake.jpg",
+            "alt": "The same view count twice: 2.6M is real, 48M was typed in by us",
+            "frame": "plain",
+            "caption": "Same page. The second one's fake. We typed it in, and when you refresh, it goes back to 2.6M."
+          }
+        },
+        {
+          "type": "p",
+          "text": "**A screenshot doesn't show you that. A video of them refreshing does.**"
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "title": "What you *should see*",
+      "nav": "What you should see",
+      "tone": "sand",
+      "lead": "This is where the real money page is, so you know what you're looking at.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/refresh-check/img/money.jpg",
+            "alt": "YouTube Help: in YouTube Studio select Insights, then Revenue, to see how much the channel earned",
+            "frame": "plain",
+            "caption": "YouTube's own steps. Tap to read them.",
+            "href": "https://support.google.com/youtube/answer/9314488?hl=en"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            "Good",
+            "Bad"
+          ],
+          "rows": [
+            [
+              "The address bar says studio.youtube.com",
+              "They cropped it out"
+            ],
+            [
+              "The page goes blank for a second, and the number comes back",
+              "The video cuts right when they refresh"
+            ],
+            [
+              "The dates change, and the graph changes too",
+              "The number changes, and the graph stays the same"
+            ],
+            [
+              "You find the channel yourself, and the views look right",
+              "They won't tell you which channel it is, and won't say why"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Some students don't want their channel shown. **That's fair.** Then ask to see it on a call, with the name covered. They can still refresh it."
+        }
+      ]
+    },
+    {
+      "id": "three",
+      "title": "Check *three things*",
+      "nav": "Check three things",
+      "lead": "The number's real? Good. **Now find out what it means.**",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "The dates",
+              "rows": [
+                {
+                  "label": "Look at",
+                  "text": "The box that says Last 28 days, or the dates they picked."
+                },
+                {
+                  "label": "Bad",
+                  "text": "\"That's everything they ever made.\" A big number over three years isn't a big month."
+                },
+                {
+                  "label": "Good",
+                  "text": "\"That's the last 90 days. Here's the month before, too.\"",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "title": "Were they already making money?",
+              "rows": [
+                {
+                  "label": "Look at",
+                  "text": "The 90 days before they joined."
+                },
+                {
+                  "label": "Bad",
+                  "text": "They won't show you before. If the channel was already doing it, the course didn't do that."
+                },
+                {
+                  "label": "Good",
+                  "text": "\"They had nothing yet\" and you can see it. Or \"they were already at this much, and it went up to this.\"",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "title": "Hear it from the student",
+              "rows": [
+                {
+                  "label": "Look at",
+                  "text": "Their own words, in a message to you."
+                },
+                {
+                  "label": "Bad",
+                  "text": "\"They're too busy to talk.\" All of them are too busy."
+                },
+                {
+                  "label": "Good",
+                  "text": "They answer, and it matches. They tell you what was hard, too.",
+                  "accent": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/refresh-check/img/dates.jpg",
+            "alt": "YouTube Help: change the date for the report, all the date options are in Advanced Mode",
+            "frame": "plain",
+            "caption": "The dates are easy to change. Tap to read how.",
+            "href": "https://support.google.com/youtube/answer/9717005?hl=en"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Here's what to send the student:"
+        },
+        {
+          "type": "copy",
+          "label": "Message for the student",
+          "text": "Hey, I saw your result on [their page]. I'm thinking about joining, and I'd love to hear it from you first.\n\n1. Was your channel already making money before you joined?\n2. How long did it take you, and what did you spend, all together?\n3. What did they really help you with?\n4. Did they pay you, or give you anything, to say it?\n5. Would you pay for it again?\n\nIf you'd rather not say, that's completely fine. Thanks."
+        },
+        {
+          "type": "p",
+          "text": "**Look for a student they didn't pick for you.** Go through the comments on their posts. Be nice about it. They don't owe you an answer."
+        }
+      ]
+    },
+    {
+      "id": "page",
+      "title": "Give Claude *their sales page*",
+      "nav": "Give Claude their sales page",
+      "tone": "sand",
+      "lead": "Open their page, select all of it, copy it, and paste it into this. **The free Claude's fine.**",
+      "blocks": [
+        {
+          "type": "copy",
+          "label": "Take the page apart",
+          "text": "This is the sales page for a course I'm thinking about buying:\n\n[paste the whole page]\n\n1. List every promise and every claim it makes, in its exact words. Put the ones about money first.\n2. Tell me the full price. Add up everything: payments, monthly fees, tools, upsells. If something's missing, say what's missing.\n3. Tell me exactly how I get my money back: how many days, what I have to do first, and who I ask. If it isn't on the page, say \"not on the page\".\n4. For every screenshot or result it mentions, tell me what I'd need to see to believe it.\n5. Write me one short message I can send them about whatever's missing.\n\nIf it guarantees me income, say that first, in capital letters. Don't tell me if it's a good course. You can't know that from this page."
+        },
+        {
+          "type": "p",
+          "text": "We made up a bad sales page to try it. This is what came back:"
+        },
+        {
+          "type": "table",
+          "head": [
+            "The page said",
+            "Claude said"
+          ],
+          "rows": [
+            [
+              "\"Guaranteed income in 90 days or less!\"",
+              "It put that first, in capital letters."
+            ],
+            [
+              "\"Today only: 3 payments of $697\"",
+              "$2,091. And with the software you have to buy, at least $3,159 in the first year."
+            ],
+            [
+              "\"A 14-day satisfaction promise\"",
+              "The page never says you get your money back. It doesn't say who to ask, either."
+            ],
+            [
+              "\"I quit my job after 6 weeks\"",
+              "Ask for the channel, and if they were paid to say it."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "So $697 was really over $3,000. **That's what you want to know before you pay.** Claude can miss things, so read the refund part yourself as well."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "title": "When to *close the tab*",
+      "nav": "When to close the tab",
+      "lead": "You only need one of these.",
+      "blocks": [
+        {
+          "type": "cards",
+          "items": [
+            {
+              "icon": "x",
+              "title": "It says guaranteed income",
+              "text": "Nobody can promise you that. The US consumer watchdog says it's [a sign of a scam](https://consumer.ftc.gov/articles/when-business-offer-or-coaching-program-scam)."
+            },
+            {
+              "icon": "x",
+              "title": "They won't hit refresh",
+              "text": "Not on video, and not on a call. And they can't tell you why."
+            },
+            {
+              "icon": "x",
+              "title": "They get angry that you asked",
+              "text": "You're about to pay them. It's a normal question."
+            },
+            {
+              "icon": "x",
+              "title": "You have to pay tonight",
+              "text": "If it's real, it'll still be real after you've checked."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "Do it *to me* too",
+      "nav": "Do it to me too",
+      "lead": "We sell coaching. **So send us the same message, and check us the same way.**",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Send it to @kevis.marr",
+              "href": "https://ig.me/m/kevis.marr",
+              "icon": "arrow-right"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "And search us too. Look for the people who weren't happy, not only the ones who were."
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "title": "What *you've got now*",
+      "nav": "What you've got now",
+      "tone": "sand",
+      "lead": "Ten minutes to send it. Then it's their job to prove it.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "butter-end",
+          "title": "Before you pay",
+          "note": "Five ticks, and then you decide. It remembers them on this phone.",
+          "items": [
+            {
+              "title": "I saw them hit refresh"
+            },
+            {
+              "title": "I saw the dates, and the 90 days before"
+            },
+            {
+              "title": "I heard it from a student"
+            },
+            {
+              "title": "I know the full price, with the tools"
+            },
+            {
+              "title": "I know how I get my money back, in writing"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Want ten more questions to ask? [They're on this page](/guide/before-you-buy-a-course?source=guide-refresh-check). Already paid, and it wasn't what they promised? [Start here](/guide/before-you-buy-a-course?source=guide-refresh-check#paid)."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Follow @kevis.marr",
+              "href": "https://www.instagram.com/kevis.marr/",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What refresh can't prove",
+          "tone": "sand",
+          "paras": [
+            "**Somebody can still fake it.** They can build a whole fake page, or show you a channel that isn't theirs. That's why you look it up yourself and talk to the student.",
+            "**Real money doesn't mean good coaching.** And one good student doesn't mean you'll get the same.",
+            "**Revenue isn't profit.** Ask what they spent.",
+            "**This isn't legal advice.** We tried the Claude message on 1 January 2027, on a sales page we made up."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "",
+    "ids": []
+  },
+  "vsl": {
+    "title": "",
+    "body": []
+  },
+  "sources": [
+    "Where the money page is: support.google.com/youtube/answer/9314488.",
+    "Changing the dates: support.google.com/youtube/answer/9717005.",
+    "US Federal Trade Commission, When a Business Offer or Coaching Program Is a Scam: consumer.ftc.gov/articles/when-business-offer-or-coaching-program-scam.",
+    "The view count: a public video on YouTube's own channel, 2.6M views. We changed it to 48M in our own browser."
+  ]
+}
