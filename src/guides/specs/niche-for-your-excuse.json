@@ -1,0 +1,647 @@
+{
+  "slug": "niche-for-your-excuse",
+  "keyword": "ORANGE",
+  "video": {
+    "job": "excuse-0101",
+    "title": "2027 YouTube niches: start before Feb 1",
+    "ref": "my excuses reel"
+  },
+  "promise": "Five excuses and a niche for each one: the channel to study, what is hard about it, a first title, and the messages that make the video.",
+  "asOf": "1 January 2027",
+  "meta": {
+    "title": "A YouTube niche for your excuse | HeadStart Channels",
+    "description": "No time, never finish, no ideas? A niche, a first title and the Claude messages for each one. Free.",
+    "ogImage": "/guide/niche-for-your-excuse/og.jpg"
+  },
+  "hero": {
+    "kicker": "All of it, free",
+    "title": "What's *your excuse?*",
+    "sub": "There's a niche for it. **Find yours, take the first title, and Claude makes the video.**",
+    "fan": [
+      {
+        "src": "/guide/niche-for-your-excuse/img/fan-monster.jpg",
+        "alt": "Lore on Record on YouTube: 3.54K subscribers",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/niche-for-your-excuse/img/fan-shops.jpg",
+        "alt": "Broker on YouTube: 5.23K subscribers",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/niche-for-your-excuse/img/fan-tech.jpg",
+        "alt": "Zeus on YouTube: 17.8K subscribers",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "A niche for each excuse",
+      "A first title for each",
+      "The messages for Claude"
+    ]
+  },
+  "sections": [
+    {
+      "id": "which",
+      "title": "Which one's *you?*",
+      "nav": "Which one is you?",
+      "lead": "Tap yours and go straight there.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "You say",
+            "So start"
+          ],
+          "rows": [
+            [
+              "I've got no time",
+              "[How is this shop still open?](#time)"
+            ],
+            [
+              "I never finish anything",
+              "[Tiny tech mysteries](#finish)"
+            ],
+            [
+              "It's all taken",
+              "[Every type of haircut](#taken)"
+            ],
+            [
+              "I run out of ideas",
+              "[Monster sightings](#ideas)"
+            ],
+            [
+              "I'm already burnt out",
+              "[Any of them, and Claude does the work](#burnt)"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**These are their best videos.** Most of what these channels post gets a lot less. Look at all of it before you choose."
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "title": "No time? *How is this shop still open?*",
+      "nav": "No time",
+      "tone": "sand",
+      "lead": "One shop, one question. **This channel's only got seven videos.**",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/niche-for-your-excuse/img/shops.jpg",
+            "alt": "Broker on YouTube: 5.23K subscribers. How The F*ck Is Dollar General Still In Business?!, 661,370 views",
+            "frame": "plain",
+            "caption": "Broker: 5.23K subscribers. This video: 661,370 views.",
+            "href": "https://www.youtube.com/watch?v=zz1vxnV_OUU"
+          }
+        },
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "How is this shop still open",
+              "rows": [
+                {
+                  "label": "Study this one",
+                  "text": "[Broker](https://www.youtube.com/@GetBroker/videos), 5.23K subscribers. **661,370 views** on \"How The F*ck Is Dollar General Still In Business?!\""
+                },
+                {
+                  "label": "Why it suits you",
+                  "text": "You don't need to post every day. They've made seven in about ten months, and one of them got most of the views."
+                },
+                {
+                  "label": "What's hard",
+                  "text": "It has to be about money, so you'll read a few boring reports. And most of theirs run 13 to 16 minutes. Make yours shorter at first."
+                },
+                {
+                  "label": "Be careful",
+                  "text": "These are real companies. Only say what's in their own reports or in the news."
+                },
+                {
+                  "label": "When we searched your title",
+                  "text": "Nobody had the same title. The closest was a Short with 13 views."
+                },
+                {
+                  "label": "Your first title",
+                  "text": "How Is Build-A-Bear Still in Business?",
+                  "accent": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "copy",
+          "label": "Message 1: ten more titles",
+          "text": "These are the five most watched titles on one small YouTube channel:\n\n1. How The F*ck Is Dollar General Still In Business?! (661K views)\n2. How The F*ck Is Arby's Still In Business?! (108K views)\n3. Billionaire Private Island Tier List (79K views)\n4. The (Overdue) Downfall Of Labubus... (69K views)\n5. WTF Is Happening To McDonalds?! (28K views)\n\n1. In one line, tell me why people click these.\n2. Give me ten titles of my own. Keep the reason people click, and change what each video's about. Don't reword theirs.\n3. Next to each one, give me three to five words to type into YouTube, so I can see if somebody's already made it.\n4. Put a star next to the three you'd search first.\n\nRules:\n- Under 60 characters.\n- Nobody's on camera, just a voice and pictures.\n- Only things I can look up. If you're not sure something's true, leave it out.\n- No swearing in mine. Only say things about a company that are in its own reports or in the news.\n\nYou can't see YouTube from here, so don't tell me nobody's made it."
+        },
+        {
+          "type": "p",
+          "text": "**Claude told us to search these three first:** How Does Costco Still Sell A $1.50 Hot Dog?, How Did Endless Shrimp Help Sink Red Lobster?, and How Does Spirit Halloween Survive On A Few Months A Year? We haven't searched them, so you do it."
+        }
+      ]
+    },
+    {
+      "id": "finish",
+      "title": "Never finish? *Tiny tech mysteries*",
+      "nav": "Never finish anything",
+      "lead": "One small thing everybody's seen. **Their biggest video's under five minutes long.**",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/niche-for-your-excuse/img/tech.jpg",
+            "alt": "Zeus on YouTube: 17.8K subscribers. Why Your Mouse Cursor Is Tilted, 2,143,901 views",
+            "frame": "plain",
+            "caption": "Zeus: 17.8K subscribers. This video: 2,143,901 views.",
+            "href": "https://www.youtube.com/watch?v=DeUaK2Rhddw"
+          }
+        },
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "Tiny tech mysteries",
+              "rows": [
+                {
+                  "label": "Study this one",
+                  "text": "[Zeus](https://www.youtube.com/@Zeusdecodes/videos), 17.8K subscribers. **2,143,901 views** on \"Why Your Mouse Cursor Is Tilted\""
+                },
+                {
+                  "label": "Why it suits you",
+                  "text": "It's short. One question, one answer, and you're finished. We've got the script for the first one further down."
+                },
+                {
+                  "label": "What's hard",
+                  "text": "The real answer's often boring, or nobody's sure. Say so. Don't make up a better one."
+                },
+                {
+                  "label": "When we searched your title",
+                  "text": "Nothing like it at all in the first results. That can mean it's open, or that nobody's looking for it."
+                },
+                {
+                  "label": "Your first title",
+                  "text": "Why Your Phone's 1 Key Has No Letters",
+                  "accent": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "copy",
+          "label": "Message 1: ten more titles",
+          "text": "These are the five most watched titles on one small YouTube channel:\n\n1. Why Your Mouse Cursor Is Tilted (2.1M views)\n2. What Exactly Is USB-C? (The Real Reason Apple Lost) (1.1M views)\n3. Why Tech Companies Killed The SD Card (The Truth) (772K views)\n4. Why Apple Refused to Use the Control Key (690K views)\n5. Apple Killed Your MacBook's Green Light (404K views)\n\n1. In one line, tell me why people click these.\n2. Give me ten titles of my own. Keep the reason people click, and change what each video's about. Don't reword theirs.\n3. Next to each one, give me three to five words to type into YouTube, so I can see if somebody's already made it.\n4. Put a star next to the three you'd search first.\n\nRules:\n- Under 60 characters.\n- Nobody's on camera, just a voice and pictures.\n- Only things I can look up. If you're not sure something's true, leave it out.\n- Small things people see every day. If nobody's sure of the answer, tell me.\n\nYou can't see YouTube from here, so don't tell me nobody's made it."
+        },
+        {
+          "type": "p",
+          "text": "**Claude told us to search these three first:** What's The Lump On Your Charger Cable For?, Why Is The Power Symbol A Broken Circle?, and Why Is It Always 9:41 In iPhone Ads? We haven't searched them, so you do it."
+        }
+      ]
+    },
+    {
+      "id": "taken",
+      "title": "All taken? *Every type of haircut*",
+      "nav": "It's all taken",
+      "tone": "sand",
+      "lead": "Haircuts are as old as it gets. **And 2,580 subscribers was enough for 686,393 views.**",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/niche-for-your-excuse/img/hair.jpg",
+            "alt": "Viridion on YouTube: 2.58K subscribers. Every Men's Haircut Explained, 686,393 views",
+            "frame": "plain",
+            "caption": "Viridion: 2.58K subscribers. This video: 686,393 views.",
+            "href": "https://www.youtube.com/watch?v=IUBPYzsFZAw"
+          }
+        },
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "Every type of haircut",
+              "rows": [
+                {
+                  "label": "Study this one",
+                  "text": "[Viridion](https://www.youtube.com/@RealViridion/videos), 2.58K subscribers. **686,393 views** on \"Every Men's Haircut Explained\""
+                },
+                {
+                  "label": "Why it suits you",
+                  "text": "Everybody's seen a haircut video. They just put every one in the same place, and gave each one a name. So it isn't about a new topic."
+                },
+                {
+                  "label": "What's hard",
+                  "text": "People copy this one a lot. We saw the same title again and again, mostly with very few views. That's why ours is only about the 1990s."
+                },
+                {
+                  "label": "Be careful",
+                  "text": "Draw the haircuts, or use photos you're allowed to use. Not pictures of famous people from Google."
+                },
+                {
+                  "label": "When we searched your title",
+                  "text": "Nobody had it. One about why every guy had frosted tips got 146K in three weeks."
+                },
+                {
+                  "label": "Your first title",
+                  "text": "Every 1990s Men's Haircut Explained",
+                  "accent": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "copy",
+          "label": "Message 1: ten more titles",
+          "text": "These are the five most watched titles on one small YouTube channel:\n\n1. Every Men's Haircut Explained (686K views)\n2. Every Fashion Style Explained (621K views)\n3. Every Streetwear Brand Explained (401K views)\n4. Every Jeans Fit Explained (163K views)\n5. Every Tattoo Style Explained (143K views)\n\n1. In one line, tell me why people click these.\n2. Give me ten titles of my own. Keep the reason people click, and change what each video's about. Don't reword theirs.\n3. Next to each one, give me three to five words to type into YouTube, so I can see if somebody's already made it.\n4. Put a star next to the three you'd search first.\n\nRules:\n- Under 60 characters.\n- Nobody's on camera, just a voice and pictures.\n- Only things I can look up. If you're not sure something's true, leave it out.\n- Keep them about hair. Each one needs at least eight different kinds to show.\n\nYou can't see YouTube from here, so don't tell me nobody's made it."
+        },
+        {
+          "type": "p",
+          "text": "**Claude told us to search these three first:** Every Hair Dye Technique Explained, Every Type Of Bangs Explained, and Every Curl Type, From 1A To 4C. We haven't searched them, so you do it."
+        }
+      ]
+    },
+    {
+      "id": "ideas",
+      "title": "No ideas? *Monster sightings*",
+      "nav": "No ideas",
+      "lead": "Change the state, change the year, and **that's your next video.**",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/niche-for-your-excuse/img/monster.jpg",
+            "alt": "Lore on Record on YouTube: 3.54K subscribers. The 1973 Illinois MONSTER Encounter, 209,284 views",
+            "frame": "plain",
+            "caption": "Lore on Record: 3.54K subscribers. This video: 209,284 views.",
+            "href": "https://www.youtube.com/watch?v=rt20vFhlqkQ"
+          }
+        },
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "Monster sightings",
+              "rows": [
+                {
+                  "label": "Study this one",
+                  "text": "[Lore on Record](https://www.youtube.com/@LoreonRecord/videos), 3.54K subscribers. **209,284 views** on \"The 1973 Illinois MONSTER Encounter\""
+                },
+                {
+                  "label": "Why it suits you",
+                  "text": "Every title's the same shape: the year, the state, the monster. So you're never looking at an empty page."
+                },
+                {
+                  "label": "What's hard",
+                  "text": "They're long. Theirs was 43 minutes. Start with ten, and find the old newspaper first."
+                },
+                {
+                  "label": "Be careful",
+                  "text": "**They're stories people reported, not proof.** Say \"they said they saw\", every time."
+                },
+                {
+                  "label": "When we searched your title",
+                  "text": "Nobody had the same title. There were a few small ones about it, and the biggest had 579 views."
+                },
+                {
+                  "label": "Your first title",
+                  "text": "The 1976 Texas BIG BIRD Sightings",
+                  "accent": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "copy",
+          "label": "Message 1: ten more titles",
+          "text": "These are the five most watched titles on one small YouTube channel:\n\n1. The 1973 Illinois MONSTER Encounter (209K views)\n2. The 1988 South Carolina Lizard Man Encounter (137K views)\n3. The 1897 Texas AIRSHIP Crash (105K views)\n4. The 1958 California SCARECROW Encounter (65K views)\n5. The 1972 Ohio WEREWOLF Attacks (64K views)\n\n1. In one line, tell me why people click these.\n2. Give me ten titles of my own. Keep the reason people click, and change what each video's about. Don't reword theirs.\n3. Next to each one, give me three to five words to type into YouTube, so I can see if somebody's already made it.\n4. Put a star next to the three you'd search first.\n\nRules:\n- Under 60 characters.\n- Nobody's on camera, just a voice and pictures.\n- Only things I can look up. If you're not sure something's true, leave it out.\n- Only ones that were in a newspaper or a police report at the time. They're things people said they saw, so don't call any of them proof.\n\nYou can't see YouTube from here, so don't tell me nobody's made it."
+        },
+        {
+          "type": "p",
+          "text": "**Claude told us to search these three first:** The 1969 Texas GOAT-MAN Sightings, The 1972 Missouri MOMO Encounter, and The 1977 Massachusetts DEMON Sightings. We haven't searched them, so you do it."
+        }
+      ]
+    },
+    {
+      "id": "burnt",
+      "title": "Burnt out? *Claude does the work*",
+      "nav": "Burnt out",
+      "tone": "sand",
+      "lead": "Then don't do it all yourself. **Pick any of the four, and this is everything you do.**",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Copy message 1 from that niche",
+              "text": "The channel's five best titles are already in it."
+            },
+            {
+              "title": "Pick one title",
+              "text": "Search it on YouTube, this month only."
+            },
+            {
+              "title": "Paste the script message",
+              "text": "It's in the next part."
+            },
+            {
+              "title": "Check three facts",
+              "text": "That's the part you can't skip."
+            },
+            {
+              "title": "Let Claude make the video",
+              "text": "Voice, pictures, edit and thumbnail. You watch it, and say what to fix."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Do one video.** Not a plan for fifty. If you hate it, you've found out in one evening."
+        }
+      ]
+    },
+    {
+      "id": "make",
+      "title": "Now *Claude makes the video*",
+      "nav": "Now Claude makes the video",
+      "tone": "sand",
+      "lead": "You pick the title, and you check the facts. **Claude does the rest, even the edit.**",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Get the script",
+              "text": "New chat, with web search on. Put your title in.",
+              "copy": {
+                "label": "Message 2: script",
+                "text": "Write me the script for this video: [Why Your Phone's 1 Key Has No Letters]\n\nSearch the web first, and open the pages you use. Nobody's on camera, just a voice and drawings.\n\nWrite it in ten parts, numbered 01 to 10, about 60 words each. Short sentences, words I'd say out loud. Part 01 starts with the strangest true thing. No hello, and no \"in this video\". Keep one question open until part 09, and answer it there.\n\nOnly use facts from a page you opened, and give me the links at the end. Don't make up what anybody said or thought. If two pages disagree, or people are only guessing, say so in the script."
+              }
+            },
+            {
+              "title": "Make it check itself",
+              "text": "Same chat.",
+              "copy": {
+                "label": "Message 3: fact check",
+                "text": "Now check your own script. Open the pages again and go through it line by line.\n\nGive me a table: the line, the page it came from, and one of these three words.\nYES: the page says it.\nARGUED: the pages don't agree, or it says \"maybe\".\nNO: you can't find it.\n\nFix every ARGUED so the script says people aren't sure. Cut every NO. Then give me the new script, and tell me the three facts I should check myself before anybody else sees this."
+              }
+            },
+            {
+              "title": "Open the links",
+              "text": "Read the three facts it tells you to check. **If you can't find one, take it out.**"
+            }
+          ]
+        },
+        {
+          "type": "details",
+          "summary": "Read the script it gave us",
+          "blocks": [
+            {
+              "type": "copy",
+              "label": "Why Your Phone's 1 Key Has No Letters",
+              "text": "01\nOn old Australian dials, the letter A sat on the number 1. Denmark's early system put a C there. Some older American phones even printed Q and Z on it. But the phone in your pocket? No letters. The 2 gets ABC. The 9 gets WXYZ. The 1 gets none. Somebody decided that. Why?\n\n02\nStart with the rotary dial. You put a finger in a hole. You pull it round and let go. As it spins back, it breaks the electrical circuit in little pulses. The phone exchange counts them. Dial 2, and it gets two. Dial 5, five. In most systems, 0 gets ten. Remember that. It matters later.\n\n03\nThose letters were used for names. Telephone exchanges often took names from streets or neighborhoods. You dialed the first letters of the name, then the numbers. There's a famous New York one: Pennsylvania 6-5000. On the dial, that's P, E, and then 65000. The names were picked to be memorable. And each letter needed a number.\n\n04\nIn 1917, a man at AT&T named William Blauvelt worked out a pattern. Three letters per hole. He started at 2 and stopped at 9. That left two holes without a set. The 1 and the 0. Big American cities, like New York and Chicago, used his system. It became the standard in North America.\n\n05\nZero is the easier one. Zero got you the operator. It had a job already, and some dials printed the word \"Operator\" there. Some also squeezed a Z in beside it. So zero wasn't really empty. The 1 is stranger. It didn't call the operator. And it usually had no letters and no word.\n\n06\nThree letters, eight numbers. That makes twenty-four. The alphabet has twenty-six. So two letters had to struggle for a place: Q and Z. Why those two? Nobody here agrees. They're rare. Or they look like zero and two. Or Q is awkward without U. Some older phones did put them on the 1.\n\n07\nThen names started running out. There weren't enough combinations that made good words. So in 1958, American phone service began switching to numbers only. It took years, and some places pushed back. New York didn't fully switch until 1978. The names faded away. The letters stayed on the buttons.\n\n08\nThen came push buttons. Bell Labs had volunteers try different keypad designs. The winner put 1, 2, 3 across the top. Touch-Tone service started in 1963, in two Pennsylvania towns. The letters stayed on 2 to 9. In 1983, the first commercial cell phones took the same layout. So the gap came too.\n\n09\nSo why the gap? People don't all agree. Here's one answer. A 1 is a single pulse. But lifting the handset, or bumping the dial, could send one by accident. So equipment ignored it. Codes couldn't start with 1, and letters spelled codes. Another writer says 1 was saved for special jobs, like long distance.\n\n10\nSo the blank on your 1 key may be a leftover. Maybe it guards against an accidental click. Maybe it was holding a place for special jobs. People aren't sure which mattered most. The named exchanges are gone. The letters stayed. And so did the gap, right there under your thumb."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "That's the first tech one, after the check. The check threw out ten lines from Claude's own first try, so don't skip it."
+        },
+        {
+          "type": "p",
+          "text": "**It told us to look up three things ourselves:** the accidental click in part 09, the A on old Australian dials, and the Q and Z on old American ones. We haven't, and we haven't made the video. So do that first if you use it."
+        },
+        {
+          "type": "p",
+          "text": "**Now the video.** Save your script in a new folder on your computer, as **script.txt**. Get [the Claude app](https://claude.com/download), click **Code**, pick **Local**, then **Open folder**. This part needs a paid Claude plan. You don't write any code."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "The voice",
+              "text": "It'll ask before it installs anything. Read what it says first.",
+              "copy": {
+                "label": "Message 4: voice",
+                "text": "I want to make a YouTube video. This folder's got my script (script.txt), in ten numbered parts. Nobody's on camera.\n\nMake the voice first. Use a free voice that runs on this computer, and that I'm allowed to use on a YouTube channel that makes money. Tell me its name, and where it says I can use it. Ask me before you install anything.\n\nMake three short samples reading part 01, in three different voices. If there's only one voice, do it three different ways. Stop there and wait for me to pick one."
+              }
+            },
+            {
+              "title": "The whole script",
+              "text": "Change the number to the one you like.",
+              "copy": {
+                "label": "Message 5: the rest",
+                "text": "I like number 2. Now read the whole script with it, one recording for each part, named 01 to 10. Do one part at a time, so it doesn't use up my computer's memory.\n\nThen listen back to your own work: turn every recording into text and compare it with my script. If a word's missing or a name sounds wrong, fix that part and do it again. If a line sounds like something else, change the words. Tell me what you had to fix."
+              }
+            },
+            {
+              "title": "The pictures",
+              "text": "Look at every one. If anything looks wrong, say which number.",
+              "copy": {
+                "label": "Message 6: pictures",
+                "text": "Now the pictures. Draw one for every sentence or two. Simple shapes, seen from the side, all in the same style, and big enough to understand on a phone. Things and clothes have to fit the year. Nothing bloody. No words in the pictures, except a date or a place name.\n\nPut them in a folder called pictures, numbered in order. Look at every picture yourself and redraw the bad ones. Then make one sheet with all of them on it, so I can check them. Stop there and wait for me."
+              }
+            },
+            {
+              "title": "The edit",
+              "text": "Then watch it all, with the sound on.",
+              "copy": {
+                "label": "Message 7: edit",
+                "text": "Now make the video:\n1. The voice first, 01 to 10 in order. Cut the silence at the start and end of each one, and any gap longer than half a second. Don't cut into a word.\n2. Put each picture up when the voice starts saying its line, and keep it there until the next one.\n3. Make the voice the same loudness all the way through. No music.\n4. Save it as one video I can upload to YouTube, wide, 1080p.\n\nThen check your own work. Look at the video at ten different places, and tell me if any picture's on the wrong line, if any words got cut, and how long it is. Don't upload it anywhere."
+              }
+            },
+            {
+              "title": "The thumbnail",
+              "text": "Pick the one you understand fastest.",
+              "copy": {
+                "label": "Message 8: thumbnail",
+                "text": "Last thing, the thumbnail. Make me three, in the same style as the drawings, 1280 by 720.\n\nOne big thing in each one, something somebody can recognize. Three words at most, and they can't repeat the title or give away the ending. Leave the bottom right corner empty, because YouTube puts the time there.\n\nThen make all three very small, side by side, the size they'd be on a phone, and tell me which one you can still understand."
+              }
+            }
+          ]
+        },
+        {
+          "type": "clip",
+          "src": "/guide/zero-to-monetized/getaway.mp4",
+          "poster": "/guide/zero-to-monetized/img/getaway-poster.jpg",
+          "alt": "The getaway driver video, made by Claude with these messages",
+          "caption": "3 minutes 39 seconds, 53 drawings, and a free voice called Chatterbox. Claude made and edited all of it."
+        },
+        {
+          "type": "p",
+          "text": "**We made that one with these messages.** It's about a getaway driver, so ours said cars where yours says things. It took Claude about 35 minutes, and it drew 26 of the 53 pictures again. So look at yours properly, and listen to the whole voice."
+        },
+        {
+          "type": "p",
+          "text": "**No paid plan?** You can still get the titles and the script free. Read it into your phone, and put pictures on it in [YouTube Create](https://www.youtube.com/creators/create/youtube-create-app/). It's free, but not everybody can get it."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "How to put it on YouTube",
+              "href": "/guide/from-scratch?source=guide-niche-for-your-excuse#private",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "title": "Before you *make it*",
+      "nav": "Before you make it",
+      "lead": "**Search your title again before you make it.** Everybody on this page got the same one, and somebody could've made it since.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "orange-check",
+          "title": "One minute each",
+          "note": "It remembers your ticks on this phone.",
+          "items": [
+            {
+              "title": "I searched my title, this month only",
+              "text": "On YouTube: Filters, then This month."
+            },
+            {
+              "title": "Nobody's made the same one",
+              "text": "Close is okay. The same isn't."
+            },
+            {
+              "title": "I watched two of their videos to the end",
+              "text": "Write down what happens in the first 30 seconds."
+            },
+            {
+              "title": "Mine's got something theirs hasn't",
+              "text": "Somebody who watched theirs should learn something new."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "title": "What changes on *February 1st*",
+      "nav": "What changes on February 1st",
+      "lead": "**Only if you're not monetized yet.** You need 1,000 subscribers both ways.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "To earn from ads",
+            "Watch hours, or Shorts views"
+          ],
+          "rows": [
+            [
+              "Until 31 January 2027",
+              "4,000 hours in a year, or 10 million Shorts views in 90 days"
+            ],
+            [
+              "From 1 February 2027",
+              "8,000 hours in the last 365 days, or 20 million Shorts views in 90 days"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "[YouTube's own page](https://support.google.com/youtube/answer/12843009?hl=en). Hours from Shorts, private videos, deleted videos and ads don't count."
+        },
+        {
+          "type": "p",
+          "text": "**So start now, but don't panic.** One video won't get you there, and we can't promise you'll make it by any date. But you can't count hours on a video that isn't up."
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "title": "What *you've got now*",
+      "nav": "What you've got now",
+      "tone": "sand",
+      "lead": "You've got a niche that fits your excuse, so that one's gone.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "orange-end",
+          "title": "You now have",
+          "items": [
+            {
+              "title": "One niche"
+            },
+            {
+              "title": "One channel to study"
+            },
+            {
+              "title": "A first title, searched"
+            },
+            {
+              "title": "The messages that make the video"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Got a different excuse? Send me the word CHANNEL, and tell me what it is."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Message me CHANNEL",
+              "href": "https://ig.me/m/kevis.marr",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What a niche can't do",
+          "tone": "sand",
+          "paras": [
+            "**It isn't a promise.** Some people will try these and nobody will watch.",
+            "**One big video can be luck.** These channels all have much smaller ones too.",
+            "**We don't know what they earn.** You can't see that from outside.",
+            "**The numbers move.** We read them on 1 January 2027.",
+            "**We tried the title message for all four niches,** and the script and fact check messages on the first tech title. Claude won't give you the same words twice."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people we worked with",
+    "lead": "They didn't use this page. These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "leandro_views",
+      "fahad"
+    ]
+  },
+  "vsl": {
+    "title": "Found your niche? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The four channels: their own YouTube pages, read signed out on 1 January 2027.",
+    "Each first title searched on YouTube, This month, 1 January 2027.",
+    "The new rule: support.google.com/youtube/answer/12843009."
+  ]
+}
