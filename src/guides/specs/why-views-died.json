@@ -1,0 +1,630 @@
+{
+  "slug": "why-views-died",
+  "keyword": "COOKIE",
+  "video": {
+    "job": "dead-0101",
+    "title": "Why Your Views Died, Ranked",
+    "ref": "my why your views died reel"
+  },
+  "promise": "Six checks in order, each with where to click, and the message that turns your top 50 comments into your next video.",
+  "asOf": "1 January 2027",
+  "meta": {
+    "title": "Why your views died: six checks | HeadStart Channels",
+    "description": "Six checks in order, where to click for each one, and the message for your top 50 comments. Free.",
+    "ogImage": "/guide/why-views-died/og.jpg"
+  },
+  "hero": {
+    "kicker": "The whole check, free",
+    "title": "Why your *views died.*",
+    "sub": "Six checks, starting with the ones you can stop worrying about. **The last one gives you your next video.**",
+    "fan": [
+      {
+        "src": "/guide/why-views-died/img/fan-onebad.jpg",
+        "alt": "YouTube Help: what matters is how viewers respond to each video",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/why-views-died/img/fan-aud.jpg",
+        "alt": "YouTube Help: What your audience watches shows videos your viewers watched in the last seven days",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Six checks, in order",
+      "Where to click for each",
+      "Two messages for Claude"
+    ]
+  },
+  "sections": [
+    {
+      "id": "six",
+      "title": "The *six checks*",
+      "nav": "The six checks",
+      "lead": "**Do them in this order.** Only got ten minutes? Go straight to number six.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Check",
+            "Is it the reason?"
+          ],
+          "rows": [
+            [
+              "[1. Shadowban](#ban)",
+              "**F.** Almost never."
+            ],
+            [
+              "[2. The time you post](#time)",
+              "**F.** No."
+            ],
+            [
+              "[3. You took a break](#break)",
+              "**D.** Not by itself."
+            ],
+            [
+              "[4. The topic went cold](#cold)",
+              "**B.** Sometimes."
+            ],
+            [
+              "[5. Your hit brought the wrong people](#wrong)",
+              "**A.** Check this one properly."
+            ],
+            [
+              "[6. You never asked why it worked](#why)",
+              "**S.** This is the one to fix."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The grades are ours. What YouTube says about each one is linked."
+        }
+      ]
+    },
+    {
+      "id": "ban",
+      "title": "1. *Shadowban*",
+      "nav": "Check one: shadowban",
+      "lead": "One bad video doesn't get your whole channel punished. **YouTube says it looks at how people react to each video.**",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/why-views-died/img/onebad.jpg",
+            "alt": "YouTube Help: what matters is how viewers respond to each video, and views go down when viewers stop watching most of your videos",
+            "frame": "plain",
+            "caption": "From YouTube's own help page. Tap to read it.",
+            "href": "https://support.google.com/youtube/answer/141805?hl=en"
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Open YouTube Studio, then Content"
+            },
+            {
+              "title": "Look at the Restrictions column",
+              "text": "Is there anything on your last ten videos?"
+            },
+            {
+              "title": "Nothing there?",
+              "text": "Then stop worrying about it. Something there? Tap it, and read what it says."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**But read the last part of what YouTube says.** Your views can go down if people stop watching *most* of your videos. That's checks five and six."
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "title": "2. *The time you post*",
+      "nav": "Check two: the time",
+      "tone": "sand",
+      "lead": "YouTube says it isn't known to change how a video does long term. **So pick a time that suits you, and go to bed.**",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/why-views-died/img/time.jpg",
+            "alt": "YouTube Help: publish time is not known to impact a video's long-term performance",
+            "frame": "plain",
+            "caption": "Tap to read it.",
+            "href": "https://support.google.com/youtube/answer/141805?hl=en"
+          }
+        },
+        {
+          "type": "p",
+          "text": "It can help with the early views. And it does matter if you go live. That's it. **Nothing to fix here.**"
+        }
+      ]
+    },
+    {
+      "id": "break",
+      "title": "3. *You took a break*",
+      "nav": "Check three: a break",
+      "lead": "YouTube studied thousands of channels that stopped for a while. **It found no link between how long they were gone and their views.**",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/why-views-died/img/break.jpg",
+            "alt": "YouTube Help: thousands of channels that took a break, no correlation between break length and changes in views",
+            "frame": "plain",
+            "caption": "Tap to read it.",
+            "href": "https://support.google.com/youtube/answer/141805?hl=en"
+          }
+        },
+        {
+          "type": "p",
+          "text": "It also says people might need some time to get used to you again. So don't judge your first video back. **Post three, and then look.**"
+        }
+      ]
+    },
+    {
+      "id": "cold",
+      "title": "4. *The topic went cold*",
+      "nav": "Check four: cold topic",
+      "tone": "sand",
+      "lead": "This one's real. **YouTube says interest in a topic can change, and so can the season.** You can check yours in five minutes.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Search your topic on YouTube",
+              "text": "Use the words people would type."
+            },
+            {
+              "title": "Press Filters, then This month"
+            },
+            {
+              "title": "Look for small channels with big views",
+              "text": "Under 20,000 subscribers, and more views than subscribers."
+            },
+            {
+              "title": "Write down how many you find"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/why-views-died/img/filter.jpg",
+            "alt": "YouTube search filters with This month under Upload date",
+            "frame": "plain",
+            "caption": "Filters, then This month."
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            "You found",
+            "So"
+          ],
+          "rows": [
+            [
+              "Three or more small ones",
+              "The topic's fine. Go to check five."
+            ],
+            [
+              "Only big channels",
+              "It's crowded. Keep the topic, and find an angle nobody's done."
+            ],
+            [
+              "Nobody",
+              "It's cold. It's not you. Pick the closest topic that isn't."
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/why-views-died/img/topic.jpg",
+            "alt": "YouTube Help: topic interest and seasonality play a role in how many impressions a video gets",
+            "frame": "plain",
+            "caption": "Near the bottom, it talks about the topic and the season. Tap to read it.",
+            "href": "https://support.google.com/youtube/answer/16559651?hl=en"
+          }
+        },
+        {
+          "type": "p",
+          "text": "The numbers in the table are our own rule. **And think about the season.** A Christmas video doesn't die in January because of you."
+        }
+      ]
+    },
+    {
+      "id": "wrong",
+      "title": "5. *The wrong people*",
+      "nav": "Check five: the wrong people",
+      "lead": "One video did really well. **Then those people didn't want the next one.**",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Open YouTube Studio, then Insights",
+              "text": "Some accounts still say Analytics."
+            },
+            {
+              "title": "Press Audience"
+            },
+            {
+              "title": "Find What your audience watches",
+              "text": "It's what your viewers watched on other channels in the last seven days."
+            },
+            {
+              "title": "Write down five titles from it"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/why-views-died/img/aud.jpg",
+            "alt": "YouTube Help: What your audience watches shows other videos your viewers watched outside your channel over the past seven days",
+            "frame": "plain",
+            "caption": "YouTube says to use it for topics and titles. Tap to read it.",
+            "href": "https://support.google.com/youtube/answer/9314416?hl=en"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Empty? That can happen on a small channel. Skip to check six."
+        },
+        {
+          "type": "kit",
+          "title": "Do these people want your videos?",
+          "note": "Put in your big one, then paste the titles where it says.",
+          "fields": [
+            {
+              "key": "hit",
+              "label": "Your big video",
+              "placeholder": "How People Kept Ice All Summer Before Freezers"
+            }
+          ],
+          "items": [
+            {
+              "title": "Compare them",
+              "where": "Message 1",
+              "text": "My video \"{hit}\" did much better than my others. Since then, the new ones get fewer views.\n\nIn YouTube Studio, under Audience, it says my viewers also watch these:\n[paste the titles]\n\nAnd these are my last five videos, with their views:\n[paste the titles and the views]\n\n1. In one line, who is this person?\n2. Which of my last five would they click, and which wouldn't they? Be honest.\n3. Give me five titles for that person that still fit my channel. Under 60 characters.\n4. Pick one.\n\nOnly use what I gave you. If these viewers and my channel don't go together, say so."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "We tried it with a made-up channel. Here's what it said about four of its videos:"
+        },
+        {
+          "type": "table",
+          "head": [
+            "The video",
+            "Would they click?"
+          ],
+          "rows": [
+            [
+              "What Farmers Did All Winter",
+              "**Yes.** Normal people, a long time ago."
+            ],
+            [
+              "The Invention of the Freezer",
+              "**Maybe.** It's about a machine."
+            ],
+            [
+              "Top 10 Coldest Places on Earth",
+              "**No.** It's a list."
+            ],
+            [
+              "Why Is the Sky Blue?",
+              "**No.** It's a science question."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "So the channel wasn't dead. **People came for old daily life, and then it made videos about something else.** Claude told us to make How People Kept Milk Fresh Before Fridges."
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "title": "6. *Ask why it worked*",
+      "nav": "Check six: ask why",
+      "tone": "sand",
+      "lead": "This is the big one. **The people who loved it already told you why, in the comments.**",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Open your best video on a computer"
+            },
+            {
+              "title": "Sort the comments by Top",
+              "text": "Scroll until you can see about 50."
+            },
+            {
+              "title": "Copy the comments",
+              "text": "Leave the names out. They're not needed."
+            },
+            {
+              "title": "Paste them into this"
+            }
+          ]
+        },
+        {
+          "type": "kit",
+          "title": "What do these people want more of?",
+          "note": "Only got 20 comments? Use 20.",
+          "fields": [
+            {
+              "key": "title",
+              "label": "Your best video",
+              "placeholder": "How People Kept Ice All Summer Before Freezers"
+            }
+          ],
+          "items": [
+            {
+              "title": "Your top 50 comments",
+              "where": "Message 2",
+              "text": "These are the top 50 comments on my best video. The title is: {title}\n\n[paste the comments]\n\nWhat do these people want more of?\n\n1. Put the comments into groups, by what people liked or asked for. Tell me how many are in each group. Count them, don't guess.\n2. Show me two real comments from each group, word for word.\n3. Ignore the ones that just say \"great video\" or \"first\".\n4. Give me five titles for my next video. For each one, tell me which group it's for. Under 60 characters.\n5. Pick the one you'd make first, and tell me why in one line.\n\nIf there aren't enough comments to be sure, tell me."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "We wrote 50 comments for a made-up ice video, and this came back:"
+        },
+        {
+          "type": "table",
+          "head": [
+            "What they talked about",
+            "How many"
+          ],
+          "rows": [
+            [
+              "Keeping food fresh with no freezer",
+              "12"
+            ],
+            [
+              "The men who cut the ice",
+              "9"
+            ],
+            [
+              "Their own family",
+              "6"
+            ],
+            [
+              "How the ice business worked",
+              "6"
+            ],
+            [
+              "The delivery men and the horses",
+              "5"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "It picked the ice cutters first: **The Dangerous Job of Cutting Ice From Frozen Lakes.** More people talked about food, but they all wanted different things. The ice cutter people wanted the same video."
+        }
+      ]
+    },
+    {
+      "id": "answers",
+      "title": "What to do with *each answer*",
+      "nav": "What to do with each answer",
+      "lead": "Whatever the biggest group says, there's one thing to do.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "\"Do this next\"",
+              "rows": [
+                {
+                  "label": "It means",
+                  "text": "They asked for a video by name."
+                },
+                {
+                  "label": "Do",
+                  "text": "Make that one. This week.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "title": "\"How did they...?\"",
+              "rows": [
+                {
+                  "label": "It means",
+                  "text": "You left a question open."
+                },
+                {
+                  "label": "Do",
+                  "text": "The question is your title.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "title": "\"My grandma used to...\"",
+              "rows": [
+                {
+                  "label": "It means",
+                  "text": "It reminded them of somebody."
+                },
+                {
+                  "label": "Do",
+                  "text": "Make one about that time, or that job. Ask for a story in your pinned comment.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 4,
+              "title": "\"I loved the bit where...\"",
+              "rows": [
+                {
+                  "label": "It means",
+                  "text": "They liked one part more than the rest."
+                },
+                {
+                  "label": "Do",
+                  "text": "Make a whole video about that part.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 5,
+              "title": "\"You got this wrong\"",
+              "rows": [
+                {
+                  "label": "It means",
+                  "text": "They know more than your script did."
+                },
+                {
+                  "label": "Do",
+                  "text": "Check it. If they're right, say so, and that's a video too.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 6,
+              "title": "Just \"great video\"",
+              "rows": [
+                {
+                  "label": "It means",
+                  "text": "Not enough to go on."
+                },
+                {
+                  "label": "Do",
+                  "text": "Do it again with your second best video.",
+                  "accent": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "make",
+      "title": "Now *make it*",
+      "nav": "Now make it",
+      "tone": "sand",
+      "lead": "You've got a title people asked for. **Claude makes the whole video:** script, voice, pictures, edit and thumbnail.",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Get the messages that make the whole video",
+              "href": "/guide/zero-to-monetized?source=guide-why-views-died#make",
+              "icon": "arrow-right"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "When it's up, go back to the old video and pin a comment that says the next one's here. **That's where the people who want it already are.** [This page](/guide/dead-views?source=guide-why-views-died) shows you how to join the two up."
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "title": "What *you've got now*",
+      "nav": "What you've got now",
+      "tone": "sand",
+      "lead": "You know which one it was, and what to make.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "cookie-end",
+          "title": "Your check",
+          "note": "It remembers your ticks on this phone.",
+          "items": [
+            {
+              "title": "No restrictions on my videos"
+            },
+            {
+              "title": "I stopped worrying about the time and the break"
+            },
+            {
+              "title": "I searched my topic, this month"
+            },
+            {
+              "title": "I know what my viewers watch"
+            },
+            {
+              "title": "I asked my comments"
+            },
+            {
+              "title": "I picked my next title"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Did all six and still not sure? Send me the word CHANNEL, and tell me what you found."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Message me CHANNEL",
+              "href": "https://ig.me/m/kevis.marr",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What these checks can't tell you",
+          "tone": "sand",
+          "paras": [
+            "**Most videos slow down after a while.** That's normal. It's only a problem if your new ones do badly too.",
+            "**Comments are only the people who comment.** Most viewers never do.",
+            "**Nobody outside YouTube knows exactly why.** This gets you to the most likely reason.",
+            "**We tried every message on this page** on 1 January 2027, with the examples you see here. Claude won't give you the same words twice. Our channel, its comments and its numbers were made up."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people we worked with",
+    "lead": "They didn't use this page. These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "leandro_views",
+      "fahad"
+    ]
+  },
+  "vsl": {
+    "title": "Know what they want? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "One bad video, the time you post, and breaks: support.google.com/youtube/answer/141805.",
+    "Topics and seasons: support.google.com/youtube/answer/16559651.",
+    "What your audience watches: support.google.com/youtube/answer/9314416."
+  ]
+}
