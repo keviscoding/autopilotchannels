@@ -1,0 +1,607 @@
+{
+  "slug": "ask-your-channel",
+  "keyword": "CAMERA",
+  "video": {
+    "job": "never-coach-0101",
+    "title": "NEVER Listen to a YouTube Coach Until You Do This One Thing",
+    "ref": "my never listen to a coach reel"
+  },
+  "promise": "Find the video that brings your subscribers, turn its topic into three new videos with Claude, and read the 30 second number that picks the winner. With a version for people who have no channel.",
+  "asOf": "1 January 2027",
+  "meta": {
+    "title": "Let your own YouTube numbers coach you | HeadStart Channels",
+    "description": "Every click with a picture, three messages for Claude, and a version if you have no channel yet. Free.",
+    "ogImage": "/guide/ask-your-channel/og.jpg"
+  },
+  "hero": {
+    "kicker": "Every step, free",
+    "title": "Ask your *own channel.*",
+    "sub": "Which video brings you subscribers? **Find it, make three more like it, and keep the one people stay for.**",
+    "fan": [
+      {
+        "src": "/guide/ask-your-channel/img/fan-ret.jpg",
+        "alt": "YouTube Help: how to open audience retention for a video",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/ask-your-channel/img/fan-trains.jpg",
+        "alt": "YouTube this year for abandoned trains: 1.2M views from a small channel",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Every click, with pictures",
+      "Three messages for Claude",
+      "No channel? There's a version"
+    ]
+  },
+  "sections": [
+    {
+      "id": "top",
+      "title": "Find your *top video*",
+      "nav": "Find your top video",
+      "lead": "**Have you got videos up?** If not, go to [no channel yet](#none) and come back for step two.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Open YouTube Studio on a computer",
+              "text": "Go to studio.youtube.com and sign in."
+            },
+            {
+              "title": "Press Insights in the left menu",
+              "text": "On some accounts it still says Analytics. It's the same thing."
+            },
+            {
+              "title": "Press Advanced mode, or See more, under any report"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/ask-your-channel/img/open.jpg",
+            "alt": "YouTube Help: in YouTube Studio select Insights, then click Advanced Mode or See more under a report",
+            "frame": "plain",
+            "caption": "YouTube's own steps. Tap to read them.",
+            "href": "https://support.google.com/youtube/answer/9717005?hl=en"
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Change the dates to the last 90 days",
+              "text": "The box on the left that says Last 28 days."
+            },
+            {
+              "title": "Press the word Subscribers at the top of its column",
+              "text": "Now the video that brought the most subscribers is first."
+            },
+            {
+              "title": "Can't see that column?",
+              "text": "Press the blue plus next to Views, or Metrics on the left, and add it."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/ask-your-channel/img/advanced.jpg",
+            "alt": "Advanced mode in YouTube Studio with Last 28 days on the left and a Subscribers column on the right",
+            "frame": "plain",
+            "caption": "This is YouTube's own example. Dates on the left, Subscribers on the right.",
+            "href": "https://support.google.com/youtube/answer/9717005?hl=en"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/ask-your-channel/img/table.jpg",
+            "alt": "Close up of the table in Advanced mode: Views, Watch time and Subscribers for each video",
+            "frame": "plain",
+            "caption": "Look at the right side. That's the column you want."
+          }
+        },
+        {
+          "type": "p",
+          "text": "**Write down the top video and its topic.** Not the title, the topic. Ours is made up for this page: The Train They Left in the Woods for 40 Years. The topic's abandoned trains."
+        },
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "One thing to check",
+          "tone": "sand",
+          "paras": [
+            "Did that video bring 3 subscribers, or 300? **If it's under about ten, it could be luck.** Use the top three together, and look for the topic they share."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "search",
+      "title": "Find *titles that worked*",
+      "nav": "Find titles that worked",
+      "tone": "sand",
+      "lead": "Now see who else did well with that topic. **Claude gives you the words to search.**",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "What to search for",
+          "note": "Your top video and its topic.",
+          "fields": [
+            {
+              "key": "title",
+              "label": "Your top video",
+              "placeholder": "The Train They Left in the Woods for 40 Years"
+            },
+            {
+              "key": "topic",
+              "label": "Its topic",
+              "placeholder": "abandoned trains"
+            }
+          ],
+          "items": [
+            {
+              "title": "Ask for ten searches",
+              "where": "Message 1",
+              "text": "I looked at my YouTube numbers. In the last 90 days, this video brought me the most new subscribers: {title}\n\nSo I'm making more about: {topic}\n\nGive me ten things to type into YouTube search, so I can find small channels that did well with this topic in the last 12 months. Write them how normal people search, three to six words each. Five should be close to my topic, and five should be something the same people would also watch.\n\nDon't tell me views or channel names. You can't see YouTube from here. I'll check it myself."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Search one on YouTube"
+            },
+            {
+              "title": "Press Filters, then This year"
+            },
+            {
+              "title": "Look for small channels with more views than subscribers",
+              "text": "Tap the name to see the subscribers."
+            },
+            {
+              "title": "Write down your top three titles"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/ask-your-channel/img/filter.jpg",
+            "alt": "YouTube search filters with This year under Upload date",
+            "frame": "phone",
+            "caption": "Filters, then This year."
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/ask-your-channel/img/trains.jpg",
+            "alt": "YouTube this year for abandoned trains: 1.2M views in nine days, and 71K views",
+            "frame": "phone",
+            "caption": "1.2M in nine days, from a channel with 9.95K subscribers. We blurred the names. Tap to search it yourself.",
+            "href": "https://www.youtube.com/results?search_query=abandoned+trains&sp=EgIIBQ%253D%253D"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Here are our three, all on small channels:"
+        },
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "Don't Start This Train. Someone Lives Inside.",
+              "rows": [
+                {
+                  "label": "Views",
+                  "text": "1.2M in nine days"
+                },
+                {
+                  "label": "Subscribers",
+                  "text": "9.95K",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "title": "This Abandoned Train Was Supposed to Replace Planes",
+              "rows": [
+                {
+                  "label": "Views",
+                  "text": "71K"
+                },
+                {
+                  "label": "Subscribers",
+                  "text": "14.8K",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "title": "Abandoned Hogwarts Express...",
+              "rows": [
+                {
+                  "label": "Views",
+                  "text": "21K"
+                },
+                {
+                  "label": "Subscribers",
+                  "text": "942",
+                  "accent": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "three",
+      "title": "Make *three different videos*",
+      "nav": "Make three different videos",
+      "lead": "One from each title. **They have to be different,** or you won't learn anything.",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "Three videos",
+          "note": "Put in your topic and your three titles.",
+          "fields": [
+            {
+              "key": "topic",
+              "label": "Your topic",
+              "placeholder": "abandoned trains"
+            },
+            {
+              "key": "one",
+              "label": "Title 1",
+              "placeholder": "Don't Start This Train. Someone Lives Inside."
+            },
+            {
+              "key": "two",
+              "label": "Title 2",
+              "placeholder": "This Abandoned Train Was Supposed to Replace Planes"
+            },
+            {
+              "key": "three",
+              "label": "Title 3",
+              "placeholder": "Abandoned Hogwarts Express 5972 Restored Into a Luxury Train"
+            }
+          ],
+          "items": [
+            {
+              "title": "Ask for three plans",
+              "where": "Message 2",
+              "text": "My topic is: {topic}\n\nThese three titles already worked for small channels in the last 12 months:\n1. {one}\n2. {two}\n3. {three}\n\nYou only have the titles, so don't tell me what's in those videos. If one of them sounds made up, say so.\n\nPlan me three videos of my own, one from each. Keep the idea, and change one thing.\n\nThe three have to be really different from each other, because I'm going to see which one people stay for. For each one, give me:\n- A title, under 60 characters.\n- What I changed.\n- The first 30 seconds, word for word, and it says the title straight away.\n- Six parts, one line each.\n- Three things I need to check are true.\n\nNobody's on camera. Just a voice and pictures."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Here's what we got back:"
+        },
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "This Old Train Carriage Was Someone's Holiday Home",
+              "rows": [
+                {
+                  "label": "From",
+                  "text": "Title 1"
+                },
+                {
+                  "label": "What changed",
+                  "text": "Somebody living in a train, to families who went on holiday in one.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "title": "The Hovering Train That Was Meant to Replace Trains",
+              "rows": [
+                {
+                  "label": "From",
+                  "text": "Title 2"
+                },
+                {
+                  "label": "What changed",
+                  "text": "Replacing planes, to replacing normal trains.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "title": "Lost Orient Express Carriages, Found on YouTube",
+              "rows": [
+                {
+                  "label": "From",
+                  "text": "Title 3"
+                },
+                {
+                  "label": "What changed",
+                  "text": "A film train, to a real one.",
+                  "accent": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Claude also warned us about number 3.** It said the Hogwarts one sounds made up, because that engine's on display and not a luxury train. So it used a true story instead. That's why the line about made-up titles is in there."
+        },
+        {
+          "type": "p",
+          "text": "Check the facts it lists. Then let Claude make all three: voice, pictures, edit and thumbnail."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Get the messages that make the whole video",
+              "href": "/guide/zero-to-monetized?source=guide-ask-your-channel#make",
+              "icon": "arrow-right"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Keep everything else the same.** Same voice, about the same length, same style of pictures. Then the idea is the only thing that's different."
+        }
+      ]
+    },
+    {
+      "id": "thirty",
+      "title": "Read the *30 second number*",
+      "nav": "Read the 30 second number",
+      "tone": "sand",
+      "lead": "Post all three, then **leave them alone for a week.**",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "In YouTube Studio, press Content"
+            },
+            {
+              "title": "Pick the video, then Insights"
+            },
+            {
+              "title": "Find Audience retention",
+              "text": "It's on the Overview or the Engagement tab."
+            },
+            {
+              "title": "Look for the Intro number",
+              "text": "It's how many people were still watching after 30 seconds."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/ask-your-channel/img/ret.jpg",
+            "alt": "YouTube Help: Content, then Insights on the video, then Overview or Engagement for the Audience retention report",
+            "frame": "plain",
+            "caption": "YouTube's own steps. Tap to read them.",
+            "href": "https://support.google.com/youtube/answer/9314415?hl=en"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Can't see it? The video needs to be **at least 60 seconds long, with at least 100 views.** The numbers also take a day or two to show up."
+        },
+        {
+          "type": "table",
+          "head": [
+            "What you see",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "One is clearly ahead, by ten points or more",
+              "Make that one again with a new story."
+            ],
+            [
+              "They're all about the same",
+              "The topic matters more than the opening. Pick the one with the most subscribers."
+            ],
+            [
+              "One has under 100 views",
+              "It's too early. Give it another week."
+            ],
+            [
+              "All three are low",
+              "Look at your first sentence. Does it say what the title says?"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The ten points is our own rule, not YouTube's. **Don't look for a perfect number.** You're only comparing your three with each other."
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "title": "Make *that one again*",
+      "nav": "Make that one again",
+      "lead": "Not the same video. **The same kind of opening, with a new story.**",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "Who won, and why",
+          "note": "Fill in the numbers in brackets, and tell it about your next one.",
+          "fields": [
+            {
+              "key": "next",
+              "label": "Your next video",
+              "placeholder": "a railway station nobody uses"
+            },
+            {
+              "key": "facts",
+              "label": "What you know about it",
+              "placeholder": "it has one train a week, on Saturday morning, and the lights still come on every night"
+            }
+          ],
+          "items": [
+            {
+              "title": "Compare all three",
+              "where": "Message 3",
+              "text": "I posted three videos about the same topic. They've all been up for a week. Here's how many people were still watching after 30 seconds:\n\n1. [title], [number]%, [views] views\n2. [title], [number]%, [views] views\n3. [title], [number]%, [views] views\n\nAnd here's the first 30 seconds of each one:\n[paste all three]\n\nTell me:\n1. Which one kept the most people, and is the gap big enough to matter? If one of them has under 100 views, tell me it's too early.\n2. What did that one do in the first 30 seconds that the other two didn't? Show me the words.\n3. My next video's about: {next}. Here's what I know about it: {facts}. Give me its title and its first 30 seconds, made the same way as the winner.\n\nOnly use what's here. Don't add facts, and don't guess about things you can't see."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "We tried it with made-up numbers: 71%, 48% and 44%. Claude said the gap was big enough, and showed us why. The winner started with **\"Somebody still lives on this train.\"** The one in second place started with **\"Trains have always been an important way to travel.\"**"
+        },
+        {
+          "type": "p",
+          "text": "Then it wrote our next one the same way: **The Station Nobody Uses Still Lights Up Every Night.**"
+        },
+        {
+          "type": "p",
+          "text": "Keep going like that. Three videos, one week, keep the best one. **That's your coach.**"
+        }
+      ]
+    },
+    {
+      "id": "none",
+      "title": "*No channel* yet?",
+      "nav": "No channel yet?",
+      "tone": "sand",
+      "lead": "Then use somebody else's numbers. **You can't see their subscribers per video, but you can see their views.**",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Pick a topic you could talk about ten times",
+              "text": "Don't know? Start with something you already watch."
+            },
+            {
+              "title": "Search it on YouTube, with Filters, This year"
+            },
+            {
+              "title": "Find one channel under 20,000 subscribers"
+            },
+            {
+              "title": "Open its Videos page and press Popular",
+              "text": "Write down the top three titles."
+            },
+            {
+              "title": "Check they're from this year",
+              "text": "An old hit on top doesn't help you."
+            },
+            {
+              "title": "Send them with message 2",
+              "text": "It works the same way. [It's up here](#three)."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Then post your three, and use the 30 second number like everybody else. **After that you've got your own numbers,** and you don't need theirs."
+        },
+        {
+          "type": "p",
+          "text": "You'll probably need longer to get to 100 views on a new channel. That's normal. Make the next ones while you wait."
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "title": "What *you've got now*",
+      "nav": "What you've got now",
+      "tone": "sand",
+      "lead": "You don't have to ask anybody what to make next.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "camera-end",
+          "title": "You now have",
+          "items": [
+            {
+              "title": "The video that brings your subscribers, and its topic"
+            },
+            {
+              "title": "Three titles that worked for small channels"
+            },
+            {
+              "title": "Three videos of your own"
+            },
+            {
+              "title": "The 30 second number for each one"
+            },
+            {
+              "title": "Your next title, made like the winner"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Not sure what your numbers mean? Send me the word CHANNEL and tell me what you see."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Message me CHANNEL",
+              "href": "https://ig.me/m/kevis.marr",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What your numbers can't tell you",
+          "tone": "sand",
+          "paras": [
+            "**Three videos is a small test.** It gives you a good next guess. It doesn't prove anything.",
+            "**The title and the opening change together.** So you can't be sure which one did it. That's why you keep testing.",
+            "**We sell coaching too.** Check what we tell you against your own numbers, the same way.",
+            "**We tried every message on this page** on 1 January 2027, with the examples you see here. Claude won't give you the same words twice. Our channel, our numbers and our three openings were made up. The three YouTube titles are real."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people we worked with",
+    "lead": "They didn't use this page. These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "leandro_views",
+      "fahad"
+    ]
+  },
+  "vsl": {
+    "title": "Found your topic? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "Advanced mode: support.google.com/youtube/answer/9717005. The picture is YouTube's own example.",
+    "Audience retention and the 30 second number: support.google.com/youtube/answer/9314415.",
+    "YouTube search and channel pages, read signed out on 1 January 2027: abandoned trains. Names blurred."
+  ]
+}
