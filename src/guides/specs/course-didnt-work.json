@@ -1,0 +1,519 @@
+{
+  "slug": "course-didnt-work",
+  "keyword": "CARROT",
+  "noPitch": true,
+  "video": {
+    "job": "burned-0101",
+    "title": "YouTube Courses: MYTH or FACT",
+    "ref": "my myth or fact reel"
+  },
+  "promise": "The message to send your bank, for the UK and the US, and a five day plan that turns the notes you already paid for into one video.",
+  "asOf": "1 January 2027",
+  "meta": {
+    "title": "The course didn't work. Do these two things | HeadStart Channels",
+    "description": "The message to send your bank, and a plan that turns your old notes into one video this week. Free.",
+    "ogImage": "/guide/course-didnt-work/og.jpg"
+  },
+  "hero": {
+    "kicker": "Free, all on this page",
+    "title": "The course *didn't work.*",
+    "sub": "Two things you can still do. **Ask your bank about the money, and make one video from the notes you've already got.**",
+    "fan": [
+      {
+        "src": "/guide/course-didnt-work/img/fan-fos.jpg",
+        "alt": "Financial Ombudsman: what to tell your bank and what to have ready",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/course-didnt-work/img/fan-s75.jpg",
+        "alt": "Citizens Advice: how to make a Section 75 claim",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "Four letters, filled in for you",
+      "UK and US",
+      "A five day video plan"
+    ]
+  },
+  "sections": [
+    {
+      "id": "which",
+      "title": "Which card *did you use?*",
+      "nav": "Which card did you use?",
+      "lead": "It changes what you ask for. **Look at the time limit first.**",
+      "blocks": [
+        {
+          "type": "pickone",
+          "title": "I paid with a",
+          "options": [
+            {
+              "label": "UK credit card",
+              "head": "Ask about Section 75.",
+              "paras": [
+                "It covers things that cost **over £100 and up to £30,000,** if you paid on a credit card. It can count even if you only paid part of it on the card.",
+                "Was it £100 or less? Then ask them for a chargeback. Either way, don't leave it, and ask how long you've got."
+              ]
+            },
+            {
+              "label": "UK debit card",
+              "head": "Ask for a chargeback.",
+              "paras": [
+                "There's a time limit. **It's usually about 120 days,** and it can be longer or shorter. So ask your bank today.",
+                "Visa, Mastercard and American Express all have different rules for it. Your bank can tell you if yours fits."
+              ]
+            },
+            {
+              "label": "US credit card",
+              "head": "Write to them within 60 days.",
+              "paras": [
+                "That's **60 days after the charge first showed up on your bill.** It has to be in writing, and it goes to the address for billing inquiries, not the one for payments.",
+                "Call them too, but the call isn't enough by itself."
+              ]
+            },
+            {
+              "label": "Something else",
+              "head": "Ask them anyway.",
+              "paras": [
+                "US debit cards, PayPal, and buy now pay later all have their own rules. Ask: **how do I dispute this, and how long have I got?**",
+                "Did you pay by bank transfer? Call your bank, and ask what they can do."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Where we got this: [the Financial Ombudsman](https://www.financial-ombudsman.org.uk/consumers/complaints-can-help/credit-borrowing-money/goods-services-bought-credit) and [Citizens Advice](https://www.citizensadvice.org.uk/consumer/somethings-gone-wrong-with-a-purchase/getting-your-money-back-if-you-paid-by-card-or-paypal/) in the UK, and [the CFPB](https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-a-charge-on-my-credit-card-bill-en-61/) and [the FTC](https://consumer.ftc.gov/articles/using-credit-cards-and-disputing-charges) in the US."
+        }
+      ]
+    },
+    {
+      "id": "chance",
+      "title": "Have you got *a case?*",
+      "nav": "Have you got a case?",
+      "tone": "sand",
+      "lead": "Nobody can promise you'll win. **But the bank's going to look for this.**",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Stronger",
+            "Weaker"
+          ],
+          "rows": [
+            [
+              "They promised a thing and you never got it",
+              "You got everything, and it didn't work for you"
+            ],
+            [
+              "They told you something that wasn't true",
+              "You changed your mind"
+            ],
+            [
+              "You asked for a refund, and you can show it",
+              "You never asked them"
+            ],
+            [
+              "You've still got the sales page",
+              "You only remember what they said"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "So write down **what they said you'd get, and what you got.** \"I didn't make any money\" is hard to win. \"They promised two calls a week, and I had one in six weeks\" is much better."
+        }
+      ]
+    },
+    {
+      "id": "proof",
+      "title": "Save *these first*",
+      "nav": "Save these first",
+      "lead": "Do it before you send anything. Pages get changed.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "carrot-proof",
+          "title": "My proof",
+          "items": [
+            {
+              "title": "The receipt, or the line on my statement"
+            },
+            {
+              "title": "A screenshot of their sales page"
+            },
+            {
+              "title": "Their terms and refund rules"
+            },
+            {
+              "title": "Every message and email with them"
+            },
+            {
+              "title": "What I got, with dates"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/course-didnt-work/img/f-how.jpg",
+            "alt": "Financial Ombudsman: explain the problem, ask for chargeback and Section 75, and have receipts, contracts, marketing materials and emails ready",
+            "frame": "plain",
+            "caption": "The UK ombudsman's own list. Tap to read it.",
+            "href": "https://www.financial-ombudsman.org.uk/consumers/complaints-can-help/credit-borrowing-money/goods-services-bought-credit"
+          }
+        }
+      ]
+    },
+    {
+      "id": "letters",
+      "title": "Your *letters*",
+      "nav": "Your letters",
+      "tone": "sand",
+      "lead": "**Ask the seller first.** Then send the one for your card. Close to the time limit? Send both today.",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "Your letters",
+          "note": "Fill this in once, and it goes into all four. Don't put your card number here.",
+          "fields": [
+            {
+              "key": "course",
+              "label": "What you bought",
+              "placeholder": "an eight week YouTube course"
+            },
+            {
+              "key": "seller",
+              "label": "The company's name",
+              "placeholder": "the name on your receipt"
+            },
+            {
+              "key": "date",
+              "label": "The day you paid",
+              "placeholder": "12 November 2026"
+            },
+            {
+              "key": "amount",
+              "label": "What you paid",
+              "placeholder": "£1,497"
+            },
+            {
+              "key": "promised",
+              "label": "What they promised",
+              "placeholder": "Two calls a week, and somebody checks every video I make. It says so on their sales page."
+            },
+            {
+              "key": "got",
+              "label": "What you got",
+              "placeholder": "One call in six weeks. I sent three videos, and nobody looked at them."
+            }
+          ],
+          "items": [
+            {
+              "title": "First: the seller",
+              "where": "Everybody sends this one",
+              "text": "Hi,\n\nI bought {course} on {date}, and I paid {amount}.\n\nWhat they promised:\n{promised}\n\nWhat I got:\n{got}\n\nI'd like a refund of {amount}. Please reply in writing by [a date two weeks from now]. If we can't sort this out, I'll ask my card company to look at it.\n\nThanks,\n[your name]",
+              "copyLabel": "Copy the message"
+            },
+            {
+              "title": "UK credit card: Section 75",
+              "where": "To your credit card company",
+              "text": "Hi,\n\nI'd like to make a Section 75 claim.\n\nOn {date} I paid {amount} on my credit card for {course}, from {seller}.\n\nWhat they promised:\n{promised}\n\nWhat I got:\n{got}\n\nI asked them for a refund on [date], and [they said no / they didn't reply].\n\nI'm claiming back {amount}. I've attached my receipt, their sales page, their terms and our messages.\n\nIf you don't think Section 75 covers this, please look at it as a chargeback too. Please reply in writing, and tell me if you need anything else.\n\n[your name and address]",
+              "copyLabel": "Copy the message"
+            },
+            {
+              "title": "UK debit card: chargeback",
+              "where": "To your bank",
+              "text": "Hi,\n\nI'd like you to make a chargeback claim for me. I know there's a time limit, so please tell me today if anything's missing.\n\nOn {date} I paid {amount} on my debit card for {course}, from {seller}.\n\nWhat they promised:\n{promised}\n\nWhat I got:\n{got}\n\nI asked them for a refund on [date], and [they said no / they didn't reply].\n\nI've attached my receipt, their sales page, their terms and our messages.\n\nPlease tell me in writing what you decide, and why.\n\n[your name and address]",
+              "copyLabel": "Copy the message"
+            },
+            {
+              "title": "US credit card: a written dispute",
+              "where": "By post, to the billing inquiries address",
+              "text": "[Your name]\n[Your address]\n[Your account number]\n[Today's date]\n\nBilling inquiries\n\nI'm writing to dispute a charge on my credit card bill.\n\nAmount: {amount}\nDate of the charge: {date}\nSeller: {seller}\nWhat it was for: {course}\n\nWhat they promised:\n{promised}\n\nWhat I got:\n{got}\n\nI asked the seller for a refund on [date], and [they said no / they didn't reply].\n\nPlease correct this charge, and tell me in writing what you decide. I've added copies of my receipt, their sales page, their terms and our messages.\n\n[Your name]",
+              "copyLabel": "Copy the message"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Put your account number in when you send it,** and only send it to your bank. Use the contact details on the bank's own site or on the back of your card."
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/course-didnt-work/img/c-s75.jpg",
+            "alt": "Citizens Advice: tell your card provider in writing that you want to make a Section 75 claim",
+            "frame": "plain",
+            "caption": "UK credit card. Tap to read it.",
+            "href": "https://www.citizensadvice.org.uk/consumer/somethings-gone-wrong-with-a-purchase/getting-your-money-back-if-you-paid-by-card-or-paypal/"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/course-didnt-work/img/c-debit.jpg",
+            "alt": "Citizens Advice: tell your card provider in writing that you want to make a chargeback claim",
+            "frame": "plain",
+            "caption": "UK debit card. Tap to read it.",
+            "href": "https://www.citizensadvice.org.uk/consumer/somethings-gone-wrong-with-a-purchase/getting-your-money-back-if-you-paid-by-card-or-paypal/"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/course-didnt-work/img/u-60.jpg",
+            "alt": "Consumer Financial Protection Bureau: send a written billing error notice within 60 calendar days",
+            "frame": "plain",
+            "caption": "US credit card. Tap to read it.",
+            "href": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-a-charge-on-my-credit-card-bill-en-61/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "title": "If they *say no*",
+      "nav": "If they say no",
+      "lead": "It isn't always the end.",
+      "blocks": [
+        {
+          "type": "entries",
+          "items": [
+            {
+              "n": 1,
+              "title": "In the UK",
+              "rows": [
+                {
+                  "label": "Do this",
+                  "text": "Tell the bank you want to make a complaint. If you don't like the answer, or it's been eight weeks, go to the Financial Ombudsman. It's free."
+                },
+                {
+                  "label": "Know this",
+                  "text": "The seller can argue with a chargeback too, so keep your proof.",
+                  "accent": true
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "title": "In the US",
+              "rows": [
+                {
+                  "label": "Do this",
+                  "text": "They have to tell you why, in writing. You can send a complaint to [the CFPB](https://www.consumerfinance.gov/ask-cfpb/how-can-i-get-a-refund-on-a-product-or-service-i-purchased-with-my-credit-card-en-1969/)."
+                },
+                {
+                  "label": "Know this",
+                  "text": "If the problem is how good it was, and not that you didn't get it, there are more rules. One is that you bought it in your state, or within 100 miles of home.",
+                  "accent": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "And be careful. **If somebody messages you and says they'll get your money back for a fee, that's often another scam.**"
+        }
+      ]
+    },
+    {
+      "id": "video",
+      "title": "Now *use the notes*",
+      "nav": "Now use the notes",
+      "tone": "sand",
+      "lead": "You've watched enough. **Your notes are good for one video, and you can post it this week.**",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "Turn your notes into one video",
+          "note": "Put in a topic you like. It doesn't have to be about YouTube.",
+          "fields": [
+            {
+              "key": "topic",
+              "label": "Your topic",
+              "placeholder": "old hotels"
+            },
+            {
+              "key": "time",
+              "label": "Time you've got",
+              "placeholder": "30 minutes"
+            }
+          ],
+          "items": [
+            {
+              "title": "Pick one idea, and write the script",
+              "where": "A new Claude chat. The free one's fine.",
+              "text": "These are my notes from a YouTube course I paid for:\n\n[paste your notes, even if they're messy]\n\nI've watched enough. Help me turn them into one YouTube video I can post this week.\n\nMy topic is: {topic}\nI've got about {time} a day.\n\nDo it like this:\n1. Pick the one idea in my notes I can really use this week. Tell me what you're ignoring, so I can stop thinking about it.\n2. Give me three titles about my topic. Pick one for me.\n3. Write the whole script, about 420 words, and use that idea in it. Short sentences, and words I'd say out loud.\n4. Under the script, show me where you used the idea from my notes.\n5. Give me a plan for five days. One job a day, and it has to fit in the time I've got. Day five is posting it.\n\nNobody's on camera, just a voice and pictures. The video's about my topic, and not about YouTube. If my notes don't say something, don't pretend they do. And mark every fact I need to check."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "We tried it with messy notes we made up: five modules, four paid tools, post three times a week."
+        },
+        {
+          "type": "table",
+          "head": [
+            "We gave it",
+            "It gave us"
+          ],
+          "rows": [
+            [
+              "Five modules",
+              "**One idea:** say what the title says in the first line, and raise a question."
+            ],
+            [
+              "\"old hotels\"",
+              "**The Hotel on the Edge of a Waterfall**"
+            ],
+            [
+              "\"mindset, RPM, outsourcing, 5 channels\"",
+              "**Ignore all of it for now.**"
+            ],
+            [
+              "30 minutes a day",
+              "A whole script, thirteen facts to check, and a plan for five days."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "title": "Your *five days*",
+      "nav": "Your five days",
+      "lead": "One job a day. **It remembers your ticks on this phone.**",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "carrot-week",
+          "title": "One video this week",
+          "items": [
+            {
+              "title": "Day 1: check the facts",
+              "text": "Look up every one it marked. Cut what you can't find."
+            },
+            {
+              "title": "Day 2: read it out loud",
+              "text": "Change anything you'd never say."
+            },
+            {
+              "title": "Day 3: let Claude make it",
+              "text": "The voice, the pictures and the edit. Go to bed while it works."
+            },
+            {
+              "title": "Day 4: watch it on your phone",
+              "text": "Write down what bothers you, and tell Claude to fix only that."
+            },
+            {
+              "title": "Day 5: post it",
+              "text": "A title, a thumbnail, and that's it. Don't check the views tonight."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The messages for days 3 and 4 are free, on [this page](/guide/half-an-hour?source=guide-course-didnt-work). To make the whole video, Claude needs the desktop app and a paid plan. **No paid plan?** Read the script into your phone, and put pictures over it in a free editor."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Get the messages that make the whole video",
+              "href": "/guide/zero-to-monetized?source=guide-course-didnt-work#make",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "before",
+      "title": "Before you *pay anybody else*",
+      "nav": "Before you pay anybody else",
+      "tone": "sand",
+      "lead": "The information's free. **Pay for somebody who'll look at your work, or don't pay.**",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Ask to see a student on video, with their own YouTube Studio open. Here's [the exact message to send](/guide/refresh-check?source=guide-course-didnt-work). And send it to me as well. If one free video doesn't help you, don't give me a penny."
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "title": "What *you've got now*",
+      "nav": "What you've got now",
+      "lead": "One letter on its way, and one video to make.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "carrot-end",
+          "title": "You now have",
+          "items": [
+            {
+              "title": "My time limit"
+            },
+            {
+              "title": "My proof, saved"
+            },
+            {
+              "title": "The letter to the seller"
+            },
+            {
+              "title": "The letter to my bank"
+            },
+            {
+              "title": "A script from notes I already had"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Follow @kevis.marr",
+              "href": "https://www.instagram.com/kevis.marr/",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What this page can't do",
+          "tone": "sand",
+          "paras": [
+            "**It isn't legal advice.** It's what the official pages say, in plain words. Ask your bank about yours.",
+            "**You might not get it back.** The bank looks at your proof and their side too.",
+            "**Don't say you never got something if you did.** Tell them what really happened.",
+            "**We sell coaching.** So everything here counts for us too.",
+            "We tried the Claude message on 1 January 2027, with made-up notes. The example in the letters is made up as well."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "",
+    "ids": []
+  },
+  "vsl": {
+    "title": "",
+    "body": []
+  },
+  "sources": [
+    "Financial Ombudsman Service, goods and services bought with credit: www.financial-ombudsman.org.uk/consumers/complaints-can-help/credit-borrowing-money/goods-services-bought-credit.",
+    "Citizens Advice, getting your money back if you paid by card or PayPal: www.citizensadvice.org.uk/consumer/somethings-gone-wrong-with-a-purchase/getting-your-money-back-if-you-paid-by-card-or-paypal/.",
+    "US Consumer Financial Protection Bureau, disputing a charge: www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-a-charge-on-my-credit-card-bill-en-61/.",
+    "US Federal Trade Commission: consumer.ftc.gov/articles/using-credit-cards-and-disputing-charges."
+  ]
+}
