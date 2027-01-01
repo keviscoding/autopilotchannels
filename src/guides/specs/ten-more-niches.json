@@ -71,8 +71,8 @@
               "Ridgeline Files: 4.21K subscribers, 191,144 views"
             ],
             [
-              "[Old Nintendo secrets](#nintendo)",
-              "gavff: 8.81K subscribers, 367,866 views"
+              "[Things built in code](#code)",
+              "CodingWalaXD: 9.32K subscribers, 1,034,296 views"
             ],
             [
               "[How battles really worked](#battles)",
@@ -439,19 +439,19 @@
       ]
     },
     {
-      "id": "nintendo",
-      "title": "5. *Old Nintendo secrets*",
-      "nav": "Old Nintendo secrets",
-      "lead": "Not the famous games. **The weird little things everybody forgot.**",
+      "id": "code",
+      "title": "5. *Things built in code*",
+      "nav": "Things built in code",
+      "lead": "Water, gravity, a whole tiny world, made on a screen. **Claude can write the code.**",
       "blocks": [
         {
           "type": "figure",
           "img": {
-            "src": "/guide/ten-more-niches/img/nintendo.jpg",
-            "alt": "gavff on YouTube: 8.81K subscribers. A Deep Dive into SKYPE for DSi, 367,866 views",
+            "src": "/guide/ten-more-niches/img/code.jpg",
+            "alt": "CodingWalaXD on YouTube: 9.32K subscribers. I Simulated a Flat Earth in C++ With Real Gravity, 1,034,296 views",
             "frame": "plain",
-            "caption": "gavff: 8.81K subscribers. This video: 367,866 views.",
-            "href": "https://www.youtube.com/watch?v=CXsNvErKtbw"
+            "caption": "CodingWalaXD: 9.32K subscribers. This video: 1,034,296 views.",
+            "href": "https://www.youtube.com/watch?v=SgHKrR-PfFY"
           }
         },
         {
@@ -459,27 +459,27 @@
           "items": [
             {
               "n": 1,
-              "title": "What Happened to the Wii's News Channel?",
+              "title": "I Simulated a Lava Lamp in Code",
               "rows": [
                 {
                   "label": "Study this one",
-                  "text": "[gavff](https://www.youtube.com/@gavff64/videos), 8.81K subscribers. **367,866 views** on \"A Deep Dive into SKYPE for DSi\""
+                  "text": "[CodingWalaXD](https://www.youtube.com/@CodingWalaXD/videos), 9.32K subscribers. **1,034,296 views** on \"I Simulated a Flat Earth in C++ With Real Gravity\""
                 },
                 {
                   "label": "Why it works",
-                  "text": "People had one, and forgot about it. The Wii's News Channel started in 2007 and stopped in 2013. Most people never think about it again."
+                  "text": "People want to see if it really works. And you can film your own screen, so you don't need many drawings."
                 },
                 {
                   "label": "What's hard",
-                  "text": "This channel films real consoles, and knows a lot. You need the old pages from that time, or your own console."
+                  "text": "**It has to really work.** That won't be one message. You'll go back and forth, and some ideas just won't run well. This channel swings a lot too: one got a million, and its newest ones got 23K and 2K."
                 },
                 {
                   "label": "Be careful",
-                  "text": "**Nintendo's games and characters belong to Nintendo.** Draw your own pictures, or film your own console."
+                  "text": "**Say what's real and what isn't.** If you left something out of the physics, tell people. And don't copy somebody else's game or code."
                 },
                 {
                   "label": "Your first title",
-                  "text": "\"What Happened to the Wii's News Channel?\" **We searched it:** nobody had the same title.",
+                  "text": "\"I Simulated a Lava Lamp in Code\" **We searched it:** nothing like it in the first results.",
                   "accent": true
                 }
               ]
@@ -493,13 +493,39 @@
             {
               "type": "copy",
               "label": "Message 1: ten more titles",
-              "text": "These are the five most watched titles on one small YouTube channel:\n\n1. A Deep Dive into SKYPE for DSi (367K views)\n2. STOP PORTING MINECRAFT ON EVERYTHING. (230K views)\n3. The Forgotten World of \"DSi ONLY\" WEBSITES... (160K views)\n4. What if the DSi Camera was good? (125K views)\n5. Hyperfixating on a Computer Science DSi Game (99K views)\n\n1. In one line, tell me why people click these.\n2. Give me ten titles of my own. Keep the reason people click, and change what each video's about. Don't reword theirs.\n3. Next to each one, give me three to five words to type into YouTube, so I can see if somebody's already made it.\n4. Put a star next to the three you'd search first.\n\nRules:\n- Under 60 characters.\n- Nobody's on camera, just a voice and pictures.\n- Only things I can look up. If you're not sure something's true, leave it out.\n- Small, forgotten parts of old Nintendo consoles. I'll use my own drawings, or my own console on camera. Nothing about getting games for free.\n\nYou can't see YouTube from here, so don't tell me nobody's made it."
+              "text": "These are the five most watched titles on one small YouTube channel:\n\n1. I Simulated a Flat Earth in C++ With Real Gravity (1M views)\n2. I Made Hill Climb Racing in 1,024 Bytes (No OS, No Engine) (181K views)\n3. I Simulated a Flat Earth in C++ (131K views)\n4. I Slowed Light Down to Jogging Speed in C++ (95K views)\n5. I Built a 19 KB Operating System from Scratch (93K views)\n\n1. In one line, tell me why people click these.\n2. Give me ten titles of my own. Keep the reason people click, and change what each video's about. Don't reword theirs.\n3. Next to each one, give me three to five words to type into YouTube, so I can see if somebody's already made it.\n4. Put a star next to the three you'd search first.\n\nRules:\n- Under 60 characters.\n- Nobody's on camera, just a voice and pictures.\n- Only things I can look up. If you're not sure something's true, leave it out.\n- Each one has to be something you can really write for me, that runs in a web page on a normal computer. No copies of somebody else's game. Tell me which one's easiest.\n\nYou can't see YouTube from here, so don't tell me nobody's made it."
             }
           ]
         },
         {
           "type": "p",
-          "text": "**Claude told us to search these three first:** The NES Port Under Your Console That Went Unused, The GameCube Port Nintendo Never Used, and The Virtual Boy Port That Never Got Its Cable. We haven't searched them, so you do it."
+          "text": "**Claude told us to search these three first:** I Dug a Hole Through the Earth and Jumped In, I Pushed the Moon Too Close to Earth, and Can Marching Soldiers Break a Bridge? I Coded One. We haven't searched them, so you do it."
+        },
+        {
+          "type": "p",
+          "text": "**This one's different, because you film your screen.** So get Claude to build the thing first, in the same folder you'll use for messages 4 to 8."
+        },
+        {
+          "type": "copy",
+          "label": "Extra message: build it",
+          "text": "Build this for me, so I can film my screen: [a lava lamp]\n\nMake it one web page, in one file called index.html. It has to open with a double click, with no internet.\n\n- Work it out with real physics, don't fake it with a loop. Tell me in plain words which rules you used, and what you left out.\n- Fill a wide screen, 16 by 9. No words on it, except three sliders I can hide by pressing H.\n- It has to run smoothly on a normal laptop.\n\nWhen it's done, open it yourself and look at it. Tell me what looks wrong, and fix it. Then tell me how to open it, and give me five things to change with the sliders, so I've got something to show in the video."
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/ten-more-niches/img/lavalamp.jpg",
+            "alt": "A lava lamp simulation in a web page: orange wax blobs rising in a dark tank, with sliders for heat, stickiness and thickness",
+            "frame": "plain",
+            "caption": "What it built: a flat lava lamp that really runs, with three sliders."
+          }
+        },
+        {
+          "type": "p",
+          "text": "**It didn't work the first time.** All the wax went up in one long ribbon, then came back down flat. It took five rounds of fixing to get to this picture. And it still isn't perfect: the edges are lumpy, and it's a wide tank, not a real lamp shape."
+        },
+        {
+          "type": "p",
+          "text": "**Then film it.** On a Mac, press Shift, Command and 5. On Windows, open Snipping Tool and pick the video camera. Move one slider at a time, and tell people what you're changing. In message 6, say: **use my screen recordings, and only draw what they can't show.**"
         }
       ]
     },
@@ -1050,7 +1076,7 @@
             "**One big video can be luck.** Look at everything a channel's posted.",
             "**We don't know what they earn.** You can't see that from outside.",
             "**The numbers move.** We read them on 1 January 2027.",
-            "**We tried message 1 for all ten.** The script and fact check messages we tried on a tech title. Claude won't give you the same words twice."
+            "**We tried message 1 for all ten,** and we built the lava lamp on one fast Mac. The script and fact check messages we tried on a tech title. Claude won't give you the same words twice."
           ]
         }
       ]
@@ -1075,6 +1101,6 @@
     "The ten channels: their own YouTube pages, read signed out on 1 January 2027.",
     "Each first title searched on YouTube, This month, 1 January 2027.",
     "The new rule: support.google.com/youtube/answer/12843009.",
-    "William Queen and the Mongols, and the Wii News Channel: their Wikipedia pages."
+    "William Queen and the Mongols: the Wikipedia page on William Queen."
   ]
 }
