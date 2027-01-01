@@ -137,7 +137,16 @@
         },
         {
           "type": "p",
-          "text": "**Why does it do the sum twice?** Because one big video can make anything look true. If the answer changes when you take it out, you don't have an answer yet."
+          "text": "**Just want the one from the reel?** This is it, word for word. The long one above checks itself more."
+        },
+        {
+          "type": "copy",
+          "label": "Copy the one from the reel",
+          "text": "One coach says Shorts kill a channel, one says they're the key. Using only my numbers, who's right?"
+        },
+        {
+          "type": "p",
+          "text": "**Why does the long one do the sum twice?** Because one big video can make anything look true. If the answer changes when you take it out, you don't have an answer yet."
         }
       ]
     },

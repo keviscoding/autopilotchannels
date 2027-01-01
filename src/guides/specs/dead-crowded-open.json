@@ -1,6 +1,7 @@
 {
   "slug": "dead-crowded-open",
   "keyword": "GARDEN",
+  "takesKeywordFrom": "never-too-late",
   "video": {
     "job": "niche3-0101",
     "title": "DEAD / CROWDED / OPEN niche",
@@ -50,7 +51,8 @@
               "text": "On YouTube. Use the words a normal person would type."
             },
             {
-              "title": "Minute 2: press Filters, then This year"
+              "title": "Minute 2: press Filters, then This year",
+              "text": "That means the last 12 months."
             },
             {
               "title": "Minute 3: write down the three biggest numbers",
@@ -241,6 +243,54 @@
       ]
     },
     {
+      "id": "four",
+      "title": "Four more *open ones*",
+      "nav": "Four more open ones",
+      "lead": "All four came from a channel **with under 20,000 subscribers.** We looked on 1 January 2027.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/dead-crowded-open/img/v1.jpg",
+            "alt": "YouTube: inside a train caboose at night, 1M views",
+            "frame": "plain",
+            "caption": "A train video. 1,026,874 views, 2.53K subscribers.",
+            "href": "https://www.youtube.com/watch?v=vFDqjMMD9NE"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/dead-crowded-open/img/v2.jpg",
+            "alt": "YouTube: a 1985 Kmart at Christmas, 642K views",
+            "frame": "plain",
+            "caption": "Old shops. 642,972 views, 6.53K subscribers.",
+            "href": "https://www.youtube.com/watch?v=Fzc4TibQkuA"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/dead-crowded-open/img/v3.jpg",
+            "alt": "YouTube: a winter night in a medieval tavern, 423K views",
+            "frame": "plain",
+            "caption": "Medieval life. 423,382 views, 5.07K subscribers.",
+            "href": "https://www.youtube.com/watch?v=L6TM_Fhqq5A"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/dead-crowded-open/img/v4.jpg",
+            "alt": "YouTube: 25 strange features in old farmhouse kitchens, 496K views",
+            "frame": "plain",
+            "caption": "Old kitchens. 496,253 views, 10.7K subscribers.",
+            "href": "https://www.youtube.com/watch?v=kZJBDQw5O-E"
+          }
+        }
+      ]
+    },
+    {
       "id": "ten",
       "title": "Get *ten more like it*",
       "nav": "Get ten more like it",
@@ -425,7 +475,7 @@
     "button": "Watch the free training"
   },
   "sources": [
-    "Stamps, food before fridges and food failures: YouTube search, This year, and the channels' own pages, read signed out on 1 January 2027, names blurred.",
+    "Stamps, food before fridges, food failures and the four open ones: YouTube search, This year, and the channels' own pages, read signed out on 1 January 2027, names blurred.",
     "The This year filter: support.google.com/youtube/answer/111997.",
     "The Dasani story: Wikipedia's page on Dasani."
   ]
