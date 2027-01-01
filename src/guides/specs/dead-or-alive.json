@@ -1,0 +1,533 @@
+{
+  "slug": "dead-or-alive",
+  "keyword": "PENGUIN",
+  "video": {
+    "job": "niche-0101",
+    "title": "Is this YouTube niche dead or alive?",
+    "ref": "my dead or alive reel"
+  },
+  "promise": "The 30 second check with pictures, what to do if yours is dead, twelve questions that find your own twist, and the four videos from the reel.",
+  "asOf": "1 January 2027",
+  "meta": {
+    "title": "Is your YouTube niche dead or alive? | HeadStart Channels",
+    "description": "The 30 second check with pictures, twelve questions for your own twist, and the four videos. Free.",
+    "ogImage": "/guide/dead-or-alive/og.jpg"
+  },
+  "hero": {
+    "kicker": "The whole check, free",
+    "title": "Is your niche *dead or alive?*",
+    "sub": "One search, 30 seconds. **You're looking for a small channel with big views.**",
+    "fan": [
+      {
+        "src": "/guide/dead-or-alive/img/fan-v4.jpg",
+        "alt": "YouTube: a video about old farmhouse kitchens with 496K views",
+        "frame": "phone"
+      },
+      {
+        "src": "/guide/dead-or-alive/img/fan-v1.jpg",
+        "alt": "YouTube: a video about a train caboose with 1M views",
+        "frame": "phone"
+      }
+    ],
+    "facts": [
+      "The check, with pictures",
+      "What to do if it's dead",
+      "Twelve questions for your twist"
+    ]
+  },
+  "sections": [
+    {
+      "id": "check",
+      "title": "The *30 second check*",
+      "nav": "The 30 second check",
+      "lead": "Do it now, on your phone. **You don't need an account or a tool.**",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Search your niche on YouTube",
+              "text": "Use the words a normal person would type."
+            },
+            {
+              "title": "Press Filters, then This year",
+              "text": "Without it you get videos from ten years ago, and they don't tell you anything."
+            },
+            {
+              "title": "Look for a big number",
+              "text": "100,000 views or more."
+            },
+            {
+              "title": "Tap that channel, and look at its subscribers"
+            },
+            {
+              "title": "Under 20,000?",
+              "text": "**It's alive.** Somebody small did it this year."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/dead-or-alive/img/filter.jpg",
+            "alt": "YouTube search filters with Upload date",
+            "frame": "plain",
+            "caption": "Filters, then This year."
+          }
+        }
+      ]
+    },
+    {
+      "id": "alive",
+      "title": "This one's *alive*",
+      "nav": "This one is alive",
+      "tone": "sand",
+      "lead": "We searched how windmills work, this year only.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/dead-or-alive/img/alive.jpg",
+            "alt": "YouTube search for how windmills work: 617K and 643K views",
+            "frame": "plain",
+            "caption": "617K and 643K views.",
+            "href": "https://www.youtube.com/results?search_query=how+windmills+work&sp=EgIIBQ%253D%253D"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            "The video",
+            "The channel"
+          ],
+          "rows": [
+            [
+              "617K views",
+              "9.41K subscribers"
+            ],
+            [
+              "643K views",
+              "7.83K subscribers"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Two different small channels, and the same topic. **That's what you want to see.** One could've been lucky. Two's a lot better."
+        }
+      ]
+    },
+    {
+      "id": "dead",
+      "title": "This one *isn't*",
+      "nav": "This one is not",
+      "lead": "Same thing, with the history of stamps.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/dead-or-alive/img/dead.jpg",
+            "alt": "YouTube search for the history of stamps: 40, 89 and 141 views",
+            "frame": "plain",
+            "caption": "40 views, 89 views, 141 views.",
+            "href": "https://www.youtube.com/results?search_query=history+of+stamps&sp=EgIIBQ%253D%253D"
+          }
+        },
+        {
+          "type": "p",
+          "text": "Further down, two got nearly 5,000, and one person showing you their stamps got 28K. But nobody had a big one with the history. **So we'd leave it.**"
+        }
+      ]
+    },
+    {
+      "id": "sheet",
+      "title": "What did *you find?*",
+      "nav": "What did you find?",
+      "tone": "sand",
+      "lead": "Three answers. Pick yours.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "You saw",
+            "It's"
+          ],
+          "rows": [
+            [
+              "Small channels with big views",
+              "**Alive.** Go and [find your twist](#twelve)."
+            ],
+            [
+              "Big views, but only on huge channels",
+              "**Crowded.** Keep the topic, and [change the angle](#twelve)."
+            ],
+            [
+              "No big views from anybody",
+              "**Dead.** [Read this](#ifdead) first."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**20,000 and 100,000 are our own numbers,** not YouTube's. If you find 90,000 views on a channel with 300 subscribers, that's alive too."
+        }
+      ]
+    },
+    {
+      "id": "four",
+      "title": "The *four from the reel*",
+      "nav": "The four from the reel",
+      "lead": "All four are alive. **Every channel had under 20,000 subscribers** when we looked on 1 January 2027.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/dead-or-alive/img/v1.jpg",
+            "alt": "YouTube: what really happened inside a train caboose at night, 1M views, 6 days ago",
+            "frame": "plain",
+            "caption": "Old trains. 1,026,874 views, 2.53K subscribers.",
+            "href": "https://www.youtube.com/watch?v=vFDqjMMD9NE"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/dead-or-alive/img/v2.jpg",
+            "alt": "YouTube: walking through a 1985 Kmart at Christmas, 642K views",
+            "frame": "plain",
+            "caption": "Old shops. 642,972 views, 6.53K subscribers.",
+            "href": "https://www.youtube.com/watch?v=Fzc4TibQkuA"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/dead-or-alive/img/v3.jpg",
+            "alt": "YouTube: a winter night in a medieval tavern, 423K views",
+            "frame": "plain",
+            "caption": "Medieval life. 423,382 views, 5.07K subscribers.",
+            "href": "https://www.youtube.com/watch?v=L6TM_Fhqq5A"
+          }
+        },
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/dead-or-alive/img/v4.jpg",
+            "alt": "YouTube: 25 strange features built into old farmhouse kitchens, 496K views",
+            "frame": "plain",
+            "caption": "Old kitchens. 496,253 views, 10.7K subscribers.",
+            "href": "https://www.youtube.com/watch?v=kZJBDQw5O-E"
+          }
+        },
+        {
+          "type": "p",
+          "text": "What's the same in all four? **They take you inside an old place.** Somewhere your grandparents might've been, or wouldn't have believed."
+        }
+      ]
+    },
+    {
+      "id": "copy",
+      "title": "Alive doesn't mean *copy it*",
+      "nav": "Alive does not mean copy it",
+      "tone": "sand",
+      "lead": "Look at what was right under the train one.",
+      "blocks": [
+        {
+          "type": "figure",
+          "img": {
+            "src": "/guide/dead-or-alive/img/copy.jpg",
+            "alt": "YouTube: the caboose video with 1M views, and under it a nearly identical one with 703 views",
+            "frame": "plain",
+            "caption": "The top one has a million. The one under it has 703."
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            "The big one",
+            "One that looks almost the same"
+          ],
+          "rows": [
+            [
+              "The train: 1M",
+              "703"
+            ],
+            [
+              "The shop: 642K",
+              "151"
+            ],
+            [
+              "The kitchen: 496K",
+              "608"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "A couple of the tavern ones did better, with 21K and 30K. But none of them came close. And be fair, that train one was only two days old. **Still, if yours looks the same as theirs, people have already seen it. So you take the niche, and you bring your own twist.** That's the next part."
+        }
+      ]
+    },
+    {
+      "id": "ifdead",
+      "title": "If yours is *dead*",
+      "nav": "If yours is dead",
+      "lead": "Good. You found out in 30 seconds and not in six months.",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Check you used normal words",
+              "text": "Search it two more ways. \"History of stamps\" and \"rare stamps\" aren't the same search."
+            },
+            {
+              "title": "Go one step wider",
+              "text": "Stamps are dead. Is anything about old post alive? Or old jobs?"
+            },
+            {
+              "title": "Go one step sideways",
+              "text": "Who else would like this? Old maps, old letters, old trains."
+            },
+            {
+              "title": "Still nothing after three tries?",
+              "text": "Drop it. Keep what you know about it, and put it in the questions below."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "twelve",
+      "title": "Twelve questions for *your twist*",
+      "nav": "Twelve questions for your twist",
+      "tone": "sand",
+      "lead": "This is how you get one nobody else would think of. **Short answers. Skip the ones you don't like.** It writes the message for you.",
+      "blocks": [
+        {
+          "type": "kit",
+          "title": "Find my twist",
+          "note": "Don't put anything private in here.",
+          "fields": [
+            {
+              "key": "niche",
+              "label": "Your niche",
+              "placeholder": "windmills"
+            },
+            {
+              "key": "q1",
+              "label": "1. What do people ask you for help with?",
+              "placeholder": "no answer"
+            },
+            {
+              "key": "q2",
+              "label": "2. What was your first job?",
+              "placeholder": "no answer"
+            },
+            {
+              "key": "q3",
+              "label": "3. What does somebody in your family do for a living?",
+              "placeholder": "no answer"
+            },
+            {
+              "key": "q4",
+              "label": "4. What did you love when you were ten?",
+              "placeholder": "no answer"
+            },
+            {
+              "key": "q5",
+              "label": "5. What could you talk about for half an hour?",
+              "placeholder": "no answer"
+            },
+            {
+              "key": "q6",
+              "label": "6. Where did you grow up?",
+              "placeholder": "no answer"
+            },
+            {
+              "key": "q7",
+              "label": "7. What do you know that most people get wrong?",
+              "placeholder": "no answer"
+            },
+            {
+              "key": "q8",
+              "label": "8. What do you watch when nobody's making you?",
+              "placeholder": "no answer"
+            },
+            {
+              "key": "q9",
+              "label": "9. What's the strangest place you've been?",
+              "placeholder": "no answer"
+            },
+            {
+              "key": "q10",
+              "label": "10. What language or country do you know well?",
+              "placeholder": "no answer"
+            },
+            {
+              "key": "q11",
+              "label": "11. What do you hate that everybody else likes?",
+              "placeholder": "no answer"
+            },
+            {
+              "key": "q12",
+              "label": "12. What do you wish somebody had explained to you?",
+              "placeholder": "no answer"
+            }
+          ],
+          "items": [
+            {
+              "title": "Your twelve answers",
+              "where": "A new Claude chat. The free one's fine.",
+              "text": "Here's my niche, and my answers to twelve questions. I left some blank.\n\nMy niche: {niche}\n\n1. What do people ask you for help with? {q1}\n2. What was your first job? {q2}\n3. What does somebody in your family do for a living? {q3}\n4. What did you love when you were ten? {q4}\n5. What could you talk about for half an hour? {q5}\n6. Where did you grow up? {q6}\n7. What do you know that most people get wrong? {q7}\n8. What do you watch when nobody's making you? {q8}\n9. What's the strangest place you've been? {q9}\n10. What language or country do you know well? {q10}\n11. What do you hate that everybody else likes? {q11}\n12. What do you wish somebody had explained to you? {q12}\n\nFind me a twist: a version of this niche that fits me.\n\n1. Give me six. Each one mixes my niche with something from my answers. Tell me which answer you used.\n2. For each one, give me three video titles, under 60 characters, with real facts I can check.\n3. Give me what to type into YouTube to see if it's dead or alive.\n4. Tell me which ones would run out of ideas after ten videos.\n5. Pick two for me to search first.\n\nNobody's on camera. Don't make anything up about me. And don't tell me that nobody's doing it. You can't see YouTube from here."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ours",
+      "title": "What it *gave us*",
+      "nav": "What it gave us",
+      "lead": "We said windmills, and made up somebody who worked in a bakery, grew up by the sea, and can fix things.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Its twist",
+            "A title it gave us"
+          ],
+          "rows": [
+            [
+              "**Fixing windmills,** because people ask them to fix things",
+              "This Windmill Lost All Six Sails. Then Came the Repair"
+            ],
+            [
+              "**Windmills and bread,** because of the bakery",
+              "Why Millers Had to Keep Sharpening Their Stones"
+            ],
+            [
+              "**Old money and the miller,** because they wished somebody had explained money",
+              "Why People Thought Millers Were Thieves"
+            ],
+            [
+              "**Mills by the sea,** because of where they grew up",
+              "Why Sea Charts Mark Windmills"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "It told us to search the first two. And it told us **which ones would run out after ten videos.** Money and the sea both would. Fixing wouldn't, because every old mill's got its own repair."
+        },
+        {
+          "type": "p",
+          "text": "**Now do the 30 second check on your twist too.** Claude can't see YouTube from there."
+        }
+      ]
+    },
+    {
+      "id": "make",
+      "title": "Then *make the first one*",
+      "nav": "Then make the first one",
+      "tone": "sand",
+      "lead": "Pick one title, and stop looking. **Claude makes the whole video:** script, voice, pictures, edit and thumbnail.",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Get the messages that make the whole video",
+              "href": "/guide/zero-to-monetized?source=guide-dead-or-alive#make",
+              "icon": "arrow-right"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Want a longer test before you choose? [This one takes an evening](/guide/one-evening-niche-test?source=guide-dead-or-alive)."
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "title": "What *you've got now*",
+      "nav": "What you've got now",
+      "tone": "sand",
+      "lead": "You know if it's alive, and you've got a version that's yours.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "id": "penguin-end",
+          "title": "You now have",
+          "items": [
+            {
+              "title": "My niche, checked"
+            },
+            {
+              "title": "Two small channels with big views"
+            },
+            {
+              "title": "My own twist, checked as well"
+            },
+            {
+              "title": "One title to make first"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Can't tell if yours is dead or alive? Send me the word CHANNEL, and tell me the niche."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Message me CHANNEL",
+              "href": "https://ig.me/m/kevis.marr",
+              "icon": "arrow-right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "title": "The honest part",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "info",
+          "title": "What 30 seconds can't tell you",
+          "tone": "sand",
+          "paras": [
+            "**Alive means it worked for somebody.** It doesn't mean it'll work for you.",
+            "**It changes.** All these numbers are from 1 January 2027. Search again before you start.",
+            "**We don't know what those channels earn.** You can't see that from outside.",
+            "**One big video can be luck.** Look for a second channel.",
+            "**We tried every message on this page** on 1 January 2027, with the examples you see here. Claude won't give you the same words twice. The person with the twelve answers is made up."
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "*Two* people we worked with",
+    "lead": "They didn't use this page. These are examples, not promises. Most people's results are smaller.",
+    "ids": [
+      "leandro_views",
+      "fahad"
+    ]
+  },
+  "vsl": {
+    "title": "Is it alive? *Watch this next.*",
+    "body": [
+      "You commented {{WORD}}, so here's the free training too. It shows how we pick the niche and the format before we make a single video."
+    ],
+    "button": "Watch the free training"
+  },
+  "sources": [
+    "The four videos, the windmills and the stamps: YouTube search, This year, and each channel's own page, read signed out on 1 January 2027, names blurred.",
+    "The This year filter: support.google.com/youtube/answer/111997."
+  ]
+}
